@@ -282,3 +282,23 @@ No new WIKI reader prose was required. The early-repeat entrant candidate and th
 - Anti-starvation: Club-Only 2021–2026 and Club-Only 2020 checkpoint-first recovery reviews found no new A/B delta. Later target-room locality remains blocked; Danny/Carlene/B-chan remain with their assigned owner; Feli↔Mugs remains unresolved. No raw archives re-mined and no consumed SHA advanced.
 
 The WIKI state update is metadata-only; the live Pages version remains `c3770ff7db00eea437b6c7da137d591ca168ed1b`.
+
+
+---
+
+## Run 126 — 2026-11-28 — Main HQ Snow self-file speedrun
+
+One accepted text-safe Main HQ candidate is now integrated on both complementary reader surfaces. The Snow scene deepens his existing Wall self-incrimination / procedure bit; it is not a new episode ledger.
+
+- **Source branch:** archive-miner/main-hq-hourly, HEAD / last_consumed_sha e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c. No miner delta. Checkpoint read first; candidate/findings/receipt handoffs read directly from the miner branch.
+- **Exact candidate:** archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0645.md, with hourly-findings-2026-08-25-0645.md and receipt-delta-2026-08-25-0645.md.
+- **Receipts:** 890297461095141456 (Snow says he will file his own Wall material before Ana and Hami), 890297467734724608 (attachment posted about 1.6 seconds later), 890297649884966923 (HamitteY true-replies to the attachment: “wow you are fast”).
+- **MAIN:** src/content/people/snow.md. Reader commit 219ea276f9c76a40211163c93108da8b89ba3317; build/deploy workflow 46166751296, job 141045878896, SUCCESS. The subsequent live master descendant 7c3d718c4a64c8dcd3ec6fef5f293f7cdc525616 also passed production workflow 46167184150/job 141047217801; Cloudflare's live marker matched the exact commit.
+- **WIKI:** src/data/dossier-snapshots/snow.md and the existing snow-self-files-wall-shame-2020-2021 Episode in src/data/integrator-episodes.ts. Reader commit / initial exact Pages build version b51bb318151a03e7a2007422524d47ae85f5fe32; build 46166777078/job 141045957781 and Pages 46166777152 (deploy job 141046162368, report job 141046222963) succeeded. The current live descendant 864ab64c33525c5f4caeae864869995e19d7810f also passed build 46167262751/job 141047453167 and Pages 46167262752 (deploy job 141047624962, report job 141047692824); exact pages_build_version matched. Production URL: https://bossmugen.github.io/underlords-wiki/.
+- **Dedupe:** the existing WIKI Episode was extended, not duplicated. MAIN biography prose and WIKI structured Cast/Episode content remain distinct; no identical copy was mirrored.
+- **Attribution boundary:** the attachment is POSTED BY Snow. Its pixels, maker, and capturer remain uninspected; no image content or credit was published.
+- **August Reunion check:** Run17–28 candidate spot-checks found the selected person/scene material already represented on canonical owners; no duplicate. The previously integrated Meems, DyingFox QOTD school/food/name, Candy WINTER, Panda/Eos WALTZ, Momo/Anansa/Fire Legacy, Ren Officer Country, Yelik, Shiya, and Rummy/Cele material was not repeated.
+- **Anti-starvation:** QOTD Officers, Club-Only 2021–2026, and Club-Only 2020 checkpoint-first reviews completed. DyingFox material is already integrated; native Officers/Voice remains source-blocked. Danny/Carlene/B-chan thin profiles remain with their assigned owner; Feli↔Mugs remains unresolved. No raw archives were re-mined.
+- **Census:** 30 active miner refs (26 slash / 4 hyphen), 51 tracked branch identities, 21 historical refs absent, 0 newly discovered, 0 advanced, 30/30 consumed at HEAD. Five branches remain review_overdue: Photo Submissions, QOTD Officers, August Reunion, BACKROOM, and Main HQ.
+- **Remaining publication debt:** August Reunion 27 and Main HQ 47 file-level handoffs. These are not distinct candidate counts; the distinct accepted A/B remainder remains unknown / not certified / not zero. Main HQ base remains 15/16 reader-covered, with Gabu Health Mafia exact IDs/speaker chain and raw HQ ZIP blocked. August Gilli media and Pebble identity remain held. Neither family is closed.
+- **Consumption:** no last_consumed_sha advanced because all reviewed branch HEADs already equalled their consumed SHAs. The detailed MAIN report is [Run126](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_FINAL_2026-11-28_RUN126_AUGUST_MAIN_HQ_SNOW_SELF_FILE_SPEEDRUN.md).
