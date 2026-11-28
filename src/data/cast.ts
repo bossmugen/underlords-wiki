@@ -57,6 +57,7 @@ import { applyRun1620PhotoSubmissionsAizzy } from "./cast-run1620-photo-submissi
 import { applyRun1621BackroomDeathBloom } from "./cast-run1621-backroom-deathbloom";
 import { applyRun1622NuienTumbleweed } from "./cast-run1622-nuien-tumbleweed";
 import { applyRun1623BackroomFuskameme } from "./cast-run1623-backroom-fuskameme";
+import { applyRun1624BackroomReiinnaa } from "./cast-run1624-backroom-reiinnaa";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
@@ -117,6 +118,7 @@ applyRun1620PhotoSubmissionsAizzy(allCharacters, previousGroups);
 applyRun1621BackroomDeathBloom(allCharacters, previousGroups);
 applyRun1622NuienTumbleweed(allCharacters, previousGroups);
 applyRun1623BackroomFuskameme(allCharacters, previousGroups);
+applyRun1624BackroomReiinnaa(allCharacters, previousGroups);
 
 export const castGroups = previousGroups;
 export const characterById = new Map(allCharacters.map((character) => [character.id, character]));
