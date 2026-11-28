@@ -566,3 +566,19 @@ The Run147 WIKI integration-ledger update commit `3c1b82f9f732aa641bc75f27af2d0c
 - MAIN's Run145 person-first WolfPhenix resynthesis and reader-native receipt note are now verified in production descendant `65d7f79b1e04894fc9db9e65cf67fd3db2c1658a` (workflow `46193582922`, exact live marker matched). Reader paths: `src/content/people/wolfphenix.md` and `src/lib/archive-receipts.ts`.
 - WIKI reader bytes were already correct: `src/data/dossier-snapshots/wolfphenix.md` and `src/data/integrator-episodes.ts#wolfphenix-ansun-uwu-stalker-entry-2021`. No WIKI reader change or duplicate prose was made; this is a WIKI-only integration-ledger update.
 - Source: `archive-miner-photo-submissions-2021`, `site-candidates.md#Stalker turns named people into the prompt`, receipt `857726839391518722`. Photo remains `pending_publication / review_overdue`: 28/28 files and 34/34 headings classified, 0 unrepresented file-level text-safe A/B, 2 cumulative handoffs open, distinct accepted A/B remainder unknown/not certified/not zero. See [Run151](integration-state/run-151-2026-11-28-photo-wolfphenix-verification.md).
+
+
+---
+
+## Run152 — 2026-11-28 — BACKROOM Pass44 FUSKAmeme Cast-index repair
+
+- **Source:** `archive-miner/backroom-deals-2026-08-24`, intake `archive-intake/chat-2026-08-24-backroom-batch-miner/`; Pass44 checkpoint/findings/receipts/rabbit-holes/site-candidates reviewed directly on the miner branch.
+- **Receipt:** `842575530704371773`; FUSKAmeme / `fuskameme5708`, stable account `690346766473887824`, 2021-05-13. The attachment remains uninspected; no image authorship, capture, featured-person, contest-placement, or formal-membership claim was added.
+- **Reader gap:** MAIN's `src/content/people/fuskameme.md` and WIKI's `src/data/dossier-snapshots/fuskameme.md` already existed. The WIKI shared Cast data did not include FUSKAmeme, leaving the dossier out of the `allCharacters`/Snoop search dataset.
+- **WIKI reader repair:** added `src/data/cast-run1623-backroom-fuskameme.ts` and wired it into `src/data/cast.ts`; FUSKAmeme is now in the archive-cast group and shared Cast/search data. This is intentionally WIKI-only; MAIN already has the rich biography, so no duplicate prose was added.
+- **Reader commit:** `a2e6208080627ef76565747b911286bacff0ea21`.
+- **Build:** [Run 46197439514](https://github.com/bossmugen/underlords-wiki/actions/runs/46197439514), job `141141725180`, **SUCCESS**. Astro built 647 pages; `/characters/fuskameme/index.html` and `/snoop/index.html` were generated; built-site audit passed 647 HTML files / 26,165 internal references.
+- **Deployment:** Pages live marker not yet independently verified. Candidate remains `pending_verification`; do not mark integrated until exact deployed commit is confirmed.
+- **Additional BACKROOM review:** Pass43–52 sampled; text-safe material checked already had reader owners. Pass61 Panda/Eos WALTZ and Candy WINTER are duplicates of prior integrations. No duplicate prose was added.
+- **Other branch anti-starvation:** Club-Only 2021–2026 checkpoint, manifest, findings, receipt index, deep-mining findings/receipts, open questions, rabbit holes, and site candidates read directly at HEAD = consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; no delta/new A/B and no cursor advance.
+- **BACKROOM family remains open:** 61 numbered passes / 60 site-candidate files / 240 headings; distinct accepted A/B remainder unknown, not certified, not zero. War Room 2022–2023 source remains blocked on unavailable `6 war room.zip` bytes. No miner consumed SHA advanced.
