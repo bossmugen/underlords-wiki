@@ -478,3 +478,12 @@ The WIKI Cast dossier and existing Wall-tenancy Episode now include Ghoulie's Au
 - **Anti-starvation:** Club-Only 2021–2026 checkpoint-first recovery continuation at HEAD/consumed `e45fb11c9239e236231bb65645dfd0285bc0078b`; no delta, later target-room locality remains blocked. August Reunion base checkpoint + Run28 overlay reviewed at HEAD/consumed `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; no delta, Momo/Anansa/Fire Legacy is already with its assigned owner, Gilli media and Pebble identity remain held.
 - **Branch census:** 30 active refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent remotely, 0 newly discovered, 5 review-overdue branches. Main-site state/report commits: `851c1c2a03f9c6c40ba0f5708c6f159a7bd04d3b` and `2a1061e0502088e9a1389a4d85cbdf73eb997917`.
 - **Consumption:** no miner consumed SHA advanced; all reviewed branches were already consumed through current HEAD. Photo remains pending publication / review overdue because the family-wide distinct A/B completeness boundary is uncertified, not because WolfPhenix remains unverified.
+
+
+### Run147 WIKI ledger deployment addendum
+
+The Run147 WIKI integration-ledger update commit `3c1b82f9f732aa641bc75f27af2d0cccd96918ea` passed its own validation and Pages deployment:
+- Astro build [46190163498](https://github.com/bossmugen/underlords-wiki/actions/runs/46190163498), build job `141118908252`, SUCCESS.
+- GitHub Pages deployment [46190163512](https://github.com/bossmugen/underlords-wiki/actions/runs/46190163512), deploy job `141119049469`, SUCCESS.
+- The deployment payload's `pages_build_version` exactly matched `3c1b82f9f732aa641bc75f27af2d0cccd96918ea`; production Pages URL: https://bossmugen.github.io/underlords-wiki/.
+- This commit changed only `INTEGRATION_STATE.md`; no WIKI Cast, Episode, dossier, or other reader source bytes changed.
