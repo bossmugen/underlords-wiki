@@ -108,57 +108,90 @@ tags:
   - "wall"
   - "social-continuity"
 ---
-
 # Suzimasu
 
-Suzimasu belongs to UL's origin story as part of the five-person founding circle with Mugen, Ritha, WolfPhenix, and HyaLuna. Later he served as a full Officer in the Consigliere / Senior Advisor lane and is now retired from that role. The appointment chronology is incomplete, so the biography keeps the founding layer, the later Officer layer, and the person between them distinct.
+Suzimasu is one of Underlords' five founders. Later he served as a full Officer in the Consigliere / Senior Advisor lane and is now retired. He is also Suzi, Mob, BAPE, Mob | BAPE, and \`mob_bape\`: different labels, same person, and friends who could recognize him without a fresh introduction.
 
-The cleanest identity chain is **Suzimasu = Mob = BAPE = Mob | BAPE = `mob_bape`**. That matters because the early archive uses the account-name language more often than the later canonical name. Without the bridge, one person would fracture into several fake characters and his earliest ordinary scenes would stop attaching to the founder they actually belong to.
+He can look intimidating until the room gets hold of him. Then he is the man running from his healer, juggling two games and dinner, apologizing before a prank, and giving his own photo entry a title card.
 
-## Early-game incident — please stand still for medical attention
+## Too many tabs open, not enough hands
 
-**April 6, 2020 · Club Only · Nothien → Suzi.** Nothien calls after him: `Suzi sir stop running lemme heal uuuu` (`696939165996286005`). It is a tiny game-life episode: the healer is trying to reach the patient, and the patient is apparently still moving. Nearby collateral-damage complaints are not assigned to this exact chase without a direct bridge. This belongs to Suzi’s early social/game presence, not to a fabricated permanent combat habit.
+On April 6, 2020, Nothien is already pleading: **\`Suzi sir stop running lemme heal uuuu\`**. The healer is trying to catch him; the patient is apparently still moving.
 
-## APRIL 2020 — THE ARCHIVE RESOLVES THE NAMES, THEN IMMEDIATELY SHOWS THE HUMAN PROBLEM
+Nine days later, Suzi explains that he is trying to play **Yakuza 0**, play **Dragon Raja**, text the UL room, and get dinner on at the same time. Nineteen seconds after the explanation, he remembers the dinner. Founder status did not come with extra hands. He is not giving a speech about responsibility; he is trying to keep four tabs open and feed himself.
 
-Early Lobby evidence directly bridges **Mob | BAPE** to Suzimasu. On April 15, the stable `mob_bape` account explains what he is actually doing with his evening: trying to play **Yakuza 0**, play **Dragon Raja**, text the UL room, and get dinner at the same time.
+## The voice Ren expected was not the one she got
 
-That scene does not need to be dressed up as leadership. Its value is precisely the opposite. UL is barely out of its first month and one of the people in the founding story is visible with too many tabs open and not enough hands. Founder status did not protect anyone from needing dinner. The scene gives the early institutional chart a human scale: whatever responsibilities Suzimasu will later hold, the archive first catches him as somebody attempting several forms of entertainment, conversation, and basic feeding at once.
+In April 2020, D.I. jokes that Suzi is **\`acting like a 80 year old man\`**; Yummibears announces **\`tonight is lets break suzi\`**. Ren finally hears him and blurts: **\`Bro suzi sound so different of what I imagined\`**. Suzi contributes one exhausted **\`Ugh\`**.
 
-## The voice nobody had cast correctly
+The room had already built a Suzi out of text. The real voice arrived and refused the casting. That is the joke: people had a whole person in their heads before the soundtrack caught up.
 
-Before the titles and later homecoming jokes, Suzi had already become a character in other people's heads. In April 2020 D.I. compared him to an eighty-year-old man, Yummibears announced `tonight is lets break suzi`, and Ren finally heard him and blurted out that he sounded nothing like Ren had imagined. Nobody preserved a reliable description of the voice itself. The funny part is Ren discovering that the Suzi assembled from chat had been speaking in the wrong voice inside Ren's head. Suzi's own contribution to the evening was an exhausted `Ugh`.
+## He worries the house will disappear; Ren keeps the door familiar
 
-## APRIL 2021 — WHO ALL ARE GEMINI. APPARENTLY THIS REQUIRES EXORCISM.
+Mob is unusually direct about the fear that the room might not last. In April 2020 he admits **\`Imma miss y’all when quarantine over\`**. D.I./Jonith pushes back: **\`Bruh, you think people here just cuz of quarantine?\`** The answer does not make the uncertainty vanish, but it does tell him that the people are not merely a side effect of lockdown.
 
-On April 14, Milk announces that the fellow Geminis are here to `FUCK SHIET UP~`. Suzimasu's first response is not an astrology essay. It is **`Wait who all are Gemini`**. Then **`>.>`**. Roughly ninety seconds later, he posts a playful begone-demon / exorcism / garlic GIF.
+Later, Mugen answers a small **\`Hey\`** with **\`heey suzi welcome back!\`**, and Gilli follows with **\`Suziiiii\`**. In May 2021, the Bouncer greets the same Mob | BAPE account as though a new arrival has appeared. Ren replies **\`UwU Sushiii\`**, gets an emote back, and follows with **\`Welcome home~\`** and the server-tour link. She even admits that she still gets lost around the place herself. The bot can restart the form; Ren does not restart the relationship.
 
-The sequence is useful because the joke lives in pacing. First: obtain the list. Second: stare at the list. Third: apparently deploy spiritual pest control. The archive does not support treating this as a literal belief about astrology or religion. It supports a much smaller and funnier social behavior: Suzimasu hears a ridiculous premise, asks one practical question, and then chooses an equally ridiculous reaction once the premise has had time to land.
+## He apologizes before doing it anyway
 
-## MAY 2021 — THE BOT FORGETS THE SOCIAL HISTORY; REN DOES NOT
+On July 2, 2021, Anayss opens with **\`:OkButWhy:\`**. Suzi writes **\`I’m sorry @New Account Gilli#3226\`**, sends the \`Missyshy_donotsteal\` emote, and then admits **\`I HAD TO TRY IT LMAOOOO\`**.
 
-A month later, the Stripclub Bouncer fires the ordinary intake welcome at the same stable Mob | BAPE account as though a new arrival has appeared. Thirty-eight seconds later Ren simply greets **`UwU Sushiii`**. Mob answers with a bee-daikon emote; Ren answers **`Ehehehe`**.
+The original mischief is now a mystery; the order is not. Gilli gets the warning, Suzi does the thing anyway, and the confession arrives while he is still laughing. An apology, in this case, is a courtesy—not a veto. Anayss and Gilli are both in the splash zone.
 
-The exchange does not prove a leave/rejoin cycle, role loss, or reappointment. It proves something narrower and more useful: account-state machinery can restart procedure while human recognition continues uninterrupted. The bot needs a form. Ren needs approximately one second of social memory. Suzimasu does not answer with a résumé or explanation; an emote is enough to keep the exchange moving.
+## He brings his own title card
 
-## JULY 2021 — APOLOGY FIRST. OFFENSE SECOND. CONTEXT LOST TO HISTORY.
+For the September 17 FESTIVAL round, Suzi posts **\`🐉 Festival of the Future 🧧\`** and drops his image ten seconds later. The screenshot gets an introduction before it gets an audience. Even the contest entry has opening credits.
 
-On July 2, Anayss posts `:OkButWhy:`. Suzimasu then writes **`I’m sorry @New Account Gilli#3226`**, posts the `Missyshy_donotsteal` emote, and follows with **`I HAD TO TRY IT LMAOOOO`**.
+## Relationships
 
-The missing parent context matters. The wiki cannot safely say what the emote did, what exactly Suzimasu was trying, or why Gilli deserved warning. But the surviving order is almost enough on its own: apology, action, delighted confession. He knows before he does the thing that Gilli may reasonably require an apology; this knowledge does not prevent the thing; afterward he is laughing too hard to pretend it was accidental.
+- **Ren** is the clearest continuity line. She hears the real voice after imagining a different one, recognizes him when the Bouncer treats his account as new, and makes the return feel easy with **\`Welcome home~\`**. She remembers the person before the bot remembers the account.
+- **Mugen** greets him by name when he resurfaces and can summon him with **\`Bbq bb\`**. Suzi answers the food ping in the language of smoked meat.
+- **Gilli** is the person who gets the advance apology before Suzi commits to the July bit. He knows she is likely to have a reaction; that does not stop him.
+- **Anayss** is in the July exchange that produces the apology, emote, and delighted confession. She gets to watch Suzi make his own case worse in real time.
+- **Tofu** gets the watermelon defense. **Snow** later tags Mob into the Wall's evidence economy, and Suzi answers with **\`I can explainnnnnnn\`** and jail emojis.
 
-That is character evidence without requiring a made-up psychological profile. In this scene, Suzimasu is playful enough to commit to a bit, socially aware enough to warn the target, and delighted enough by the result to immediately admit intent. It also gives the 2021 file a warmer relational texture than the role chart ever could. Gilli and Anayss are not being used to manufacture a closeness ranking. They are simply the people present when Suzimasu decides an advance apology counts as adequate risk management.
+## Running gags
 
-## SEPTEMBER 2021 — THE MAN BROUGHT HIS OWN TITLE CARD
+- **The scary-guy brand:** Ren remembers an intimidating first impression; the room keeps finding ways to puncture it, including a forgotten bathroom drink.
+- **Screenshot Court:** Suzi is not merely a victim of the Wall. He announces **\`Trying to win the wall of shame awards\`**, brings his own exhibits, reassures Ren mid-roast, and later has to defend himself.
+- **Food is an access protocol:** **\`SMOKED MEAT ANYKIND GIBBBB\`** is practically a summons response. Mustard-on-watermelon discourse also gets a full defense brief.
 
-For FESTIVAL, Suzimasu did not simply upload a picture and leave it to fend for itself. He posted **`🐉 Festival of the Future 🧧`**, waited all of ten seconds, and dropped the image. The title and upload are separate messages, but the timing is unmistakably deliberate presentation. This is Mob getting theatrical on purpose: even his contest entry gets an introduction.
+## Petty Crimes
 
-The photo itself has no verified creator, photographer, or subject attribution here. The authored title is the part we can credit to him. It belongs beside his other habit of committing fully to the bit, whether that means garlic for the Geminis or opening credits for a photoshoot.
+- Forgot a drink in the bathroom and lost a little more of the scary-person mystique.
+- Can apparently keep an alien conversation going long enough for Sota to remember it as an all-night / four-hour event.
+- Has been trying to play two games, text UL, and acquire dinner at once since the founding-era days.
+- Treats watermelon slander as a matter requiring a defense.
+- Can be summoned with barbecue shorthand and will answer in smoked-meat enthusiasm.
 
-## LATER ROLE HISTORY — IMPORTANT, BUT NOT A SUBSTITUTE FOR THE PERSON
+## Role history
 
-Locked roster canon later records Suzimasu as a full Officer in the historical Consigliere / Senior Advisor lane. That belongs on the page because it is real UL history. It does not give us permission to reverse-engineer an appointment date, a retirement date, or a personality from the title. `Consigliere` does not automatically mean quiet strategist, diplomat, disciplinarian, therapist, or shadow deputy. Those would each require their own evidence.
+**Founder → full Officer / Consigliere / Senior Advisor → retired.** The title belongs in his history. It does not replace the founder who needed dinner, the friend Ren welcomed home, or the man who gave a screenshot its own title card.
 
-The surviving person-first material is more modest and therefore more useful. The founding friend who is trying to play two games while getting dinner is recognizably the same sort of social participant who, a year later, asks who all the Geminis are before escalating the joke, gets recognized by Ren without needing to re-introduce himself, and apologizes to Gilli before doing the unexplained thing anyway. The archive gives us ordinary presence, comic timing, and continuity before it gives us a grand theory of Suzimasu.
+## Episodes
 
-There is still not enough direct later material to invent a complete personality arc. The current source set does not safely establish his profession, hometown, broader offline biography, exact Officer appointment, exact retirement, or what his day-to-day Senior Advisor work looked like. Those gaps stay open until better evidence appears. Founding origin → opening-era ordinary life → socially recognizable 2021 presence → later Officer service is already a real timeline. It does not need fanfic poured into the spaces between.
+| Date | Place | Episode |
+|---|---|---|
+| 2020-04-06 | Club Only | Nothien tries to heal Suzi while he keeps moving |
+| 2020-04-14 | Club Only | Ren's imagined voice meets the real one |
+| 2020-04-15 | Announcements | Yakuza 0, Dragon Raja, UL chat, and dinner all at once |
+| 2020-04 | Lobby | Quarantine worry; Mugen and Gilli welcome him back by name |
+| 2021-04-14 | Wall of Shame/Fame | The Gemini question and the garlic/exorcism GIF |
+| 2021-05-19 | Lobby | The Bouncer says new; Ren says \`Welcome home~\` |
+| 2021-07-02 | Wall of Shame/Fame | Apology first, offense second |
+| 2021-09-17 | Photo Submissions | \`Festival of the Future\` title card before the image |
+
+## Locations
+
+- **Club Only:** early game chatter, voice jokes, and the healer chase
+- **Lobby:** check-ins, welcome-back greetings, and the Bouncer's false-new-arrival moment
+- **Wall of Shame/Fame:** Gemini mischief, Screenshot Court, and watermelon litigation
+- **Photo Submissions:** the FESTIVAL title card and upload
+
+## Gallery / media notes
+
+- **MAFIA · April 20, 2021:** message \`834102025418833940\`, POSTED BY Suzimasu
+- **POPSTAR · August 20, 2021:** message \`878367016430493696\`, POSTED BY Suzimasu
+- **FESTIVAL · September 17, 2021:** message \`888475643845685258\`, POSTED BY Suzimasu; the title-card message is separate and immediately precedes the upload
+
+These are posting credits. Image creation, capture, and featured-subject credit remain separate.
