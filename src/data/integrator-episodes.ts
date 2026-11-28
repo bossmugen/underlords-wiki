@@ -1080,8 +1080,8 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August 19, 2021",
     kind: "Wall / social theory / communal joke",
-    logline: "Scar opens with `Also Gilli must have some harem here`. Gilli denies it in full caps; Scar answers `Why not you?`. Ansun backs the joke with `youre right`, the room takes the premise for a lap, and Scar returns later with `I knew it all time`. The fun is the room's willingness to prosecute a nonsense theory together, not a real relationship map.",
-    cast: ["Scar", "Gilli", "Ansun"]
+    logline: "Scar opens with `Also Gilli must have some harem here` (877870222793654273). Gilli answers `WHY ME AND NO I DO NOT` (877882847455764490); Scar asks `Why not you?` (877902822010650644), and Gilli denies it again (877902986049908777). Ansun backs the charge with `Gilli has a harem, youre right Scar` (877909165765460018), then escalates to `No cap Scar! That's Gilli's Harem` (877917745038118912). Marian upgrades it to `this whole club is gilli's harem` (877925997540950027); Gilli answers with `:Rowlet_Stressed:` (877926461716177027). Scar returns hours later with `I knew it all time` (878023478601715764). The imaginary harem grows from one person to the whole club in a day: communal nonsense, not a real relationship map.",
+    cast: ["Scar", "Gilli", "Ansun", "Marian"]
   },
   {
     id: "syv-ochem-c-is-a-pass-2021",
