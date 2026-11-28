@@ -81,7 +81,6 @@ export function applyRun1621BackroomDeathBloom(characters: Character[], groups: 
         {
           name: "Anayss",
           note: "Anayss welcomed Dreamless in the July 11 Lobby and pointed them to the server tour, club rules, Whiskey, and Photo Submissions.",
-          href: "/characters/anayss",
         },
       ],
       quotes: ["Dreamless (DeathBloom)"],
