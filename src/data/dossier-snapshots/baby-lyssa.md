@@ -47,6 +47,13 @@ claims:
       - label: "Wall · 862419333966987274"
         href: "/channels/wall"
     note: "One joking characterization of the witness/capture gap, not a broader relationship claim or a stable personality profile for Eos."
+  - text: "On August 9, 2021, Ghoulie wrote `i step away from discord for ONE SECOND`, then thirteen seconds later `and then i find me on de wall twice`, followed by `:Cozy_Cry:`."
+    evidence: "archive-confirmed"
+    date: "2021-08-09"
+    sources:
+      - label: "Wall · 874483036643807232 / 874483092646133830 / 874483103672971284"
+        href: "/archive/wall"
+    note: "`ONE SECOND` is her exaggeration; `twice` is the count she gives for this specific return, not an all-time Wall total."
   - text: "On July 31, 2021, Ephxs entered the Lobby from Ethereal and asked `Who has my ghoulie?👀` before answering Gilli's club question; Gilli replied `Oh we do LMAOO`."
     evidence: "archive-confirmed"
     date: "2021-07-31"
@@ -122,6 +129,8 @@ On March 24, 2021, Gilli laughed that Ghoulie had been caught in fresh Wall nons
 By April 22, Ghoulie was asking **`why am i always here`** and Tae answered **`Girl its like you live here😟`**. By May, the room was collecting rent. In July, Ren greeted her **`Ghoulie back to claim her wall`**; when Ghoulie protested that they could not wait five minutes, Ren replied **`the shame doesn’t wait my dear`**.
 
 Ghoulie is not just the repeat defendant in this story. She names the place, takes the challenge, complains when the room moves too fast, and comes back anyway.
+
+August 9 adds a later beat to the same Wall-residency arc. Ghoulie wrote **`i step away from discord for ONE SECOND`**; thirteen seconds later she added **`and then i find me on de wall twice`**, then posted `:Cozy_Cry:`. The first line shrinks her absence to a blink; **twice** is the count she gives for this particular return, not a lifetime total. By then the Wall joke could keep running while she was away and meet her when she came back.
 
 ## Somebody came looking for her
 
