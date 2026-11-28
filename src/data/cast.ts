@@ -110,6 +110,7 @@ applyRun1616BackroomEphxs(allCharacters, previousGroups);
 applyRun1617AugustReunionPeople(allCharacters, previousGroups);
 applyRun1618PhotoSubmissionsYochan9(allCharacters, previousGroups);
 applyRun1619Zhenxi(allCharacters, previousGroups);
+applyRun1620PhotoSubmissionsAizzy(allCharacters, previousGroups);
 
 export const castGroups = previousGroups;
 export const characterById = new Map(allCharacters.map((character) => [character.id, character]));
