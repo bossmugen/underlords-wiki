@@ -326,3 +326,20 @@ The detailed dual-surface report is [MAIN Run128](https://github.com/bossmugen/u
 ### Run 128 post-commit verification addendum
 
 The Run128 WIKI integration-state commit \`9c749968363640624ad3ff09e6d3912673bf21ae\` itself passed Astro build run [46171491006](https://github.com/bossmugen/underlords-wiki/actions/runs/46171491006) and GitHub Pages deployment run [46171491016](https://github.com/bossmugen/underlords-wiki/actions/runs/46171491016). Both target that exact state commit; build, deploy, and report jobs completed successfully. This is integration-state documentation only. No WIKI Cast, Episode, dossier, or other reader source path changed; the last reader-content commit remains \`53e01abb1c48dceb2e40bb14a38c5dd0f679f474\`.
+
+
+---
+
+## Run 133 — 2026-11-28 — Suzimasu person-first Cast dossier repair
+
+The Photo Submissions title-card scene was already present in the Suzimasu Cast dossier, but the visible prose still read like an archive report: date-led headings, repeated source caveats, and explanations of what the page could not say. The Cast page now treats the scene as part of the person and keeps the searchable structure that belongs on WIKI.
+
+- **Source:** `archive-miner-photo-submissions-2021`, intake `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md`, heading **“Suzimasu titles the shot before he drops it.”** Festival upload receipt: `888475643845685258` (`media-index.md`). The title-card message is a separate same-author post ten seconds earlier; the handoff does not separately preserve its message ID.
+- **Reader path changed:** `src/data/dossier-snapshots/suzimasu.md`. The dossier is now organized around the person, lived Relationships, Running Gags, **Petty Crimes**, Role History, Episodes, Locations, and Gallery/media notes. The same source appears differently on MAIN: MAIN retains the fuller narrative biography and WIKI the structured Cast/reference view. No prose was copied verbatim and no duplicate Episode was created.
+- **Reader commit:** `4828813db0def8ec9d2089f93ed563760f69a265`. The current WIKI head at verification, `a2ec65857b1a9a72c430cf2c9abca87fb2f46c3d`, includes the reader commit as a parent. Astro build [46174767940](https://github.com/bossmugen/underlords-wiki/actions/runs/46174767940), job `141070877695`, succeeded. Pages deployment [46174767926](https://github.com/bossmugen/underlords-wiki/actions/runs/46174767926), deploy job `141071075814`, succeeded; the log confirms `pages_build_version` exactly equals `a2ec65857b1a9a72c430cf2c9abca87fb2f46c3d`.
+- **MAIN companion:** `src/content/people/suzimasu.md` had two archive-report/caveat passages removed while keeping the narrative person-first. MAIN reader commit `913f04b5190f9ed6e957620f355912fe97c9e4ed`; production run [46174762870](https://github.com/bossmugen/underlords/actions/runs/46174762870), job `141070861745`, succeeded with the exact live-production marker.
+- **Candidate accounting:** Photo remains open / pending publication. 28/28 named files classified; 34/34 cumulative headings mapped (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B in that classified set. Two aggregate handoffs remain open; distinct accepted A/B remainder is unknown / not certified / not zero. No family-wide consumption or closure.
+- **Held:** winner→poster result bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy stable identity/context `907472763281887304`; event-channel audience/visibility; unsupported maker/capturer/featured-subject credits.
+- **Branch reviews:** Club-Only 2021–2026 and Club-Only 2020 recovery branches were both checkpoint-first reviewed; each HEAD already equalled its consumed SHA. No raw archive was re-mined and no consumed SHA advanced.
+
+This is a reader-quality repair, not a claim that the Photo Submissions backlog is exhausted.
