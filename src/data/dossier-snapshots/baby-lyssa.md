@@ -124,7 +124,7 @@ Source: Main HQ miner `site-candidates-2026-08-25-1758.md`, Baby Lyssa Wall resi
 
 ## Episode — The Wall tenancy application nobody approved
 
-On March 24, 2021, Gilli laughed that Ghoulie had been caught in fresh Wall nonsense for `less then an hour`. Mugen wanted a record. Earlier that day Ghoulie had already asked for a channel just for her quotes. By evening she was proposing the Wall be named after her; Ansun told her she could outdo him, she answered **`wanna bet?`**, and he came back with **`BET its our wall of FAME baby`**.
+On March 24, 2021, Gilli laughed that Ghoulie had been caught in fresh Wall nonsense for `less then an hour`. Mugen wanted a record. Earlier that day Ghoulie had already asked for a channel just for her quotes. By evening she was proposing the Wall be named after her; Sota told her she could outdo him. Ghoulie answered **`wanna bet?`**, and Ansun came back with **`BET its our wall of FAME baby`**.
 
 By April 22, Ghoulie was asking **`why am i always here`** and Tae answered **`Girl its like you live here😟`**. By May, the room was collecting rent. In July, Ren greeted her **`Ghoulie back to claim her wall`**; when Ghoulie protested that they could not wait five minutes, Ren replied **`the shame doesn’t wait my dear`**.
 
