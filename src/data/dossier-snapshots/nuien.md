@@ -23,11 +23,16 @@ claims:
   - text: "On September 13, 2020, Nui and Anthos repeatedly perform `TOIT NUPS`; Anthos turns it into call-and-response, Zoshaa asks `ᵗᶠ ⁱˢ ᵗᵒⁱᵗ ⁿᵘᵖˢ`, and Nui later posts a Tenor link for the Brooklyn Nine-Nine `nups / toit` bit."
     evidence: "archive-confirmed"
     date: "2020-09-13"
-  - text: "On September 29, 2020, Ren's pinned family chart includes `Nuien (papi)`; after a later update omits Nuien, Ansun immediately asks `WHAT HAPPEN TO NUIEN` and `ISNT NUI THE MOM AND YOUR THE DAD`, with Anthos answering `YESSSS`."
+  - text: "During the September 29, 2020 live Tumbleweed edit conversation, Ansun asks `WHAT HAPPEN TO NUIEN`; Gabu replies `i-`; Anthos says `MAYBE ONE DAY`; Ren asks `And nui mommy?`; and Gabu closes `IM DYING`. In a related exchange, Ansun asks `ISNT NUI THE MOM AND YOUR THE DAD`, calls `ANTHOS`, and Anthos answers `YESSSS`. The surviving later-edited pinned chart lists `Nuien (papi)` under Anthos and `ILLIEN - alcoholic noodle` separately."
     evidence: "archive-confirmed"
     date: "2020-09-29"
+    sources:
+      - label: "Club Only · Tumbleweed live edit + later saved chart"
+        href: "/channels/club-only"
+    note: "Pinned message 760564322182103111 was edited on 2020-10-19; its surviving wording is not a timestamped snapshot of the live Sep. 29 conversation. Family labels are UL joke-language, not literal kinship or relationship status. Nuien ≠ Illien."
 antiFanon:
   - "Nuien ≠ Illien. The archive and current canon both keep them separate."
+  - "The pinned family-chart message 760564322182103111 was edited on 2020-10-19; its surviving final wording is not a timestamped snapshot of the 2020-09-29 live edit conversation."
   - "`papi`, the family-map parent language, and `Mugen's Concubines` are house tags/jokes, not literal kinship, romance, parenthood, or command rank."
   - "The May 18 `cc` acronym is unresolved and should not be expanded by guesswork. The countdown shows live-call urgency, not a formal Recruiter or event appointment."
   - "Gilli's September `welcome home` supports social return recognition; the bot card does not establish a first join date or explain why the account was re-carded."
@@ -39,6 +44,7 @@ relatedPeople:
   - "anthos"
   - "ansun"
   - "ren"
+  - "gabu"
   - "gilli"
   - "mugen"
   - "zoshaa"
@@ -64,11 +70,17 @@ Nine days later Nuien and Anthos stop using language responsibly. Nui posts **`T
 
 That is a genuine two-person rhythm rather than mere co-presence. Anthos is actively repeating, setting up the response structure, and handing the next syllable back to Nuien. Zoshaa's confusion makes the shared grammar visible because suddenly somebody in the room admits there is apparently a grammar to be confused by. None of that requires a friendship ranking or special-pair mythology. It is enough to say: on this date, Anthos and Nuien can sustain the same stupid premise together for longer than the room's comprehension survives.
 
-September 29 is where `papi` finally gets a social address. Ren's pinned **Underlords Organisation Update** — one of the fake family/relationship charts, not governance — places **`Nuien (papi)`** under one branch. The same artifact separately lists **`ILLIEN - alcoholic noodle`**, which is period evidence that the two identities were distinct even inside the contemporary joke map.
+September 29 is where `papi` gets a social address. The surviving later edit of the pinned **Underlords Organisation Update** lists **`Nuien (papi)`** under Anthos and **`ILLIEN - alcoholic noodle`** separately. The two names stay distinct; the live edit is where the room starts arguing about the placement.
 
-Then a later chart update leaves Nuien out. Ansun notices almost immediately: **`WHAT HAPPEN TO NUIEN`**, followed by **`ISNT NUI THE MOM AND YOUR THE DAD`**, directed toward Anthos. Anthos answers **`YESSSS`**. The literal family language is nonsense, but the recognition is real. Nuien disappears from the joke structure once and somebody opens an audit.
+## Episode — The family chart needed version control
 
-That is the strongest current Nuien scene because it does three jobs without overreaching. It grounds `papi` in actual period house language. It proves Nuien and Illien were being tracked separately. And it shows Nuien was socially established enough inside the bit that omission itself looked wrong to Ansun.
+The live edit chatter catches the chart in motion. Ansun asks **`WHAT HAPPEN TO NUIEN`**; Gabu stalls with **`i-`**; Anthos offers **`MAYBE ONE DAY`**; Ren adds **`And nui mommy?`**; Gabu finally posts **`IM DYING`**. In a related turn, Ansun asks **`ISNT NUI THE MOM AND YOUR THE DAD`**, calls **`ANTHOS`**, and gets **`YESSSS`** back.
+
+The later saved wording is not a screenshot of the exact version everyone was looking at in that minute. It is an edited joke chart, and the chat shows people trying to keep its cast list straight while the bit grows new branches. The family labels are house play, not literal parenthood or romance; the useful social detail is that Nuien's place in the joke is noticed quickly.
+
+See also [The Tumbleweed Family Tree Returns](/episodes/tumbleweed-family-tree-returns-2026).
+
+That is the strongest current Nuien scene because it does three jobs without overreaching: it gives `papi` a social address, keeps Nuien and Illien distinct, and shows how quickly the room notices when Nuien's line disappears from the joke map.
 
 Other fragments remain deliberately backstage. In May, Nuien threatens **`my ass will QUIT QUIT`**; Ren answers `NU NU`; Gilli says **`No you WONT WONT`**; Nuien immediately folds with **`OKAY I WONT WONT`**. It is a beautiful ensemble bounce, but the trigger is not reconstructed tightly enough yet to make it a public chapter. Likewise, Mugen's early **`GET IN THE WHISKEY ROOM BIIIIIHHHH`** after Nui's `BITCHH` shows chemistry and routing, not a special relationship tier.
 
