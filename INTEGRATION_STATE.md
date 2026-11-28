@@ -457,3 +457,9 @@ The WIKI Cast dossier and existing Wall-tenancy Episode now include Ghoulie's Au
 - **Anti-starvation:** QOTD Officers branch `archive-miner-qotd-officers-20260824` was checkpoint-first reviewed at HEAD/consumed `c51cd1914f65cb8ae65b850b1d0da85ffccb94ed`; no delta or consumption advance. Native Officers/Voice remains source-blocked pending accessible `3 Officers challenge and voice challenge.zip`; the `IMG_9928.png` Wall candidate remains held pending its source QOTD answer and visual inspection. Club-Only 2021–2026 and Club-Only 2020 continuity checks found no new delta. No other publication family was changed.
 - **Consumption:** Photo `d45d441feca0110e9495f49b13df9666982bb45c`, QOTD `c51cd1914f65cb8ae65b850b1d0da85ffccb94ed`, Club-Only 2021–2026 `e45fb11c9239e236231bb65645dfd0285bc0078b`, and Club-Only 2020 `ed66714f8d2c18f23bbb2b951bf305f0fa913f21` remain unchanged; all reviewed branches were already consumed through their current HEADs.
 
+
+
+### Run145 addendum — final MAIN biography copy pass (2026-11-28T20:56:34.504Z)
+
+- MAIN's final WolfPhenix reader commits are `32e6309c8db03f86c9f713161eded4655961d8fc` (person-first resynthesis), `bf64d9934fc429af2147ccbb662288c88f8fe2a1` (person-shaped section headings and exact `Petty Crimes` heading), and `641a90fb1e9de60184bd1118b07e749e2a8d683b` (reader-native Wall receipt note). Current MAIN build/deploy/live-marker remains pending; the previous live production commit predates these changes.
+- WIKI reader bytes remain unchanged. The existing WolfPhenix Cast dossier and STALKER Episode are still the canonical structured references. The Run145 WIKI ledger-only commit `0c5716d555881496de9d8a1eeb0dcfd92413eb03` has Astro build run `46188835739` SUCCESS; a preview/deployment status for that ledger commit has not yet surfaced. The previous reader head `9c7fa283b9a35fd3c0a1ef59e506e1f26399938e` had both build and preview SUCCESS.
