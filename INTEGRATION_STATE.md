@@ -426,3 +426,10 @@ The WIKI now exposes Aizzy's already-existing dossier as a searchable Cast page.
 - **Surface choice:** WIKI-only. MAIN already contains the person-first Rose/Aizzy relationship scene and Photoshoot event; no MAIN prose was duplicated.
 - **Boundaries:** the caption names a shared staged scene only. It does not establish romance, exclusivity, a formal role, image maker, capturer, or depicted-avatar identity.
 - **Family status:** Photo Submissions remains `pending_publication / review_overdue`. The 28 individual candidate files and 34 cumulative headings remain classified; 2 aggregate handoffs remain open and distinct accepted A/B remainder remains unknown / not certified / not zero. This route repair does not consume or close the miner family.
+
+
+---
+
+## Run 794 — 2026-11-28 — Ghoulie / Wall tenancy follow-up
+
+The WIKI Cast dossier and existing Wall-tenancy Episode now include Ghoulie's August 9 double-Wall return. MAIN already had the person-first scene, so this is intentionally WIKI-only. Astro build **46187650956** passed (645 HTML files / 26,072 internal references); GitHub Pages deployment **46187651011** deployed exact reader commit `0da1f55aab38d52f49e7eb2397d484b98f47ac2d`. Source candidate: Main HQ `site-candidates-2026-08-25-1445.md`; receipts `874483036643807232`, `874483092646133830`, `874483103672971284`. Main HQ has 45 file-level handoffs remaining and August Reunion 27; distinct accepted A/B remainder is not certified. See [Run 794 detail](INTEGRATION_STATE_RUN_794.md).
