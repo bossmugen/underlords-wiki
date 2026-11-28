@@ -1,6 +1,6 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 135 — 2026-11-28 — Photo Submissions publication-debt audit](#run-135--2026-11-28--photo-submissions-publication-debt-audit).
+Latest detailed run: [Run 138 — 2026-11-28 — Photo Submissions Aizzy Cast-route repair](#run-138--2026-11-28--photo-submissions-aizzy-cast-route-repair).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
 
@@ -380,3 +380,18 @@ The September 10, 2020 coffee-enema café-menu exchange was already present in N
 - **Dedupe:** Illien's self-pricing and the Tumbleweed “alcoholic noodle” material in the same 09:45 handoff were already present on both surfaces. No duplicate was added.
 - **Remaining debt:** Main HQ 47 file-level handoffs; August Reunion 27. These are not distinct accepted-A/B counts; the distinct remainder remains unknown / not certified / not zero. Main HQ base remains 15/16 reader-covered with Gabu Health Mafia exact IDs/speaker chain and raw HQ ZIP blocked. August Gilli media and Pebble identity remain held.
 - **Consumption:** no consumed SHA advanced; Main HQ HEAD already equalled its consumed SHA. August Reunion, Club-Only 2021–2026, and QOTD checkpoint-first anti-starvation reviews also found HEAD = consumed. No family closure is claimed.
+
+
+## Run 138 — 2026-11-28 — Photo Submissions Aizzy Cast-route repair
+
+The WIKI now exposes Aizzy's already-existing dossier as a searchable Cast page. The accepted source scene was already in the Rose/DarkAsrai dossier and the POPSTAR Episode, but Aizzy had no `allCharacters` entry; the dossier therefore had no `/characters/aizzy/` route.
+
+- **Source:** `archive-miner-photo-submissions-2021`, `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md`, “DarkAsrai takes Aizzy to the ferris wheel for Popstar”; receipt `877411249099538502`; mentioned account `aizzy92016` / stable Discord ID `536863103342608385`.
+- **WIKI reader paths:** added `src/data/cast-run1620-photo-submissions-aizzy.ts` and wired it in `src/data/cast.ts`. Aizzy is a guest Cast entry with a relationship link to canonical Rose. Existing `src/data/dossier-snapshots/aizzy.md` and Episode `darkasrai-aizzy-popstar-ferris-wheel-2021` were retained; no duplicate Episode or copied MAIN prose.
+- **Reader commit:** `0c87226aa4057b6cf245fe986e988ad74fd853ad`.
+- **Astro build:** [46181577742](https://github.com/bossmugen/underlords-wiki/actions/runs/46181577742), job `141092094523`, **SUCCESS**. Build generated `/characters/aizzy/index.html` and the existing Episode route; built-site audit passed **645 HTML files / 26,072 internal references**.
+- **Pages deployment:** [46181577751](https://github.com/bossmugen/underlords-wiki/actions/runs/46181577751), deploy job `141092248123`, report job `141092308356`, **SUCCESS**; exact `pages_build_version` = `0c87226aa4057b6cf245fe986e988ad74fd853ad`.
+- **Live route:** https://bossmugen.github.io/underlords-wiki/characters/aizzy/
+- **Surface choice:** WIKI-only. MAIN already contains the person-first Rose/Aizzy relationship scene and Photoshoot event; no MAIN prose was duplicated.
+- **Boundaries:** the caption names a shared staged scene only. It does not establish romance, exclusivity, a formal role, image maker, capturer, or depicted-avatar identity.
+- **Family status:** Photo Submissions remains `pending_publication / review_overdue`. The 28 individual candidate files and 34 cumulative headings remain classified; 2 aggregate handoffs remain open and distinct accepted A/B remainder remains unknown / not certified / not zero. This route repair does not consume or close the miner family.
