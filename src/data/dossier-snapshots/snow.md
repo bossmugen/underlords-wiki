@@ -120,14 +120,16 @@ claims:
     date: "2021-03-27 – 2023-03-19"
     sources:
       - label: "Saber Bot Control recovered export"
-  - text: "From September 2020 through 2022, Club Only and the Wall repeatedly treated Snow's age as a running argument. Ansun called him `our beloved old man Snow` while proposing a `happy 50th birthday`; Shiki immediately answered `I thought snow was 26`; Gabu later called him `old man`, Sye disputed the label, and by 2022 Snow was performing the case himself with get-off-my-lawn material, `Whipper snapper origin 1700`, and Methuselah."
+  - text: "From September 2020 through 2022, Club Only and the Wall repeatedly treated Snow's age as a running argument. Ansun's fake 50th birthday met Shiki's `I thought snow was 26`; in March 2021 Gabu called him `super mega old`, Mugen supplied soft-bones/corpse math, and by July Ansun had him at five billion years old while Gabu placed him at the Big Bang and Ansun at the ocean's creation. By 2022 Snow was performing the case himself with get-off-my-lawn material, `Whipper snapper origin 1700`, and Methuselah."
     evidence: "archive-confirmed"
     date: "2020-09-09 – 2022-08-05"
     sources:
       - label: "Club Only + Wall recovered exports"
         href: "/lore/old-man-snow"
-    note: "The conflicting age numbers are peer joking and counter-joking. They do not establish Snow's real age or birthday."
-  - text: "The OLD MAN SNOW running joke expanded from 2020 birthday and MySpace Grandpa teasing through 2022 misplacing-things / forgotten-IGN jokes to 2026 ancient, dinosaur, Mesozoic and Babylonian-tablet jokes; Snow also joined in with whippersnapper and Methuselah lines."
+      - label: "Club Only · Old Man Snow 2021 mutation receipts · 818573426108661800, 818573556664500226, 819025229665009684, 867903852849397790, 867903908612538409, 867903951092711457"
+        href: "/channels/club-only"
+    note: "The 50th, 26, soft-bones, corpse, five-billion, ocean-age and Methuselah lines are house banter; they do not establish Snow's real age or birthday."
+  - text: "The OLD MAN SNOW running joke expanded from 2020 birthday and MySpace Grandpa teasing, through 2021 soft-bones and Big Bang cosmology, to 2022 misplacing-things / forgotten-IGN jokes and the 2026 ancient, dinosaur, Mesozoic and Babylonian-tablet escalation. Snow also joined in with whippersnapper and Methuselah lines."
     evidence: "archive-confirmed"
     date: "2020–2026"
     sources:
