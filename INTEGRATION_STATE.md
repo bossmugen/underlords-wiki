@@ -559,4 +559,10 @@ The Run147 WIKI integration-ledger update commit `3c1b82f9f732aa641bc75f27af2d0c
 - Chibiterasu/Chubi self-bridge is provenance-only; no new public story.
 - The later pinned family chart was edited on 2020-10-19. Its surviving wording is not a timestamped snapshot of the live 2020-09-29 conversation. papi and nui mommy? remain joke-family language; Nuien ≠ Illien.
 - No miner consumed SHA advanced: selected branch heads were already consumed through their current HEADs. This run refreshed review notes only; no family-wide closure was recorded.
+---
 
+## Run151 — 2026-11-28 — Photo Submissions / WolfPhenix verification
+
+- MAIN's Run145 person-first WolfPhenix resynthesis and reader-native receipt note are now verified in production descendant `65d7f79b1e04894fc9db9e65cf67fd3db2c1658a` (workflow `46193582922`, exact live marker matched). Reader paths: `src/content/people/wolfphenix.md` and `src/lib/archive-receipts.ts`.
+- WIKI reader bytes were already correct: `src/data/dossier-snapshots/wolfphenix.md` and `src/data/integrator-episodes.ts#wolfphenix-ansun-uwu-stalker-entry-2021`. No WIKI reader change or duplicate prose was made; this is a WIKI-only integration-ledger update.
+- Source: `archive-miner-photo-submissions-2021`, `site-candidates.md#Stalker turns named people into the prompt`, receipt `857726839391518722`. Photo remains `pending_publication / review_overdue`: 28/28 files and 34/34 headings classified, 0 unrepresented file-level text-safe A/B, 2 cumulative handoffs open, distinct accepted A/B remainder unknown/not certified/not zero. See [Run151](integration-state/run-151-2026-11-28-photo-wolfphenix-verification.md).
