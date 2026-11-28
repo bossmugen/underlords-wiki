@@ -515,3 +515,48 @@ The Run147 WIKI integration-ledger update commit `3c1b82f9f732aa641bc75f27af2d0c
 - **MAIN:** `src/content/people/baby-lyssa.md`, reader commit `4f5ae037aac47c44efdb829d5ee919eb7b594f8d`; production workflow [46191777307](https://github.com/bossmugen/underlords/actions/runs/46191777307), job `141123981014`, SUCCESS; exact Cloudflare live marker matched the reader commit.
 - **Census / anti-starvation:** 30 active miner refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent, 0 new, 0 advanced; five overdue families remain. Club-Only 2021–2026 recovery and QOTD anti-starvation checks completed at HEAD=consumed; no cursor advanced.
 - **Consumption:** no miner `last_consumed_sha` changed. BACKROOM remains `review_overdue / pending_reconciliation`; 61 passes / 60 candidate files / 240 headings do not certify the distinct accepted-A/B remainder, which remains **unknown / not certified / not zero**.
+
+## Run150 — 2026-11-28 — Nuien's Tumbleweed live-edit audit / Cast index repair
+
+**Assigned family:** August Reunion + Main HQ. This run continued the owned publication-debt family; it did not close either family.
+
+### Full branch census and intake review
+
+- Full census: **30 active miner refs** (26 slash-style, 4 hyphen-style), **51 tracked identities**, 21 historical refs absent remotely, 0 new active refs, 0 advanced active heads, and 0 last-seen SHA mismatches. All 30 current heads were compared with persistent branch state.
+- Five branches remain review-overdue: **archive-miner-photo-submissions-2021**, **archive-miner-qotd-officers-20260824**, **archive-miner/aug-2026-living-ensemble-hourly**, **archive-miner/backroom-deals-2026-08-24**, and **archive-miner/main-hq-hourly**.
+- August Reunion branch **archive-miner/aug-2026-living-ensemble-hourly** remained at HEAD fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b = consumed SHA. Read its checkpoint first, then the Run28 overlay and candidate handoffs. No new public gap was found in the reviewed Run23–28 candidates; already integrated Meems, DyingFox, Candy, Panda/Eos, Momo, Ren, Yelik, Shiya, and Rummy material was not duplicated. **27 file-level handoffs remain**; distinct accepted A/B remainder remains unknown, not certified, and not zero.
+- Main HQ branch **archive-miner/main-hq-hourly** remained at HEAD e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c = consumed SHA. Read checkpoint.md first, then compared candidate files **site-candidates-2026-08-25-1545.md**, **site-candidates-2026-08-25-2145.md**, **site-candidates-2026-08-25-2245.md**, and **site-candidates-2026-08-25-2345.md** against both current reader surfaces. Four files are now classified; **41 file-level handoffs remain**. Distinct accepted A/B remainder remains unknown, not certified, and not zero.
+- The 15:45, 21:45, and 22:45 candidates were already reader-covered on both surfaces: Snow's JAG/children-with-guns jokes, Nemo's Kirk Franklin callback, Cele's Marie Kondo line, Candy's Wad00 habit, the Marian/Eos fake-LA bit, the Moo cascade, Alkey's tsundere exchange, and Nobu/WOO's betrayal beat. No duplicate prose was added.
+- The 23:45 candidate file was reconciled item-by-item: Ame/Amexistir stable-ID separation is already present on both readers; Chibiterasu's account bridge is corroboration-only; Namo's comedy-duo GIF remains individually source-blocked pending visual inspection; Nuien's live edit exchange was the next text-safe gap.
+- Anti-starvation/recovery: read the QOTD Officers checkpoint and its 2026-09-06 handoff; its DyingFox QOTD material is already integrated and the native officers/voice export remains source-blocked. Re-read the clubonly-2020 checkpoint and latest finding; Danny/Carlene/B-chan and Feli↔Mugs remain with their assigned owner. The 2021–2026 club-only recovery branch was last reviewed at its current head in the immediately preceding cycle. No raw archives were re-mined.
+
+### New reader integration — Nuien
+
+**Source handoff**
+- archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-2345.md
+- archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-2345.md
+- archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-2345.md
+- Live-chat receipts: 760568034443395122, 760568042370498661, 760568049546952705, 760568059839774811, 760568193902837761; later-edited pinned chart: 760564322182103111.
+
+**MAIN**
+- Reader path: **src/content/people/nuien.md**.
+- Backstage source owner updated: **NUIEN_PEOPLE_CATALOG.md**.
+- Reader commit: **65d7f79b1e04894fc9db9e65cf67fd3db2c1658a**.
+- Build/deploy: [Run 46193582922](https://github.com/bossmugen/underlords/actions/runs/46193582922), job 141129652699, success. Astro built 304 HTML pages; 10,376 internal hrefs passed; 130 public person bodies were verified. /people/nuien/index.html was generated. Cloudflare Pages deployed exact commit 65d7f79 to [the verified production deployment](https://cbca6d79.underlords.pages.dev); live production marker matched the commit.
+
+**WIKI**
+- Cast dossier: **src/data/dossier-snapshots/nuien.md**.
+- Existing episode extended, not duplicated: **src/data/integrator-episodes.ts#tumbleweed-family-tree-returns-2026**.
+- Cast index repaired: **src/data/cast.ts** now applies **src/data/cast-run1622-nuien-tumbleweed.ts**; Nuien is added to the archive-cast group with the recovered stable account bridge, current Staff shelf, and lived links to Anthos, Ansun, Gabu, and Ren.
+- Reader commit: **f06a780e00383bd567d143dcde584b5bbbe9f189**.
+- Build: [Run 46193835842](https://github.com/bossmugen/underlords-wiki/actions/runs/46193835842), job 141130442337, success. /characters/nuien/index.html and the existing Tumbleweed episode built; the Astro route/link audit passed.
+- Pages deployment: [Run 46193835853](https://github.com/bossmugen/underlords-wiki/actions/runs/46193835853), deploy job 141130557419, success. pages_build_version matched the exact reader commit f06a780e00383bd567d143dcde584b5bbbe9f189 at [the live WIKI](https://bossmugen.github.io/underlords-wiki/).
+
+### Held / deduplicated / unresolved
+
+- Namo comedy-duo object remains source_blocked_uninspected: attachment 1055733525350994010, posted by Gabu; Rich is parent-message author; Nobu names Namo; second performer is unresolved. No image description or performer identity was published.
+- Ame-like accounts remain separate: ame._. ID 214085048247386112 is not merged into Amexistir ID 357923467838095361.
+- Chibiterasu/Chubi self-bridge is provenance-only; no new public story.
+- The later pinned family chart was edited on 2020-10-19. Its surviving wording is not a timestamped snapshot of the live 2020-09-29 conversation. papi and nui mommy? remain joke-family language; Nuien ≠ Illien.
+- No miner consumed SHA advanced: selected branch heads were already consumed through their current HEADs. This run refreshed review notes only; no family-wide closure was recorded.
+
