@@ -1,8 +1,23 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 139 — 2026-11-28 — Main HQ Hishiro S8 welcome dossier repair](#run-139--2026-11-28--main-hq-hishiro-s8-welcome-dossier-repair).
+Latest detailed run: [Run 140 — 2026-11-28 — BACKROOM Pass1 / Pass42 reader parity and verification](#run-140--2026-11-28--backroom-pass1--pass42-reader-parity-and-verification).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
+
+## Run 140 — 2026-11-28 — BACKROOM Pass1 / Pass42 reader parity and verification
+
+No WIKI reader path changed. The selected BACKROOM text-safe candidates were already represented in the structured reference surface; this run closes stale verification and records the exact owners rather than duplicating MAIN prose.
+
+- **Source branch:** `archive-miner/backroom-deals-2026-08-24`, HEAD / last_seen / last_consumed `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read the base checkpoint first, then `site-candidates.md`, `findings.md`, `receipts.md`, `rabbit-holes.md`, and the Pass42 checkpoint/site-candidate/findings/receipts/rabbit-hole handoffs directly on that branch.
+- **Pass1 Roach taxonomy:** receipt family `799355381540192266`, `874104057244033024`, `874106117586812938`, `874839397281968138`, `874839536767750224`, `874839632334954547`, `890757214166483025`. Existing Episode: `roach-roachy-roachable-war-room-2021` in `src/data/integrator-episodes.ts`.
+- **Pass1 Sewer Ten morning:** key receipts `799298612009369620`, `799298708260519976`, `799299656525938708`, `799302512766746625`, `799305288981151744`, `799305510452461588`, `799305737062187029`, `799306348461293589`, `799306447850045502`, `799306744500584518`. Existing Episode: `sewer-ten-photoshoot-morning-2021` in `src/data/integrator-episodes.ts`.
+- **Pass42 Key / Gilli Wall self-audit:** receipts `946484073768054815`, `946502428424024135`, `946563974328119307`. Existing Cast dossiers: `src/data/dossier-snapshots/key.md` and `src/data/dossier-snapshots/gilli.md`. The pooled Deleted User remains anonymous; Gilli's “OG wall of shamer” is not a founder/first-poster claim.
+- **Pass42 Tae / Sota context-as-dignity:** receipts `946594818614788096`, `946595539112321064`, `946595875495489577`, `946595965199065129`, `946596138033774652`, `946596349007257601`. Existing Episode `tae-sota-wall-context-dignity-2022` plus `src/data/dossier-snapshots/tae.md`. The real-age detail stays out; the roleplay wording is enough. Screenshot pixels remain uninspected.
+- **MAIN companion:** person-first coverage is already present in `src/pages/lore/roach.astro`, `src/content/people/gilli.md`, `src/content/people/mugen.md`, `src/content/people/key.md`, `src/content/people/tae.md`, and `src/lib/wall-archive-exhibits.ts`. MAIN production run [46176635910](https://github.com/bossmugen/underlords/actions/runs/46176635910), job `141076727815`, deployed `d171013f09b5cb524ad85dd91908a25968fe9266`; its log confirms the exact live-production marker. The relevant reader blobs match that live commit.
+- **WIKI verification:** build [46182322093](https://github.com/bossmugen/underlords-wiki/actions/runs/46182322093), job `141094434184`, SUCCESS; Pages deployment [46182322071](https://github.com/bossmugen/underlords-wiki/actions/runs/46182322071), deploy job `141094571628`, report job `141094634903`, SUCCESS; exact Pages build version `7ce87e86aaff0fe6a969a143a724b36860d30e67`. The Episode file and Tae dossier have identical blobs at that deployed commit and current WIKI main. Current WIKI head `22c40ff2167ab5c7260379784846f236ea9f6d16` also passed build [46182647677](https://github.com/bossmugen/underlords-wiki/actions/runs/46182647677) and preview [46182647686](https://github.com/bossmugen/underlords-wiki/actions/runs/46182647686), both SUCCESS.
+- **Held:** `UL REJECT SCRIPT / Underlords Dungeon` (receipt `774750002764709898`) is not a WIKI Episode yet. Only a truncated preview survives, the full document is unavailable, and Headache File Cabinet publication clearance is not established. Do not infer applicant rejection or connect it to later compound lore.
+- **Remaining BACKROOM debt:** 61 numbered passes, 60 site-candidate handoff files, 240 top-level headings; these are not a distinct accepted-A/B count. The accepted-A/B remainder remains unknown / not certified / not zero. The branch remains open; no consumed SHA advanced.
+- **Other anti-starvation checks:** Club-Only 2021–2026 recovery checkpoint and Main HQ checkpoint/site-candidates were read directly. Both HEADs still equalled their consumed SHAs; no new branch delta. Main HQ publication remains with its other owner.
 
 ## Run 139 — 2026-11-28 — Main HQ Hishiro S8 welcome dossier repair
 
