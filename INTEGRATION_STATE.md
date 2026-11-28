@@ -264,3 +264,21 @@ BACKROOM remains open and `review_overdue` / `pending_reconciliation`. Its 61 nu
 - Five branches remain review-overdue: Photo Submissions, QOTD Officers, August Reunion, Backroom and Main HQ. BACKROOM remains open: 61 numbered passes / 60 handoff files / 240 headings; distinct accepted A/B remainder unknown / not certified / not zero.
 
 Full report: [Run123 BACKROOM report](integration-state/run-123-2026-11-28-backroom-pass36-shame-war.md).
+
+
+---
+
+## Run 124 — 2026-11-28 — Photo Submissions current-reader revalidation
+
+No new WIKI reader prose was required. The early-repeat entrant candidate and the related HamitteY, Nhou, newcomer, WALTZ, STALKER and FAMILY scenes already have their canonical structured Cast / Episode owners. No duplicate MAIN biography prose was copied into WIKI.
+
+- Source branch: `archive-miner-photo-submissions-2021`, HEAD / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`; checkpoint-first handoff review, no branch delta.
+- Candidate `site-candidate-2026-08-27-0010-early-repeat-entry-context.md` was rechecked against `src/data/cast-run1614-photo-submissions-early-entrants.ts`, `src/data/cast.ts`, the LEXI/Laila/Miihi dossier snapshots, and the LOVE Episode. HamitteY, Nhou, newcomer, WALTZ, STALKER and FAMILY candidate owners were also spot-checked. Full source receipt list and MAIN comparison: [MAIN Run124 report](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_RUN_124_2026-11-28_PHOTO_RECONCILIATION.md).
+- **Current WIKI live verification:** main head at verification `c3770ff7db00eea437b6c7da137d591ca168ed1b`; Astro build [46161673846](https://github.com/bossmugen/underlords-wiki/actions/runs/46161673846) / job `141030143265` SUCCESS; Pages deployment [46161673847](https://github.com/bossmugen/underlords-wiki/actions/runs/46161673847) / deploy job `141030276779` SUCCESS, report job `141030346064`; exact `pages_build_version` `c3770ff7db00eea437b6c7da137d591ca168ed1b`.
+- **MAIN companion production:** reader commit `4bab51d55b4271d8ceb628f40e5d3cf531cdb27a`; [production run 46161027360](https://github.com/bossmugen/underlords/actions/runs/46161027360) / job `141028153074` SUCCESS with exact Cloudflare live marker.
+- Reader paths changed in Run124: none on MAIN or WIKI. These existing deployments were reverified; no new reader build was triggered.
+- Photo remains `pending_publication / review_overdue`: 28/28 named files classified, 34/34 headings mapped, 0 unrepresented file-level text-safe A/B, 2 cumulative handoffs open, 3 source/provenance-blocked, 1 superseded. Distinct accepted A/B remainder remains unknown / not certified / not zero.
+- Holds remain: January winner→poster; missing parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy display-name-only context `907472763281887304`; unresolved event-channel visibility and unsupported media credits.
+- Anti-starvation: Club-Only 2021–2026 and Club-Only 2020 checkpoint-first recovery reviews found no new A/B delta. Later target-room locality remains blocked; Danny/Carlene/B-chan remain with their assigned owner; Feli↔Mugs remains unresolved. No raw archives re-mined and no consumed SHA advanced.
+
+The WIKI state update is metadata-only; the live Pages version remains `c3770ff7db00eea437b6c7da137d591ca168ed1b`.
