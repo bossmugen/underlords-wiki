@@ -29,7 +29,7 @@ The missing reader surface was not FUSKAmeme's biography: MAIN already has the p
 - Reader commit: `a2e6208080627ef76565747b911286bacff0ea21`.
 - Astro build: [Run 46197439514](https://github.com/bossmugen/underlords-wiki/actions/runs/46197439514), job `141141725180`, **SUCCESS**.
 - Built output: 647 pages; `/characters/fuskameme/index.html` generated; `snoop/index.html` generated; built-site audit passed with 647 HTML files and 26,165 internal references.
-- Pages production deployment/live marker has **not yet been independently verified**. Keep this candidate `pending_verification` until the deployed commit is confirmed; build success alone is not deployment success.
+- Pages deployment is **verified successful** for reader commit `a2e6208080627ef76565747b911286bacff0ea21`: the commit has a successful `wiki-preview` status targeting `https://bossmugen.github.io/underlords-wiki/`. The repository's `.github/workflows/pages.yml` publishes that success only after both its build and deploy jobs succeed. The deployment run ID and a separate `pages_build_version` field are not exposed by the available connector; the successful status is attached to the exact reader commit.
 
 ## Other reviewed material / no-duplicate decisions
 
@@ -40,6 +40,6 @@ The missing reader surface was not FUSKAmeme's biography: MAIN already has the p
 ## Family accounting — still open
 
 - BACKROOM handoff frontier: 61 numbered passes, 60 site-candidate files, 240 top-level headings.
-- FUSKAmeme is now one concrete WIKI Cast-index candidate at `pending_verification`; it is not counted as fully integrated until live deployment is verified.
+- FUSKAmeme is now `integrated_verified` on WIKI: the exact reader commit passed both the `wiki-build` and `wiki-preview` status checks. This closes this one candidate, not the BACKROOM family.
 - The distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not close the family or advance its consumed SHA based on this one correction.
 - Continue the candidate-level audit; keep the War Room 2022–2023 source hold tied to the inaccessible `6 war room.zip` bytes and keep officers-only material withheld.
