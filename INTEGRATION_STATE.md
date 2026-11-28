@@ -1,6 +1,6 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 120 — 2026-11-28 — BACKROOM Pass59 reader verification](integration-state/run-120-2026-11-28-backroom-pass59-verification.md).
+Latest detailed run: [Run 128 — 2026-11-28 — Photo Submissions reconciliation](#run-128--2026-11-28--photo-submissions-reconciliation).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
 
@@ -302,3 +302,22 @@ One accepted text-safe Main HQ candidate is now integrated on both complementary
 - **Census:** 30 active miner refs (26 slash / 4 hyphen), 51 tracked branch identities, 21 historical refs absent, 0 newly discovered, 0 advanced, 30/30 consumed at HEAD. Five branches remain review_overdue: Photo Submissions, QOTD Officers, August Reunion, BACKROOM, and Main HQ.
 - **Remaining publication debt:** August Reunion 27 and Main HQ 47 file-level handoffs. These are not distinct candidate counts; the distinct accepted A/B remainder remains unknown / not certified / not zero. Main HQ base remains 15/16 reader-covered, with Gabu Health Mafia exact IDs/speaker chain and raw HQ ZIP blocked. August Gilli media and Pebble identity remain held. Neither family is closed.
 - **Consumption:** no last_consumed_sha advanced because all reviewed branch HEADs already equalled their consumed SHAs. The detailed MAIN report is [Run126](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_FINAL_2026-11-28_RUN126_AUGUST_MAIN_HQ_SNOW_SELF_FILE_SPEEDRUN.md).
+
+
+---
+
+## Run 128 — 2026-11-28 — Photo Submissions reconciliation
+
+No new WIKI reader prose was warranted. The assigned miner branch was read directly, checkpoint first, and the accepted text-safe candidates were compared against the actual Cast and Episode owners. The current WIKI already has the relevant structured material; no MAIN biography prose was copied into it.
+
+- **Source:** \`archive-miner-photo-submissions-2021\`, HEAD / last_seen / last_consumed \`d45d441feca0110e9495f49b13df9666982bb45c\`. The checkpoint, manifest, integration state, open questions, media/people/receipt indexes, findings, cumulative candidate handoffs, and integrator handoffs were reviewed directly on the branch. No raw archive was re-mined.
+- **Candidate reconciliation:** 28/28 named candidate files classified; 34/34 cumulative headings mapped (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded). There are 0 unrepresented file-level text-safe A/B candidates in that classified set. The two cumulative handoffs \`site-candidates.md\` and \`site-candidates-hourly.md\` remain open; the distinct accepted A/B remainder is unknown / not certified / not zero. This is not family closure.
+- **MAIN/WIKI dedupe:** Cookie's Mafia correction aftershocks are already in the MAIN Cookie biography / Photo Submissions event owner and the WIKI \`juicy-cookie-crop-editor-paradox-2021\` Episode. Ren's Relax custom-emote caption, Ghostt's Scary \`worryShrug\`, Syv's Scary caption, Marsy's New Year caption, Anayss's Beach example-to-entry movement, and the existing Sye / Grimlee / Yochan9 / Persephone / early-repeat / HamitteY owners are already represented on their canonical readers. No duplicate Cast entry, Episode, or report-style paragraph was added.
+- **WIKI reader paths changed:** none. Checked \`src/data/integrator-episodes.ts\`, \`src/data/cast.ts\`, \`src/data/cast-run1615-photo-submissions-grimlee.ts\`, and \`src/data/dossier-snapshots/grimlee.md\`, along with the existing Photo Submissions Cast/Episode owners.
+- **Current WIKI verification:** current \`main\` SHA \`53e01abb1c48dceb2e40bb14a38c5dd0f679f474\` passed Astro build [46167634313](https://github.com/bossmugen/underlords-wiki/actions/runs/46167634313) and Pages deployment [46167634299](https://github.com/bossmugen/underlords-wiki/actions/runs/46167634299). Both workflow runs target the current \`main\` SHA.
+- **MAIN companion verification:** current public-content commit \`6bb6de16706a5cdb8648e4a2f1c85fc672babd3a\` passed exact-master production run [46169276499](https://github.com/bossmugen/underlords/actions/runs/46169276499), including live-commit confirmation. The later census commit changes only \`archive-intake/INTEGRATOR_BRANCH_STATE.json\`; no public \`src/\` file changed.
+- **Holds:** January winner→poster requires an assigned results/poster source; missing reply parents \`835940038549569627\` and \`872535327926009928\` remain unavailable; original media \`835598011547516950\` / \`850373606083919892\` remains inaccessible for safe pixel inspection; Type-X context, Mërcy stable identity, event visibility, and unsupported media credits remain bounded/held.
+- **Anti-starvation:** Club-Only 2021–2026 and Club-Only 2020 checkpoints were reread first; both branches were already consumed through current HEAD, with no new delta. No consumed SHA advanced.
+- **Family status:** \`pending_publication / review_overdue\`; 0 unrepresented file-level text-safe A/B, 2 aggregate handoffs open, 3 source/provenance-blocked headings, 1 superseded heading, and the distinct accepted A/B remainder remains unknown / not certified / not zero.
+
+The detailed dual-surface report is [MAIN Run128](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_FINAL_2026-11-28_RUN128_PHOTO_RECONCILIATION.md).
