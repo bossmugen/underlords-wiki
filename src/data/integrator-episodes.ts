@@ -1080,7 +1080,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August 19, 2021",
     kind: "Wall / social theory / communal joke",
-    logline: "Scar opens with `Also Gilli must have some harem here` (877870222793654273). Gilli answers `WHY ME AND NO I DO NOT` (877882847455764490); Scar asks `Why not you?` (877902822010650644), and Gilli denies it again (877902986049908777). Ansun backs the charge with `Gilli has a harem, youre right Scar` (877909165765460018), then escalates to `No cap Scar! That's Gilli's Harem` (877917745038118912). Marian upgrades it to `this whole club is gilli's harem` (877925997540950027); Gilli answers with `:Rowlet_Stressed:` (877926461716177027). Scar returns hours later with `I knew it all time` (878023478601715764). The imaginary harem grows from one person to the whole club in a day: communal nonsense, not a real relationship map.",
+    logline: "Scar opens with `Also Gilli must have some harem here` (877870222793654273). Gilli answers `WHY ME AND NO I DO NOT` (877882847455764490); Scar asks `Why not you?` (877902822010650644), and Gilli denies it again (877902986049908777). Ansun backs the charge with `Gilli has a harem, youre right Scar` (877909165765460018); Gilli answers `Why you spreading lies` (877915968641327184); Ansun then escalates to `No cap Scar! That's Gilli's Harem` (877917745038118912). Marian upgrades it to `this whole club is gilli's harem` (877925997540950027); Gilli answers with `:Rowlet_Stressed:` (877926461716177027). Scar returns hours later with `I knew it all time` (878023478601715764). The imaginary harem grows from one person to the whole club in a day: communal nonsense, not a real relationship map.",
     cast: ["Scar", "Gilli", "Ansun", "Marian"]
   },
   {
