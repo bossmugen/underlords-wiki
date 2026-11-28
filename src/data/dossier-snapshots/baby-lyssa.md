@@ -47,6 +47,13 @@ claims:
       - label: "Wall · 862419333966987274"
         href: "/channels/wall"
     note: "One joking characterization of the witness/capture gap, not a broader relationship claim or a stable personality profile for Eos."
+  - text: "On July 7 and September 16, 2021, Tofu posted Wall images that drew Ghoulie's `GOD DAMNIT YOU TOO??` and `you like splattering my ass on the wall huh`; Tofu said the September post went up before the crop was ready."
+    evidence: "archive-confirmed"
+    date: "2021-07-07 / 2021-09-16"
+    sources:
+      - label: "Wall · 2021-07-07 / 2021-09-16 · 862430435141615616 / 862430483709952011 / 887988427956584448 / 887988529420992512 / 887988852466253855 / 887989266926419968 / 887989346014212127 / 887989404109533214"
+        href: "/archive/wall"
+    note: "Tofu is POSTED BY only; both attachments remain uninspected. Do not infer image content, maker, capturer, or featured subject. The exchange is repeated Wall interaction, not a closeness ranking or bullying finding."
   - text: "On August 9, 2021, Ghoulie wrote `i step away from discord for ONE SECOND`, then thirteen seconds later `and then i find me on de wall twice`, followed by `:Cozy_Cry:`."
     evidence: "archive-confirmed"
     date: "2021-08-09"
@@ -65,6 +72,7 @@ antiFanon:
   - "The June 2 Daycare tag proves Baby Lyssa tried to redirect/summon xanthos there; it does not prove he complied or entered the room."
   - "The March 13 joining question remains socially unsettled in the surviving scene and is not converted into a precise in-game admission date."
   - "The March 13 image remains visually uninspected. Rooks is POSTED BY for that surviving Discord attachment; maker, capturer, and subjects remain unresolved."
+  - "Tofu's July 7 and September 16 Wall attachments remain uninspected; Tofu is POSTED BY only. Do not infer image contents, maker, capturer, or featured subject from Ghoulie's reactions."
   - "The strip-club language is scene-local humor, not literal employment or sexual-history evidence."
   - "Ghoulie's Wall comparison-point status does not establish a measured speed record. Aeshleen is the person explicitly called `a record` in the surviving speed-language receipts."
 relatedPeople:
@@ -75,6 +83,7 @@ relatedPeople:
   - "ren"
   - "tae"
   - "ephxs"
+  - "tofu"
 tags:
   - "archive-cast"
   - "daycare"
@@ -112,6 +121,12 @@ This sits neatly beside the better-known Wall property saga. Ghoulie eventually 
 The March 13 prehistory stays messier on purpose. Rooks posts an image the archive has not visually inspected. Mugen calls it **`Saturday morning at the UL strip club feat. @Baby Lyssa`**. Ghoulie does not reject the ridiculous workplace premise; she objects to procedure: **`y’all supposed to be bullying the customers not the stripper`**. Hours later ShiyaX is still asking whether she is joining. The contradiction is useful without being "fixed": the paperwork is socially fuzzy while Ghoulie is already fluent enough to file a labor grievance against an imaginary strip club.
 
 That is the recurring character move. Ghoulie does not need formal ownership to make a room feel claimed. She just starts behaving as if the lease is emotionally obvious.
+
+## Relationships
+
+| Person | What the connection looks like |
+| --- | --- |
+| Tofu | Two Wall uploads in 2021 draw Ghoulie's familiar protests: `GOD DAMNIT YOU TOO??` in July, then `you like splattering my ass on the wall huh` in September. Tofu's rushed-crop admission keeps the exchange in the house's usual receipt-and-complaint rhythm. |
 
 ## Episode — The Wall becomes a house, then a love language
 
