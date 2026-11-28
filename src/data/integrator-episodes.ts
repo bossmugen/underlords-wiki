@@ -436,7 +436,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2025",
     date: "July 1–3, 2025",
     kind: "Dragon Raja / public disbanding announcement and aftermath",
-    logline: "At 11:16 a.m. PDT on July 1, 2025, Sye delivered the public decision in Club Only: `UL will not be merging. This is a full on disbanding of the club.` The announcement gave members through the end of July to make amends and made the distinction plain: Discord was staying; only the in-game club was shutting down. The next day Dean wrote `I miss all of u` (1390122898029613148), and Ren answered `DEAN BEAN` (1390132618357215262). On July 3, Gabu said she would log in that weekend (1390547681876148227). The ending belongs to the Raja club; the people still had somewhere to find each other.",
+    logline: "At 11:16 a.m. PDT on July 1, 2025, Sye delivered the public decision in Club Only: `UL will not be merging. This is a full on disbanding of the club.` The announcement gave members through the end of July to make amends. A companion public post made the boundary explicit: `Discord isn’t going anywhere` and `Only the in-game club is shutting down` (1389671013374820455; final edit 11:16:39 PDT). The next day Dean wrote `I miss all of u` (1390122898029613148), and Ren answered `DEAN BEAN` (1390132618357215262). On July 3, Gabu said she would log in that weekend (1390547681876148227). The ending belongs to the Raja club; the people still had somewhere to find each other.",
     cast: ["Sye", "Dean", "Ren", "Gabu"]
   },
   {
