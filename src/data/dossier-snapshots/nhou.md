@@ -39,6 +39,14 @@ claims:
     sources:
       - label: "💬 Club Only · 2020-09-10"
         href: "/channels/club-only"
+
+  - text: "On September 16, 2020, Anthos tagged Nhou with `u mean a coffee enema`, returning to the same subject six days after Mugen had asked Nhou to explain it."
+    evidence: "archive-confirmed"
+    date: "2020-09-16"
+    sources:
+      - label: "💬 Club Only · 2020-09-16 · message 755759552019824640"
+        href: "/channels/club-only"
+    note: "The Nhou message immediately preceding Anthos's question is not present in this handoff; the callback is preserved without reconstructing its prompt or assigning Nhou an answer."
   - text: "On September 24, 2020, Nhou wrote `hii` and `i just wokeup`; later the export preserves a rapid sequence of at least seven consecutive messages containing only `z`."
     evidence: "archive-confirmed"
     date: "2020-09-24"
@@ -116,6 +124,10 @@ tags:
 ---
 
 Nhou could drop one medical-sounding line into a room and have Mugen immediately send him home, then turn around and help make coffee enemas sound like a café menu. His smaller messages were often the ones that sent everyone else off the rails: Mugen recognizes the clinical shorthand immediately, the same conversation converts coffee enemas into `latte or frapp`, and the 2021 camera refuses to settle into one answer across six different prompts. He might type one line in chat, but he never seemed to settle for one visual answer.
+
+## Running Gags
+
+**The coffee-enema desk.** Mugen directed the September 10 explanation question to Nhou; Illien called the subject self-explanatory, Anthos asked whether the bags were full of coffee, and Nhou offered `latte or frapp`. On September 16 Anthos tagged Nhou again: `u mean a coffee enema`. The callback survived; the Nhou line that prompted it did not. The department had no paperwork, just a second shift.
 
 ## New Year: swimming before the snow
 
