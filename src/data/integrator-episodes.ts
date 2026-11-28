@@ -1176,4 +1176,13 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rooks", "Anthos", "Ansun"]
   },
 
+  {
+    id: "anayss-battle-briefing-dress-code-2021",
+    title: "The Battle Briefings Had a Dress Code. Then They Didn't.",
+    season: "2021",
+    date: "September 21 – November 16, 2021",
+    kind: "Land of Conquest / battle briefing / outfit-theme running bit",
+    logline: "Anayss's conquest briefs were real: class combinations, targets, tower assignments, the lot. They also opened with `It's spanking time!` and greetings to the `lovely strippers`, then acquired school, red, pink (`pwink`), and kimono outfit themes (890022112847355905, 890757214166483025, 892559436030300170, 893281612089921566, 895110804741980160, 895827982428553308). By November 16 the wardrobe department had resigned: `THERE IS NO OUTFIT- We are gonna be N A K E Y` — PJs and swimsuits counted (910320565007552542). Gabu immediately joined with `LESGOO NAKEYYY` (910329276786692116). The joke never replaced the battle plan; it rode shotgun beside it. Anayss could get the team ready to fight and still make the outfit the night's administrative emergency.",
+    cast: ["Anayss", "Gabu"]
+  },
 ];
