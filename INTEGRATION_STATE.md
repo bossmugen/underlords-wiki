@@ -1,8 +1,24 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 138 — 2026-11-28 — Photo Submissions Aizzy Cast-route repair](#run-138--2026-11-28--photo-submissions-aizzy-cast-route-repair).
+Latest detailed run: [Run 139 — 2026-11-28 — Main HQ Hishiro S8 welcome dossier repair](#run-139--2026-11-28--main-hq-hishiro-s8-welcome-dossier-repair).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
+
+## Run 139 — 2026-11-28 — Main HQ Hishiro S8 welcome dossier repair
+
+WIKI-only structured Cast repair. Hishiro's September 23, 2020 `our strip... errr... club` welcome carrier was already told in MAIN's person-first biography but missing from the WIKI dossier. Added a dated claim, searchable tag, and concise Petty Crimes entry to `src/data/dossier-snapshots/hishiro.md`. The S8 friend remains unnamed; no formal Recruiter appointment is inferred. No new Episode was warranted.
+
+- **Source:** `archive-miner/main-hq-hourly` → `site-candidates-2026-08-25-1245.md`, `hourly-findings-2026-08-25-1245.md`, `receipt-delta-2026-08-25-1245.md`, `open-questions-2026-08-25-1245-delta.md`; receipt `758478611631308812`.
+- **Reader commit:** `7ce87e86aaff0fe6a969a143a724b36860d30e67`.
+- **Build:** [46182322093](https://github.com/bossmugen/underlords-wiki/actions/runs/46182322093), job `141094434184`, SUCCESS; generated `/characters/hishiro/index.html`; built-site audit passed 645 HTML files / 26,072 internal references.
+- **Pages:** [46182322071](https://github.com/bossmugen/underlords-wiki/actions/runs/46182322071), deploy job `141094571628`, report job `141094634903`, SUCCESS; exact `pages_build_version` matched the reader commit. [Hishiro's live Cast page](https://bossmugen.github.io/underlords-wiki/characters/hishiro/).
+- **MAIN companion:** `src/content/people/hishiro.md` already contained the person-first scene, so MAIN was not edited. Current live MAIN commit `d171013f09b5cb524ad85dd91908a25968fe9266` passed production workflow [46176635910](https://github.com/bossmugen/underlords/actions/runs/46176635910), including exact live-marker confirmation.
+- **Dedupe:** Ten's Tumbleweed self-label, Hishiro's lucky drops / `ClubChat Karaoke`, Rooks's Disney Store / Pooh exchange, and the bomb-game expansion were already represented on both surfaces. No duplicate biography paragraph or second bomb-game Episode.
+- **Remaining debt:** 46 Main HQ file-level candidate handoffs and 27 August Reunion handoffs remain; these are not distinct A/B counts. The accepted A/B remainder is unknown / not certified / not zero. No miner consumed SHA advanced; no family closure is claimed.
+- **Other recovery checks:** Club-Only 2020 and BACKROOM checkpoints were reread for anti-starvation; both HEADs still equalled their consumed SHAs, with no new delta. BACKROOM publication work remains with its assigned owner.
+
+Full run record: [INTEGRATION_STATE_RUN_139_AUGUST_MAIN_HQ_HISHIRO_STRIPCLUB.md](INTEGRATION_STATE_RUN_139_AUGUST_MAIN_HQ_HISHIRO_STRIPCLUB.md).
+
 
 ## Run 135 — 2026-11-28 — Photo Submissions publication-debt audit
 
