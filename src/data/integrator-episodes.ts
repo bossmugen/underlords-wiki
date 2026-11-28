@@ -148,6 +148,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Anayss", "Gabu"]
   },
   {
+    id: "nhou-coffee-enema-department-2020",
+    title: "The Coffee-Enema Department Had a Second Shift.",
+    season: "2020",
+    date: "September 10–16, 2020",
+    kind: "Club Only / running gag / medical-language joke",
+    logline: "Mugen tags Nhou with `how do we explain coffee enemas` (753603740518318151). Illien calls the subject self-explanatory (753603885335052408); Anthos immediately asks whether the bags are full of coffee (753603917698433024). Nhou offers `latte or frapp`, and Mugen adds `extra foam too`. Six days later Anthos tags Nhou again with `u mean a coffee enema` (755759552019824640). The intervening Nhou line is not preserved, so the callback survives without its prompt. The room has found a second shift for a department nobody ever opened.",
+    cast: ["Mugen", "Nhou", "Illien", "Anthos"]
+  },
+  {
     id: "snow-pokeofficer-trading-cards-2022",
     title: "Snow Made an Officer Business Card. Then Invented Pokémon for Management.",
     season: "2022",
