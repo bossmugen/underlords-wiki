@@ -70,6 +70,13 @@ claims:
     sources:
       - label: "Club-Only · 2020-09-10"
         href: "/archive/club-only"
+  - text: "On September 23, 2020, Hishiro asked the room to accept a new friend from S8 into `our strip... errr... club`."
+    evidence: "archive-confirmed"
+    date: "2020-09-23"
+    sources:
+      - label: "Club-Only · 2020-09-23"
+        href: "/archive/club-only"
+    note: "The welcome line does not identify the friend or establish a formal Recruiter appointment."
   - text: "On September 17, 2020, a quoted-reply render preserves Mugen asking Hishiro `accurate or no, thoughts?` and Hishiro answering `accurate`."
     evidence: "archive-confirmed"
     date: "2020-09-17"
@@ -92,6 +99,7 @@ antiFanon:
   - "Posting a screenshot or photo in Club-Only, Wall, or Slice proves POSTED BY Hishiro. It does not by itself prove CAPTURED BY or MADE BY."
   - "The repeated attachment → `:Hehe:` sequences are Wall-local humor texture, not proof that Hishiro is universally quiet, shy, or a prankster."
   - "Coffee, loot, replies, and reactions are interaction evidence, not friendship or closeness rankings."
+  - "The S8 friend in Hishiro's welcome request is unnamed in the surfaced line; do not infer an account or formal Recruiter appointment."
 relatedPeople:
   - "anthos"
   - "mugen"
@@ -104,6 +112,7 @@ tags:
   - "accuracy"
   - "wall"
   - "caption-light-filing"
+  - "stripclub-language"
 ---
 
 ## THE INFORMATION INSTINCT IS PART OF HER EVERYDAY VOICE.
@@ -188,3 +197,4 @@ Hishiro's information instinct shares the page with coffee, game loot, karaoke, 
 
 - Has apparently concluded that a blank-caption receipt followed by `:Hehe:` is a complete legal filing.
 - `ClubChat Karaoke` is both a caption and, spiritually, enough paperwork.
+- Her S8 welcome request nearly sends a new friend to `our strip...` before Hishiro catches the sentence and lands on `club`. The imaginary nightclub was already on the tip of her tongue.
