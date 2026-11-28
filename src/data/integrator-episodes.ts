@@ -516,9 +516,9 @@ export const integratedEpisodes: Episode[] = [
     title: "STALKER Ran. The Calendar Needed an Extension.",
     season: "2021",
     date: "June 14–28, 2021",
-    kind: "Photoshoot / contest schedule / deadline extension",
-    logline: "Anthos opened the June Theme STALKER round on June 14 with submissions due June 20, judging June 21–26, and results scheduled for June 27 (854029437342056510). Gabu reminded members on June 16 (854893809279696946); Ren posted an entry on June 17 (855156130196226098). On June 23 Anthos extended submissions to June 27 and repeated the extension June 25 (857259372921356288, 858122491682750494). She called the final day on June 27 (858794516618149937), then formally closed submissions June 28 and moved the results date to July 1 (859080523488690176). After the original June 20 cutoff, WolfPhenix posted `Ansun uwu` on June 24 (857726839391518722), Qin-Mu added an image-only entry June 25 (858218763420827658), and Tofu arrived June 26 with `Breaking Raja logic for this pic` (858525835572281363). Those entries landed before the revised June 27 close; the room kept filling while the calendar moved. The round ran; the original calendar did not. By the time the door finally shut, the first calendar had become a historical suggestion.",
-    cast: ["Anthos", "Gabu", "Ren", "WolfPhenix", "Qin-Mu", "Tofu"]
+    kind: "Photoshoot / challenge mechanic / contest schedule / deadline extension",
+    logline: "Gilli's original Stalker (Challenge) note made the assignment plain: take a sneaky photo of a judge without them knowing. When the June 2021 round opened, Anthos posted an example pack and opened submissions less than two minutes later. Ren's practical proposal was to announce an AFK window after club event and leave the officers' characters around Raja for members to find. Then the calendar started moving: Anthos extended submissions to June 27, repeated the new deadline, and closed June 28 with results pushed to July 1. WolfPhenix, Qin-Mu, and Tofu still entered before the revised close. The judges were the quarry; the calendar was the casualty.",
+    cast: ["Gilli", "Anthos", "Gabu", "Ren", "WolfPhenix", "Qin-Mu", "Tofu"]
   },
   {
     id: "family-photoshoot-deadline-revision-2021",
