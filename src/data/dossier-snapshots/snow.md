@@ -128,7 +128,7 @@ claims:
         href: "/lore/old-man-snow"
       - label: "Club Only · Old Man Snow 2021 mutation receipts · 818573426108661800, 818573556664500226, 819025229665009684, 867903852849397790, 867903908612538409, 867903951092711457"
         href: "/channels/club-only"
-    note: "The 50th, 26, soft-bones, corpse, five-billion, ocean-age and Methuselah lines are house banter; they do not establish Snow's real age or birthday."
+    note: "The 50th, 26, soft-bones, corpse, five-billion, ocean-age and Methuselah lines are house banter; they do not establish Snow's real age or birthday. An April 2020 old-man GIF pair has no secure target bridge and is kept out of the public origin story."
   - text: "The OLD MAN SNOW running joke expanded from 2020 birthday and MySpace Grandpa teasing, through 2021 soft-bones and Big Bang cosmology, to 2022 misplacing-things / forgotten-IGN jokes and the 2026 ancient, dinosaur, Mesozoic and Babylonian-tablet escalation. Snow also joined in with whippersnapper and Methuselah lines."
     evidence: "archive-confirmed"
     date: "2020–2026"
