@@ -236,6 +236,7 @@ Her friendships resist tidy labels. The old house map called her Gabu's `boyfrie
 | Date | Episode | Cast / reference |
 | --- | --- | --- |
 | November 4, 2020 | [Raining Nude Bush Hours](/episodes/raining-nude-bush-hours-retelling) | Snow, Anayss, Gilli, Pride, Zoshaa; Gilli's recollection and Zoshaa's callback, original scene unresolved |
+| September 21 – November 16, 2021 | [The Battle Briefings Had a Dress Code. Then They Didn't.](/episodes/anayss-battle-briefing-dress-code-2021) | Anayss, Gabu; real tactics with school/red/pink/kimono themes, then the N A K E Y PJ/swimsuit call |
 
 ## Petty Crimes
 
