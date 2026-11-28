@@ -343,3 +343,21 @@ The Photo Submissions title-card scene was already present in the Suzimasu Cast 
 - **Branch reviews:** Club-Only 2021–2026 and Club-Only 2020 recovery branches were both checkpoint-first reviewed; each HEAD already equalled its consumed SHA. No raw archive was re-mined and no consumed SHA advanced.
 
 This is a reader-quality repair, not a claim that the Photo Submissions backlog is exhausted.
+
+
+---
+
+## Run 131 — 2026-11-28 — Main HQ Nhou coffee-enema callback
+
+The September 10, 2020 coffee-enema café-menu exchange was already present in Nhou's Cast dossier. The missing September 16 callback is now integrated as a lived recurring bit rather than a second archive-report paragraph.
+
+- **Source:** `archive-miner/main-hq-hourly`, HEAD / last_seen / last_consumed `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. The Main HQ checkpoint was read first. Exact handoffs: `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0945.md`, `hourly-findings-2026-08-25-0945.md`, and `receipt-delta-2026-08-25-0945.md`.
+- **Receipts:** `753603740518318151` (Mugen's September 10 question), `753603885335052408` (Illien), `753603917698433024` (Anthos), and `755759552019824640` (Anthos's September 16 callback). The Nhou line immediately preceding the September 16 question is absent; no prompt or answer was reconstructed.
+- **WIKI reader paths:** `src/data/dossier-snapshots/nhou.md` adds a structured **Running Gags** entry; `src/data/integrator-episodes.ts` adds `nhou-coffee-enema-department-2020` (September 10–16, 2020). WIKI's reference structure is intentionally different from MAIN's person-first prose.
+- **WIKI reader commits:** dossier `1703a1d1e227fb9da325a0762294676e2b76f302`; Episode/current reader `a2ec65857b1a9a72c430cf2c9abca87fb2f46c3d`. Current main `b37e2d405a470fa01211169686314d7254feb330` retains both changes.
+- **Build:** [Astro build 46174767940](https://github.com/bossmugen/underlords-wiki/actions/runs/46174767940), job `141070877695`, SUCCESS; 644 HTML pages and 26,030 internal references passed the built-site audit.
+- **Pages deployment:** [46174767926](https://github.com/bossmugen/underlords-wiki/actions/runs/46174767926), deploy job `141071075814`, SUCCESS; exact `pages_build_version` was `a2ec65857b1a9a72c430cf2c9abca87fb2f46c3d`. Production URL: https://bossmugen.github.io/underlords-wiki/.
+- **MAIN companion:** `src/content/people/nhou.md`, reader commit `07a3ef5e2653bfc6efac827f162fff90fe94fdf8`; current live descendant `913f04b5190f9ed6e957620f355912fe97c9e4ed` passed production workflow [46174762870](https://github.com/bossmugen/underlords/actions/runs/46174762870), job `141070861745`, with exact live-marker confirmation.
+- **Dedupe:** Illien's self-pricing and the Tumbleweed “alcoholic noodle” material in the same 09:45 handoff were already present on both surfaces. No duplicate was added.
+- **Remaining debt:** Main HQ 47 file-level handoffs; August Reunion 27. These are not distinct accepted-A/B counts; the distinct remainder remains unknown / not certified / not zero. Main HQ base remains 15/16 reader-covered with Gabu Health Mafia exact IDs/speaker chain and raw HQ ZIP blocked. August Gilli media and Pebble identity remain held.
+- **Consumption:** no consumed SHA advanced; Main HQ HEAD already equalled its consumed SHA. August Reunion, Club-Only 2021–2026, and QOTD checkpoint-first anti-starvation reviews also found HEAD = consumed. No family closure is claimed.
