@@ -321,3 +321,8 @@ No new WIKI reader prose was warranted. The assigned miner branch was read direc
 - **Family status:** \`pending_publication / review_overdue\`; 0 unrepresented file-level text-safe A/B, 2 aggregate handoffs open, 3 source/provenance-blocked headings, 1 superseded heading, and the distinct accepted A/B remainder remains unknown / not certified / not zero.
 
 The detailed dual-surface report is [MAIN Run128](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_FINAL_2026-11-28_RUN128_PHOTO_RECONCILIATION.md).
+
+
+### Run 128 post-commit verification addendum
+
+The Run128 WIKI integration-state commit \`9c749968363640624ad3ff09e6d3912673bf21ae\` itself passed Astro build run [46171491006](https://github.com/bossmugen/underlords-wiki/actions/runs/46171491006) and GitHub Pages deployment run [46171491016](https://github.com/bossmugen/underlords-wiki/actions/runs/46171491016). Both target that exact state commit; build, deploy, and report jobs completed successfully. This is integration-state documentation only. No WIKI Cast, Episode, dossier, or other reader source path changed; the last reader-content commit remains \`53e01abb1c48dceb2e40bb14a38c5dd0f679f474\`.
