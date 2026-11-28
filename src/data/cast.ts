@@ -53,6 +53,7 @@ import { applyRun1616BackroomEphxs } from "./cast-run1616-backroom-ephxs";
 import { applyRun1617AugustReunionPeople } from "./cast-run1617-august-reunion-people";
 import { applyRun1618PhotoSubmissionsYochan9 } from "./cast-run1618-photo-submissions-yochan9";
 import { applyRun1619Zhenxi } from "./cast-run1619-zhenxi";
+import { applyRun1620PhotoSubmissionsAizzy } from "./cast-run1620-photo-submissions-aizzy";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
