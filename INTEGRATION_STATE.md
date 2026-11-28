@@ -1,8 +1,27 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 128 — 2026-11-28 — Photo Submissions reconciliation](#run-128--2026-11-28--photo-submissions-reconciliation).
+Latest detailed run: [Run 135 — 2026-11-28 — Photo Submissions publication-debt audit](#run-135--2026-11-28--photo-submissions-publication-debt-audit).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
+
+## Run 135 — 2026-11-28 — Photo Submissions publication-debt audit
+
+No WIKI reader path changed in this run. The checkpoint-first Photo Submissions audit found no unrepresented file-level text-safe A/B candidate; this is **not** a declaration that the family is closed. The two cumulative handoffs remain open and the distinct accepted A/B remainder remains unknown / not certified / not zero.
+
+- **Census:** 30 active miner refs (26 `archive-miner/*`, 4 `archive-miner-*`), 51 tracked branch identities, 21 historical refs absent remotely, 0 newly discovered active branches. Five remain review-overdue: Photo Submissions, QOTD Officers, August Reunion, BACKROOM, and Main HQ.
+- **Photo branch:** `archive-miner-photo-submissions-2021`, HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`; no branch delta. 28/28 named files classified; 34/34 cumulative headings mapped (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open.
+- **Reader parity:** MAIN already carries the Valantina and Persephone scenes in `src/lib/photo-submissions-overrides.ts`, the Ansun/Persephone/Suzimasu person material in its people pages, and the Type-X/Mërcy event entries. WIKI already carries the Ansun, Persephone, Suzimasu, Type-X, and Mërcy dossiers plus their structured Cast/Episode references. Run133's Suzimasu person-first repair is present. No duplicate Cast entry, Episode, or mirrored biography was added.
+- **Held item-level dependencies:** winner→poster artifact (receipt `795646309440815114`); missing reply parents `835940038549569627` and `872535327926009928`; inaccessible original media `835598011547516950` and `850373606083919892`; Type-X richer context `897041554089332737`; Mërcy stable identity/context `907472763281887304`; unresolved `🤳｜ul-photoshoot-event` audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits. Full source filenames and dependency notes are in MAIN's [Run135 report](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_RUN_135_2026-11-28_PHOTO_BLOCKER_AUDIT.md).
+- **Anti-starvation:** QOTD Officers was checkpoint-first reviewed through `c51cd1914f65cb8ae65b850b1d0da85ffccb94ed`; DyingFox material is already integrated by its assigned owner, while native Officers/Voice remains source-blocked. Club-Only 2021–2026 was reviewed through `e45fb11c9239e236231bb65645dfd0285bc0078b`; the 11 locked A/B findings are unchanged and later target-room locality remains blocked. Neither branch had a new delta.
+- **No consumption advance:** Photo, QOTD Officers, and Club-Only 2021–2026 all already had `last_consumed_sha = HEAD`; review timestamps/notes were refreshed, but no consumed SHA advanced. No miner branch was merged.
+
+### Verification
+
+- MAIN reader content remains on production commit `d171013f09b5cb524ad85dd91908a25968fe9266`; run [46176635910](https://github.com/bossmugen/underlords/actions/runs/46176635910), job `141076727815`, succeeded with the exact live production marker. MAIN's later Run135 commits modify only `archive-intake/*` ledgers/report, not reader paths.
+- WIKI reader head at review was `b63bf63e2a7f7ca983c4b92798bf42b2b3036f2d`; build [46176640338](https://github.com/bossmugen/underlords-wiki/actions/runs/46176640338) and Pages deploy [46176640310](https://github.com/bossmugen/underlords-wiki/actions/runs/46176640310), deploy job `141076895903`, succeeded with exact `pages_build_version` `b63bf63e2a7f7ca983c4b92798bf42b2b3036f2d`. This Run135 state-ledger update is separately awaiting its own workflow verification.
+
+The surface split remains intentional: MAIN owns the richer person/event narrative; WIKI owns searchable Cast and Episode structure. Photo remains `pending_publication / review_overdue`, not exhausted or consumed.
+
 
 ## Run 104 — Photo Submissions early-repeat Cast dossiers
 
