@@ -28,6 +28,13 @@ claims:
     sources:
       - label: "Complete QOTD archive"
         href: "/archive/qotd"
+  - text: "On October 26, 2020, Gabu quoted Rooks’s `That is alabama` and answered `uwu dw look at me anthos and ansun`, bringing herself, Anthos, and Ansun into the Alabama/Tumbleweed callback."
+    evidence: "archive-confirmed"
+    date: "2020-10-26"
+    sources:
+      - label: "Wall of Shame/Fame · 2020-10-26 · 770333362899386418 / 770335186407260203"
+        href: "/archive/wall"
+    note: "Gabu stable account whoamii_9 / 407706805918105602. Rooks’s underlying target remains unresolved; do not infer literal romance, kinship, incest, or origin."
   - text: "On February 12, 2022, Gabu says English was a barrier when she joined, Anthos encouraged her about it, and Souta / Ansun was among the first people she talked to while both were newer; she describes her own change from shy toward more `dumdum`."
     evidence: "archive-confirmed"
     date: "2022-02-12"
@@ -140,6 +147,7 @@ antiFanon:
   - "`Human answer key` is archive/editorial shorthand for the 2026 remembered dynamic. Do not present it as a formal historical nickname unless direct UL wording is recovered."
   - "Mafia werewolf/protective-combat language is fictional self-mythology, not biography."
   - "Quality Time is one dated quiz result, not a diagnosis."
+  - "Rooks’s October 26, 2020 `That is alabama` target is unresolved; Gabu’s reply is a joke callback, not proof of literal romance, kinship, incest, or the origin of Alabama/Tumbleweed."
   - "QOTD role snapshots do not date Gabu's formal Officer/Underboss appointment chronology."
   - "Cen's September 2021 Discord onboarding was handled by Gabu, not Dean; do not infer the exact assigned role or in-game club membership."
 relatedPeople:
@@ -173,6 +181,8 @@ Gabu is now one of UL's two Underbosses. She is Brazilian, ethnically Japanese, 
 ## The shy girl who learned to be dumdum
 
 In February 2022, Gabu looks backward at joining UL and says English had been a barrier for her. Anthos encouraged her, and Souta was one of the first people she talked to while both were newer. Gabu describes the change in her own vocabulary: she started shy and later became more **`dumdum`**.
+
+An earlier Wall exchange shows that she was already comfortable enough to play with the house's family arithmetic. On October 26, 2020, Rooks says `That is alabama`; Gabu quotes the line and answers `uwu dw look at me anthos and ansun`. She doesn't explain the diagram. She names herself, Anthos and Ansun, then lets the room fill in the rest.
 
 That is the safest foundation for the bio because it is not somebody else assigning her an arc. Gabu is telling us that familiarity changed how much of herself she let the room see.
 
