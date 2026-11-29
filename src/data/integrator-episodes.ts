@@ -499,7 +499,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "April 2–5, 2021",
     kind: "Photo Submissions / shared reference-picture setup",
-    logline: "Three days before Mugen opens COLORS on April 5, Ansun starts the April 2 Example Photos block and posts two images. Anayss, Gilli, and Ren add reference uploads before anyone gets the starting gun. Four people are already feeding the room ideas, one image at a time; Mugen comes in later to open submissions. Ansun is not just a name on a contestant list here. He is one of the people helping everyone else figure out what to make. The uploads establish who posted the references, not who originally photographed or created them, and the shared work does not imply a formal Photoshoot office.",
+    logline: "Three days before COLORS opened, Ansun posted an `Example Photos` header and two blank-caption reference images at 09:03:24 and 09:04:56 on April 2. Anayss, Gilli, and Ren added their own reference uploads to the same pre-launch stretch. Mugen opened the round on April 5. By the time contestants got the starting gun, four people had already fed the mood board in public, image by image. Nobody handed the room a finished packet; they built the visual brief where everybody could see it.",
     cast: ["Ansun", "Anayss", "Gilli", "Ren", "Mugen"]
   },
   {
@@ -573,16 +573,6 @@ export const integratedEpisodes: Episode[] = [
     kind: "Photoshoot / repeated example-to-submission handoff",
     logline: "Twice, the same little handoff: Ren posts the Example Photos divider, then Anthos announces the official submission section. On January 6 they are eight minutes apart; on February 15 the gap shrinks to fifty-three seconds. Nobody needs to announce a job title for the rhythm to become recognizable. Ren keeps giving people something to aim at, Anthos gives them somewhere to put it, and the contest starts looking suspiciously like it has a production crew. Their adjacency establishes repeated shared work, not a formal division of offices or authorship of the example images. Source: Photo Submissions miner site-candidates-hourly.md, 2026-08-25 01:45 PDT.",
     cast: ["Ren", "Anthos"]
-  },
-
-  {
-    id: "colors-prelaunch-example-photos-mood-board-2021",
-    title: "Colors Had a Mood Board Before It Had Contestants",
-    season: "2021",
-    date: "April 2–5, 2021",
-    kind: "Photoshoot / COLORS pre-launch examples / shared visual brief",
-    logline: "Three days before COLORS opened, Ansun put an `Example Photos` header in the room and posted two blank-caption images at 09:03:24 and 09:04:56. Anayss, Gilli, and Ren added their own example/reference uploads to the same pre-launch cluster. On April 5, Mugen opened the round. By the time contestants got the starting gun, four people had already fed the visual brief. The mood board was assembled in public, image by image, rather than handed down as a finished staff packet. These are uploader credits, not claims about who made or captured the pictures. Source: Photo Submissions miner `site-candidates.md`, headings `Ansun was helping build the mood board before Colors even opened` and `The Colors mood board was communal before the contestants ever got the starting gun`.",
-    cast: ["Ansun", "Anayss", "Gilli", "Ren", "Mugen"]
   },
 
   {
