@@ -571,7 +571,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "July 2021",
     kind: "Photoshoot / WALTZ partner staging",
-    logline: "For the WALTZ prompt, KOREA said she went onto Woohyuk's account 'just to change and force take photos', then presented their staged pairing as 'Dark fairy dances with the Light~'. The little confession is the whole scene: somebody wanted a specific two-person picture badly enough to commandeer the wardrobe and organize the shot. ",
+    logline: "Months before WALTZ, Woohyuk offered the room a lifeguard and KOREA answered 'Coming from captain save a hoe himself~' (February 21); by June, Ren was tagging her 'expose him pls' after a Woohyuk screenshot. For the July WALTZ prompt, KOREA said she went onto his account 'just to change and force take photos', then titled the result 'Dark fairy dances with the Light~'. The public teasing lane turns into a very hands-on photo session.",
     cast: ["KOREA", "Woohyuk"]
   },
   {

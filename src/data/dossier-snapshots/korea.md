@@ -19,6 +19,12 @@ claims:
   - text: "On January 28, 2021, KOREA asked for the server name to match her in-game 『KOREA』 because it looked wrong without the little things, then softened the request with if not it is fine too and thanks in advance."
     evidence: "archive-confirmed"
     date: "2021-01-28"
+  - text: "On February 21, 2021, KOREA answered Woohyuk's lifeguard offer with `Coming from captain save a hoe himself~`."
+    evidence: "archive-confirmed"
+    date: "2021-02-21"
+    sources:
+      - label: "👅 Wall · 2021-02-21"
+        href: "/channels/wall"
   - text: "On March 1, 2021, KOREA said she had to make lunch for work and thanked the room for the entertainment; Eos answered byekorea, and KOREA sent hearts back."
     evidence: "archive-confirmed"
     date: "2021-03-01"
@@ -34,6 +40,12 @@ claims:
   - text: "On June 7, 2021, after birthday wishes, KOREA thanked everyone and said the attention meant a lot to her."
     evidence: "archive-confirmed"
     date: "2021-06-07"
+  - text: "On June 25, 2021, Ren tagged KOREA with `expose him pls` after Woohyuk posted a screenshot and followed it with `I cri`."
+    evidence: "archive-confirmed"
+    date: "2021-06-25"
+    sources:
+      - label: "👅 Wall · 2021-06-25"
+        href: "/channels/wall"
   - text: "On July 15, 2021, KOREA posted WALTZ caption text saying she went onto Woohyuk's account to change and force take photos, then titled the concept Dark fairy dances with the Light."
     evidence: "archive-confirmed"
     date: "2021-07-15"
@@ -74,9 +86,15 @@ She asked for the brackets around 『KOREA』 because plain KOREA looked wrong. 
 
 She noticed when Ghoulie's daily Wall posts stopped appearing. She also thanked the room when she had to leave for work, and Eos noticed her exit. Korea's attention moves both ways: she notices the room, and the room notices her.
 
-## WALTZ production
+## Relationships
 
-Her July 15 caption names Woohyuk and describes the staging in her own words before giving the scene its fairy-tale title. The WIKI episode index already owns the incident; this dossier gives the person a home page without duplicating the episode.
+### Woohyuk
+
+- **February 21, 2021:** Woohyuk offers the room a lifeguard; KOREA answers, `Coming from captain save a hoe himself~`.
+- **June 25:** Ren tags KOREA with `expose him pls` after Woohyuk's screenshot and his `I cri`.
+- **July 15:** KOREA's WALTZ caption says she went onto Woohyuk's account to change him and force photos, then titles the result `Dark fairy dances with the Light~`.
+
+The rhythm is teasing, summons, staging. Ren can call KOREA into the bit without a briefing; she is already willing to supply the next scene herself.
 
 ## Petty Crimes
 
