@@ -1,3 +1,49 @@
+# Run 232 — 2026-11-29 — Photo Submissions / Anayss person-first repair
+
+## Census and branch review
+
+- Full MAIN miner census: **30 active refs** (26 `archive-miner/*`, 4 `archive-miner-*`), **51 tracked identities**, **21 historical refs absent remotely**, 0 new active refs, 0 stale `last_seen_sha` values.
+- Review-overdue branches remain: `archive-miner-photo-submissions-2021`, `archive-miner-qotd-officers-20260824`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, and `archive-miner/main-hq-hourly`.
+- Direct branch handoffs reviewed: Photo Submissions `d45d441feca0110e9495f49b13df9666982bb45c`; Club-Only 2021–2026 `e45fb11c9239e236231bb65645dfd0285bc0078b`; Club-Only 2020 `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; QOTD Officers `c51cd1914f65cb8ae65b850b1d0da85ffccb94ed`.
+- Each reviewed branch was already consumed through its current HEAD. No new intake delta and no consumed-SHA advance. Review timestamps and file frontiers were updated on MAIN. No raw archives were re-mined.
+
+## Photo Submissions reconciliation
+
+- Read the Photo branch checkpoint first, then its cumulative `site-candidates.md` / `site-candidates-hourly.md`, integration state, receipt index, manifest, integrator handoffs, people addendum, and selected person-candidate files directly from the miner branch.
+- Coverage count remains **28/28 named candidate files classified**, **34/34 cumulative headings dispositioned**, **0 unrepresented file-level text-safe A/B candidates**, **2 aggregate handoffs still open**, **3 source/provenance holds**, and **1 superseded heading**. The distinct accepted A/B remainder remains **unknown / not certified / not zero**. Keep `photo-cumulative-handoffs-open-run163` at `pending_publication`; do not mark the family exhausted.
+- The next named candidate checked was `site-candidate-2026-08-25-0545-anayss.md`: Anayss posted the Beach `Example Photos` divider (849378136923832320), Gilli opened the round 48 seconds later (849378339021520957), and Anayss posted her own Beach entry four days later (850859310183088128). This chronology was already represented on both readers; no duplicate scene or image was added.
+- MAIN received a person-first resynthesis in `src/content/people/anayss.md`: the September 2020 mutual-confusion scene and Tumbleweed family-map joke now sit alongside the existing Gabu coffee/care and battle-briefing callbacks as a lived relationship pattern. Visible anti-fanon / romance caveats and meta image-description copy were removed.
+- WIKI received the complementary structured change in `src/data/dossier-snapshots/anayss.md`: the Gabu relationship moved into the Relationships section with the mutual-confusion, Tumbleweed, and recurring check-in details; the creative-work section no longer duplicates it, and the Noether meetup prose no longer carries a visible romance caveat.
+- Existing reader coverage was rechecked for Lena, Tamika, Crystalia, Nhou, Dean, ACORYUIE, Lilly, Ten, LEXI, Laila, Miihi, Ren/Anthos and other named candidates. No missing text-safe A/B person or scene was found in this pass. No image binary, pixel description, or maker/capturer/featured credit was published.
+
+## Other recovery lanes
+
+- Club-Only 2021–2026: eleven locked A/B findings retain their canonical owners; later target-room retrieval remains locality-biased toward 2020. No new A/B delta.
+- Club-Only 2020: Danny, Carlene, and B-chan remain thin-profile candidates with their assigned publication owner; the Feli↔Mugs Tumbleweed edge remains unresolved. No new delta.
+- QOTD Officers: DyingFox migration, handle-origin, ordinary-life, and Gilli-care material was rechecked and is already integrated; no duplicate. Native Officers/Voice source ZIP remains blocked at raw content-bearing access.
+
+## MAIN reader verification
+
+- Changed: `src/content/people/anayss.md`; reader commit **1c7d8fe95ddb70f0bbafbd461fb53c898846210a**.
+- `UL Production Build + Deploy` run **46310715600**, job **141496236561**: source verifiers passed, Astro built **305 pages**, built-output checks passed, Cloudflare production deployment succeeded, and the live marker matched exact commit `1c7d8fe95ddb70f0bbafbd461fb53c898846210a`.
+- Deployment URL: https://fc975f08.underlords.pages.dev
+- Build reported **37 curated local-source assets absent from the production checkout**. This text-only repair required none; source-bound media stays blocked.
+
+## WIKI reader verification
+
+- Changed: `src/data/dossier-snapshots/anayss.md`; reader commit **5c7a3cb497332a46990145fb76962c3b84675fe0**.
+- `Build Underlords Wiki` run **46310753634**, job **141496354325**: Astro build succeeded.
+- `Deploy Underlords Wiki Preview` run **46310753617**, deploy job **141496524719** and report job **141496602465**: production deployment succeeded (`preview: false`); `pages_build_version` exactly matched `5c7a3cb497332a46990145fb76962c3b84675fe0`.
+- Live URL: https://bossmugen.github.io/underlords-wiki/
+
+## Consumption and surface split
+
+- No miner `last_consumed_sha` advanced: all four reviewed branches were already at their consumed frontier. Photo remains `review_overdue` / `pending_publication` because two aggregate handoffs and the uncertified accepted A/B remainder remain open.
+- Both public surfaces changed, using different prose and structures. No finding was published to only one surface.
+- Exact Photo candidate file and receipt IDs are recorded above; the family remains open and must not be rotated away as exhausted.
+
+---
+
 # Run 231 — 2026-11-29 — Photo Submissions: Ren/Anthos example-board chronology
 
 ## Branch census and review
