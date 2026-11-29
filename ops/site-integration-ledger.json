@@ -82,5 +82,19 @@
       "src/data/integrator-episodes.ts",
       "src/data/dossier-snapshots/ansun.md"
     ]
+  },
+  {
+    "id": "backroom-popstar-deadline-moved-2021",
+    "finding": "POPSTAR's Aug. 22 cutoff was revised to Aug. 23 before Anthos closed submissions; WIKI already owns the structured Episode",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-13.md, findings-pass-13.md, receipts-pass-13.md",
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/popstar-deadline-moved-2021"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ]
   }
 ]
