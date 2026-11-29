@@ -1,3 +1,11 @@
+# Run234 — WIKI ledger audit follow-up
+
+The first Run234 WIKI build on `c9e2afecaad81a298c0c7b7f96de493e4cadd53a` failed because an integration-ledger entry lacked the required `files` array (build 46314229195/job 141507299224; paired Pages deployment 46314229237 skipped). The follow-up commit `d329c53894c36e8d6c2136539b70ef6b546d808f` repaired the schema in `ops/site-integration-ledger.json` only. All 27 entries now validate. Build 46314341692/job 141507661542 passed; Pages deployment 46314341675/job 141507790768 and report job 141507859004 succeeded with `preview=false`, exact Pages build version `d329c53894c36e8d6c2136539b70ef6b546d808f`. No reader prose changed in this repair.
+
+See [the WIKI ledger audit follow-up report](integration-state/run-234-2026-11-29-wiki-ledger-audit-followup.md) for the exact failure, correction, and verification.
+
+---
+
 # Run234 — MAIN HQ / August Reunion: Yelik visible-copy repair
 
 See [the Main HQ / August Reunion subrun report](integration-state/run-234-2026-11-29-main-hq-yelik-visible-copy.md) for exact source candidate filenames, receipt IDs, reader paths, commits, build/deployment runs, and remaining candidate counts.
