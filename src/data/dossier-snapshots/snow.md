@@ -281,6 +281,8 @@ By August, Snow is drafting the JAG / Club Conduct framework. The notorious 24 *
 
 Under the joke formatting, the draft keeps coming back to what people with access or power are allowed to do. The plain Club Conduct list says: **“Do not include personal details or links to your Facebook or other social accounts with your real name.”** Snow calls this a mobile-game Discord and tells members to use **“some self-security.”** Charge 15 carries the same boundary into intimate material: it covers nonconsensual viewing or recording and distribution, then gets very specific about **“dropping into someones DM's without consent.”** Other charges address Officer abuse of special trust, retaliation against reporters, interference, obstruction, and destruction or concealment of chat records.
 
+One clause gives Discord Chat, World Chat, and Club Chat the status of public records and forbids altering, concealing, removing, or destroying them. Then Charge 14 opens with `Child endangerment`, only for Snow to remember that Dragon Raja already lets its game kids have guns and immediately void the charge. The same draft can be fiercely protective about record-keeping and privacy, then turn around and prosecute the game's own child characters for having the weapons the game handed them.
+
 The chargebook was still being built. What changed between April and August was the scale: Snow was no longer only telling people to be careful in a room; he was trying to write those boundaries into the house rules.
 
 ## 2021–2023 — KNOWING THE SYSTEM ALSO MEANS ADMITTING WHEN THE SYSTEM HAS MOVED ON WITHOUT YOU
