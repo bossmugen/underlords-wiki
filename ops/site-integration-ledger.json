@@ -66,5 +66,21 @@
       "ops/CONTENT_CLEARANCE.md",
       "package.json"
     ]
+  },
+  {
+    "id": "backroom-phantom-tutoring-2026-11-29",
+    "finding": "Mugen and Ansun's Phantom tutoring — WIKI Episode plus Ansun-side relationship detail; MAIN person stories already covered",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md, findings.md, receipts.md",
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/mugen-ansun-phantom-tutoring-2021",
+      "/characters/ansun"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/ansun.md"
+    ]
   }
 ]
