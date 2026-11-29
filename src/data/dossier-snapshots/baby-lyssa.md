@@ -40,14 +40,6 @@ claims:
       - label: "Backroom Pass 20 · Wall self-filing · 885359004728049695 / 885359019974340638 / 885359256193364009 / 885359294772555817 / 885363732761423932"
         href: "/channels/wall"
     note: "The suggestive exchange is not evidence of romance or sexual history."
-  - text: "On July 7, 2021, Ghoulie said she had a lot that was `wall worthy`, but Eos was `too vanilla to shame me`."
-    evidence: "archive-confirmed"
-    date: "2021-07-07"
-    sources:
-      - label: "Wall · 862419333966987274"
-        href: "/channels/wall"
-    note: "One joking characterization of the witness/capture gap, not a broader relationship claim or a stable personality profile for Eos."
-  - text: "On July 7 and September 16, 2021, Tofu posted Wall images that drew Ghoulie's `GOD DAMNIT YOU TOO??` and `you like splattering my ass on the wall huh`; Tofu said the September post went up before the crop was ready."
     evidence: "archive-confirmed"
     date: "2021-07-07 / 2021-09-16"
     sources:
@@ -152,8 +144,3 @@ August 9 adds a later beat to the same Wall-residency arc. Ghoulie wrote **`i st
 On July 31, 2021, Ephxs arrived from Ethereal and asked Gilli **`Who has my ghoulie?👀`** before answering the club question. Gilli replied **`Oh we do LMAOO`**, then took the **`Ethereal`** answer. The question got understood immediately; Ghoulie was already somebody a visitor came into the Lobby looking for, not just a name people dropped into the Wall.
 
 Gilli later posted **`Photo Moments Submission: Ephxs`** and welcomed the same account back in January 2022. The exact relationship label stays offstage. The familiarity does not.
-## Quotes
-
-| Date | Speaker | Quote | Context |
-| --- | --- | --- | --- |
-| 2021-07-07 | Ghoulie | `actually, i've said a lot that is wall worthy, but eos is too vanilla to shame me` | A one-line complaint about the Wall's missing witness. |
