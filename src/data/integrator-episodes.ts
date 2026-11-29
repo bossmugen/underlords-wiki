@@ -1218,7 +1218,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2022",
     date: "November 18, 2022",
     kind: "Wall / music / peer recollection",
-    logline: "Gilli discovers that Rummy and Kiro do not know Kirk Franklin and asks the room as if this is a cultural emergency. Kiro answers, "Nope—". Daya cuts in with "YES NAMO SANG IT", pulling Nemo into the argument as the person she remembers singing. The song stays unnamed; Daya's correction is the punchline.",
+    logline: "Gilli discovers that Rummy and Kiro do not know Kirk Franklin and asks the room as if this is a cultural emergency. Kiro answers, 'Nope—'. Daya cuts in with 'YES NAMO SANG IT', pulling Nemo into the argument as the person she remembers singing. The song stays unnamed; Daya's correction is the punchline.",
     cast: ["Nemo", "Gilli", "Rummy", "Kiro", "Daya"]
   },
 ];
