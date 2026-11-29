@@ -962,15 +962,50 @@ The Run179 WIKI state commit `99191ecbd48b3587ce345a80acd613c556cf4db2` passed A
 - **Consumption:** no `last_consumed_sha` advanced; Photo remains `review_overdue / pending_publication`. This is not family closure.
 
 
-### Run183 — Photo Submissions: Aizzy Cast dossier copy repair — 2026-11-29
+# WIKI Integration Run 183 — 2026-11-29 — Photo Submissions / Aizzy Cast dossier copy repair
 
-- **Assigned source:** MAIN miner branch `archive-miner-photo-submissions-2021`, HEAD / `last_seen_sha` / `last_consumed_sha` = `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint read first; no miner delta and no raw archive re-mining.
-- **Exact candidate:** `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md`, heading “DarkAsrai takes Aizzy to the ferris wheel for Popstar”; receipt `877411249099538502`. Mention resolves to Aizzy / `aizzy92016` / stable account `536863103342608385`.
-- **MAIN comparison:** `src/content/people/rose.md` already folds the shared scene into Rose's person-first biography; `src/content/people/aizzy.md` is also present. No MAIN reader path changed. Current MAIN production reader commit remains `e4771f5361a09ebdd083c324f392395dd926ad68`; the current MAIN master descendant contains only backstage intake/state changes relative to that live reader commit.
-- **WIKI repair:** `src/data/dossier-snapshots/aizzy.md` was rewritten as a distinct Cast reference entry. Removed the visible “no need to manufacture a whole romance” sentence from the summary and removed the near-verbatim MAIN retelling. Kept the direct caption, stable account mention, Rose relationship link, existing Episode, gallery/source notes, and backstage attribution limits. No new claim, Episode, or relationship label.
-- **WIKI reader commit:** `60b88a65a2f9059075c30515558d918bc6f2d9a7`.
-  - Astro build [46232367321](https://github.com/bossmugen/underlords-wiki/actions/runs/46232367321), job `141250785075`: **SUCCESS**.
-  - Pages deployment [46232367303](https://github.com/bossmugen/underlords-wiki/actions/runs/46232367303): build job `141250785190`, deploy job `141250910518`, report job `141250969560` — all **SUCCESS**. Run head SHA matched the reader commit. Live route: https://bossmugen.github.io/underlords-wiki/characters/aizzy/.
-- **Surface choice:** WIKI-only copy/structure repair. MAIN already has the person story; WIKI's Rose dossier and the existing Aizzy Episode already index the shared scene. No identical prose mirror.
-- **Remaining Photo family:** 28/28 individually named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; 2 cumulative handoffs remain open; distinct accepted A/B remainder remains **unknown / not certified / not zero**. Exact holds remain the January winner→poster bridge `795646309440815114`, reply parents `835940038549569627` / `872535327926009928`, uninspected original media `835598011547516950` / `850373606083919892`, richer Type-X context `897041554089332737`, Mërcy identity/context `907472763281887304`, event-channel visibility, and unsupported MADE BY / CAPTURED BY / FEATURING credits.
-- **Consumption:** Photo remains `review_overdue / pending_publication`; HEAD equals consumed SHA, so no cursor advanced. Family remains open.
+## Result
+
+The accepted DarkAsrai→Aizzy Photoshoot scene was already represented on both surfaces. The WIKI Aizzy Cast dossier had drifted into a near-copy of MAIN's narrative and exposed archive housekeeping in visible copy. The final version is a compact structured reference: caption, relationship link, dated Episode locator, and one Gallery / media note. Source IDs, attribution limits, and uninspected-media caveats remain in frontmatter metadata.
+
+## Source
+
+- Branch: `archive-miner-photo-submissions-2021`, HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`.
+- Intake: `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md`.
+- Candidate: “DarkAsrai takes Aizzy to the ferris wheel for Popstar”.
+- Receipt: `877411249099538502`; the caption names Aizzy / `aizzy92016` / stable account `536863103342608385`.
+
+## Cross-surface disposition
+
+### MAIN
+
+- `src/content/people/rose.md` already folds the scene into Rose's person-first biography.
+- `src/content/people/aizzy.md` already provides the concise person route.
+- No MAIN reader path changed. Current MAIN production reader commit remains `e4771f5361a09ebdd083c324f392395dd926ad68`; [run 46230224286](https://github.com/bossmugen/underlords/actions/runs/46230224286), job `141244160093`, SUCCESS with exact live-marker confirmation.
+
+### WIKI
+
+Changed only `src/data/dossier-snapshots/aizzy.md`.
+
+- Removed the visible anti-fanon sentence from the summary.
+- Replaced the near-verbatim MAIN paragraph with a structured Cast reference.
+- Removed the visible Source notes section; provenance, source ID, stable account ID, POSTED BY distinction, and uninspected-media caveat remain in frontmatter claims / antiFanon metadata.
+- Kept the existing Cast route, Rose relationship, POPSTAR Episode, and a minimal Gallery / media note. No new claim, relationship label, Cast row, Episode, or media attribution.
+
+Final reader commit: `8dc1c8339fcb26e2719d9ca20d395e6e2d43755b` (supersedes the first Run183 copy pass `60b88a65a2f9059075c30515558d918bc6f2d9a7`).
+
+- Astro build [46233311338](https://github.com/bossmugen/underlords-wiki/actions/runs/46233311338), job `141253728113`: **SUCCESS**.
+- Pages deployment [46233311340](https://github.com/bossmugen/underlords-wiki/actions/runs/46233311340): build job `141253728114`, deploy job `141253817205`, report job `141253867526`: all **SUCCESS**; run head SHA matched final reader commit.
+- Live route: https://bossmugen.github.io/underlords-wiki/characters/aizzy/.
+
+## Photo family accounting
+
+- 28/28 named candidate files classified.
+- 34/34 cumulative headings mapped: 14 reader-covered / 16 workflow-verified / 3 source/provenance-blocked / 1 superseded.
+- 0 unrepresented file-level text-safe A/B candidates in the classified set.
+- 2 aggregate handoffs remain open: `site-candidates.md` and `site-candidates-hourly.md`.
+- Distinct accepted A/B remainder remains **unknown / not certified / not zero**.
+
+Exact holds: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; uninspected original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+
+Photo remains `review_overdue / pending_publication`; no consumed SHA advances and no family-level completion is claimed.
