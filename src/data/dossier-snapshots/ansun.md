@@ -351,7 +351,7 @@ That is the useful part of the exchange: Mugen could be Boss and still ask the p
 
 ## Episodes: The art department has standards
 
-Ansun helped set up COLORS by posting **`Example Photos`** and two attachments before the April 2021 opening. Later, he told people the art he posted in PR was made with Canva Free, and he was happy for them to save it or use it personally. Passing it off professionally as their own was another matter. He can joke that UL's polished image is **`Good looking but brain empty HAHAHA`** and still care very much who gets credit.
+Ansun helped set up COLORS by posting **`Example Photos`** and two attachments before the April 2021 opening. Months later, on NightLife's opening morning, he posted another blank-caption image between Mugen's known sample and the 09:09 launch. It looks like the same kind of preflight help, though no `Example Photos` label survives for that post. Later, he told people the art he posted in PR was made with Canva Free, and he was happy for them to save it or use it personally. Passing it off professionally as their own was another matter. He can joke that UL's polished image is **`Good looking but brain empty HAHAHA`** and still care very much who gets credit.
 
 WolfPhenix's STALKER entry arrived with the caption **`Ansun uwu`** and seven `fatlaugh` reactions. Ansun became part of the visual joke without anybody needing to invent who made, photographed or appeared in the attachment.
 

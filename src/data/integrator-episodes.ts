@@ -503,6 +503,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Sye"]
   },
   {
+    id: "ansun-nightlife-prelaunch-image-2021",
+    title: "Ansun Slipped Another Image In Before NightLife Opened",
+    season: "2021",
+    date: "October 4, 2021",
+    kind: "Photo Submissions / NightLife / pre-opening visual preparation",
+    logline: "Mugen's known purple-horned LadyMugen sample appeared at 09:03. Ansun posted another blank-caption image at 09:05, then Mugen opened NightLife Magazine at 09:09 (894617321711210547). Ansun's post is pre-opening, not an official entry. Its placement makes a reference-image role the likeliest read, but no `Example Photos` label survives. POSTED BY Ansun only; no maker, photographer, or featured-person credit is assigned.",
+    cast: ["Mugen", "Ansun"]
+  },
+  {
     id: "colors-moodboard-before-opening-2021",
     title: "COLORS Had a Mood Board Before It Had Contestants",
     season: "2021",
