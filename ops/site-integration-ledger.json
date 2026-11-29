@@ -605,7 +605,7 @@
     ],
     "files": [
       "src/data/dossier-snapshots/rummy.md",
-      "src/data/integrator-episodes.ts#rummy-charcoal-pancake-hearing"
+      "src/data/integrator-episodes.ts"
     ],
     "main_reader_status": "integrated_verified",
     "main_reader_path": "src/content/people/rummy.md",
@@ -620,7 +620,7 @@
     "wiki_reader_status": "integrated_verified",
     "wiki_reader_paths": [
       "src/data/dossier-snapshots/rummy.md",
-      "src/data/integrator-episodes.ts#rummy-charcoal-pancake-hearing"
+      "src/data/integrator-episodes.ts"
     ],
     "wiki_reader_commit": "7450fcffdc718343d8b95efabd8fe0e3ec0bd606",
     "wiki_build_run": 46269814168,
@@ -632,6 +632,7 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T13:54:02Z",
     "source_media_status": "source_blocked_uninspected",
-    "note": "MAIN folds the food-court scene into Rummy's Petty Crimes and removes the visible archive-narrator sentence from her context-defense section. WIKI keeps the Cast dossier summary and adds a searchable Episode rather than mirroring MAIN prose. Marian is POSTED BY only; her attachment remains uninspected. No maker, capturer, featured-person, or cooked-by claim is assigned. The BLING expansion and existing context-defense rail were already present and were not duplicated."
+    "note": "MAIN folds the food-court scene into Rummy's Petty Crimes and removes the visible archive-narrator sentence from her context-defense section. WIKI keeps the Cast dossier summary and adds a searchable Episode rather than mirroring MAIN prose. Marian is POSTED BY only; her attachment remains uninspected. No maker, capturer, featured-person, or cooked-by claim is assigned. The BLING expansion and existing context-defense rail were already present and were not duplicated.",
+    "wiki_episode_id": "rummy-charcoal-pancake-hearing"
   }
 ]
