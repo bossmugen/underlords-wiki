@@ -20,3 +20,7 @@
 - Existing Episode `slide-into-dms-six-year-callback` was already present on that head.
 - Current Pages build `46321403522` succeeded; Pages deployment `46321403569` succeeded with deploy job `141530265285`, report job `141530358054`, `preview=false`, and exact `pages_build_version=1782cac0b6984aab08d12eafeb9cdd48893e4e8a`.
 - This commit updates only WIKI integration state/report metadata; it does not alter the reader.
+
+## WIKI metadata verification
+
+- State/report commit `e9dc837a88d80358a407b19f31f561db5a9964fd` passed Astro build [46322720715](https://github.com/bossmugen/underlords-wiki/actions/runs/46322720715), job `141534369989`, SUCCESS; Pages deployment [46322720729](https://github.com/bossmugen/underlords-wiki/actions/runs/46322720729), build job `141534370103`, deploy job `141534526017`, report job `141534595254`, SUCCESS, `preview=false`, exact `pages_build_version=e9dc837a88d80358a407b19f31f561db5a9964fd`.
