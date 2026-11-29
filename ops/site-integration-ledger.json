@@ -465,5 +465,54 @@
     "wiki_live_verification": "success_exact_commit_build_and_wiki_preview_status",
     "verifiedAt": "2026-11-29",
     "note": "MAIN's Snow biography already has the richer JAG scene, so no duplicate MAIN edit was made. WIKI's existing August 2020 dossier section now names the three chat record types and includes the Charge 14 Dragon Raja punchline. The source file also contains three separate holds: uninspected Gilli/Anayss images and the unrecovered Mia/Momo parent; Nobu's comedy-duo partner remains unresolved. These are not promoted into claims."
+  },
+  {
+    "id": "photo-ren-seven-date-example-photos-main-bio-run205",
+    "finding": "Ren's recurring Example Photos contribution is now fully represented in the MAIN person biography across seven 2021 rounds; WIKI already had the full seven-date Cast treatment and August Gilli/Ren Episode.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Ren quietly becomes one of the people keeping the visual brief alive; cross-checked against current WIKI Cast dossier",
+    "source_receipt_ids": [
+      "796493388856688670",
+      "810917283755982878",
+      "833465934517501963",
+      "841462092493881364",
+      "861301163228135434",
+      "871516734203527198",
+      "871516826079731712",
+      "876518547826819121",
+      "876519248116219915",
+      "876863548679695"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/people/ren/",
+      "/characters/ren",
+      "/episodes/gilli-ren-august-example-photos-2021"
+    ],
+    "files": [],
+    "main_reader_status": "integrated_verified",
+    "main_reader_path": "src/content/people/ren.md",
+    "main_reader_commit": "f71cabcb0e6c197bb1cb5d67d86114c8fd8cf4d8",
+    "main_workflow_run": 46261485903,
+    "main_workflow_job": 141341964589,
+    "main_live_verification": "success_exact_master_build_deploy_live_commit",
+    "main_live_commit": "f71cabcb0e6c197bb1cb5d67d86114c8fd8cf4d8",
+    "main_live_url": "https://underlords.pages.dev/people/ren/",
+    "main_build_pages": 303,
+    "main_internal_links_verified": 10401,
+    "main_public_person_bodies_verified": 130,
+    "wiki_reader_status": "existing_seven_date_cast_dossier_and_august_episode_verified_no_reader_change",
+    "wiki_reader_paths_checked": [
+      "src/data/dossier-snapshots/ren.md",
+      "src/data/integrator-episodes.ts#gilli-ren-august-example-photos-2021"
+    ],
+    "wiki_dossier_reader_commit": "3349abd1f307baa9e65bfda704d87f1882e0cc99",
+    "wiki_current_main_head": "33b7b5d784dc890f97f88ef99f60d6f06f083741",
+    "wiki_build_run": 46261223084,
+    "wiki_pages_run": 46261223066,
+    "wiki_pages_build_version": "33b7b5d784dc890f97f88ef99f60d6f06f083741",
+    "verifiedAt": "2026-11-29T12:18:15Z",
+    "note": "MAIN previously mentioned only the August 1/15 pair. The existing paragraph now includes all seven dates: Jan 6, Feb 15, Apr 18, May 10, Jul 4, Aug 1, and Aug 15. WIKI already carried the seven-date chronology in its person-shaped Cast dossier and the August paired setup as a separate Episode, so no WIKI reader prose was duplicated. Shared event setup remains distributed; no formal office or image maker/capturer/featured-person credit is inferred."
   }
 ]
