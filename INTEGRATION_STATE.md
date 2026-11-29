@@ -1,17 +1,21 @@
 # Run233 — 2026-11-29 — BACKROOM: Hamcito price-list sequel
 
-See [the Run233 integration report](integration-state/run-233-2026-11-29-backroom-hamito-price.md) for the exact source handoffs, receipt IDs, reader paths, commit SHAs, verification status, and remaining candidate count.
+See [the Run233 integration report](integration-state/run-233-2026-11-29-backroom-hamito-price.md) for exact source handoffs, receipt IDs, reader paths, commit SHAs, verification status, and remaining candidate count.
 
 The July 8 price/cooking-state sequel was missing from both current readers. MAIN now folds it into Noether's person-first biography; WIKI extends the structured Noether Cast dossier and the existing `noether-hamcito-food-court-2021-2022` Episode. The exact game/price referent remains unresolved backstage. Anayss reports Hami's answer; no direct Hami quote, literal harm, or commerce is claimed.
 
 - Source: BACKROOM Pass35 `site-candidates-pass-35.md#Hamcito mock price list — HOLD / lore expansion`; receipts `994941235829678110`, `995007992120496208`, `995129902749728908`, with July 7 context receipts `994781869201707119`, `994782107131969607`, `994782339211202633`, `994782614244717`, `994782662965342328`.
 - MAIN reader commit: `96ae8e8e6ef8088eeb10b6402005d723693cfb1e`.
 - WIKI dossier commit: `9c0e5b638f538570e4cac6989c67aed29a55e0f7`; Episode commit: `b3d204e860e2f78d9790cd640e65e9db9da88c60`.
-- Verification remains pending: combined statuses exposed no checks, and exact MAIN production / WIKI Pages live markers were not available. The candidate is not yet `integrated_verified`.
+- WIKI verification: reader build run `46310652041` / job `141496039699` succeeded; `npm run build` completed the sync, site audit, Astro build, and built-output audit (657 pages). WIKI state commit `d3bfea9dc928272f167fd14fca91448110f42e83` also built successfully in run `46311113350` / job `141497476519`; its `wiki-preview` status succeeded for the public Pages URL. Exact `pages_build_version` / `preview=false` marker was not exposed, so no separate production-version claim is made.
+- MAIN verification remains pending: no combined status checks, Cloudflare production run ID, or exact live marker exposed for the MAIN reader commit.
+- Candidate remains `pending_verification` overall until MAIN production is confirmed.
+
 - BACKROOM remains overdue: 56/60 candidate files dispositioned; four candidate-level holds remain at this checkpoint, including Hami pending verification and three other items (Cen media, Celeana trigger image, Tae roach screenshot). Distinct accepted A/B remainder remains unknown / not certified / not zero.
 - No miner consumed SHA advanced. Club-Only 2021–2026 and 2020 recovery checkpoints were reviewed; no new branch delta.
 
 ---
+
 
 # Run 232 — 2026-11-29 — Photo Submissions / Anayss person-first repair
 
