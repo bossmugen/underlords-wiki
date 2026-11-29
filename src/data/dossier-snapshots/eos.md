@@ -74,10 +74,32 @@ claims:
       - label: "Wall · 888223426991501353, 888224282411409408, 888226361892823072, 888226948940185661, 888226966212325436, 888227300997468190"
         href: "/channels/wall"
     note: "The claim uses only the text exchange. Marian's two attached screenshots remain uninspected; no claim is made about their contents or a current location."
+  - text: "On October 5, 2021, Ansun called Eos Marian's panda caretaker; on December 9, Eos true-replied to Rich's punish-a-panda prompt by summoning Marian with yep.... @Marian Kage cmere."
+    evidence: "archive-confirmed"
+    date: "2021-10-05 – 2021-12-09"
+    sources:
+      - label: "Wall · 895137435250483220 / 918742281765388299 / 918743884102774794"
+        href: "/channels/wall"
+    note: "Panda/caretaker language is UL roleplay, not literal guardianship, discipline, or a relationship ranking."
+  - text: "On February 1, 2022, Marian said Eos was on her account; after Marian complained about getting shamed, Eos true-replied i typed in the wrong account- eifsenf."
+    evidence: "archive-confirmed"
+    date: "2022-02-01"
+    sources:
+      - label: "Wall · 938190315821600779 / 938190330413596712 / 938190426274430977 / 938190544952242227"
+        href: "/channels/wall"
+    note: "One wrong-account scene; it does not establish permanent or current account sharing."
+  - text: "From May 14 to June 14, 2022, Marian proposed to Eos for like the 20th time; Eos called two people our two childs, Marian corrected the grammar to children, and later answered Eos's divorce accusation with a three-image counter-dossier and this ain't even half of the examples."
+    evidence: "archive-confirmed"
+    date: "2022-05-14 – 2022-06-14"
+    sources:
+      - label: "Wall · 975219645227352114 / 981408788689076244 / 981408935955271710 / 986464820192768091"
+        href: "/channels/wall"
+    note: "Marian's three images are POSTED BY Marian and remain uninspected. The household language is a joke, not literal marriage or parenthood."
+
 antiFanon:
   - "EnyoCal and Eos are bridged by the stable account; do not infer a separate admission or rejoin date."
   - "The May 2021 corpse exchange is not proof of the origin or uninterrupted use of the 2026 reanimation joke."
-  - "Marian/Panda affectionate or romantic-style UL language is not proof of a legal marriage or real-world relationship status."
+  - "Marian/Panda proposals, children, divorce filings, and caretaker labels are UL fake-household play, not literal marriage, parenthood, guardianship, or a closeness ranking."
   - "Uninspected Wall attachments do not establish maker, capturer, or depicted subjects."
   - "The May 18, 2022 Hogwarts exchange is a hypothetical QOTD scene, not a real school record or a formal teacher appointment. The detailed unbiased-advice description in Eos's June 2023 answer belongs to a different, unnamed friend."
 relatedPeople:
@@ -105,6 +127,8 @@ Eos was not especially interested in making a grand entrance. The Lobby saw the 
 
 **Marian / Panda** could spend months accusing Eos of being too vanilla to properly shame anyone, then turn around and insist on having Eos around for a shared game. Their running Wall prosecution went both ways: Marian threatened an hourly campaign over Eos's bag, Eos protested loudly, and later kept track of how long the joke had been going. The same relationship also had songs, teasing, hugs, and an Eos reply that Marian had stolen their heart a long time ago. None of it needs a fake formal title to be memorable. A September 2021 geography mix-up gave them another small case: Eos insisted the answer had been Louisiana, Ansun admitted he had guessed Colorado, and Marian finished by calling it `fake LA`.
 
+The fake household acquired paperwork of its own. Ansun named Eos Marian's panda caretaker; Rich later called for a panda to be punished, and Eos summoned Marian. In 2022 the pair moved from repeat proposals to two imaginary children and a divorce counter-dossier. The relationship is legible in how quickly they pick up each other's premise and how comfortably they argue over the paperwork; the labels stay inside UL's joke-family language.
+
 QOTD adds a different lane to the Marian/Panda relationship. In May 2022, Eos says Panda had already introduced them to Harry Potter, then tries to take Panda's exact Hogwarts classes to cheat. Panda says he memorizes rather than takes notes and deliberately changes answers when people copy. Eos switches from the scheme to asking him to teach everything; Panda's instruction is to pay attention. In June 2023, Eos also names Marian among people they sometimes consult for advice. The Wall prosecution is not the whole relationship: Eos can argue with Panda and still treat him as somebody worth learning from.
 
 **Mugen** could catch an exhausted Eos describing themself as a corpse and immediately raise a toast to the *pretty corpses*. Eos came back to the thread later as **“this ded corpse”**. The joke was not a one-line drive-by; they both stayed in it.
@@ -119,14 +143,19 @@ QOTD adds a different lane to the Marian/Panda relationship. In May 2022, Eos sa
 | 2021-04-24 / 2021-07-13 | Eos enters MAFIA independently, then becomes Marian's named WALTZ counterpart — “my only” was Marian's caption, not a relationship certificate |
 | 2021-05–2022-02 | Marian's Wall-shame campaign, Eos's counter-posts, and the shared joke |
 | 2021-09-16 | Eos and Marian briefly remove Louisiana from the Union; Ansun supplies the Colorado guess and Marian calls it `fake LA` |
+| 2021-10-05 – 2022-06-14 | Panda caretaker, account mix-up, repeat proposals, two children, and a divorce counter-dossier |
 | 2022-04-18 | Eos names Gilli as their reason for joining UL |
 | 2022-07-07 | Eos joins Noether’s hamcito mock-prosecution on the Wall |
+
+**The Panda household goes to court — October 2021 to June 2022.** Marian's Wizard101 panda setup earns Eos the caretaker label. Two months later Rich tells Eos to punish a panda; Eos replies by summoning Marian. In February, Eos is on Marian's account, a wrong-account post gets Marian shamed, and Eos owns the mistake. May brings a proposal marked as the twentieth, then Eos's 'our two childs' and Marian's grammar correction. In June, Marian answers a divorce accusation with three screenshots and says the file is not even half the examples. It is a recurring public household bit, not a real marriage or a claim about literal children. Receipts: 895137435250483220, 918742281765388299, 918743884102774794, 938190315821600779, 938190330413596712, 938190426274430977, 938190544952242227, 975219645227352114, 981408788689076244, 981408935955271710, 986464820192768091.
 
 The Photoshoot made the overlap literal: Eos posted a MAFIA entry under their own account, then appeared by name in Marian's WALTZ submission. Marian's **“my only”** gave the dance card its affectionate swagger. Eos wasn't just a name on someone else's entry; they were also a contestant with their own submissions. The pictures remain uninspected, so the caption does the talking.
 
 ## Running Gags
 
 **Too vanilla for Screenshot Court.** Marian's accusation did not stop Eos from producing receipts or getting caught in return.
+
+**Panda household litigation.** Caretaker, repeat proposal, two imaginary children, grammar correction, divorce accusation, counter-dossier. The joke kept acquiring paperwork.
 
 **Corpse on duty.** Eos was exhausted, Mugs was toasting the pretty corpses, and Eos was still available for the taking. The 2026 reunion's resurrection language has an older cousin here, not a proven continuous chain.
 
