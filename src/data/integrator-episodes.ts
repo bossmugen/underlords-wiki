@@ -742,8 +742,8 @@ export const integratedEpisodes: Episode[] = [
     title: "Raining Nude Bush Hours",
     season: "2020",
     date: "November 4, 2020",
-    kind: "Wall throwback / unresolved old crime scene",
-    logline: "Gilli suddenly remembers `when Ana left Snow in the bushes naked`; Pride/neffiegames answers `i have picture`; five minutes later Zoshaa calls the remembered Snow era `raining nude bush hours`. Separate stable-account context safely bridges `Ana` to Anayss. The retelling is real; the original incident is still missing. Why Snow was naked, why bushes, what `raining` or `emo` modify, and the referenced picture's POSTED BY / CAPTURED BY / MADE BY provenance remain unresolved. A 2022 Snow bushes GIF was checked and does not currently clear the callback bar.",
+    kind: "Wall throwback / Snow-and-Anayss callback",
+    logline: "Gilli remembers Anayss leaving Snow naked in the bushes. Pride/neffiegames answers `i have picture` eight seconds later, although the picture itself does not appear in the exchange. Five minutes after Gilli's line, Zoshaa labels the memory `Throwback to snows emo, raining nude bush hours`. Nobody stops to explain why Snow was naked or what the weather has to do with it. The Wall keeps the title and skips the plot.",
     cast: ["Snow", "Anayss", "Gilli", "Pride", "Zoshaa"]
   },
   {
