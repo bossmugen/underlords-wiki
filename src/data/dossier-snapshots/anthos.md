@@ -205,6 +205,13 @@ claims:
         href: "/channels/wall"
     note: "Anthos POSTED the imported Tenor; no claim that she made it. Snow's portmanteau is a one-off joke, not a durable alias; the two people remain distinct."
 
+  - text: "On April 23, 2021, Ren called Anthos `the solution`; Ansun expanded the joke into `the Father, The Son, and the HEYYYY MACARENA`, and Anthos answered with `:spoopytim4:`."
+    evidence: "archive-confirmed"
+    date: "2021-04-23"
+    sources:
+      - label: "Wall · 2021-04-23 · messages 835224782353596426, 835224913312481369, 835225023446122508"
+        href: "/channels/wall"
+    note: "A self-contained Wall joke. No explicit callback to the September 2020 We all anthos / Inner Anthos thread is established. HEYYYY MACARENA is imported song language, not UL-created vocabulary."
 antiFanon:
   - "The adoption/daycare/milk language with Cele is a recurring joke, not literal kinship or abandonment."
   - "The Ansun/Anthos twin, `all Anthos`, alter-Anthos, `one being`, trinity, solution, and rebellion-arc language is archive-confirmed running-bit material, not a literal identity merger, religion, rebellion, or relationship-status claim."
