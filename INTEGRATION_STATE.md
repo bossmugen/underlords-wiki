@@ -1,8 +1,26 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 169 — 2026-11-29 — Rich remembers the Platelets (WIKI-only Cast repair)](#run169--2026-11-29--rich-remembers-the-platelets-wiki-only-cast-repair).
+Latest detailed run: [Run 171 — 2026-11-29 — Ren + Han person-first Cast dossier resynthesis](#run171--2026-11-29--ren--han-person-first-cast-dossier-resynthesis).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
+
+## Run 171 — 2026-11-29 — Ren + Han person-first Cast dossier resynthesis
+
+The WIKI Cast dossiers for Ren and Han still used visible year-ledger headings even though MAIN already told both stories person-first. This repair moves the WIKI treatments into behavior, relationships, episodes, running gags, and Petty Crimes. It is a reader-quality repair of accepted Photo Submissions material, not a new A/B finding and not a copy of MAIN prose.
+
+- **Assigned source branch:** archive-miner-photo-submissions-2021; intake archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/. HEAD / last_seen_sha / last_consumed_sha: d45d441feca0110e9495f49b13df9666982bb45c. Checkpoint read first. No miner delta; no raw archive re-mining.
+- **Exact source candidates:** site-candidate-2026-08-25-2045-gilli-ren-repeat-example-pair.md; site-candidates.md → “Han's one-month retirement remains a clean tiny arc” and “Rules, but make it hun lol”; site-candidates-hourly.md → “Ren quietly becomes one of the people keeping the visual brief alive,” “Gilli and Ren overlap on Aug. 1 instead of one person owning the job,” and “Han enters the contest like okay fine and then accidentally stays.”
+- **Receipts:** Gilli/Ren reference-posting pair 871516734203527198, 871516826079731712, 876518547826819121, 876519248116219915, followed by Gilli's POPSTAR opening 876863548733681695; Ren's dora correction 872536647093338212 / 872536796846768199 (reply parent 872535327926009928 remains missing); Han's Popstar 878598929829203969, Family 910066620104310825, and Winter 917785205962600458.
+- **MAIN comparison:** src/content/people/ren.md and src/content/people/han.md already carry person-first biographies and the relevant Photo Submissions scenes. Their current blobs match live MAIN production commit 54d4eb728c694d9cc890df8b4e8db204158988c0; no MAIN reader duplicate was added.
+- **WIKI reader changes:** src/data/dossier-snapshots/ren.md and src/data/dossier-snapshots/han.md. Ren's Cast narrative now follows her quote-collecting, care, shared visual setup, door-routing, creative premises, lived relationships, Episodes, Running Gags, and Petty Crimes. Han's follows his wish to know the room, the noncompetitive gallery, his own Photoshoot participation and short-lived retirement, game/community separation, and the work behind his Media Director title. Both dossiers keep their own reference structure rather than mirroring MAIN.
+- **WIKI reader commit:** e26fa44e77a8bb51c8fe816e7ea185e734546db4.
+- **Verification:** Astro build run 46218692109, job 141208424236, SUCCESS. Built-site audit passed 652 HTML files / 26,377 internal references and generated both /characters/ren/index.html and /characters/han/index.html. GitHub Pages run 46218692127: build 141208424210, deploy 141208532713, report 141208595642, all SUCCESS. Exact pages_build_version = e26fa44e77a8bb51c8fe816e7ea185e734546db4; wiki-build and wiki-preview statuses are SUCCESS. Live Pages target: https://bossmugen.github.io/underlords-wiki/. The external page-text fetch path could not independently read the two live URLs; deployment is verified by the exact successful Pages deployment and status.
+- **Surface split:** WIKI-only. MAIN already owned the richer person-first prose; WIKI needed a structured Cast treatment that did not read like a year-by-year archive report.
+- **Dedupe:** the Gilli/Ren August example-photo sequence remains one recurring shared-work read; no duplicate Episode was created. Han's Popstar → Family “probably last” → Winter return is one short Photoshoot arc, not a second biography paragraph for each receipt.
+- **Photo backlog remains open:** 28/28 named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; two aggregate handoffs remain open (site-candidates.md, site-candidates-hourly.md); distinct accepted A/B remainder remains **unknown / not certified / not zero**. The single aggregate inventory item photo-cumulative-handoffs-open-run163 remains pending_publication. Do not mark the family exhausted or advance the miner consumption cursor.
+- **Held:** January winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; original media 835598011547516950 / 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; unresolved Photoshoot event-channel visibility; and unsupported MADE BY / CAPTURED BY / FEATURING credits. No private officers-only material or uninspected media was published.
+- **Consumption:** Photo branch last_consumed_sha unchanged at d45d441feca0110e9495f49b13df9666982bb45c; this was a publication-quality repair, not a miner-delta consumption event.
+
 
 ## Run 169 — 2026-11-29 — Rich remembers the Platelets (WIKI-only Cast repair)
 
