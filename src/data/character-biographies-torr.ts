@@ -39,7 +39,8 @@ export const torrCharacterBiography: Record<string, CharacterNarrative> = {
         title: "PETTY CRIMES",
         paragraphs: [
           "First surviving Discord problem: defeating the wrong onboarding boss by trying to change the nickname when the room only wanted three intake fields.",
-          "By the end of the first surviving Wall month, Torr has progressed from `that can be taken out of context XD` to discovering that a deleted comment can still come back because somebody saved it. An education was received. Consent to the curriculum appears to have been irrelevant."
+          "By the end of the first surviving Wall month, Torr has progressed from `that can be taken out of context XD` to discovering that a deleted comment can still come back because somebody saved it. An education was received. Consent to the curriculum appears to have been irrelevant.",
+          "On May 30, 2023, Torr declared `table kun fine`, then reported being inside because it was warm: `i'm inside table kun where it's nice and warm`. Moon, Feli, Mia and Nobu answered with four `:SasukeStare:` reactions. Four stares; no explanation."
         ]
       }
     ],
