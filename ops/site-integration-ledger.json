@@ -140,5 +140,42 @@
     "wiki_pages_build_version": "45c4f3b867e02874e2b0f1d1f305a96b2b0e8e0e",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T05:43:20Z"
+  },
+  {
+    "id": "photo-persephone-festival-episode-voice-repair-2026-11-29",
+    "finding": "Persephone's Festival apology scene re-synthesized in the WIKI Episode logline; existing Cast dossier retained",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1645-persephone-festival-apology.md",
+    "source_receipt_ids": [
+      "888298487588990997",
+      "888298560267886622",
+      "818477226198433834"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/persephone",
+      "/episodes/persephone-festival-apology"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_reader_change_by_this_pass",
+    "main_reader_path": "src/content/people/persephone.md",
+    "main_reader_live_commit": "e4771f5361a09ebdd083c324f392395dd926ad68",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "1b42e6c4d0485b26a53f9b22af8bb6189d9dc8d2",
+    "wiki_build_run": 46229805002,
+    "wiki_build_job": 141242851289,
+    "wiki_pages_run": 46229805017,
+    "wiki_pages_build_job": 141242851550,
+    "wiki_pages_deploy_job": 141242965979,
+    "wiki_pages_report_job": 141243030873,
+    "wiki_pages_build_version": "1b42e6c4d0485b26a53f9b22af8bb6189d9dc8d2",
+    "current_descendant_live_commit": "341baadb77bd20739848d6ead4f5c41973cee20c",
+    "current_descendant_pages_build_version": "341baadb77bd20739848d6ead4f5c41973cee20c",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T05:48:00Z",
+    "note": "Voice repair only; no new Episode, no duplicated biography prose. Image creator/capturer/featured-person remain unassigned."
   }
 ]
