@@ -728,7 +728,14 @@
     "wiki_build_verification": "pending",
     "wiki_pages_verification": "pending",
     "verified_at": null,
-    "note": "Cen was absent from both reader Casts. Pass52 corrects Pass51's Dean attribution: Gabu authored both Lobby follow-ups. MAIN adds Cen's compact person story and corrects three Ceen typos in Gabu's existing biography; WIKI adds a structured Cast entry, relationship edge, narrative, and dossier snapshot. The two image attachments remain uninspected; POSTED BY Cen only, no visual description or maker/capturer/featured credits."
+    "note": "Cen was absent from both reader Casts. Pass52 corrects Pass51's Dean attribution: Gabu authored both Lobby follow-ups. MAIN adds Cen's compact person story and corrects three Ceen typos in Gabu's existing biography; WIKI adds a structured Cast entry, relationship edge, narrative, and dossier snapshot. The two image attachments remain uninspected; POSTED BY Cen only, no visual description or maker/capturer/featured credits.",
+    "files": [
+      "src/data/cast-run1625-backroom-cen.ts",
+      "src/data/cast.ts",
+      "src/data/character-biographies-cen.ts",
+      "src/data/character-biographies-all.ts",
+      "src/data/dossier-snapshots/cen.md"
+    ]
   },
   {
     "id": "backroom-cen-nightlife-scary-original-media-review",
@@ -749,6 +756,7 @@
     ],
     "main_reader_status": "not_published",
     "wiki_reader_status": "not_published",
-    "note": "Exact cached images remain uninspected. Keep media enrichment blocked; do not describe pixels or infer maker/capturer/featured subjects."
+    "note": "Exact cached images remain uninspected. Keep media enrichment blocked; do not describe pixels or infer maker/capturer/featured subjects.",
+    "files": []
   }
 ]
