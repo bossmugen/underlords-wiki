@@ -508,11 +508,33 @@
       "src/data/integrator-episodes.ts#gilli-ren-august-example-photos-2021"
     ],
     "wiki_dossier_reader_commit": "3349abd1f307baa9e65bfda704d87f1882e0cc99",
-    "wiki_current_main_head": "33b7b5d784dc890f97f88ef99f60d6f06f083741",
+    "wiki_current_main_head": "068f992eaf2bd1f98804d72de78888bc6efabbcd",
     "wiki_build_run": 46261223084,
     "wiki_pages_run": 46261223066,
     "wiki_pages_build_version": "33b7b5d784dc890f97f88ef99f60d6f06f083741",
     "verifiedAt": "2026-11-29T12:18:15Z",
-    "note": "MAIN previously mentioned only the August 1/15 pair. The existing paragraph now includes all seven dates: Jan 6, Feb 15, Apr 18, May 10, Jul 4, Aug 1, and Aug 15. WIKI already carried the seven-date chronology in its person-shaped Cast dossier and the August paired setup as a separate Episode, so no WIKI reader prose was duplicated. Shared event setup remains distributed; no formal office or image maker/capturer/featured-person credit is inferred."
+    "note": "MAIN previously mentioned only the August 1/15 pair. The existing paragraph now includes all seven dates: Jan 6, Feb 15, Apr 18, May 10, Jul 4, Aug 1, and Aug 15. WIKI already carried the seven-date chronology in its person-shaped Cast dossier and the August paired setup as a separate Episode, so no WIKI reader prose was duplicated. Shared event setup remains distributed; no formal office or image maker/capturer/featured-person credit is inferred.",
+    "wiki_ledger_commit": "4a6bf4a4bec48f2465021bcd416d04b3adac45da",
+    "wiki_ledger_build_run": 46261914451,
+    "wiki_ledger_build_job": 141343466119,
+    "wiki_ledger_build_status": "success",
+    "wiki_ledger_pages_run": 46261914463,
+    "wiki_ledger_pages_status": "cancelled_superseded_by_following_state_commit",
+    "wiki_state_commit": "068f992eaf2bd1f98804d72de78888bc6efabbcd",
+    "wiki_state_build_run": 46261969782,
+    "wiki_state_build_job": 141343466119,
+    "wiki_state_pages_run": 46261969809,
+    "wiki_state_pages_jobs": [
+      141343503256,
+      141343638456,
+      141343709299
+    ],
+    "wiki_state_pages_build_version": "068f992eaf2bd1f98804d72de78888bc6efabbcd",
+    "wiki_state_verification": "success_exact_pages_build_version",
+    "wiki_current_build_run": 46261969782,
+    "wiki_current_pages_run": 46261969809,
+    "wiki_current_pages_build_version": "068f992eaf2bd1f98804d72de78888bc6efabbcd",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_verified_at": "2026-11-29T12:24:00Z"
   }
 ]
