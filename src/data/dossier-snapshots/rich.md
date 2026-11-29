@@ -72,13 +72,13 @@ claims:
     sources:
       - label: "🛋 Voice Rooms"
         href: "/channels/voice-rooms"
-  - text: "On September 18, 2021, Rich considered adding an `underlord’s underground strip dungeon` joke to the Wall, then stopped because Platelets could view the page. Ren called him `Funcle rich thinking of his 100+ nephews`; Zyrcant replied `thats a lot of nephews`."
+  - text: "On September 18, 2021, Rich considered adding an `underlord’s underground strip dungeon` joke to the Wall, then stopped because Platelets could view the page. Sye echoed `Underground strip dungeon`; Ren called him `Funcle rich thinking of his 100+ nephews`; Zyrcant replied `thats a lot of nephews`."
     evidence: "archive-confirmed"
     date: "2021-09-18"
     sources:
       - label: "👅 Wall · Rich / Ren / Zyrcant · 888891722321510431 / 888892742242021396 / 888892751893106718 / 888894817621389322"
         href: "/archive/wall"
-    note: "The `Funcle` / `100+ nephews` language is a house-family joke, not literal kinship or a formal guardianship/moderation role. Rich is the self-filtering speaker; Ren supplies the nickname and Zyrcant the follow-up."
+    note: "The `Funcle` / `100+ nephews` language is a house-family joke, not literal kinship or a formal guardianship/moderation role. Rich is the self-filtering speaker; Sye echoes the phrase, Ren supplies the nickname, and Zyrcant the follow-up."
 antiFanon:
   - "Rich = DragonRich. Ricochet / `dragonrichard` is a separate person by user-confirmed canon. The May 2020 'dw he legal' / 'Rich privileges' and December 2022 Fight Club couch messages are attributed to Ricochet, not Rich."
   - "The May 31, 2022 Tumbleweed reply is displayed as `Rich/Ricochet`; the stable account bridge is unresolved. Do not assign that speaker to either Rich / DragonRich or Ricochet / `dragonrichard`."
@@ -140,7 +140,7 @@ Taken together, these are not random guest cameos. UL's social world was already
 
 ## THE PLATELETS WERE IN THE AUDIENCE
 
-On September 18, 2021, Rich was about to put an **`underlord’s underground strip dungeon`** on the Wall, then caught himself mid-sentence: **`but then I remember platelets can view this page`**. The useful detail is the reflex: he remembers who can read the Wall before anyone has to remind him. Ren turns the self-edit into **`Funcle rich thinking of his 100+ nephews`**; Zyrcant adds **`thats a lot of nephews`**. The joke is affectionate, but the audience check is real.
+On September 18, 2021, Rich was about to put an **`underlord’s underground strip dungeon`** on the Wall, then caught himself mid-sentence: **`but then I remember platelets can view this page`**. Sye echoes **`Underground strip dungeon`** back at him; Ren turns the self-edit into **`Funcle rich thinking of his 100+ nephews`**; Zyrcant adds **`thats a lot of nephews`**. The useful detail is the reflex: Rich remembers who can read the Wall before anyone has to remind him. The joke is affectionate, but the audience check is real.
 
 ## FIGHT CLUB AND THE WRONG RICH
 
