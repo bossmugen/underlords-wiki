@@ -38,13 +38,13 @@ claims:
       - label: "Announcements · Photoshoot contest launch genealogy"
         href: "/events/photo-submissions"
     note: "Photo miner site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md; Anthos receipts 795646309440815114, 796494831949185034, 797596292485742612; sendoff 747261485528383638. Poster language was promotional, not proof of a resulting poster artifact. Jan 31 '2nd annual' wording does not establish a prior annual contest."
-  - text: "Ren and Anthos repeatedly staged the Photo Submissions opening together: Ren posted Example Photos and Anthos followed with the official submissions divider on January 6 and February 15, 2021. The handoff was shared work, not a named office."
+  - text: "Ren and Anthos repeatedly staged the Photo Submissions opening together. On January 6, Anthos posted an `Example Photos` block first, Ren added another, and Anthos followed Ren's post with the official-submissions divider eight minutes later; on February 15, Ren's `Example Photos` post was followed by Anthos's divider 53 seconds later. The handoff was shared work, not a named office."
     evidence: "archive-confirmed"
     date: "2021-01-06 – 2021-02-15"
     sources:
-      - label: "Photo Submissions · recurring Ren/Anthos setup sequence"
+      - label: "Photo Submissions · Ren/Anthos setup sequence · 796489628907208704 / 796493388856688670 / 796495347044057098 / 810917283755982878 / 810917505274347530"
         href: "/events/photo-submissions"
-    note: "Photo miner site-candidates-hourly.md, 'Ren and Anthos have a tiny repeat assembly line'; chronological adjacency, not Discord reply linkage. No claim of sole ownership, image creation or historical appointment."
+    note: "Photo miner site-candidates-hourly.md, 'Ren and Anthos have a tiny repeat assembly line'; receipt-index.md confirms Anthos's earlier January 6 Example Photos post. The later Ren-to-Anthos sequence is chronological adjacency, not Discord reply linkage. No claim of sole ownership, image creation or historical appointment."
   - text: "Anthos condensed the Photoshoot launch routine over spring 2021: on March 8 she combined the FLOWERS opening and March 8–14 official-submissions window; on June 14 she posted an Example Photos header, followed by three reference images, and opened STALKER less than two minutes later."
     evidence: "archive-confirmed"
     date: "2021-03-08 – 2021-06-14"
@@ -270,7 +270,7 @@ Around the same time, the Ansun/Anthos voice-twin joke takes off. September's ve
 
 Ansun's joke personnel department also kept handing Anthos the dangerous end of a game. In *Keep Talking and Nobody Explodes*, he volunteered her for defusal duty; she asked **`u rlly want me to defuse a bomb`**, then supplied her own answer: **`so much trust uwu`**. A month later, in a separate Dragon Raja Defend Boss run, his alert blamed her for the in-game bombs and called the room to save Mugs. Anthos replied **`T_T`**. Different games, same casting director. The tiny reply is the whole protest: she does not need a speech to tell him he has done it again.
 
-The joke does not replace the work. Through 2021 Anthos keeps carrying recurring visual routines—opening Photo Submissions rounds, posting deadline reminders, and extending them when needed. On January 6, Ren laid out the example photos and Anthos followed with the official submissions divider eight minutes later. They repeated the handoff on February 15, this time only fifty-three seconds apart. Nobody needed to announce a department: one set the references, the other opened the submissions, and the room knew what to do. By March she was folding the FLOWERS opening and submission dates into one notice. In June she posted the STALKER example header, supplied three reference images, and opened the round less than two minutes later. The same member who had been promoted into a universal constant by the group chat was still doing very mundane maintenance on the calendar.
+The joke does not replace the work. Through 2021 Anthos keeps carrying recurring visual routines—opening Photo Submissions rounds, posting deadline reminders, and extending them when needed. On January 6, Anthos posted her own Example Photos block first; Ren added another, and Anthos followed Ren's post with the official submissions divider eight minutes later. They repeated that Ren-to-Anthos handoff on February 15, this time only fifty-three seconds apart. Nobody needed to announce a department: several people were feeding the room, and Anthos kept marking the point where official entries began. By March 8 she was folding the FLOWERS opening and March 8–14 submission dates into one notice. In June she posted the STALKER example header, supplied three reference images, and opened the round less than two minutes later. The same member who had been promoted into a universal constant by the group chat was still doing very mundane maintenance on the calendar.
 
 That combination is the useful character progression. Anthos becomes more mythologized because she is around, not instead of being around.
 

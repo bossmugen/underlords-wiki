@@ -11,7 +11,7 @@ eraStart: 2020
 summary: "Quick-talking duck with the ducklings behind: Ren collects the house’s quotes, keeps people fed and hydrated, and knows which doors are open—and which ones need a key."
 summaryEvidence: "inferred"
 publication: "public"
-relatedPeople: ["Syv", "Tae"]
+relatedPeople: ["Syv", "Tae", "Anthos"]
 claims:
   - text: "Ren followed Gilli with Example Photos posts twice in August 2021: 22 seconds after Gilli on August 1, and under three minutes afterward on August 15. The repeated pairing shows both returning to the unglamorous visual setup before the next surviving theme opened."
     evidence: "archive-confirmed"
@@ -149,12 +149,13 @@ claims:
       - label: "Backroom Pass 19 · Announcements hydration reminders"
         href: "/archive/announcements"
     note: "Receipts 816127767971102730, 831258088115535933, 834874392847712316, 862382300963799060. Role creation date unknown; the reminders were multi-author."
-  - text: "During spring 2021 Photo Submissions theme cycles, Ren repeatedly posted `Example Photos` packages while Gilli closed rounds and carried the room toward results / the next theme. By June, example-photo posting was shared with other contributors, so this is recurring participation rather than an exclusive visual job."
+  - text: "During 2021 Photo Submissions cycles, Ren repeatedly posted `Example Photos` packages. On January 6 and February 15, Anthos followed Ren's posts with the official-submissions divider eight minutes and 53 seconds later, respectively; Anthos had also posted her own Example Photos block earlier on January 6. By June, example-photo posting was shared with other contributors, so this is recurring participation rather than an exclusive visual job."
     evidence: "archive-confirmed"
     date: "2021-04-18 – 2021-05-10"
     sources:
-      - label: "Photo Submissions · themed visual cycles"
+      - label: "Photo Submissions · Ren/Anthos setup handoff and recurring visual cycles · 796489628907208704 / 796493388856688670 / 796495347044057098 / 810917283755982878 / 810917505274347530"
         href: "/events/photo-submissions"
+    note: "Anthos also posted an earlier Example Photos block on January 6; the later Ren-to-Anthos sequence is chronological adjacency, not Discord reply linkage. No formal office or image-creator credit inferred."
   - text: "On August 4, 2021, Ren gently corrected dora/Forsaken’s Photoshoot submission for outside editing of a sentence, then offered a practical fix: repost the original picture without the sentence."
     evidence: "archive-confirmed"
     date: "2021-08-04"
@@ -365,9 +366,9 @@ A short May 2025 Slice sequence takes Ren away from the house machinery. She goe
 
 ### Example Photos — the reference table nobody appointed her to run
 
-Ren posted **\`Example Photos\`** at the start of seven Photoshoot dates: January 6, February 15, April 18, May 10, July 4, August 1, and August 15, 2021. The August pairings are especially clear: Gilli posts first, Ren follows 21.905 seconds later on August 1, then 166.962 seconds later on August 15. Gilli opens POPSTAR the following morning. Other people contributed examples too; this was shared setup work, not a one-person visual department.
+Ren posted **\\`Example Photos\\`** at the start of seven Photoshoot dates: January 6, February 15, April 18, May 10, July 4, August 1, and August 15, 2021. On January 6, her post followed an earlier Example Photos block from Anthos; Anthos then posted the official-submissions divider eight minutes after Ren. On February 15, the same Ren-to-Anthos handoff repeated 53 seconds later. The August pairings are especially clear: Gilli posts first, Ren follows 21.905 seconds later on August 1, then 166.962 seconds later on August 15. Gilli opens POPSTAR the following morning. Other people contributed examples too; this was shared setup work, not a one-person visual department.
 
-**Episode receipts:** Ren/RV headers \`796493388856688670\`, \`810917283755982878\`, \`833465934517501963\`, \`841462092493881364\`, \`861301163228135434\`, \`871516826079731712\`, \`876519248116219915\`; Gilli's paired headers \`871516734203527198\` and \`876518547826819121\`; POPSTAR opening \`876863548733681695\`.
+**Episode receipts:** Anthos's earlier January 6 example \\`796489628907208704\\`; Ren/RV headers \\`796493388856688670\\`, \\`810917283755982878\\`, \\`833465934517501963\\`, \\`841462092493881364\\`, \\`861301163228135434\\`, \\`871516826079731712\\`, \\`876519248116219915\\`; Anthos's official-submissions follow-ups \\`796495347044057098\\` and \\`810917505274347530\\`; Gilli's paired headers \\`871516734203527198\\` and \\`876518547826819121\\`; POPSTAR opening \\`876863548733681695\\`.
 
 ### The sentence that failed the Photo rule — fix it, don't exile it
 
