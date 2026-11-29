@@ -1098,6 +1098,16 @@
     "files": [
       "src/data/dossier-snapshots/han.md"
     ],
-    "schema_repair_note": "Added required files array after the first Run795 ledger-only build failed audit-site validation; reader content was already successfully built and deployed at commit 93c07f3 and the concurrent descendant 0f4d7f4."
+    "schema_repair_note": "Added required files array after the first Run795 ledger-only build failed audit-site validation; reader content was already successfully built and deployed at commit 93c07f3 and the concurrent descendant 0f4d7f4.",
+    "wiki_metadata_repair_commit": "749c5e848ef33031d8269857939c1c419aa471a1",
+    "wiki_metadata_build_run": 46300460459,
+    "wiki_metadata_build_job": 141463922119,
+    "wiki_metadata_pages_run": 46300460476,
+    "wiki_metadata_pages_build_job": 141463922370,
+    "wiki_metadata_pages_deploy_job": 141464106840,
+    "wiki_metadata_pages_report_job": 141464169924,
+    "wiki_metadata_pages_build_version": "749c5e848ef33031d8269857939c1c419aa471a1",
+    "wiki_metadata_verification": "success_exact_pages_build_deploy",
+    "wiki_metadata_verified_at": "2026-11-29T19:22:31Z"
   }
 ]
