@@ -198,3 +198,4 @@ That is the bio progression: ordinary arrival → appointed specialist → appre
 ## Petty Crimes
 
 - **Customer service, cat edition.** Marian complained about the white screen. Nobu offered reassurance, left four blank lines, then supplied **`*Nyaa*~`**. Marian immediately regretted many things; Nobu wheezed. The help desk closed the ticket by making it worse.
+- **Cloud classification (September 21, 2022).** Ren decided Nobu was a cloud, upgraded `nube` to `nubecita`, and supplied a Moomin cloud GIF. Nobu answered **`Oh-`**; Marian announced **`i accidentally know spanish`**. One-scene nickname nonsense, not a permanent alias; which Panda Ren meant remains unresolved.
