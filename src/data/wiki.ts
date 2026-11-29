@@ -148,6 +148,7 @@ export const featuredQuotes = [
   { quote:"Ah yes the *trees*", speaker:"Rummy", context:"Tumbleweed returns, August 12, 2026" },
   { quote:"GAHDAMN", speaker:"Mugen", context:"looking at the Tumbleweed again" },
   { quote:"UL website but only for us lol", speaker:"Mugen", context:"reunion website QA arc" },
+  { quote:"Anthos is the Father, The Son, and the HEYYYY MACARENA", speaker:"Ansun", context:"Wall, April 23, 2021; Ren had just called Anthos the solution; Anthos answered with :spoopytim4:" },
   { quote:"the bots did it", speaker:"Mugen", context:"website / archive-making conversation" }
 ];
 
