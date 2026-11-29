@@ -128,41 +128,52 @@ tags:
   - "wall"
   - "slice"
 ---
-
 # Han
 
-Han is UL's Media Director and filmmaker. He was never an Officer and is not Mia; the specialist role stands on its own. The archive gives one of the better examples of a UL title growing out of a person's actual contribution rather than becoming a substitute for the person.
+Han is UL's Media Director and filmmaker. He wants to know the people behind the characters, then makes places where they can show themselves. He can organize a whole gallery, pin the work, and still walk into Photoshoot with **\`Ok lets give it a try\`** like the camera is asking him for a favor.
 
-## SEPTEMBER 2021 — HE WANTS TO KNOW THE ROOM BETTER
+## HE WANTED TO KNOW THE PEOPLE, NOT JUST THE USERNAMES
 
-On September 5, Han says **`I need to get known with all of u better`**, then **`I need a fam`**. Baby Lyssa answers **`we are your fam`**. About ninety seconds later Mugen asks whether UL should have an intro page, starts crowdsourcing fields, and within minutes is making what becomes Biodata.
+On September 5, 2021, Han wrote **\`I need to get known with all of u better\`**, then **\`I need a fam\`**. Baby Lyssa answered **\`we are your fam\`**. About ninety seconds later Mugen asked whether UL should have an intro page, began crowdsourcing fields, and within minutes was making what became Biodata.
 
-Han is not the sole inventor of Biodata; the room is visibly designing it together and the channel later says it opened by popular request. His importance in the sequence is more personal. A simple request to know people better becomes infrastructure for everybody to know everybody better.
+The room took Han's wish to know everybody better and built something the whole house could use. A week later he posted in Slice: **\`My life is too boring to share, but here is my cat sitting in a weird pose.\`** That is the same instinct in a smaller package. He wanted the people behind the characters; he was also willing to put an ordinary little piece of himself in the room.
 
-A week later Slice catches the ordinary version of the same man: **`My life is too boring to share, but here is my cat sitting in a weird pose.`** The Media Director is not only a person producing outward-facing media. He is also one of the people feeding the room's everyday self-documentation.
+## HE BUILT A GALLERY THAT DIDN'T RANK ANYBODY
 
-## OCTOBER 2021 — THE MEDIA JOB BECOMES A PARTICIPATION FORMAT
+Voice Challenge gave the Media Director's job a shape. Members chose music for how their Dragon Raja characters might sound, paired it with character media, and shared the result under **\`#ULvoice\`**. When comparison started to make people nervous, Han answered plainly:
 
-Voice Challenge opens the next month under Han's organization. Members choose music for how their Dragon Raja characters might sound, pair it with character media, and share the result under `#ULvoice`. When comparison becomes a concern, Han explicitly frames the challenge as voluntary and noncompetitive: the point is fun and self-expression, not ranking who did it better.
+> \`It is not about who does better or worse\`
 
-That is the clearest progression from the September conversation. First Han wants a better way to know the people. Then he builds a media container that lets those people show more of themselves.
+Then:
 
-The Wall keeps him inside the frame while he is doing it. He nominates **`I survived another day at work`** as a FAME moment, tells the broken-toe family story, and jokes that the Wall will soon need to be renamed after him. The specialist role does not isolate him into a production booth; he remains material for the same communal memory machine as everybody else.
+> \`It is about having fun and expressing yourself\`
 
-## NOVEMBER 2021 — THE GAME STOPS, THE UL ROLE DOES NOT
+The work was not a leaderboard. It was a way to let people make something and show it without having to win.
 
-On November 17, Han writes one of the archive's cleanest early statements separating Dragon Raja from UL:
+Han looked at the submissions and shouted **\`AAAH WE HAVE A WHOLE GALLERY\`**. The next day he pinned the finished works. Mugen then changed the room permissions so the Underlords Media Director could pin messages directly. The title followed a job that was already happening: gather the work, keep it visible, and give people a reason to make more.
 
-> `I quit the game, but I will be still here as club media dude uwu.`
+The Wall kept him in the picture while he was doing all this. Han nominated **\`I survived another day at work\`** as a FAME moment, told the broken-toe family story, and joked that the Wall would soon need to be renamed after him. He was not hiding behind the camera; he was one of the people the camera kept catching.
 
-The sentence is not a universal membership rule and does not prove he never touched Raja again. It does show what Han thought his place in UL had become. The game could stop being his game without making the media work, friendships, and social identity disappear with it.
+## THE GLAMOUR DEPARTMENT REFUSED HIS RESIGNATION
 
-## THE GLAMOUR DEPARTMENT REFUSES HIS RESIGNATION
+Han's own Photoshoot run opened with Popstar on August 21, 2021. He posted **\`Ok lets give it a try\`**, then followed up five seconds later with **\`XD\`**. He went on to enter five rounds: Popstar, NightLife, Scary, Family, and Winter.
 
-Han was not just making media for everybody else. On August 21 he tried Popstar with `Ok lets give it a try`, then followed up five seconds later with `XD`. The first submission was barely out the door before he laughed at himself. He went on to enter five Photoshoot rounds, from Popstar through Winter. On November 15, after his Family submission, he floated `probably gonna be the last submission for me`. By December 7 he was back with a Winter picture and `still have something left hehe`. Apparently the retirement speech had a shorter shelf life than the screenshots. The tiny return matters because he could step away from a particular creative activity without losing the itch to contribute; it does not rewrite his separate statement about quitting Raja.
+After his Family submission on November 15, he floated **\`probably gonna be the last submission for me\`**. By December 7 he was back with a Winter picture and **\`still have something left hehe\`**. The retirement speech had a shorter shelf life than the screenshots. He could decide he was finished with one round and still find another picture he wanted to share.
 
-## 2022 — MUGEN EXPLAINS WHY THE TITLE EXISTED
+## HE QUIT THE GAME, NOT THE PEOPLE
 
-In September 2022, Mugen explains that UL roles were granted primarily based on duties and uses Han as the example: he did the promotional-video work, so **Media Director** described the work he was already doing.
+On November 17, 2021, Han wrote:
 
-That is retrospective explanation, not an appointment timestamp. It closes the biography more usefully than a role-color export ever could. Han starts by wanting to know the room better, helps create ways for members to introduce and express themselves, then explicitly keeps that media identity even after quitting the originating game. A year later Mugen's explanation confirms the logic: the title followed the contribution.
+> \`I quit the game, but I will be still here as club media dude uwu.\`
+
+Dragon Raja could stop being his game without making the media work, friendships, or UL identity disappear with it. The line is small, but it is unusually clear about what he wanted to keep.
+
+## THE TITLE FOLLOWED THE WORK
+
+In September 2022, Mugen explained that UL roles were primarily tied to duties and used Han as the example: he did the promotional-video work, so **Media Director** described the work he was already doing. The title makes sense because the gallery, the challenge, and the filmmaking were not separate hobbies the room happened to notice. They were the contribution people had already learned to rely on.
+
+## PETTY CRIMES
+
+- Han called his life too boring to share and immediately supplied a cat sitting in a weird pose.
+- He walked on a broken toe for a week before realizing it was broken. His mother answered with her own story about walking on a broken leg for a month.
+
