@@ -45,3 +45,8 @@ In addition to the assigned Photo family, the Club-Only 2021–2026 recovery, QO
 ## Holds
 
 The January winner-to-poster bridge, missing reply parents, uninspected original media, Type-X context, Mërcy identity/context, event-channel audience/visibility, and unsupported MADE BY / CAPTURED BY / FEATURING credits remain blocked. No private or officers-only material was published.
+
+
+## State-ledger validation repair
+
+The first Run795 metadata commit (`9b738e534e47c66bb33b22f115c46e7cd047bffe`) reached Astro's `audit:site` and failed because the new integration-ledger row omitted the required `files` array (`Integration ledger entry is missing id, status, or files`). The reader commits were already independently verified and deployed. This repair adds `files: ["src/data/dossier-snapshots/han.md"]` to the row; the repaired metadata commit must pass the next WIKI build and Pages deployment before the ledger update is considered verified.

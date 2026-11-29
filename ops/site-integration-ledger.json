@@ -1094,6 +1094,10 @@
       "/episodes/han-photoshoot-one-more-2021/"
     ],
     "verified_at": "2026-11-29T19:11:42Z",
-    "notes": "MAIN folds the August 21 Popstar `Ok lets give it a try` / five-seconds-later `XD` entrance into Han's existing creative-return narrative and removes the duplicate Petty Crimes retelling; the claim date is corrected to 2021-08-21 through 2021-12-07 and carries the known Popstar/Family/Winter receipt IDs. WIKI Cast already carried the scene; its claim date and source label are corrected. Existing Episode `han-photoshoot-one-more-2021` remains canonical; no duplicate Episode or mirrored prose. POSTED BY Han is the only grounded image credit; no MADE BY, CAPTURED BY, or FEATURING credit added."
+    "notes": "MAIN folds the August 21 Popstar `Ok lets give it a try` / five-seconds-later `XD` entrance into Han's existing creative-return narrative and removes the duplicate Petty Crimes retelling; the claim date is corrected to 2021-08-21 through 2021-12-07 and carries the known Popstar/Family/Winter receipt IDs. WIKI Cast already carried the scene; its claim date and source label are corrected. Existing Episode `han-photoshoot-one-more-2021` remains canonical; no duplicate Episode or mirrored prose. POSTED BY Han is the only grounded image credit; no MADE BY, CAPTURED BY, or FEATURING credit added.",
+    "files": [
+      "src/data/dossier-snapshots/han.md"
+    ],
+    "schema_repair_note": "Added required files array after the first Run795 ledger-only build failed audit-site validation; reader content was already successfully built and deployed at commit 93c07f3 and the concurrent descendant 0f4d7f4."
   }
 ]
