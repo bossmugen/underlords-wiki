@@ -856,42 +856,48 @@
   },
   {
     "id": "backroom-pass09-gilli-mugen-early-care-2026-11-29",
-    "finding": "Mugen's 2020 practical check-ins with Gilli are folded into Gilli's Early UL Cast narrative, showing an early care reversal before Gilli's later public hydration routine.",
+    "finding": "The 2020 practical check-ins are now represented from both people: Gilli's early-care narrative and Mugen's Acts-of-Service / relationship texture. No formal hydration-role origin or handoff is claimed.",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-09.md, findings-pass-09.md, receipts-pass-09.md",
     "source_receipt_ids": [
-      759669857268006900,
-      759675893282635800,
-      761202459917680600,
-      761202543971532800
+      "759669857268006912",
+      "759675893282635817",
+      "761202459917680661",
+      "761202543971532820"
     ],
     "publicRoutes": [
-      "/characters/gilli"
+      "/characters/gilli",
+      "/characters/mugen"
     ],
     "files": [
-      "src/data/character-biographies-gilli.ts"
+      "src/data/character-biographies-gilli.ts",
+      "src/data/character-biographies-mugen.ts",
+      "src/data/dossier-snapshots/mugen.md"
     ],
     "main_reader_paths": [
-      "src/content/people/gilli.md"
+      "src/content/people/gilli.md",
+      "src/content/people/mugen.md"
     ],
     "status": "integrated",
     "integratedDate": "2026-11-29",
     "clearance": "PUBLIC",
     "wiki_reader_status": "integrated_verified",
-    "wiki_reader_commit": "66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e",
-    "wiki_build_run": 46291625160,
-    "wiki_build_job": 141436295359,
-    "wiki_pages_run": 46291625139,
-    "wiki_pages_build_job": 141436356992,
-    "wiki_pages_deploy_job": 141436467681,
-    "wiki_pages_report_job": 141436526293,
-    "wiki_pages_build_version": "66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e",
+    "wiki_reader_commit": "002c86f93f38817ece2fe26c3279d497f672d15c",
+    "wiki_build_run": 46301139837,
+    "wiki_build_job": 141466118099,
+    "wiki_pages_run": 46301139886,
+    "wiki_pages_build_job": 141466118555,
+    "wiki_pages_deploy_job": 141466259091,
+    "wiki_pages_report_job": 141466331652,
+    "wiki_pages_build_version": "002c86f93f38817ece2fe26c3279d497f672d15c",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
-    "verifiedAt": "2026-11-29T17:49:08Z",
-    "main_reader_status": "existing_main_reader_verified_no_reader_change",
-    "main_reader_live_commit": "035ecfc893f61f6516d65f4261876e6058ce2aad",
-    "main_reader_build_run": 46288969322,
-    "main_reader_build_job": 141427969595,
-    "note": "MAIN already carries the person-level scene; WIKI now uses its own chronological relationship read. No formal hydration-role origin, family/romance inference, or image attribution is added."
+    "verifiedAt": "2026-11-29T19:30:32Z",
+    "main_reader_status": "updated_verified",
+    "main_reader_live_commit": "10ab92333a0d147b7fe032c1a47bfa5c822d76cf",
+    "main_reader_build_run": 46301193715,
+    "main_reader_build_job": 141466292698,
+    "note": "Gilli's page already held the early check-ins and her later hydration-enforcer story. This pass adds Mugen's side rather than repeating Gilli's prose: MAIN folds the practical check-ins into Mugen's care pattern; WIKI adds a compact Cast relationship detail and searchable claim. No new Episode, formal hydration-role origin, family/romance inference, or image attribution.",
+    "main_reader_commit": "10ab92333a0d147b7fe032c1a47bfa5c822d76cf",
+    "main_live_verification": "success_exact_live_marker"
   },
   {
     "id": "backroom-pass11-sewer-ten-contest-stakes-2026-11-29",

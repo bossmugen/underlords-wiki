@@ -1,3 +1,37 @@
+# Run 227 — BACKROOM Pass09 Mugen-side care repair — 2026-11-29
+
+## Branch census and review
+- MAIN census: **30 active miner refs** (26 `archive-miner/*`, 4 `archive-miner-*`), 51 tracked identities, 21 historical refs absent remotely, 0 new active refs, 0 missing entries, 0 active `last_seen_sha` mismatches. Five review-overdue families remain: Photo Submissions, QOTD Officers, August Reunion/Living Ensemble, BACKROOM, and Main HQ.
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24`: HEAD / `last_seen_sha` / `last_consumed_sha` `9c143a7c146af4fc90de4b258bee1c848a2818a0`. No new miner delta; this was a reader-coverage repair of an accepted Pass09 handoff.
+- Checkpoint-first anti-starvation reviews: Club-Only 2021–2026 (`e45fb11c9239e236231bb65645dfd0285bc0078b`), August Reunion/Living Ensemble (`fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`), and Club-Only 2020 (`ed66714f8d2c18f23bbb2b951bf305f0fa913f21`). All were already consumed through HEAD; no new delta or consumed-SHA advance.
+
+## Reader repair
+- MAIN changed `src/content/people/mugen.md`: Mugen's early practical care toward Gilli is folded into the existing “She notices who stays” character read. The page now carries the late-Sept. 26 / just-after-midnight Sept. 27 headache check-in, the Oct. 1 driving check-in, and Gilli in Mugen's related-person links.
+- WIKI changed `src/data/character-biographies-mugen.ts` and `src/data/dossier-snapshots/mugen.md`: a compact Cast relationship detail is added alongside Mugen's Acts-of-Service self-description, with a searchable claim and Gilli relationship link.
+- Gilli's complementary story already lives in MAIN `src/content/people/gilli.md` and WIKI `src/data/character-biographies-gilli.ts`. The same receipts are used from different person-centered angles; no duplicate paragraph or new Episode was added.
+
+## Source and receipts
+- `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-09.md`
+- `archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-09.md`
+- `archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-09.md`
+- Exact receipts: `759669857268006912`, `759675893282635817`, `761202459917680661`, `761202543971532820`.
+
+## Verification
+- MAIN reader commit `10ab92333a0d147b7fe032c1a47bfa5c822d76cf`: [workflow 46301193715](https://github.com/bossmugen/underlords/actions/runs/46301193715), job `141466292698`, SUCCESS. Cloudflare production confirmed the exact live marker for commit `10ab923`.
+- WIKI reader commit `002c86f93f38817ece2fe26c3279d497f672d15c`: build [46301139837](https://github.com/bossmugen/underlords-wiki/actions/runs/46301139837), job `141466118099`, SUCCESS. GitHub Pages deployment [46301139886](https://github.com/bossmugen/underlords-wiki/actions/runs/46301139886): build `141466118555`, deploy `141466259091`, report `141466331652`, SUCCESS; `pages_build_version` exactly matches `002c86f`. Live URL: https://bossmugen.github.io/underlords-wiki/.
+- An initial MAIN attempt `a449a689` failed because the new claim was inserted into the string-only `antiFanon` list. The claim was moved into `claims`; corrected commit `10ab923` passed the full verifier, Astro build, built-output checks, Cloudflare deploy, and exact live-marker check.
+
+## Holds and remaining work
+- Pass09 Nai Family/Winter images remain uninspected; text-only creative-return arc is already represented. No image description or creator/photographer credit was added.
+- Stalker winner/result remains unrecovered; do not repeat keyword variants. Next useful method is chronological inspection around 2021-07-01 in likely result/public channels.
+- The assigned War Room 2022–2023 raw ZIP remains inaccessible/expired in this runtime; no substitute evidence was mislabeled as War Room material.
+- Four candidate-level BACKROOM holds remain: Cen media (Pass51/52 receipts `896927530597097533`, `900473087999496212`); Celeana trigger image (Pass35 receipts `850499110141558814`, `850498788299636747`); Hami price mechanic (Pass35 receipts `994941235829678110`, `995007992120496208`, `995129902749728908`); Tae roach screenshot (Pass35 receipts `870839877246275625`, `870839877002993684`). Their exact media/referent dependencies remain individual holds.
+- File-level BACKROOM inventory remains **56/60 dispositioned; 4 file-level handoffs remain**. The four candidate-level holds are not certified as a one-to-one mapping to those four files. Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not close the family.
+
+## Consumption
+- No `last_consumed_sha` advanced. All reviewed branches already equaled their consumed SHA. BACKROOM remains review-overdue while the four file-level handoffs and broader accepted A/B remainder remain unreconciled.
+
+---
 # Run 222 — BACKROOM early-care + Sewer Ten contest-stakes repair — 2026-11-29
 
 ## Branch census and intake review
