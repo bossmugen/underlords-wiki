@@ -1,3 +1,15 @@
+# Run234 — 2026-11-29 — BACKROOM: Hami price-list verification
+
+See [the Run234 verification report](integration-state/run-234-2026-11-29-backroom-hamito-verification.md) for exact source handoffs, receipt IDs, reader paths, commits, and the remaining publication debt.
+
+Run233's July 8 Hamcito sequel is now verified on both production surfaces. MAIN's Noether reader commit `96ae8e8e6ef8088eeb10b6402005d723693cfb1e` is included in exact Cloudflare production commit `b2bd743efd77b47a048eea1a2edc202ed4597531` (workflow 46311769176/job 141499529523; live marker matched). WIKI's Noether dossier/Episode reader commit `b3d204e860e2f78d9790cd640e65e9db9da88c60` is included in exact Pages deployment version `ad5df97d2005431f575145ef1128d26af7ba4c19` (build 46311941395/job 141500150850; `preview=false` deployment 46311941475/job 141500297231; report job 141500361293). The exact price/game referent remains unresolved backstage; the public copy preserves Anayss as the speaker reporting Hami's answer.
+
+No WIKI reader page changed in Run234. Pass35 Cele/Tae text and the checked Pass36–44 text-safe candidates were already represented on their existing WIKI Cast/Episode owners. Their uninspected images remain separate source holds.
+
+BACKROOM remains open: 56/60 file-level handoffs dispositioned, 4 remain; 61 numbered passes / 240 headings; distinct accepted A/B remainder unknown / not certified / not zero. Do not mark the family consumed from this verification.
+
+---
+
 # Run233 — 2026-11-29 — BACKROOM: Hamcito price-list sequel
 
 See [the Run233 integration report](integration-state/run-233-2026-11-29-backroom-hamito-price.md) for exact source handoffs, receipt IDs, reader paths, commit SHAs, verification status, and remaining candidate count.
