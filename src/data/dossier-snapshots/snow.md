@@ -279,9 +279,9 @@ Those scenes belong together chronologically. Snow's early contribution is not s
 
 By August, Snow is drafting the JAG / Club Conduct framework. The notorious 24 **Yeeting charges** borrow formal military-law structure while Snow simultaneously says UL is **`in no way a military organization`**.
 
-Under the joke formatting, the draft repeatedly limits what people with access or power can do. Real life takes priority. New players should be treated kindly. Hate speech is bannable. Personal identifying information should be protected. Charge 15 addresses private-area viewing or recording without consent and obscene material sent through DMs without consent. Other charges address Officer abuse of special trust, retaliation against reporters, interference, obstruction, and destruction or concealment of chat records.
+Under the joke formatting, the draft keeps coming back to what people with access or power are allowed to do. The plain Club Conduct list says: **“Do not include personal details or links to your Facebook or other social accounts with your real name.”** Snow calls this a mobile-game Discord and tells members to use **“some self-security.”** Charge 15 carries the same boundary into intimate material: it covers nonconsensual viewing or recording and distribution, then gets very specific about **“dropping into someones DM's without consent.”** Other charges address Officer abuse of special trust, retaliation against reporters, interference, obstruction, and destruction or concealment of chat records.
 
-The draft was under construction and not every clause is treated as final prosecuted law. The biographical progression is still clear: April's room-level privacy instincts have become an attempt to write boundaries into the institution itself.
+The chargebook was still being built. What changed between April and August was the scale: Snow was no longer only telling people to be careful in a room; he was trying to write those boundaries into the house rules.
 
 ## 2021–2023 — KNOWING THE SYSTEM ALSO MEANS ADMITTING WHEN THE SYSTEM HAS MOVED ON WITHOUT YOU
 
