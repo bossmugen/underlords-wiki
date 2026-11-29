@@ -1115,5 +1115,43 @@
     "wiki_metadata_pages_build_version": "749c5e848ef33031d8269857939c1c419aa471a1",
     "wiki_metadata_verification": "success_exact_pages_build_deploy",
     "wiki_metadata_verified_at": "2026-11-29T19:22:31Z"
+  },
+  {
+    "id": "photo-syv-scary-caption-main-copy-repair-run228",
+    "finding": "Syv's SCARY caption and the room's eleven cuteknife reactions are folded into her existing MAIN person-first biography; WIKI keeps the structured Cast and Episode owners.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1345-syv-scary-darkness.md",
+    "source_receipt_ids": [
+      "850889189578768415",
+      "900109479109095494"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "public text only; no image pixels or unsupported media credits",
+    "publicRoutes": [
+      "/characters/syv/",
+      "/episodes/sara-bunny-syv-photoshoot-returns-2021/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/syv.md",
+      "src/data/integrator-episodes.ts#sara-bunny-syv-photoshoot-returns-2021"
+    ],
+    "main_reader_status": "updated_verified",
+    "main_reader_path": "src/content/people/syv.md",
+    "main_reader_commit": "0c37fb798fe5dc74a88887e985b27a76bddb28b2",
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "0c37fb798fe5dc74a88887e985b27a76bddb28b2",
+    "main_workflow_run": 46301740919,
+    "main_workflow_job": 141467958076,
+    "wiki_reader_status": "existing_cast_and_episode_verified_no_reader_change",
+    "wiki_reader_commit": "0f4d7f4438f8cb6b21eb8b8f53be74485a0f9b99",
+    "wiki_build_run": 46301503704,
+    "wiki_build_job": 141467221758,
+    "wiki_pages_run": 46301503688,
+    "wiki_pages_deploy_job": 141467378483,
+    "wiki_pages_report_job": 141467445516,
+    "wiki_pages_build_version": "958eb001170dde78fa5de85a27bb26e92fc72418",
+    "wiki_verification": "success_exact_pages_build_version_preview_false",
+    "verifiedAt": "2026-11-29T19:36:30Z",
+    "note": "Copy-quality repair only; the candidate was already classified and the WIKI already carried the structured scene. The Photo family remains open with two aggregate handoffs."
   }
 ]
