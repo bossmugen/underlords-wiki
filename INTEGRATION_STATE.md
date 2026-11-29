@@ -689,3 +689,10 @@ The Run147 WIKI integration-ledger update commit `3c1b82f9f732aa641bc75f27af2d0c
 - **Additional anti-starvation review:** BACKROOM branch `archive-miner/backroom-deals-2026-08-24`, HEAD / consumed `9c143a7c146af4fc90de4b258bee1c848a2818a0`; checkpoint, Pass61 checkpoint, and Pass61 site candidates reviewed. Panda/Eos WALTZ and Candy WINTER are not copied into this Photo-owned run; the War Room 2022–2023 source remains blocked on unavailable `6 war room.zip` bytes. No duplicate publication.
 - **Reader changes:** MAIN none; WIKI none. This entry is integration-ledger metadata only. Photo, Club-Only 2021–2026, Club-Only 2020, and BACKROOM consumed SHAs did not advance because each selected branch was already consumed through its current HEAD. Photo remains pending publication / review-overdue; do not mark the family exhausted or consumed.
 - **Build/deployment:** this ledger commit is expected to trigger the normal WIKI build/Pages workflow. Record the exact resulting build, deployment, and `pages_build_version` after the workflow completes; do not infer success from the GitHub commit alone.
+
+
+### Run164 ledger verification — 2026-11-28
+
+- WIKI integration-ledger commit: `ef7f25a7e02464752c15e3cd7c2c54acc94dd959`.
+- Astro build run [46212457247](https://github.com/bossmugen/underlords-wiki/actions/runs/46212457247), job `141188973057`, **SUCCESS**. The exact commit also reports `wiki-preview: success` at `https://bossmugen.github.io/underlords-wiki/`.
+- Run164 changed only `INTEGRATION_STATE.md`; no reader source or route changed. The latest separately verified Pages deployment remains `pages_build_version = f0df5b4f9994370f7d42c7888249fb9a58bf72a7` from Run163, which includes the COLORS Episode. No new Pages deployment version was reported for this ledger-only commit; do not describe `ef7f25a` as a new live reader deployment.
