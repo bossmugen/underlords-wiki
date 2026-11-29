@@ -1195,4 +1195,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "Anayss's conquest briefs were real: class combinations, targets, tower assignments, the lot. They also opened with `It's spanking time!` and greetings to the `lovely strippers`, then acquired school, red, pink (`pwink`), and kimono outfit themes (890022112847355905, 890757214166483025, 892559436030300170, 893281612089921566, 895110804741980160, 895827982428553308). By November 16 the wardrobe department had resigned: `THERE IS NO OUTFIT- We are gonna be N A K E Y` — PJs and swimsuits counted (910320565007552542). Gabu immediately joined with `LESGOO NAKEYYY` (910329276786692116). The joke never replaced the battle plan; it rode shotgun beside it. Anayss could get the team ready to fight and still make the outfit the night's administrative emergency.",
     cast: ["Anayss", "Gabu"]
   },
+  {
+    id: "marian-eos-panda-household-litigation-2021-2022",
+    title: "The Panda Household Went to Court",
+    season: "2021–2022",
+    date: "October 5, 2021 – June 14, 2022",
+    kind: "Wall / relationship / fake-family running bit",
+    logline: "Ansun calls Eos Marian's panda caretaker; Rich later tells Eos to punish a panda, and Eos summons Marian. A February wrong-account post gets Marian shamed before Eos admits the keyboard mistake. Then come Marian's twentieth-ish proposal, Eos's 'our two childs', Marian's grammar correction, and a June divorce accusation answered with a three-image counter-dossier and 'this ain't even half of the examples' (895137435250483220, 918742281765388299, 918743884102774794, 938190315821600779, 938190330413596712, 938190426274430977, 938190544952242227, 975219645227352114, 981408788689076244, 981408935955271710, 986464820192768091). This is UL fake-household play, not literal marriage, children, or guardianship.",
+    cast: ["Eos", "Marian Kage", "Ansun", "Rich"]
+  },
 ];
