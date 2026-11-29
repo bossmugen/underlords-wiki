@@ -911,3 +911,8 @@ The MAIN Moon bio received a final voice cleanup after the initial glass-frog re
 
 - **MAIN reader commit:** `2092546245d78fd490bfa55a18d1c73245e5eeeb`; production [46227361405](https://github.com/bossmugen/underlords/actions/runs/46227361405), job `141235318580`, SUCCESS. Astro built 303 pages; all `verify:dist` checks passed, including 130 public person biographies and 10,394 internal hrefs across 304 generated HTML pages; Cloudflare's live production marker matched the exact Git commit. Production: https://underlords.pages.dev/ (preview: https://45702915.underlords.pages.dev).
 - **WIKI existing reader owner:** `src/data/integrator-episodes.ts#popstar-deadline-moved-2021`; current reader head `b3327aa6ffc40870b8c2db9c3a6163161ed7c80e` passed build [46226123266](https://github.com/bossmugen/underlords-wiki/actions/runs/46226123266) and preview [46226123221](https://github.com/bossmugen/underlords-wiki/actions/runs/46226123221). The Run178 state/ledger descendant `08cae87857ce67fc609a15c9ab0508ada89860bb` also passed build/preview as recorded above. No WIKI reader source changed.
+
+
+### Run179 WIKI state verification addendum
+
+The Run179 WIKI state commit `99191ecbd48b3587ce345a80acd613c556cf4db2` passed Astro build [46228279556](https://github.com/bossmugen/underlords-wiki/actions/runs/46228279556), job `141238137307`, SUCCESS. GitHub Pages run [46228279497](https://github.com/bossmugen/underlords-wiki/actions/runs/46228279497) completed build, deploy, and report jobs `141238137343`, `141238254099`, and `141238317996`, all SUCCESS. The deploy log reports exact `pages_build_version` `99191ecbd48b3587ce345a80acd613c556cf4db2`; the live Pages URL is https://bossmugen.github.io/underlords-wiki/. No WIKI reader source changed.
