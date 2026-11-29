@@ -258,6 +258,12 @@ claims:
         href: "/channels/question-of-the-day"
     note: "Souta / Ansun's social reading of the groups, not a formal role charter or appointment chronology."
 
+  - text: "In January 2021, Ansun kept explaining the Dragon Raja Phantom class to Mugen as she tried to make the mechanics click; the next morning he described teaching her as `rainbow + math`."
+    evidence: "archive-confirmed"
+    date: "2021-01-14 – 2021-01-15"
+    sources:
+      - label: "Backroom Pass 1 · Phantom tutoring · 799351580167766064 / 799576366256226311 / 799578319946252288 / 799579695254601778 / 799697262925840385"
+    note: "Ansun's comparison is his joke about one tutoring session, not a general assessment of Mugen's intelligence or a formal teaching role."
 antiFanon:
   - "The May 4, 2020 Lobby check-in dates surviving Discord intake and role assignment; it does not prove first friendship, first contact with UL people, or a formal Officer appointment."
   - "Ansun explaining and announcing Officers Challenge does not make him the sole owner/director of the program; his own clarification says different Officers hosted different challenges."
@@ -336,6 +342,12 @@ Ren thought Ansun sounded like Anthos. Snow found the voices confusing enough to
 Tumbleweed did not improve matters. Ren could call him **`Father`** and one of her **`BroBro’s`** within the same family-map conversation. Gilli and Ansun cheerfully agreed they had **`trust issues`**, and Gilli called a shared joking space **`Ansun and and my little office/home`**. Nobody needed to make the family chart literal for the relationships to have their own shorthand.
 
 There is a quieter kind of trust in the work. When Gilli was stuck without Wi-Fi during a snowstorm, Ansun offered to upload her share of posters. Ren later labeled example images **`Example Photos Credits to Ansun`**. Anayss, Gilli and Ren also joined the COLORS reference-image sequence he started before entries opened. He could be the loudest clown in the room and still help somebody else get their work in front of people.
+
+### Mugen and the Phantom homework
+
+Mugen could coordinate the club and still get absolutely nowhere with Phantom. She admitted she mostly auto-played, called the class stupid, told Ansun his explanation was good but still was not landing, and went back to guide-reading and homework rather than bluffing. Her thanks came out as `thanks for your yelp`; Anthos immediately pounced with `Yelp`. Ansun kept explaining. The next morning he told WolfPhenix that teaching her was `rainbow + math` — trying to explain `2+2=4` while also insisting that `2 is red and 4 is blue`.
+
+That is the useful part of the exchange: Mugen could be Boss and still ask the person who knew more; Ansun could keep teaching without turning the knowledge gap into a status contest. He saved the best description of the ordeal for later. The structured episode is [Mugen Tried Phantom. Ansun Got Rainbow Math.](/episodes/mugen-ansun-phantom-tutoring-2021).
 
 ## Episodes: The art department has standards
 
