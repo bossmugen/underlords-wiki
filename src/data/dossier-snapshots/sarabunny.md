@@ -9,11 +9,11 @@ summary: "SaraBunny entered the Discord already naming Underlords as her club, p
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
-  - text: "At May 25, 2021 Lobby check-in, SaraBunny identified Underlords as her club and Mugen handled the Discord-side role and server orientation."
+  - text: "On May 25, 2021, stable account 250001036251627520 (`foxcat`) self-identified in Lobby as `SaraBunny` and named Underlords as her club; Mugen welcomed her, completed the Discord-side role handoff, and pointed her to the server map."
     evidence: "archive-confirmed"
     date: "2021-05-25"
     sources:
-      - label: "Lobby · May 25, 2021"
+      - label: "Lobby · 846796029756178452 / 846796109144784906 / 846796371104890910 / 846796610578677820"
         href: "/channels/lobby"
     note: "Discord processing does not establish in-game admission date."
   - text: "SaraBunny asked about Photoshoot submission limits on June 4, 2021, and posted an uncaptioned attachment during the BEACH Photoshoot round on June 6."
@@ -89,7 +89,7 @@ A 2021 UL regular whose visible trail runs from ordinary Discord logistics and P
 
 | Date | Scene | Reference |
 | --- | --- | --- |
-| 2021-05-25 | Discord check-in as an already self-identified Underlords club member | Lobby |
+| 2021-05-25 | Self-identifies as SaraBunny / Underlords; Mugen welcomes her and routes her to the server map | Lobby |
 | 2021-06-04–07 | Asked about submission limits, entered the BEACH round without a caption, then gave a brief absence notice | Club Only / BEACH Photo Submissions |
 | 2021-07-09 | The `brr` hearing | Club Only |
 | 2026-08-14 | Mugen's `BUNNY` greeting and Sara's `my loves` reply | August Reunion Run 18 |
@@ -101,6 +101,7 @@ The July 2021 `brr` question and the late-summer `moo` messages are small person
 
 ## Quotes
 
+- `my ign is SaraBunny my club is Underlords`
 - `I’m not sure where to say this but I might not be that active for the next couple of days`
 - `I ain’t know it was weird until tonight`
 - `What’s up underlords family`

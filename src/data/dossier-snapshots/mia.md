@@ -3,8 +3,6 @@ name: "Mia"
 aliases:
   - "Maho"
   - "Miaka"
-  - "Opalite Honey"
-  - "༯"
 pronouns: "she/her"
 roles:
   - "Pit Boss"
@@ -111,13 +109,6 @@ claims:
       - label: "Photo Submissions · earlier themed-visual prehistory"
         href: "/events/photo-submissions"
     note: "Ren supplies the initial premise, Mia opens and assembles the participation surface, contributors retain their own authorship, and Gilli asks for recurrence. `Poster extraordinaire` is peer language, not a formal office."
-  - text: "On February 4, 2024, Opalite Honey / `༯` delivered the mature post-role Lobby welcome explaining Platelet naming/safety expectations, no-drama boundaries, Biodata, the server index, and main-chat routing. Near-identical language also appears under other established UL greeters."
-    evidence: "archive-confirmed"
-    date: "2024-02-04"
-    sources:
-      - label: "Lobby · mature shared welcome packet"
-        href: "/channels/lobby"
-    note: "This is Mia participating in shared house onboarding, not proof she authored the policy or that the behavior created her Interrogator title."
 antiFanon:
   - "Mia is not Han."
   - "Mia is not the UL Media Director."
@@ -130,11 +121,11 @@ antiFanon:
   - "Mugen's `POSTER MAKER` and Gilli's `Poster extraordinaire` are peer descriptions of Mia's creative reputation, not a Media Director appointment or a substitute formal title."
   - "The 2023 Ren → Mia → Gilli → Mia doodle relay is one well-receipted production chain, not proof that the three held a standing creative department. The 2021 Photo Submissions prehistory contains Ren and Gilli but not Mia."
   - "Mia assembled/opened the communal doodle file; do not automatically assign her authorship of every contributed doodle, screenshot, photograph, or finished visual layer."
-  - "Mia delivered the mature Lobby welcome packet, but near-identical Platelet/safety/Biodata/Tour/Whiskey wording also appears under Gilli, Mugen, Anayss, Ren, Sye, and WolfPhenix. Treat that packet as shared house onboarding, not Mia-specific character evidence, policy authorship, or the origin of her UL Interrogator title."
+  - "The February 4, 2024 mature Lobby welcome packet belongs to Mimi / Opalite Honey / `༯` (stable account 783389804079349800), not Mia (stable account 439628808545632256). Do not transfer that packet or its onboarding behavior to Mia."
   - "Mia's repeated reactions to Rummy in the Wall are directed interaction and peer-response evidence, not a friendship ranking, romance claim, or proof that Mia authored the underlying screenshots/allegations."
   - "The Ren, Noether, Momo, Rummy, Mugen, and Oyasumi scenes support specific interaction styles; they do not establish universal closeness rankings, private motives, or sensitive personality/mental-health claims."
   - "Mia's compressed Wall language is a recurring room-specific habit, not a claim that every Mia interaction is one-word judgment. Rummy concentrates the pattern; the Oyasumi exchange shows it is not exclusive to Rummy."
-  - "Mimi / Opalite Honey and Mia are distinct stable accounts. Momo’s April 2023 twin exchange belongs to Mimi, not Mia."
+  - "Mimi / Opalite Honey / `༯` is stable account 783389804079349800; Mia / Maho / Miaka / `.miaxxx` / `m x` is stable account 439628808545632256. They are distinct people/accounts. The April 2023 twin exchange and February 2024 mature Lobby welcome belong to Mimi, not Mia."
   - "Mia's current Pit Boss / Interrogator / Game Officer / Platelet stack does not supply appointment dates; do not infer chronology from export-time role arrays. Platelet identity is permanent."
 relatedPeople:
   - "han"
@@ -199,16 +190,6 @@ Ren proposes a blank canvas where Platelets can draw and the result can become a
 The movement from premise to production is almost instantaneous. Ren owns the premise. Mia opens the file and participation surface. Other people own their marks. Gilli sees the result and asks for more **`With themes!`**, calling Mia **`Poster extraordinaire`**. By July, Mia is back with **`doodles part 2`**, now involving bananas because the project has already acquired UL's normal relationship with escalation.
 
 That does not create a permanent creative department or make every doodle Mia's work. It shows one repeatable behavior unusually cleanly: somebody throws a communal-object idea onto the table, Mia has the file open before the sentence cools, other people's contributions get somewhere to land, and a successful bit becomes sequel-capable.
-
-## 2024 — THE PERSON WHO ONCE GOT ROUTED CAN NOW HELP EXPLAIN THE HOUSE
-
-On February 4, 2024, Opalite Honey / `༯` delivers the mature post-role Lobby welcome: what the Platelet-colored names mean, responsible-interaction expectations, no-drama boundaries, Biodata, the server index, and main-chat routing.
-
-The useful character point is not that Mia invented these rules. Near-identical wording appears under several established greeters. It is that a person whose 2022 stable-account checkpoint involved Mugen trying to solve who Maho was can now participate in making the house legible for somebody else. When the newcomer genuinely lacks context, Mia can be explicit. When the Wall already shares context, **`It funny`** may be enough.
-
-The current formal stack — Pit Boss / Minister, UL Interrogator, Game Officer, permanent Platelet — remains separate from appointment chronology. Platelet identity persists. Export-time role arrays do not tell us when each later responsibility began.
-
-The later Mia-specific source surface currently thins out. That is an archive gap, not evidence of departure or changed relationships. The honest portrait stops where the clean person-specific material stops.
 
 ## WHAT THE CURRENT ARCHIVE CAN ACTUALLY SAY ABOUT HER
 
