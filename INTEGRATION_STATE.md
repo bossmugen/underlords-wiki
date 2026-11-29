@@ -1108,3 +1108,10 @@ Photo remains `review_overdue / pending_publication`; no consumed SHA advances a
 - Photo family remains open: 28/28 named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered / 16 workflow-verified / 3 source/provenance-blocked / 1 superseded); 0 unrepresented file-level text-safe A/B in the classified set; 2 aggregate handoffs remain open; distinct accepted A/B remainder remains unknown / not certified / not zero. Holds remain: winner-to-poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; uninspected original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Photo miner HEAD and last_consumed_sha remain `d45d441feca0110e9495f49b13df9666982bb45c`; no cursor advance and no family-level completion claim. The Grimlee verification item is now eligible to close in MAIN's publication inventory after the current MAIN and WIKI deployment checks.
 - Reviewed this pass at 2026-11-29T09:40:41.323Z.
+
+
+## Run 197 verification correction — WIKI ledger path audit
+
+- The first Run197 metadata-ledger commit `8d2af4d9607245d3559802a077ef1bfaa6bde196` failed WIKI `audit:site`: the new Grimlee ledger row incorrectly placed MAIN-only `src/content/people/grimlee.md` in the WIKI `files` array. The exact error was: `Ledger photo-grimlee-voice-repair-run184 points to missing file: src/content/people/grimlee.md`.
+- The Astro route generation itself had passed in the prior reader commit; the metadata build failed before deployment. The previously verified WIKI Pages version remains `6168c768fbd58652bfe8853746963976115ef0d5`.
+- Corrected the WIKI ledger schema: `files` now lists only WIKI-owned dossier/Episode paths; the MAIN path is stored separately as `main_reader_path`. This is a metadata-only correction; no reader content is changed or reverted. The corrected commit remains pending its own build/Pages verification.

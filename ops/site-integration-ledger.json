@@ -356,7 +356,6 @@
       "/episodes/grimlee-four-rounds-no-caption-2021"
     ],
     "files": [
-      "src/content/people/grimlee.md",
       "src/data/dossier-snapshots/grimlee.md",
       "src/data/integrator-episodes.ts"
     ],
@@ -389,6 +388,14 @@
     "wiki_current_verification": "success_exact_pages_build_version",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T10:40:24Z",
-    "note": "No new A/B. The current MAIN production deployment contains the earlier Grimlee biography; the current WIKI Pages build contains both the dossier and the four-round Episode. This closes the stale pending_verification inventory item without adding duplicate reader prose."
+    "note": "No new A/B. The current MAIN production deployment contains the earlier Grimlee biography; the current WIKI Pages build contains both the dossier and the four-round Episode. This closes the stale pending_verification inventory item without adding duplicate reader prose.",
+    "main_reader_path": "src/content/people/grimlee.md",
+    "metadata_validation_failure": {
+      "commit": "8d2af4d9607245d3559802a077ef1bfaa6bde196",
+      "build_run": 46253780813,
+      "pages_run": 46253780806,
+      "error": "WIKI audit-site-graph rejected the cross-repository MAIN-only path src/content/people/grimlee.md in the WIKI files array."
+    },
+    "metadata_validation_fix": "Moved src/content/people/grimlee.md to main_reader_path; WIKI files now list only files present in the WIKI repository."
   }
 ]

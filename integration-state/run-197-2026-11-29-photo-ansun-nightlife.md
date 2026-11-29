@@ -43,3 +43,9 @@ Photo Submissions is **not closed**. Current carried-forward reconciliation: 28/
 - MAIN reader commit `f216f71aef362f39ad1bb63d2986bcdaa4fb5189` is included in live master `2ddaea4b52a5ba1c5bfa20791453de466dbe9269`; run `46250690062` / job `141308011482` confirms the exact production marker.
 - WIKI dossier `b428f30f5554ade4dcecf5ff347873eeb5bf72fc` and Episode `82cc1eb880966814cf744ababe8e2b6be9084880` are included in current Pages version `6168c768fbd58652bfe8853746963976115ef0d5`; build `46253400851`, Pages `46253400884`, deploy job `141316662532` all succeeded.
 - The MAIN inventory item is now eligible to close as `integrated_verified`. No duplicate prose or new A/B was added for Grimlee.
+
+
+## Verification correction
+
+- The first WIKI metadata closeout commit `8d2af4d9607245d3559802a077ef1bfaa6bde196` failed `audit:site` because its new WIKI ledger row listed the MAIN-only file `src/content/people/grimlee.md` inside the WIKI `files` array. Build run `46253780813` and Pages run `46253780806` failed before deployment; the exact audit error was `Ledger photo-grimlee-voice-repair-run184 points to missing file: src/content/people/grimlee.md`.
+- Corrected the row: WIKI `files` now contains only `src/data/dossier-snapshots/grimlee.md` and `src/data/integrator-episodes.ts`; MAIN path is separately recorded as `main_reader_path`. No reader content changed or reverted. The correction is pending its own Actions verification.
