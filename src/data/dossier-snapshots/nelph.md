@@ -123,7 +123,7 @@ Nelph could turn a four-minute event warning into a minor public emergency. A re
 
 **Mugen:** The Officer welcome came with expectations and a floor plan. At the 2026 reunion, Mugen's **`NELPHIE`** got **`HI MUGS!!`** and **`IM ALIVE`** right back. Apparently that was all the reintroduction required.
 
-**LuCiel:** Even after leaving the game, LuCiel knew whom to ask for a Discord invite: **`asked @N E L P H for invite ez`** in June 2023. Nelph remained somebody an old member could reach.
+**LuCiel:** After quitting the game, LuCiel saw cute emotes and asked **`@N E L P H`** for an invite: **`i quit the game saw cute emotes and asked @N E L P H for invite ez`**. It is a small doorway scene, not a Recruiter appointment; Nelph was simply the person LuCiel knew to ping.
 
 ## Episodes
 
