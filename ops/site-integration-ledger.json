@@ -815,5 +815,42 @@
       "src/data/integrator-episodes.ts"
     ],
     "note": "Added the missing Feb. 21, 2021 Wall callback: KOREA answers Woohyuk's lifeguard offer with `Coming from captain save a hoe himself~`. Folded it into the existing MAIN Korea/Woohyuk relationship thread and WIKI structured relationship/Episode. June 25 `expose him pls` and July 15 WALTZ were already represented; R23-05 witness-top-up exchange is already in Woohyuk's MAIN/WIKI Petty Crimes and was not duplicated. WALTZ image remains uninspected; no Dark/Light visual assignment, account-authorization claim, romance inference, or image credits."
+  },
+  {
+    "id": "backroom-pass17-mugen-wrong-photo-2026-11-29",
+    "finding": "Mugen's Mafia closing-day wrong-photo admission is folded into the existing WIKI MAFIA crop/QC Episode; MAIN biography and WIKI Cast already carry the person-level read.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-17.md, findings-pass-17.md, receipts-pass-17.md",
+    "source_receipt_ids": [
+      "836093321813164052"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/gilli-anthos-mafia-photoshoot-crop-qc-2021",
+      "/characters/mugen"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_reader_change",
+    "main_reader_paths": [
+      "src/content/people/mugen.md"
+    ],
+    "main_reader_live_commit": "31be68793a6bfcb71e84814b2611cc0571319393",
+    "wiki_existing_cast_status": "existing_cast_dossier_verified_no_reader_change",
+    "wiki_existing_cast_path": "src/data/dossier-snapshots/mugen.md",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "190a707d87cb1fcf5caf809e9c6d6701928aa6be",
+    "wiki_build_run": 46285114326,
+    "wiki_build_job": 141415867090,
+    "wiki_pages_run": 46285114323,
+    "wiki_pages_build_job": 141415867444,
+    "wiki_pages_deploy_job": 141416014384,
+    "wiki_pages_report_job": 141416087058,
+    "wiki_pages_build_version": "190a707d87cb1fcf5caf809e9c6d6701928aa6be",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T16:38:59Z",
+    "note": "The episode keeps Mugen's wrong-photo admission separate from the crop/editor rule: no evidence says her upload mistake was a crop violation. No image creator/capturer/subject attribution was added."
   }
 ]
