@@ -1,3 +1,20 @@
+# Run236 — 2026-11-29 — PHOTO SUBMISSIONS: Cookie crop Episode voice repair
+
+The Cookie/Mafia crop incident was already present in MAIN's person-first biography. WIKI's structured Episode still read like a receipt report, so this run repaired the Episode title and logline only. The new title is **The Crop Was Automatic. The Rule Was Not.** The copy keeps Cookie's automatic-crop complaint, Gilli's later no-outside-editors reminder (with her gentle `hun lol`), Cookie's `0 edit` / `looks so boring though` reaction, and the separate anonymous follow-up. It does not claim Gilli's reply is attached to the crop message; that parent remains unresolved backstage.
+
+- Source: `archive-miner-photo-submissions-2021`, HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`; direct compare to the branch returned identical (0 ahead / 0 behind).
+- Candidate: `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md#Cookie vs. the crop: fix the receipt before publishing the joke`.
+- Receipts: `835940155058946059`, `835940165959811103`, `835940185379438653`, `835981780900642876`, `836029703533625374`, `836029741970620456`, `836029764804149298`, `836029867464065054`; unresolved reply-parent reference `835940038549569627`.
+- MAIN: `src/content/people/cookie.md` already carried the person-first scene; no reader change.
+- WIKI: `src/data/integrator-episodes.ts#juicy-cookie-crop-editor-paradox-2021`; reader commit `5c2edcbb0e6931d3b84c327d863f7550f6064874`.
+- WIKI build: run [46315622665](https://github.com/bossmugen/underlords-wiki/actions/runs/46315622665), job `141511725986`, success. The current-main descendant `45759961c7ee3959167f2a6875287690dc24f403` also built successfully in run [46315675967](https://github.com/bossmugen/underlords-wiki/actions/runs/46315675967), job `141511893319`.
+- The first Pages deployment attempt for the reader commit (run `46315622685`) was cancelled during deploy. The later `wiki-preview` status on current main is **success**, target `https://bossmugen.github.io/underlords-wiki/`; exact `pages_build_version` was not exposed by the available status response.
+- The WIKI integration ledger entry is `photo-cookie-crop-episode-voice-repair-run236`. This is intentionally WIKI-only: MAIN already owns the person-shaped version; WIKI owns the structured Episode.
+
+Photo Submissions remains open, not exhausted: 28/28 named candidate files classified; 34/34 cumulative headings dispositioned; 14 reader-covered; 16 workflow-verified; 3 source/provenance blocked; 1 superseded; 0 unrepresented file-level text-safe A/B; 2 cumulative handoffs (`site-candidates.md`, `site-candidates-hourly.md`) still open. The distinct accepted A/B remainder remains unknown / not certified / not zero. Original media, maker/capturer/featured credits, winner-to-poster link, missing reply parents, Type-X context, Mërcy identity, and event visibility remain held at their exact source boundaries.
+
+---
+
 # Run234 — WIKI ledger audit follow-up
 
 The first Run234 WIKI build on `c9e2afecaad81a298c0c7b7f96de493e4cadd53a` failed because an integration-ledger entry lacked the required `files` array (build 46314229195/job 141507299224; paired Pages deployment 46314229237 skipped). The follow-up commit `d329c53894c36e8d6c2136539b70ef6b546d808f` repaired the schema in `ops/site-integration-ledger.json` only. All 27 entries now validate. Build 46314341692/job 141507661542 passed; Pages deployment 46314341675/job 141507790768 and report job 141507859004 succeeded with `preview=false`, exact Pages build version `d329c53894c36e8d6c2136539b70ef6b546d808f`. No reader prose changed in this repair.
