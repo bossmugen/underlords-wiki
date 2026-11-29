@@ -77,7 +77,7 @@ claims:
     date: "2021-09-18"
     sources:
       - label: "👅 Wall · Rich / Ren / Zyrcant · 888891722321510431 / 888892742242021396 / 888892751893106718 / 888894817621389322"
-        href: "/archive/wall"
+        href: "/locations#the-wall"
     note: "The `Funcle` / `100+ nephews` language is a house-family joke, not literal kinship or a formal guardianship/moderation role. Rich is the self-filtering speaker; Sye echoes the phrase, Ren supplies the nickname, and Zyrcant the follow-up."
 antiFanon:
   - "Rich = DragonRich. Ricochet / `dragonrichard` is a separate person by user-confirmed canon. The May 2020 'dw he legal' / 'Rich privileges' and December 2022 Fight Club couch messages are attributed to Ricochet, not Rich."
