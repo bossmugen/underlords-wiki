@@ -10,6 +10,14 @@
 - **Photo family remains open:** 28/28 named files classified; 34/34 aggregate headings dispositioned; 0 unrepresented file-level text-safe A/B in the classified set; two aggregate handoffs remain open; distinct accepted A/B remainder unknown / not certified / not zero. No family-level completion claim; photo consumed SHA unchanged.
 - **WIKI-only publication:** the source's main biography read already existed on MAIN; the missing reader surface was the structured WIKI Cast/Episode representation.
 
+
+### Run 197 addendum — Grimlee pending-verification closeout
+
+- Closed stale MAIN publication-inventory item `photo-grimlee-voice-repair-run184` as `integrated_verified`. Source: `site-candidates-hourly.md#Grimlee was quietly in this thing for months`; receipts `864030989507624960`, `872752786582937600`, `878410496716443678`, `917748209730875403`.
+- MAIN reader commit `f216f71aef362f39ad1bb63d2986bcdaa4fb5189` is present in current production master `2ddaea4b52a5ba1c5bfa20791453de466dbe9269`; production run [46250690062](https://github.com/bossmugen/underlords/actions/runs/46250690062), job `141308011482`, confirms the exact live marker.
+- WIKI dossier `b428f30f5554ade4dcecf5ff347873eeb5bf72fc` and Episode `82cc1eb880966814cf744ababe8e2b6be9084880` are present in the current WIKI Pages deployment. Build [46253400851](https://github.com/bossmugen/underlords-wiki/actions/runs/46253400851) / job `141316514625`; Pages [46253400884](https://github.com/bossmugen/underlords-wiki/actions/runs/46253400884), deploy job `141316662532`, report job `141316725684`; exact `pages_build_version=6168c768fbd58652bfe8853746963976115ef0d5`.
+- This is verification closeout only: no reader bytes changed for Grimlee in Run197. Photo family remains `pending_publication`; two cumulative handoffs remain open and accepted A/B remainder remains unknown / not certified / not zero.
+
 ## Run 183 — 2026-11-29 — Photo Submissions / LEXI entry-context verification + copy repair
 
 - **Full MAIN branch census:** 30 active miner refs (26 `archive-miner/*`, 4 `archive-miner-*`) across 51 tracked identities; 21 recorded refs are absent remotely. All 30 active refs matched `last_seen_sha`; 0 new refs, 0 active SHA mismatches. Five overdue active families remain: Photo Submissions, QOTD Officers, August Reunion, Backroom Deals, and Main HQ. The 21 missing-remote refs remain pending because no current HEAD/intake can be read.

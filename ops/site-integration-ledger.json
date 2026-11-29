@@ -337,5 +337,58 @@
     "episode_route": "/episodes/ansun-nightlife-prelaunch-image-2021/",
     "verifiedAt": "2026-11-29T10:36:21Z",
     "note": "The candidate handoff supplies the 09:03/09:05 timestamps but not message IDs for those two posts; only Mugen's 09:09 opening ID 894617321711210547 is explicit in the linked timeline. Ansun's upload is pre-opening, not an official entry; reference-image status is inferred from adjacency, not an explicit Example Photos label. POSTED BY Ansun only; no maker, photographer, or featured-person credit."
+  },
+  {
+    "id": "photo-grimlee-voice-repair-run184",
+    "finding": "Grimlee's four-round no-caption participation story is verified on both surfaces; this was a copy-quality repair, not a new scene",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Grimlee was quietly in this thing for months",
+    "source_receipt_ids": [
+      "864030989507624960",
+      "872752786582937600",
+      "878410496716443678",
+      "917748209730875403"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/grimlee",
+      "/episodes/grimlee-four-rounds-no-caption-2021"
+    ],
+    "files": [
+      "src/content/people/grimlee.md",
+      "src/data/dossier-snapshots/grimlee.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "integrated_verified_copy_repair",
+    "main_reader_commit": "f216f71aef362f39ad1bb63d2986bcdaa4fb5189",
+    "main_original_workflow_run": 46234836101,
+    "main_original_workflow_job": 141258467679,
+    "main_live_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_current_workflow_run": 46250690062,
+    "main_current_workflow_job": 141308011482,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://underlords.pages.dev/",
+    "wiki_reader_commits": [
+      "b428f30f5554ade4dcecf5ff347873eeb5bf72fc",
+      "82cc1eb880966814cf744ababe8e2b6be9084880"
+    ],
+    "wiki_original_build_runs": [
+      46234837887,
+      46234840289
+    ],
+    "wiki_original_pages_run": 46234840283,
+    "wiki_original_pages_build_version": "82cc1eb880966814cf744ababe8e2b6be9084880",
+    "wiki_current_live_commit": "6168c768fbd58652bfe8853746963976115ef0d5",
+    "wiki_current_build_run": 46253400851,
+    "wiki_current_build_job": 141316514625,
+    "wiki_current_pages_run": 46253400884,
+    "wiki_current_pages_deploy_job": 141316662532,
+    "wiki_current_pages_report_job": 141316725684,
+    "wiki_current_pages_build_version": "6168c768fbd58652bfe8853746963976115ef0d5",
+    "wiki_current_verification": "success_exact_pages_build_version",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T10:40:24Z",
+    "note": "No new A/B. The current MAIN production deployment contains the earlier Grimlee biography; the current WIKI Pages build contains both the dossier and the four-round Episode. This closes the stale pending_verification inventory item without adding duplicate reader prose."
   }
 ]
