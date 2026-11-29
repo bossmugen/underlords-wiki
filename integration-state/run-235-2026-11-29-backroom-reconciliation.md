@@ -40,3 +40,8 @@ The newest text-safe material in the assigned BACKROOM intake was compared again
 - MAIN reader pages changed: none. The Noether biography was already live on the exact verified Cloudflare descendant.
 - WIKI reader pages changed: none. The Noether dossier and structured Episode were already in the exact current Pages build. WIKI integration ledger/state/report only.
 - Consumed SHA updates: none. BACKROOM, QOTD/Officers, Club-Only 2021–2026, and Club-Only 2020 were all already consumed at their current HEADs.
+
+
+## Pass59 Nelph — WIKI surface reconciliation
+
+WIKI's structured Cast dossier `src/data/dossier-snapshots/nelph.md` already includes the October 23, 2021 four-minute `Win or Lose` warning (receipt `901635188013035520`). No WIKI reader edit was needed; its current Pages version `2089ff34fe17855b90eaacf400445a54399353df` includes the dossier (build 46316106864, preview=false Pages deployment 46316106869). The WIKI ledger now records the source and the complementary surface use. MAIN's person-first biography adds the detail; the existing MAIN `events/kahoot` and WIKI `ul-kahoot-2021-three-rounds` entries retain ownership of the Kahoot program and spelling-code fiasco.

@@ -1644,3 +1644,12 @@ The Pass35 Hamcito price-list sequel is now fully verified: MAIN reader `96ae8e8
 Pass60 Moments Side Door and Pass61 Panda/Eos + Candy text-safe material were checked against current MAIN people pages and WIKI Cast/Episode owners; all were already integrated. The WIKI Episode `moments-submission-side-door-2021` remains the structured incident owner; MAIN keeps person-specific story in Ephxs, Reiinnaa, BobaReii, Panda, and Candy biographies. Attachments remain uninspected.
 
 QOTD/Officers checkpoint-first review confirms DyingFox's September 6 handoff is already in both reader biographies; native Officers/Voice remains source-blocked. Club-Only 2021–2026 and 2020 checkpoints were reread; no new deltas. No consumed SHA advanced. BACKROOM remains review_overdue / pending_reconciliation; accepted A/B remainder remains unknown / not certified / not zero.
+
+
+## Run235 follow-up — Pass59 Nelph / Win or Lose four-minute callout
+
+The MAIN biography now folds Nelph's October 23, 2021 four-minute `Win or Lose` warning at Luxury Cruise into her existing action-first announcement story. Source: BACKROOM Pass59 `site-candidates-pass-59.md#Nelph / Nelphie thin profile`; receipt `901635188013035520`.
+
+The WIKI Cast dossier already carried this same claim, so no duplicate WIKI reader prose or separate episode was added. The broader Kahoot chronology and August spelling-code fiasco remain with the existing WIKI Episode `ul-kahoot-2021-three-rounds` and MAIN `events/kahoot`.
+
+MAIN reader commit `cd3a94574044e44f56a770bee6e9da7de57ce04a` passed exact Cloudflare production verification (workflow 46316488563 / job 141514438237; live marker matched). WIKI's current Pages version `2089ff34fe17855b90eaacf400445a54399353df` already includes the Nelph Cast claim (build 46316106864, preview=false deployment 46316106869). The WIKI integration ledger now records this complementary surface use.
