@@ -852,5 +852,88 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T16:38:59Z",
     "note": "The episode keeps Mugen's wrong-photo admission separate from the crop/editor rule: no evidence says her upload mistake was a crop violation. No image creator/capturer/subject attribution was added."
+  },
+  {
+    "id": "backroom-pass09-gilli-mugen-early-care-2026-11-29",
+    "finding": "Mugen's 2020 practical check-ins with Gilli are folded into Gilli's Early UL Cast narrative, showing an early care reversal before Gilli's later public hydration routine.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-09.md, findings-pass-09.md, receipts-pass-09.md",
+    "source_receipt_ids": [
+      759669857268006900,
+      759675893282635800,
+      761202459917680600,
+      761202543971532800
+    ],
+    "publicRoutes": [
+      "/characters/gilli"
+    ],
+    "files": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/gilli.md"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e",
+    "wiki_build_run": 46291625160,
+    "wiki_build_job": 141436295359,
+    "wiki_pages_run": 46291625139,
+    "wiki_pages_build_job": 141436356992,
+    "wiki_pages_deploy_job": 141436467681,
+    "wiki_pages_report_job": 141436526293,
+    "wiki_pages_build_version": "66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T17:49:08Z",
+    "main_reader_status": "existing_main_reader_verified_no_reader_change",
+    "main_reader_live_commit": "035ecfc893f61f6516d65f4261876e6058ce2aad",
+    "main_reader_build_run": 46288969322,
+    "main_reader_build_job": 141427969595,
+    "note": "MAIN already carries the person-level scene; WIKI now uses its own chronological relationship read. No formal hydration-role origin, family/romance inference, or image attribution is added."
+  },
+  {
+    "id": "backroom-pass11-sewer-ten-contest-stakes-2026-11-29",
+    "finding": "The Sewer Ten Episode now connects the Jan. 14 poster-room chaos to the member-facing next-poster promise and judging window.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-11.md, findings-pass-11.md, receipts-pass-11.md",
+    "source_receipt_ids": [
+      793566824985264100,
+      795646309440815100,
+      799298612009369600,
+      799299656525938700,
+      799302512766746600,
+      799305288981151700,
+      799305737062187000,
+      799306348461293600,
+      799306447850045400
+    ],
+    "publicRoutes": [
+      "/episodes/sewer-ten-photoshoot-morning-2021"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/records-events.json#events/photoshoot-contest-2021"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e",
+    "wiki_build_run": 46291625160,
+    "wiki_build_job": 141436295359,
+    "wiki_pages_run": 46291625139,
+    "wiki_pages_build_job": 141436356992,
+    "wiki_pages_deploy_job": 141436467681,
+    "wiki_pages_report_job": 141436526293,
+    "wiki_pages_build_version": "66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T17:49:08Z",
+    "main_reader_status": "existing_main_reader_verified_no_reader_change",
+    "main_reader_live_commit": "035ecfc893f61f6516d65f4261876e6058ce2aad",
+    "main_reader_build_run": 46288969322,
+    "main_reader_build_job": 141427969595,
+    "note": "MAIN already carries the public poster pitch and schedule. The WIKI Episode now connects them to the Jan. 14 meeting. The final poster remains unseen; no final-artifact or creator/captor/featured-person claim is made."
   }
 ]

@@ -1,3 +1,35 @@
+# Run 222 — BACKROOM early-care + Sewer Ten contest-stakes repair — 2026-11-29
+
+## Branch census and intake review
+- Main repository census: **30 active miner branches** (26 `archive-miner/*`, 4 `archive-miner-*`), 51 tracked branch identities including 21 historical refs. Every active branch had a state entry; no missing entries or `last_seen_sha` mismatches.
+- Primary BACKROOM branch: `archive-miner/backroom-deals-2026-08-24`, HEAD / `last_seen_sha` / `last_consumed_sha` `9c143a7c146af4fc90de4b258bee1c848a2818a0`. No new miner delta; this was publication-debt repair.
+- Additional anti-starvation review: `archive-miner-photo-submissions-2021`, HEAD / `last_seen_sha` / `last_consumed_sha` `d45d441f9b14a9d7a9b1d8e5b16c2f0e` (see main branch state for full SHA). Its checkpoint remains exhausted at the current source boundary; no new delta. Publication ownership stays with its assigned integrator.
+
+## Reader repairs
+- **Gilli Cast:** `src/data/character-biographies-gilli.ts` now folds Mugen's 2020-09-26/27 `hydrate bb` and 2020-10-01 `be safe bb` check-ins into Gilli's Early UL story. This gives the later hydration routine a lived early reversal without claiming Mugen created or handed off a formal role.
+- **Sewer Ten Episode:** `src/data/integrator-episodes.ts#sewer-ten-photoshoot-morning-2021` now connects the Jan. 4 public `Could you be the face of Underlords next poster?` pitch and Dec. 29 judging schedule to the Jan. 14 meeting. The public promise and judging window are the stakes; the conversation still ends before the finished poster appears.
+- MAIN already carried the Gilli care scene in `src/content/people/gilli.md` and the poster pitch/schedule in `src/content/records-events.json#events/photoshoot-contest-2021`; no duplicate MAIN prose was added. These are WIKI-only reader repairs because the structured Cast narrative and Episode were missing the respective connective story.
+
+## Sources and reconciliation
+- Pass09: `site-candidates-pass-09.md`, `findings-pass-09.md`, `receipts-pass-09.md`; receipts `759669857268006912`, `759675893282635817`, `761202459917680661`, `761202543971532820`.
+- Pass11: `site-candidates-pass-11.md`, `findings-pass-11.md`, `receipts-pass-11.md`; receipts `793566824985264139`, `795646309440815114`, `799298612009369620`, `799299656525938708`, `799302512766746625`, `799305288981151744`, `799305737062187029`, `799306348461293589`, `799306447850045502`.
+- Audited previously unreferenced candidate handoffs Pass08, 09, 11, 12, 19, 23, 24, 25, 26, 27, and 28 against both readers. The other text-safe material was already represented; uninspected media and unresolved identities remain held.
+- Pass61: Panda's `with my only @Eos` WALTZ entry (receipt `864701966230880266`) and Candy's Lobby-to-WINTER chronology (receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) are already present on MAIN and WIKI. No duplicate added. The raw 2022–2023 War Room ZIP backing is expired/unavailable; that family remains source-blocked.
+- No image was inspected and no MADE BY / CAPTURED BY / FEATURING credit was added.
+
+## Verification
+- WIKI reader commit: `66225db755d3ec0b71d7f6a2aaa21b6e774b5b8e`.
+- Astro build: [46291625160](https://github.com/bossmugen/underlords-wiki/actions/runs/46291625160), job `141436295359`, SUCCESS.
+- GitHub Pages deployment: [46291625139](https://github.com/bossmugen/underlords-wiki/actions/runs/46291625139), build job `141436356992`, deploy job `141436467681`, report job `141436526293`, SUCCESS. `wiki-build` and `wiki-preview` statuses are SUCCESS for the exact reader commit; public URL: https://bossmugen.github.io/underlords-wiki/.
+- MAIN reader files unchanged. Production commit `035ecfc893f61f6516d65f4261876e6058ce2aad` passed [46288969322](https://github.com/bossmugen/underlords/actions/runs/46288969322), job `141427969595`, SUCCESS. Current master `ece2c06fb00560df6cba212cf9827a9f948c9386` is ahead only by archive-intake state, not public reader files.
+
+## Backlog and consumption
+- BACKROOM file-level handoff inventory moves from 45/60 to **56/60 dispositioned** after this audit; **4 file-level handoffs remain**. Distinct accepted A/B candidate remainder remains unknown / not certified / not zero; family remains open and review-overdue.
+- BACKROOM and Photo Submissions `last_consumed_sha` values remain unchanged because both branch HEADs already equal their consumed SHAs. The review timestamps and notes are updated; no family is marked consumed or exhausted.
+- Other overdue branches remain named in the main state: QOTD Officers, August Reunion/Living Ensemble, Main HQ, Photo Submissions, and BACKROOM.
+
+---
+
 ## Run 210 — 2026-11-29 — Main HQ / Torr Table-kun Cast repair
 
 - **Full MAIN branch census:** 138 refs across two pages; 30 active miner branches (26 `archive-miner/*`, 4 `archive-miner-*`), 51 tracked identities, 21 historical refs absent remotely, 0 new active refs / 0 active SHA mismatches. Five overdue families remain: Photo Submissions, QOTD Officers, August Reunion, Backroom Deals, Main HQ.
