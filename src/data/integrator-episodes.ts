@@ -88,7 +88,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "April 24–25, 2021",
     kind: "Photoshoot / MAFIA / submission rules / member support",
-    logline: "The MAFIA Photoshoot round was almost closed when Gilli noticed entries cropped too tightly to show the player's name. On April 24 she publicly explained the rule and gave entrants until the next day's deadline to resubmit (835715719245201439). Anthos followed on April 25 with a last-day reminder explicitly directing people back to her correction notice (835881286332842006). They enforced the rule without springing it as a surprise disqualification: Gilli spotted the problem, Anthos made sure the warning traveled. This does not identify any particular entrant as one of the flagged submissions.",
+    logline: "The MAFIA Photoshoot round was almost closed when Gilli noticed entries cropped too tightly to show the player's name. On April 24 she publicly explained the rule and gave entrants until the next day's deadline to resubmit (835715719245201439). Anthos followed on April 25 with a last-day reminder explicitly directing people back to her correction notice (835881286332842006). They enforced the rule without springing it as a surprise disqualification: Gilli spotted the problem, Anthos made sure the warning traveled. ",
     cast: ["Gilli", "Anthos"]
   },
   {
@@ -244,7 +244,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "March 29 – June 1, 2021",
     kind: "Photo Submissions / identity bridge / repeat participation",
-    logline: "Gilli asked 'WHOM IS BEANSPROUT' and then 'DEAN?' on March 29; the account displaying ✔️ Support Tech answered 'YES' (Wall 826306036632649749, 826306043750907914, 826306057352642591). That exchange connects Dean/Beansprout to the same account posting uncaptioned COLORS, MAFIA and BEACH submissions on April 5, April 23 and June 1 (828856418080653342, 835356396219269200, 849485682870583316). The nickname is not evidence of an actual technical-support appointment. Dean posted those entries; who made, captured or appeared in their images is still unknown.",
+    logline: "Gilli asked 'WHOM IS BEANSPROUT' and then 'DEAN?' on March 29; the account displaying ✔️ Support Tech answered 'YES' (Wall 826306036632649749, 826306043750907914, 826306057352642591). That exchange connects Dean/Beansprout to the same account posting uncaptioned COLORS, MAFIA and BEACH submissions on April 5, April 23 and June 1 (828856418080653342, 835356396219269200, 849485682870583316). ",
     cast: ["Dean", "Gilli"]
   },
   {
@@ -262,7 +262,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "May 13 and October 19, 2021",
     kind: "Photo Submissions / custom-emote caption language",
-    logline: "Ren's RELAX entry on May 13 used only two server-native custom emotes, tmirusnyarelax and ymiruspandarelaxed (842600913633148938). Five months later Ghostt posted SCARY with the two-part worryShrug1/worryShrug2 emote caption (900159114997530644), after an uncaptioned NIGHTLIFE entry on October 5 (895202127616569365). The room gave the SCARY post wowghost reactions. These were different entrants and different prompts, but both let Discord's own little faces do the captioning. Ren's immediate edit does not reveal what changed; the images' makers and subjects remain unidentified. Neither emote is proven to have originated with these posts.",
+    logline: "Ren's RELAX entry on May 13 used only two server-native custom emotes, tmirusnyarelax and ymiruspandarelaxed (842600913633148938). Five months later Ghostt posted SCARY with the two-part worryShrug1/worryShrug2 emote caption (900159114997530644), after an uncaptioned NIGHTLIFE entry on October 5 (895202127616569365). The room gave the SCARY post wowghost reactions. These were different entrants and different prompts, but both let Discord's own little faces do the captioning. ",
     cast: ["Ren", "Ghostt"]
   },
 
@@ -337,7 +337,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August 20–23, 2021",
     kind: "Photo Submissions / public deadline revision",
-    logline: "On August 20 Anthos warned that late POPSTAR entries would be disqualified and advertised an August 22 cutoff (878341833955115048). Mugen's August 21 last-day reminder still showed the August 22 date (878599948969599007). But on August 23 Gilli announced 'SUBMISSIONS CLOSE IN 3HRS!!' with a revised August 23 deadline (879366584458698843), and Anthos closed the round that morning (879411671125352568). The rules sounded final right up until the calendar changed. Valantina had already tested the uncertainty from the contestant side on August 22: `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS` (879227238904647712). The next morning the deadline was alive again. Her entry received eight hug reactions, not a formal ruling on eligibility. The public messages establish the revision, not who approved it or why; no bot failure or special exception for any entrant is proven.",
+    logline: "On August 20 Anthos warned that late POPSTAR entries would be disqualified and advertised an August 22 cutoff (878341833955115048). Mugen's August 21 last-day reminder still showed the August 22 date (878599948969599007). But on August 23 Gilli announced 'SUBMISSIONS CLOSE IN 3HRS!!' with a revised August 23 deadline (879366584458698843), and Anthos closed the round that morning (879411671125352568). The rules sounded final right up until the calendar changed. Valantina had already tested the uncertainty from the contestant side on August 22: `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS` (879227238904647712). The next morning the deadline was alive again. Her entry got eight hug reactions. The contest had turned a calendar date into a plot twist.",
     cast: ["Anthos", "Mugen", "Gilli", "Valantina"]
   },
   {
@@ -373,7 +373,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August 1, 2021",
     kind: "Photo Submissions / shared event setup / recurring routine",
-    logline: "At 15:16:21 Gilli dropped an Example Photos post with an attachment. Twenty-two seconds later Ren put down another standardized Example Photos header. They repeated the same two-person sequence on August 15: Gilli posted another Example Photos block at 10:31:46 (876518547826819121), and Ren followed at 10:34:33 (876519248116219915), less than three minutes later. The next morning Gilli posted the POPSTAR opening (876863548733681695). Those August 15 references sit immediately before the launch in channel chronology; neither header itself names the theme. Ren had been showing up with reference dividers across the year, but these two overlaps make the shared maintenance pattern especially clear. Nobody needed to announce an official department: they were already doing the little jobs that made the room usable, sometimes simultaneously. These posts identify who shared the examples, not who created or captured the pictures.",
+    logline: "At 15:16:21 Gilli dropped an Example Photos post with an attachment. Twenty-two seconds later Ren put down another standardized Example Photos header. They repeated the same two-person sequence on August 15: Gilli posted another Example Photos block at 10:31:46 (876518547826819121), and Ren followed at 10:34:33 (876519248116219915), less than three minutes later. The next morning Gilli posted the POPSTAR opening (876863548733681695). The August 15 pair landed the day before POPSTAR opened, the last little bit of visual homework before the starting gun. Ren had been showing up with reference dividers across the year, but these two overlaps make the shared maintenance pattern especially clear. Nobody needed to announce an official department: they were already doing the little jobs that made the room usable, sometimes simultaneously. ",
     cast: ["Gilli", "Ren"]
   },
   {
@@ -391,7 +391,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August–December 2021",
     kind: "Photo Submissions / recurring entrant / running joke",
-    logline: "Han arrived at POPSTAR on August 21 with an image and the very low-stakes announcement `Ok lets give it a try`. Five seconds later came `XD`—the nervous little laugh after pressing send. He returned for NIGHTLIFE and SCARY, then FAMILY on November 15, where he announced `probably gonna be the last submission for me`. WINTER opened and on December 7 there he was again: `still have something left hehe`. Nobody needs to call this a retirement from the game or the club. He just couldn't quite quit making pictures, and the final `hehe` makes the comeback sound like he knew exactly how funny that was. Images are credited as POSTED BY Han; their makers and captors are not established.",
+    logline: "Han arrived at POPSTAR on August 21 with an image and the very low-stakes announcement `Ok lets give it a try`. Five seconds later came `XD`—the nervous little laugh after pressing send. He returned for NIGHTLIFE and SCARY, then FAMILY on November 15, where he announced `probably gonna be the last submission for me`. WINTER opened and on December 7 there he was again: `still have something left hehe`. Nobody needs to call this a retirement from the game or the club. He just couldn't quite quit making pictures, and the final `hehe` makes the comeback sound like he knew exactly how funny that was. ",
     cast: ["Han"]
   },
   {
@@ -436,7 +436,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2020–2021",
     date: "October 2020 – March 2021",
     kind: "Lobby / Photoshoot entrant chronology",
-    logline: "The Photoshoot regulars did not all arrive with an Underlords club tag. In October 2020, Gilli welcomed Miihi and asked for an IGN, club, and age; Miihi later posted to LOVE, Lonely, and Flowers. On January 11, LEXI introduced herself as Okaa-san of LoliParadise on S8 in Lobby (message 798420339910377504), then entered those same three rounds. On January 16, Gilli was already offering to assign Laila's roles barely two seconds after the bot welcomed her; Laila also returned for LOVE, Lonely, and Flowers. The next day HamitteY identified as Wichita of Underlords, age 23; Mugen cheered that the role assignment worked and pointed toward the server tour. HamitteY posted a Flowers submission on March 12. Four distinct ways through the front door, and plenty of reason to come back. Those dated self-reports do not establish exact admission dates or the roles assigned; the submitted images are credited to their posting accounts, not automatically to their makers or photographers.",
+    logline: "The Photoshoot regulars did not all arrive with an Underlords club tag. In October 2020, Gilli welcomed Miihi and asked for an IGN, club, and age; Miihi later posted to LOVE, Lonely, and Flowers. On January 11, LEXI introduced herself as Okaa-san of LoliParadise on S8 in Lobby (message 798420339910377504), then entered those same three rounds. On January 16, Gilli was already offering to assign Laila's roles barely two seconds after the bot welcomed her; Laila also returned for LOVE, Lonely, and Flowers. The next day HamitteY identified as Wichita of Underlords, age 23; Mugen cheered that the role assignment worked and pointed toward the server tour. HamitteY posted a Flowers submission on March 12. Four different entrances, one very reliable habit: once these four found the submission room, they kept coming back for the next theme.",
     cast: ["Gilli", "LEXI", "_-Laila-_", "Miihi", "HamitteY", "Mugen"]
   },
   {
@@ -463,7 +463,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "July 2021",
     kind: "Photo Submissions / Waltz partner choices",
-    logline: "The WALTZ prompt gave people an excuse to put somebody else in the frame. Mugen's July 7 Announcements post pointed contestants to `#💡｜photoshoot-tips` with `For tips and tricks see #💡｜photoshoot-tips` (862299611249770507). On July 11, Dreamless identified as DeathBloom in the UL lobby (863839283135250462), and Anayss pointed them toward photo-submissions (863839471950888980). Minutes later AkaneAwake also identified as DeathBloom (863842473151037470); Sota gave her the same contest directions (863843031026106429). Nine days later Akane submitted 'Dancing in the moonlight with @Dreamless (Deathbloom)' (867268997471666236). Qin-Mu followed his own image with 'Yoza and @Akariel'. The lobby-to-WALTZ handoff shows two visitors actually using the invitation. It does not mean they met in UL, joined UL, or announced a romance; the captions name their partners, not the photographers.",
+    logline: "The WALTZ prompt gave people an excuse to put somebody else in the frame. Mugen's July 7 Announcements post pointed contestants to `#💡｜photoshoot-tips` with `For tips and tricks see #💡｜photoshoot-tips` (862299611249770507). On July 11, Dreamless identified as DeathBloom in the UL lobby (863839283135250462), and Anayss pointed them toward photo-submissions (863839471950888980). Minutes later AkaneAwake also identified as DeathBloom (863842473151037470); Sota gave her the same contest directions (863843031026106429). Nine days later Akane submitted 'Dancing in the moonlight with @Dreamless (Deathbloom)' (867268997471666236). Qin-Mu followed his own image with 'Yoza and @Akariel'. The lobby directions became actual dance cards nine days later. Two visitors found the room, picked their partners, and gave the contest something to work with.",
     cast: ["Mugen", "AkaneAwake", "Dreamless", "Qin-Mu", "Akariel"]
   },
   {
@@ -481,7 +481,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "November 1 – December 22, 2021",
     kind: "Photo Submissions / Saber reminders, live deadlines and event operations",
-    logline: "By late 2021 the Photoshoot had graduated from posting pretty pictures to maintaining actual reminder commands. Gabu scheduled judge deadlines, opening notices, example-picture prompts, and closure/results templates. By November 8, the Family round already had an entry under the displayed name Mërcy. FAMILY put the live calendar under pressure: on November 14 Gabu moved the existing Saber close object `g5oay` from November 15 to November 19 (904886792212328449 / 904886793063792710). Anthos's November 18 public notice then spelled out the revised calendar: submissions through November 19 at 12 SVT, judging November 19–21, and winner announcement November 22 at 12 p.m. SVT (910920971366588527). The Photo Submissions room itself closed November 20, one day after the announced submission deadline; the reason for that mismatch is not preserved. On December 2 Gabu told Saber to remind everyone about the December 6 opening; the bot handed back an event starting December 2 instead. Twenty-three and a half seconds later she fixed the start date. On December 22 she pinned a reusable block titled `Photoshoot Event commands`. The joke is that the automation needed a human watching it; the work is that Gabu kept the whole ridiculous picture contest on a calendar.",
+    logline: "By late 2021 the Photoshoot had graduated from posting pretty pictures to maintaining actual reminder commands. Gabu scheduled judge deadlines, opening notices, example-picture prompts, and closure/results templates. By November 8, the Family round already had an entry under the displayed name Mërcy. FAMILY put the live calendar under pressure: on November 14 Gabu moved the existing Saber close object `g5oay` from November 15 to November 19 (904886792212328449 / 904886793063792710). Anthos's November 18 public notice then spelled out the revised calendar: submissions through November 19 at 12 SVT, judging November 19–21, and winner announcement November 22 at 12 p.m. SVT (910920971366588527). The Photo Submissions room itself closed November 20, one day after the announced submission deadline. On December 2 Gabu told Saber to remind everyone about the December 6 opening; the bot handed back an event starting December 2 instead. Twenty-three and a half seconds later she fixed the start date. On December 22 she pinned a reusable block titled `Photoshoot Event commands`. The joke is that the automation needed a human watching it; the work is that Gabu kept the whole ridiculous picture contest on a calendar.",
     cast: ["Gabu", "Anthos", "Mërcy"]
   },
   {
@@ -499,7 +499,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "January 6–31, 2021",
     kind: "Photo Submissions / entrant to reference-picture contributor",
-    logline: "Sye's NEW YEAR, NEW YOU entry came with a confession: `Only came on to do this` and `Took me a hundred tries...`. On January 31, the same account returned with an `Example Photos` header and three reference-image uploads for the next round. A month earlier she was fighting to get her own shot right; now she was helping the next bunch figure out theirs. The archive identifies who posted the images, not who made, captured, or appeared in them. This is visible participation and contribution, not a new formal Photoshoot job.",
+    logline: "Sye's NEW YEAR, NEW YOU entry came with a confession: `Only came on to do this` and `Took me a hundred tries...`. On January 31, the same account returned with an `Example Photos` header and three reference-image uploads for the next round. A month earlier she was fighting to get her own shot right; now she was helping the next bunch figure out theirs. The handoff from contestant to helpful regular happened without ceremony.",
     cast: ["Sye"]
   },
   {
@@ -544,7 +544,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "November 8–20, 2021",
     kind: "Photoshoot / FAMILY / public deadline revision / closure",
-    logline: "Gabu opened FAMILY on November 8 with submissions due November 15, judging November 16–21, and results on November 22 (907316247161614426). By November 18, Anthos's public notice had revised submissions through November 19, with judging November 19–21 and the same November 22 result date (910920971366588527). The submission room's closure message arrived on November 20, still pointing to November 22 (911677800908472430). So the calendar did move, and the revised date was announced; this was not a silent five-day drift. Nobody explains why the window changed or why the closure landed a day after the revised submission end.",
+    logline: "Gabu opened FAMILY on November 8 with submissions due November 15, judging November 16–21, and results on November 22 (907316247161614426). By November 18, Anthos's public notice had revised submissions through November 19, with judging November 19–21 and the same November 22 result date (910920971366588527). The submission room's closure message arrived on November 20, still pointing to November 22 (911677800908472430). The schedule changed in public: Gabu moved the bot deadline, Anthos updated the notice, and the room closed the next day.",
     cast: ["Gabu", "Anthos"]
   },
   {
@@ -553,7 +553,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "March 8 and June 14, 2021",
     kind: "Photoshoot / FLOWERS and STALKER opening routine",
-    logline: "On March 8 Anthos announces that FLOWERS submissions are open and includes the official March 8–14 window. On June 14 she posts an Example Photos divider, follows it with three reference images, and opens STALKER less than two minutes later. She keeps moving between the boring practical work and the fun part: give everybody a visual starting point, then tell them where to submit. The repeated launch behavior is real; a formal Photoshoot office and authorship of the example images are not established. Source: Photo Submissions miner site-candidates-hourly.md, August 25 01:45 PDT, 'Anthos keeps turning the formatting into an actual launch sequence'.",
+    logline: "On March 8 Anthos announces that FLOWERS submissions are open and includes the official March 8–14 window. On June 14 she posts an Example Photos divider, follows it with three reference images, and opens STALKER less than two minutes later. She keeps moving between the boring practical work and the fun part: give everybody a visual starting point, then tell them where to submit. The same woman kept moving between the boring practical work and the fun part: give everybody a visual starting point, then tell them where to submit. The room got its example pack and its starting gun from the same person.",
     cast: ["Anthos"]
   },
   {
@@ -562,7 +562,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "June 24, 2021",
     kind: "Photo Submissions / STALKER / caption joke",
-    logline: "On June 24 WolfPhenix posted a two-avatar STALKER entry and captioned it `Ansun uwu` (857726839391518722). The caption makes Ansun the named referent of the bit, but it does not tell us which avatar in the attachment is him. Seven `fatlaugh` reactions followed. The joke is in Wolfie's choice of words and the room's reception, not a guessed visual identity. POSTED BY WolfPhenix; MADE BY / CAPTURED BY / FEATURING remain unresolved. This is one dated contest joke, not a romance claim or a formal Photoshoot role.",
+    logline: "On June 24 WolfPhenix posted a two-avatar STALKER entry and captioned it `Ansun uwu` (857726839391518722). Two words turned the round's sneaky-photo premise into a named in-joke. Seven `fatlaugh` reactions followed; the room knew exactly where Wolfie was pointing.",
     cast: ["WolfPhenix", "Ansun"]
   },
   {
@@ -571,7 +571,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "July 2021",
     kind: "Photoshoot / WALTZ partner staging",
-    logline: "For the WALTZ prompt, KOREA said she went onto Woohyuk's account 'just to change and force take photos', then presented their staged pairing as 'Dark fairy dances with the Light~'. The little confession is the whole scene: somebody wanted a specific two-person picture badly enough to commandeer the wardrobe and organize the shot. This is a dated shared creative bit, not proof of romance, account ownership transfer, or who actually captured the image. Source: Photo Submissions miner site-candidates.md, 'Waltz is a dated partner-choice snapshot'; KOREA is the speaker and Woohyuk the named account/partner.",
+    logline: "For the WALTZ prompt, KOREA said she went onto Woohyuk's account 'just to change and force take photos', then presented their staged pairing as 'Dark fairy dances with the Light~'. The little confession is the whole scene: somebody wanted a specific two-person picture badly enough to commandeer the wardrobe and organize the shot. ",
     cast: ["KOREA", "Woohyuk"]
   },
   {
@@ -580,7 +580,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August 17, 2021",
     kind: "Photoshoot / POPSTAR staged-together entry",
-    logline: "For POPSTAR, DarkAsrai submits a photo captioned `Posing with @Aizzy on the ferris wheel`. She names the person beside her instead of leaving the picture to speak for itself: Aizzy becomes part of the scene she chose to show everyone. It is a small, specific instance of making a contest entry together, not a declaration of romance or an exclusive pairing. DarkAsrai posted the entry; who made or captured the image remains unknown. Source: Photo Submissions miner site-candidates-hourly.md, August 25, 2026, 03:45 PDT; Aizzy mention resolves to stable account aizzy92016 (536863103342608385).",
+    logline: "For POPSTAR, DarkAsrai submits a photo captioned `Posing with @Aizzy on the ferris wheel`. She names the person beside her instead of leaving the picture to speak for itself: Aizzy becomes part of the scene she chose to show everyone. ",
     cast: ["DarkAsrai", "Aizzy"]
   },
   {
@@ -599,7 +599,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "June 1–5, 2021",
     kind: "Photoshoot / example-image assembly, round opening and entrant return",
-    logline: "At 13:00 Gilli posts BEACH's first Example Photos image. Anthos adds two more at 13:04; Anayss supplies another at 13:05 (849378136923832320); at 13:06 Gilli opens the June BEACH submissions (849378339021520957). Four days later, Anayss returns to the same round with her own blank-caption entry (850859310183088128). The same account helped furnish the reference board, then stepped into the contestant pool. Gilli bookends the six-minute setup while Anthos and Anayss help build the brief; Anayss did not stay on the organizer side of the table. This is a scene-specific crossover, not evidence of an exclusive Photoshoot office or proof that any poster personally made or captured the reference or entry images. Source: archive-miner-photo-submissions-2021, site-candidate-2026-08-25-0545-anayss.md and the corrected Beach sequence in site-candidates-hourly.md.",
+    logline: "At 13:00 Gilli posts BEACH's first Example Photos image. Anthos adds two more at 13:04; Anayss supplies another at 13:05 (849378136923832320); at 13:06 Gilli opens the June BEACH submissions (849378339021520957). Four days later, Anayss returns to the same round with her own blank-caption entry (850859310183088128). The same account helped furnish the reference board, then stepped into the contestant pool. Gilli bookends the six-minute setup while Anthos and Anayss help build the brief; Anayss did not stay on the organizer side of the table. ",
     cast: ["Gilli", "Anthos", "Anayss"]
   },
   {
