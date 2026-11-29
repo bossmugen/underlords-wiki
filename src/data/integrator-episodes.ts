@@ -752,7 +752,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "September 16, 2021",
     kind: "Photo Submissions / Festival",
-    logline: "Persephone posted a Festival attachment (888298487588990997), then 17 seconds later supplied the separate follow-up `my submission ^^ sorry if it’s not perfect lol` (888298560267886622). The smiley and trailing laugh soften an apology nobody had asked for yet. She had also entered Flowers in March (818477226198433834), but the two posts do not establish a broader personality change. The follow-up is SAID BY Persephone, the images are POSTED BY her, and image creation, capture, and depicted subjects remain unassigned.",
+    logline: "Persephone’s FESTIVAL picture lands first. Seventeen seconds later she follows it with a separate message: `my submission ^^ sorry if it’s not perfect lol`. The `^^` and `lol` cushion a worry nobody had voiced for her; the imaginary judges are getting a head start. She had already entered FLOWERS in March, and by September she was still putting work in front of the room—then rushing back to soften the landing.",
     cast: ["Persephone"]
   },
   {
