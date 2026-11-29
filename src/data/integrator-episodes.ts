@@ -1212,4 +1212,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "After the September voice-twin joke had multiplied Anthos into a crowd, Ansun swung it back toward singularity: `we are one being`, then `anthus` and `anthun anthos ansun anthsous` (773958556595912794, 773958573129465866, 773958657640628254). Anthos posted a We Are Groot Tenor (773958700742082570); Snow proposed `ANthos and Ansun = Anus?` (773961742509801483), and Ren replied with `:pepe_exit:` (773961819113914379). The joke moved from multiplication to recombination; Snow's portmanteau was a one-off, not a durable alias, and Anthos and Ansun remained distinct people.",
     cast: ["Anthos", "Ansun", "Snow", "Ren"]
   },
+  {
+    id: "nemo-kirk-franklin-wall-2022",
+    title: "The Kirk Franklin Hearing: Daya Says Namo Sang It",
+    season: "2022",
+    date: "November 18, 2022",
+    kind: "Wall / music / peer recollection",
+    logline: "Gilli discovers that Rummy and Kiro do not know Kirk Franklin and asks the room as if this is a cultural emergency. Kiro answers, "Nope—". Daya cuts in with "YES NAMO SANG IT", pulling Nemo into the argument as the person she remembers singing. The song stays unnamed; Daya's correction is the punchline.",
+    cast: ["Nemo", "Gilli", "Rummy", "Kiro", "Daya"]
+  },
 ];
