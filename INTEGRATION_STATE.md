@@ -1,5 +1,17 @@
 # Underlords Wiki Integration State
 
+## Run178 — 2026-11-29 — BACKROOM POPSTAR deadline revision; WIKI owner already present
+
+- **Source branch:** `archive-miner/backroom-deals-2026-08-24`; HEAD / `last_seen_sha` / `last_consumed_sha` `9c143a7c146af4fc90de4b258bee1c848a2818a0`. No miner delta; this was accepted-candidate publication-debt repair, not raw-archive re-mining.
+- **Exact source candidate:** `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-13.md#POPSTAR — late entries will be disqualified → actually, deadline moved`; supporting `findings-pass-13.md` and `receipts-pass-13.md`.
+- **Receipts:** `878341833955115048` (Anthos Aug. 20 cutoff + late-entry warning), `878599948969599007` (Mugen Aug. 21 last-day reminder still showing Aug. 22), `879366584458698843` (Gilli Aug. 23 countdown with Aug. 23 noon SVT), `879411671125352568` (Anthos close).
+- **WIKI comparison:** `src/data/integrator-episodes.ts#popstar-deadline-moved-2021` already contains the structured Aug. 20–23 Episode. `src/data/dossier-snapshots/persephone.md` already carries the Festival apology scene and the 2026 reunion return. No duplicate WIKI reader prose or Episode was added.
+- **MAIN comparison:** `src/content/records-events.json#events/photoshoot-contest-2021` lacked the deadline-change scene; `src/content/people/gilli.md` already described her Photo Submissions operations but not the Aug. 23 countdown. MAIN repaired both owners in commits `b9f2b3ed2f53ea7e7d511da643a0b0bad646e66d` and `2092546245d78fd490bfa55a18d1c73245e5eeeb`. The exact production run is being verified before the inventory is marked integrated.
+- **Surface choice:** MAIN-only reader edit. WIKI's structured Episode already supplied the searchable reference view; its Cast dossiers did not need another copy of the same event.
+- **WIKI verification before this state update:** current main `b3327aa6ffc40870b8c2db9c3a6163161ed7c80e` passed Astro build [46226123266](https://github.com/bossmugen/underlords-wiki/actions/runs/46226123266) and Pages preview [46226123221](https://github.com/bossmugen/underlords-wiki/actions/runs/46226123221), both SUCCESS, exact `pages_build_version` `b3327aa6ffc40870b8c2db9c3a6163161ed7c80e`. This Run178 ledger/state-only descendant requires its own build/preview verification.
+- **Ledger:** `ops/site-integration-ledger.json` now records `backroom-popstar-deadline-moved-2021` as integrated on the existing Episode route. No WIKI reader source changed.
+- **Consumption:** no branch cursor advance; BACKROOM remains open, review-overdue, and pending reconciliation. The 44/60 file-level remainder is retained until the full 60-file inventory is reconciled; distinct accepted A/B remainder remains unknown / not certified / not zero.
+
 ## Run176 — 2026-11-29 — Photo Submissions cross-surface verification; no new reader gap
 
 - **Assigned source:** `archive-miner-photo-submissions-2021`; intake `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/`; HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint read first; both cumulative candidate handoffs, integration state, open questions, manifest, receipt/media indexes, and the exact Sye candidate were rechecked directly on the miner branch. No miner delta and no raw archive re-mining.
