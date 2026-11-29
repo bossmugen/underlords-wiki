@@ -1,6 +1,6 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 141 — 2026-11-28 — Photo Submissions publication-debt recheck](#run-141--2026-11-28--photo-submissions-publication-debt-recheck).
+Latest detailed run: [Run 161 — 2026-11-29 — Snow's self-file speedrun (MAIN-only reader repair)](#run161--2026-11-29--snows-self-file-speedrun-main-only-reader-repair).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
 
