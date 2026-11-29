@@ -264,6 +264,14 @@ claims:
       - label: "August Reunion · Anthos DM screenshot · Screenshot_20260814_122309_Discord-639427c8d08d83f6.jpg"
     note: "The stills are visually matching, but the underlying GIF/embed metadata is absent. Mugen is SENT BY; do not claim binary identity or identify the featured person, maker, or capturer."
 
+  - text: "Late on September 26, 2020, Gilli said her headache had survived sleep; just after midnight on September 27, Mugen replied `hydrate bb`. On October 1, she answered `be safe bb` twenty seconds after Gilli said she was driving to work."
+    evidence: "archive-confirmed"
+    date: "2020-09-26 – 2020-10-01"
+    sources:
+      - label: "Club Only · Gilli headache / Mugen reply · 759669857268006912 / 759675893282635817"
+        href: "/channels/club-only"
+      - label: "Club Only · Gilli driving / Mugen reply · 761202459917680661 / 761202543971532820"
+        href: "/channels/club-only"
 relatedPeople:
   - "dean"
   - "key"
@@ -276,6 +284,7 @@ relatedPeople:
   - "hyaluna"
   - "snow"
   - "gabu"
+  - "gilli"
   - "ren"
   - "sye"
   - "aeshleen"
