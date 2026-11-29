@@ -288,5 +288,54 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/characters/lexi/",
     "verifiedAt": "2026-11-29T10:08:30Z",
     "note": "The two named candidate files were already represented in reader copy; this run closes their current build/deploy verification and repairs LEXI's visible voice. MAIN remains the fuller biography; WIKI is structured reference. No new factual claim, Episode, role, relationship label, or image attribution. Age remains withheld; LEXI's Jan 11 club/server self-report is not projected into a later membership transition; Laila/Miihi self-ID remains unresolved; affection is not upgraded to romance."
+  },
+  {
+    "id": "photo-ansun-nightlife-prelaunch-run197",
+    "finding": "Ansun's October 4 NightLife pre-opening image folded into his WIKI visual-preparation story and a searchable Episode",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md#Ansun also appears in the NightLife pre-launch image sequence — but keep the yellow tape on it",
+    "source_receipt_ids": [
+      "894617321711210547"
+    ],
+    "source_timestamp_notes": [
+      "2021-10-04 09:03 — Mugen's known NightLife sample",
+      "2021-10-04 09:05 — Ansun posts a blank-caption image",
+      "2021-10-04 09:09 — Mugen opens NightLife Magazine"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ansun",
+      "/episodes/ansun-nightlife-prelaunch-image-2021"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/ansun.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_path": "src/content/people/ansun.md",
+    "main_reader_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_workflow_run": 46250690062,
+    "main_workflow_job": 141308011482,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_live_url": "https://underlords.pages.dev/",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/dossier-snapshots/ansun.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_reader_commit": "456a4f19ae39bc4de28f6dd4e83538eadff7005f",
+    "wiki_build_run": 46253076685,
+    "wiki_build_job": 141315481457,
+    "wiki_pages_run": 46253076679,
+    "wiki_pages_build_job": 141315481510,
+    "wiki_pages_deploy_job": 141315595199,
+    "wiki_pages_report_job": 141315661022,
+    "wiki_pages_build_version": "456a4f19ae39bc4de28f6dd4e83538eadff7005f",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "episode_route": "/episodes/ansun-nightlife-prelaunch-image-2021/",
+    "verifiedAt": "2026-11-29T10:36:21Z",
+    "note": "The candidate handoff supplies the 09:03/09:05 timestamps but not message IDs for those two posts; only Mugen's 09:09 opening ID 894617321711210547 is explicit in the linked timeline. Ansun's upload is pre-opening, not an official entry; reference-image status is inferred from adjacency, not an explicit Example Photos label. POSTED BY Ansun only; no maker, photographer, or featured-person credit."
   }
 ]
