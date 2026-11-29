@@ -1447,3 +1447,16 @@ Photo remains `review_overdue / pending_publication`; no consumed SHA advances a
 - Consumed SHA updates: none. WIKI reader paths changed: none; WIKI state/ledger only.
 
 - Run228 WIKI ledger validation follow-up: build on `6ddc0578d3d4b025ea82e93c3a258ab20ccf6c6c` failed because the `files` field included an `#episode` fragment. Corrected to real repository paths and the canonical Episode ID/route in ledger commits `069bdebb6c74b46b293cd7bd3d0fbfad2eaee4b0` and `43069c5443dd688de0581bdcfa3cb40b515a6b29`. Final WIKI build `46302533821` / job `141470461278` and Pages deployment `46302533862` / job `141470602734` succeeded; `preview=false`; exact Pages build version `43069c54`. This was metadata-only; no WIKI reader content changed.
+
+
+## Run 230 — 2026-11-29 — Main HQ / August Reunion repair
+
+See [`integration-state/run-230-2026-11-29-main-hq-slice-consent-gabu.md`](integration-state/run-230-2026-11-29-main-hq-slice-consent-gabu.md) for source files, receipt IDs, cross-surface decisions, build/deploy run IDs, and remaining candidate counts.
+
+Gabu's October 26, 2020 Alabama/Tumbleweed callback is now a structured WIKI Cast claim and a callback in the existing Tumbleweed Episode, Alabama Running Gag, and Quotes. MAIN carries the person-first biography and Running Bits story. The 06:45 Slice photo consent/removal rule was intentionally MAIN-only: WIKI's existing Slice location dossier already carries the exact three-part boundary. Snow and Baby Lyssa from the 05:45 handoff, and ShiyaX from the 06:45 handoff, were already represented; no duplicate prose was added.
+
+The prior Gabu pending-verification item was missing from both current readers and is now repaired. The separate Alabama image attachment remains individually source-blocked because its binary is absent from the miner branch tree and no Reply edge connects it to the label. Rooks's target and ShiyaX's Koi identity remain unresolved; no literal relationship is inferred.
+
+MAIN production: reader commit `6af9c1fb52a7fe31599b1e5021ca4a51346a6110`, workflow `46305096914` / job `141478515902`, exact live marker success. WIKI: reader commit `9bf6a0422dd467c4573b6a8b9f9a48d8b666e0f1`, build `46305521798` / job `141479851764`, Pages deploy `46305521868` / job `141480003665`, exact `pages_build_version` success.
+
+Full census: 30 active miner refs (26 slash, 4 hyphen), 51 tracked identities, 21 historical refs absent remotely, no new or advanced active heads. No consumed SHA advanced. Five overdue families remain. August has 26 file-level handoffs remaining; Main HQ has 26. Distinct accepted A/B remainder is unknown / not certified / not zero.
