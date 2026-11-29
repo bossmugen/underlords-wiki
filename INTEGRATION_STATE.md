@@ -1,3 +1,30 @@
+# Run 231 — Main HQ Platelet exemption repair — 2026-11-29
+
+## Reader repair
+- MAIN's Platelets role page now carries the September 8 Wall exemption exchange and Gilli's September 18 “Warm milk for the Platelets” countdown.
+- WIKI's Running Gags index records the category's own hospitality joke, and Featured Quotes indexes Rich's “She might had said kids are but not the platelets” line. This is a reference entry, not a second copy of the MAIN narrative.
+- Source: Main HQ 07:45 candidate/findings/receipt handoffs; receipts 885197878774071326, 885197919995695224, 885224143107268638, 885224285118025798, 888933641521070082.
+
+## Dedupe and holds
+- Noether/HamitteY's February dessert war and July 7 Anayss recognition were already on MAIN Noether and WIKI Noether/HamitteY. No duplicate.
+- The 07:45 Slice consent counterrail was already integrated in Run230.
+- Akariel's “my ign is still Zyrcant” self-ID conflicts with the hard Akariel ≠ Zyrcant lock. No alias merge or public identity edit.
+- The five-cent auction attachment 861035395004235797 remains individually source-blocked because its binary was not available for inspection.
+
+## Verification
+- WIKI reader commit: 7e770d11379236305a884765afd98eea9b1cc231.
+- Astro build: 46307345858 / job 141485613208 — SUCCESS.
+- Pages deployment: 46307345926; deploy job 141485750655 and report job 141485810955 — SUCCESS.
+- Exact pages_build_version: 7e770d11379236305a884765afd98eea9b1cc231.
+- Live URL: https://bossmugen.github.io/underlords-wiki/
+
+## Assigned-family status
+- Main HQ file-level handoffs: 24/47 remain. August Reunion: 26/27 remain. Total: 50 file-level handoffs; distinct accepted A/B remainder remains unknown / not certified / not zero.
+- No miner consumed SHA advanced. Branch HEADs already equalled their consumed SHAs; five review-overdue families remain open.
+- Full run report: integration-state/run-231-2026-11-29-main-hq-platelet-exemption.md.
+
+---
+
 # Run 227 — BACKROOM Pass09 Mugen-side care repair — 2026-11-29
 
 ## Branch census and review
