@@ -1009,3 +1009,17 @@ Final reader commit: `8dc1c8339fcb26e2719d9ca20d395e6e2d43755b` (supersedes the 
 Exact holds: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; uninspected original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 
 Photo remains `review_overdue / pending_publication`; no consumed SHA advances and no family-level completion is claimed.
+
+
+
+## Run184 — 2026-11-29 — Photo Submissions / Grimlee voice repair (verification pending)
+
+- **Source branch:** `archive-miner-photo-submissions-2021`, HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint-first review; no miner delta and no raw archive re-mining.
+- **Exact candidate:** `site-candidates-hourly.md`, heading “Grimlee was quietly in this thing for months”. Receipts: `864030989507624960`, `872752786582937600`, `878410496716443678`, `917748209730875403`.
+- **MAIN:** `src/content/people/grimlee.md` received a person-first copy cleanup and the exact `Petty Crimes` section casing. Reader commit `f216f71aef362f39ad1bb63d2986bcdaa4fb5189`.
+- **WIKI:** `src/data/dossier-snapshots/grimlee.md` now keeps the structured Cast/Episodes treatment without visible source-housekeeping or uninspected-media caveats. `src/data/integrator-episodes.ts#grimlee-four-rounds-no-caption-2021` has a revised title/kind/logline and no “quiet participation” personality inference. Dossier commit `b428f30f5554ade4dcecf5ff347873eeb5bf72fc`; Episode commit `82cc1eb880966814cf744ababe8e2b6be9084880`.
+- This was a **copy-quality repair of an already represented scene**, not a new A/B finding. MAIN's existing Photo Submissions override already carries the NightLife live-rule patch; no duplicate event text was added.
+- **Verification is pending:** source rereads confirm the exact changes, but the connector returned empty combined-status lists and exposes PR-triggered workflow runs only; push-triggered Actions runs and the live Pages/Cloudflare commit could not be queried from this runtime. No build/deploy success is claimed. Keep the publication inventory item pending verification and do not advance the Photo miner consumed SHA until build and live deployment are confirmed.
+- **Photo family remains open:** 28/28 named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered / 16 workflow-verified / 3 source/provenance-blocked / 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs remain open; distinct accepted A/B remainder unknown / not certified / not zero.
+- **Anti-starvation:** Club-Only 2021–2026 and Club-Only 2020 checkpoint-first candidate reviews found no new delta; their current HEADs equal consumed SHAs. Eleven locked 2021–2026 A/B findings retain existing owners; Danny/Carlene/B-chan remain with their assigned owner; Feli↔Mugs remains unresolved.
+- **Full census:** 30 active miner refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent remotely, 0 newly discovered, 0 advanced; five review-overdue families remain. No consumed SHA advanced.
