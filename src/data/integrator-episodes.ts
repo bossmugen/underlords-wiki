@@ -1203,4 +1203,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "Ansun calls Eos Marian's panda caretaker; Rich later tells Eos to punish a panda, and Eos summons Marian. A February wrong-account post gets Marian shamed before Eos admits the keyboard mistake. Then come Marian's twentieth-ish proposal, Eos's 'our two childs', Marian's grammar correction, and a June divorce accusation answered with a three-image counter-dossier and 'this ain't even half of the examples' (895137435250483220, 918742281765388299, 918743884102774794, 938190315821600779, 938190330413596712, 938190426274430977, 938190544952242227, 975219645227352114, 981408788689076244, 981408935955271710, 986464820192768091). This is UL fake-household play, not literal marriage, children, or guardianship.",
     cast: ["Eos", "Marian Kage", "Ansun", "Rich"]
   },
+  {
+    id: "anthos-ansun-one-being-recombination-2020",
+    title: "One Being, Four Names, One Exit",
+    season: "2020",
+    date: "November 5, 2020",
+    kind: "Wall / Anthos–Ansun voice-twin running gag / name-compression",
+    logline: "After the September voice-twin joke had multiplied Anthos into a crowd, Ansun swung it back toward singularity: `we are one being`, then `anthus` and `anthun anthos ansun anthsous` (773958556595912794, 773958573129465866, 773958657640628254). Anthos posted a We Are Groot Tenor (773958700742082570); Snow proposed `ANthos and Ansun = Anus?` (773961742509801483), and Ren replied with `:pepe_exit:` (773961819113914379). The joke moved from multiplication to recombination; Snow's portmanteau was a one-off, not a durable alias, and Anthos and Ansun remained distinct people.",
+    cast: ["Anthos", "Ansun", "Snow", "Ren"]
+  },
 ];

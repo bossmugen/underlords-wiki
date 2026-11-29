@@ -197,6 +197,14 @@ claims:
       - label: "QOTD · Cele / Anthos · 935934802866081802, 942206834633244733, 942212157448257588, 942212816889323590, 1090413235636805652"
         href: "/archive/qotd"
     note: "The adoption/daycare language is a recurring joke, not literal kinship or abandonment."
+  - text: "On November 5, 2020, Ansun turned the Anthos/Ansun voice-twin joke from multiplication toward recombination: `we are one being`, followed by `anthus` and `anthun anthos ansun anthsous`; Anthos posted a We Are Groot Tenor, Snow proposed `ANthos and Ansun = Anus?`, and Ren answered with `:pepe_exit:`."
+    evidence: "archive-confirmed"
+    date: "2020-11-05"
+    sources:
+      - label: "Wall · 2020-11-05 · 773958556595912794 / 773958573129465866 / 773958657640628254 / 773958700742082570 / 773961742509801483 / 773961819113914379"
+        href: "/channels/wall"
+    note: "Anthos POSTED the imported Tenor; no claim that she made it. Snow's portmanteau is a one-off joke, not a durable alias; the two people remain distinct."
+
 antiFanon:
   - "The adoption/daycare/milk language with Cele is a recurring joke, not literal kinship or abandonment."
   - "The Ansun/Anthos twin, `all Anthos`, alter-Anthos, `one being`, trinity, solution, and rebellion-arc language is archive-confirmed running-bit material, not a literal identity merger, religion, rebellion, or relationship-status claim."
@@ -249,7 +257,7 @@ September also gives the most concrete version of that role. During a live updat
 
 Ansun also briefly appoints himself her fake personnel department. On September 22, he announces that Anthos's `town crier` duties have been reduced to crying instead of spreading news. She could keep an entire room oriented and still get demoted by a pun. The job was a joke; the ease with which Ansun could make her the punchline says plenty about how comfortably they played off each other.
 
-Around the same time, the Ansun/Anthos voice-twin joke takes off. The room starts multiplying Anthos into `one being`, `all Anthos`, `Anthos is the solution`, and eventually an entire **Anthos arc**. None of that is literal identity or relationship canon. It is what happens when a highly familiar person becomes easy raw material for the group's internal language.
+Around the same time, the Ansun/Anthos voice-twin joke takes off. September's version multiplies Anthos into `We all anthos`, `Anthos is the solution`, and eventually an entire **Anthos arc**. On November 5, Ansun swings the bit back toward singularity with `we are one being`, then experiments with `anthus` and `anthun anthos ansun anthsous`. Anthos posts a *We Are Groot* Tenor; Snow proposes `ANthos and Ansun = Anus?`, and Ren exits with `:pepe_exit:`. The pair remain two people; the joke simply runs out of shapes.
 
 ### Ansun's bomb assignments
 
