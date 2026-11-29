@@ -727,3 +727,10 @@ The Run147 WIKI integration-ledger update commit `3c1b82f9f732aa641bc75f27af2d0c
 - The last production GitHub Pages version remains `f0df5b4f9994370f7d42c7888249fb9a58bf72a7`, from Pages run `46210555563` (deploy job `141183193023`, report job `141183250283`). Run167 changed only this integration ledger, not reader source; no new production Pages deployment was expected or claimed.
 - MAIN exact-master production is now verified through `7b0c96dac32314def3993ccfba027dc86ee52458`, run [46214950241](https://github.com/bossmugen/underlords/actions/runs/46214950241), job `141196804696`, SUCCESS. This was a concurrent Backroom ledger correction; Run167 made no MAIN reader edit.
 - No WIKI reader path changed and no miner consumed SHA advanced. Photo Submissions remains pending publication with two cumulative handoffs open and no certified family closure.
+
+### Run167 final ledger verification — 2026-11-29 UTC
+
+- Current WIKI main ledger commit `052fc98eb5c47d76887152d60d4ae00efadab102` passed build [46215098430](https://github.com/bossmugen/underlords-wiki/actions/runs/46215098430), job `141197288483`, and preview [46215098405](https://github.com/bossmugen/underlords-wiki/actions/runs/46215098405): build `141197288700`, deploy `141197410282`, report `141197470788`; all **SUCCESS**.
+- The latest production Pages version is still `f0df5b4f9994370f7d42c7888249fb9a58bf72a7` from Pages run `46210555563`. The Run167 ledger-only changes did not trigger or claim a new production Pages deployment.
+- MAIN current exact-master production commit `5ef5e9b2ed0609270a16fe821e23fb19a934f2b2` passed run [46215123505](https://github.com/bossmugen/underlords/actions/runs/46215123505), job `141197365527`, **SUCCESS**. This is a concurrent Backroom ledger update; Run167 still changed no MAIN reader path.
+- No WIKI reader path changed; no miner consumed SHA advanced; Photo Submissions remains pending with two cumulative handoffs open.
