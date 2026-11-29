@@ -1212,3 +1212,10 @@ Photo remains `review_overdue / pending_publication`; no consumed SHA advances a
 - **Dedupe / holds:** Pass30 Illien/Suzi material, Pass32/34 scenes, Pass54 public identity slice, Pass55 Shimoko, Pass57 Yoza, Pass59 Kahoot/Nelphie, and Pass60 Ephxs/Reiinnaa/BobaReii were already reader-covered. Pass53/55/56 officers-only material remains withheld; no private decision-chain details were published. Source-only media remains individually blocked.
 - **BACKROOM remainder:** last certified file-level count remains 44/60; this run dispositioned 11 additional pass files (30, 31, 32, 34, 53–57, 59, 60), but the full file-level reconciliation is still incomplete. Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Family stays review-overdue / pending-reconciliation; do not mark it exhausted or consumed.
 - **WIKI ledger verification:** pending the workflow and Pages preview for this state commit; record exact run IDs and deployed version in the verification addendum after completion.
+
+
+### Run 208 verification addendum — WIKI ledger commit
+
+- State-ledger commit `765a70f46c275b1af670ea23d53dc0ad4d1ac16b` passed Build run `46269647149` / job `141367437495`, SUCCESS.
+- GitHub Pages preview run `46269647195` passed: build job `141367437487`, deploy job `141367561523`, report job `141367624843`; exact `pages_build_version=765a70f46c275b1af670ea23d53dc0ad4d1ac16b` was reported at `https://bossmugen.github.io/underlords-wiki/`.
+- The WIKI reader remains unchanged; the structured Tumbleweed Episode already covers the 2020–2026 map chronology. This verifies the cross-surface ledger only.
