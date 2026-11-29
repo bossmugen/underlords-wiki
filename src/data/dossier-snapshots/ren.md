@@ -8,7 +8,7 @@ pronouns: "she/her"
 roles:
   - "Caporegime"
 eraStart: 2020
-summary: "Ren's archive progression starts with her using Slice for the same social support she later helps maintain, then follows her into quote collecting, care bulletins, visual-program work, front-door routing, family/access language, creative premises, and eventually 2026 identity repair. Current Caporegime status is locked separately from that long record of making people and information easier to retrieve."
+summary: "Quick-talking duck with the ducklings behind: Ren collects the house’s quotes, keeps people fed and hydrated, and knows which doors are open—and which ones need a key."
 summaryEvidence: "inferred"
 publication: "public"
 relatedPeople: ["Syv", "Tae"]
@@ -317,164 +317,152 @@ tags:
   - "access-boundaries"
   - "family-language"
 ---
-
 # Ren
 
-Ren is a current Caporegime and works as a hospital interpreter. The archive does not date her command appointment from old role arrays. It gives something richer instead: a six-year progression from being one of the people using UL's social spaces for support to becoming one of the people who repeatedly makes the house's people, memories, destinations, and access boundaries easier to retrieve.
+Ren is a current Caporegime and works as a hospital interpreter. She calls herself **“the duck with the ducklings behind”**: a hyper-ambivert with a mildly chaotic streak, a quick talker who rambles and genuinely likes hearing people talk about their interests. She can keep a room moving and remember who needs which door. Her own story starts with needing the room, too. On Slice's opening night, she told people **\`You kept me distracted for a while! That made it better\`**. The social life she later helps maintain once gave her company when she needed it.
 
+## THE HOUSE'S HUMAN CTRL+F
 
-## QOTD SELF-DESCRIPTION — THE DUCK WITH THE DUCKLINGS
+Ren started collecting the things people said because she liked the things people said. In August 2020 she announced **\`I don’t have other people’s quotes for nothing\`**; Anthos described her making *tag yourself* posts from questionable member quotes, and Ren told him she wanted a favorite-quote collection like the one she had already made for Ansun.
 
-Ren called herself **“the duck with the ducklings behind,”** a hyper-ambivert with a mildly chaotic streak. Later she described herself as a quick talker who rambles and said she genuinely enjoys listening to other people talk about their interests. The social-bridge role has a personal mechanism: Ren fills silence easily, but she is also interested in what other people want to say.
+She had originally imagined the Wall as a **hall of fame**, then accepted that *wall of shame* worked too. By January 2022 she was calling it a place for **People’s history**. That is a very Ren combination: keep the joke, keep the person, and make sure somebody can find the thing again later.
 
+The memory work is social rather than sterile. Ren remembers the label, the person who used it, and the moment it escaped into ordinary conversation. She also remembers that people sometimes need the room more than they need another organized list.
 
-## 2020 — SHE STARTS AS A PARTICIPANT BEFORE SHE BECOMES THE HOUSE'S HUMAN CTRL+F
+## CARE IS A CHECK-IN, NOT A JOB TITLE
 
-On Slice's opening night, during a conversation about pandemic anxiety, Ren tells the room **`You kept me distracted for a while! That made it better`**. The sentence is a self-report about one moment, not a diagnosis. It matters because the later organizer is first visible using the room for exactly what it was meant to provide: company outside the game.
+Ren's care tends to arrive as a practical instruction with a joke strapped to the front. Her 2021 announcements ask whether people have eaten, drunk water, rested, or want a movie, snacks, or company. Sometimes the line is gentle—**\`if you don’t feel like smiling that’s ok too\`**—and sometimes it is **\`drink water or I’m eating your bone marrow\`**. She called herself the **self care police**, crossed Gilli off one of her own hydration checks, and then shared the reminder lane with her.
 
-By August, another side of Ren is already emerging. She says **`I don’t have other people’s quotes for nothing`**. Anthos describes her making `tag yourself` posts from questionable things members have said. Ren tells Anthos she loves his quotes and wants a favorite-quote collection like one she already made for Ansun.
+There is a difference between being sweet and letting people get away with ignoring lunch. Ren can do both. Her care bulletins also tell people to **\`go do it now or else\`**, and one day the instruction is **\`Do eat lunch, comit trouble, cause chaos\`**. The people receiving the reminders get permission to be tired, but they are still expected to drink the water.
 
-This is not a formal archivist appointment and Ren did not invent UL quote culture alone. It is simply an early recurring habit: notice the social information, label it, save it, make it retrievable later.
+The same practical attention shows up when the work is less tender. Ren hosted an Officers Challenge dare, helped newcomers find the right rooms, and kept giving people usable next steps instead of leaving them to guess.
 
-Ren’s answer to `wall of shame` was not to reject the premise. She said she had imagined a `hall of fame`, then added `But wall of shame works too`. By January 2022 she was describing the room as a place for shame-worthy moments of `People’s history`. The same person who kept saving people’s quotes could see the Wall as both a place to laugh at them and a place to keep them.
+## THE VISUAL DESK IS SHARED
 
-## 2021 — MEMORY WORK EXPANDS INTO CARE AND PROGRAM WORK
+Ren repeatedly brought **\`Example Photos\`** into Photo Submissions while Gilli closed rounds and carried the room toward results and the next theme. The August 2021 pairings are especially clear: Gilli posts first, Ren follows 21.905 seconds later on August 1, then 166.962 seconds later on August 15. Gilli opens POPSTAR the next morning. It is the same small setup job, in the same order, twice in two weeks.
 
-In the March 1 **self care police** announcement, Ren's checklist included a crossed-out `Gilli` beside the water question. By April, both were posting through the hydration-reminder lane. Ren's July instructions managed to permit evil behavior while making water consumption compulsory. The formal role's creation date remains unknown.\n\nThrough 2021, Ren's Announcements voice repeatedly asks broad audiences whether they ate, drank water, rested, or wanted company. Sometimes the care is gentle—**`if you don’t feel like smiling that’s ok too`**—and sometimes it arrives as **`drink water or I’m eating your bone marrow`**. The threat is house rhetoric, not a literal threat. The underlying action stays mundane: check on the people.
+Ren's correction to dora/Forsaken shows the same mix of standards and care. She opens with **\`Haii doraaaa, sorry\`**, explains that the added sentence counts as outside editing, then gives dora a way to keep the entry: **\`It’s oki if you post the Og pic without the sentence\`**. The rule stays put; the person gets a way back in. Ren could keep a contest tidy without making somebody feel stupid for needing a correction.
 
-The same year she repeatedly posts example-photo packages for Photo Submissions while Gilli closes rounds and moves them toward the next theme. In August, when dora/Forsaken adds a sentence to a submission, Ren does not just wave a rulebook at her. She opens with `Haii doraaaa`, apologizes for the correction, and follows up almost immediately with the way to save the entry: post the original picture without the sentence. The rule stays put; the person gets a way forward. That visual contribution is shared rather than exclusive, but it widens the pattern. Ren is increasingly involved in giving the group prompts, examples, and structures through which people can participate.
+## SHE KNOWS WHICH DOORS ARE OPEN
 
-### Corpse.Inc — lost-body emergency dispatch (June 25, 2021 callback)
+In May 2022, Ren welcomed Nobu with **\`I’ll set u up\`** and routed her through the Discord Tour, Biodata, and Whiskey Room. She is good at turning a vague arrival into a next step.
 
-- **People:** Ren/RV, Ansun, Gabu, Mugen. Pride has a separate lost-body story; whether the incidents connect is unresolved.
-- **Sequence:** Gabu remembers Ansun and RV losing Mugs's corpse (`858064680127037481`). Ren calls it `the first day of corpse.Inc` (`858064810973724702`), then announces `Amber alert LOSE CORPSE` (`858064887895687178`).
-- **Classification:** Game-life running gag and retrospective callback. The original loss date, game mechanics, and any relationship to Pride's incident are unverified.
-- **Public counterpart:** MAIN Ren biography folds the incident into her habit of turning social catastrophes into retrievable records; this dossier preserves the episode and message trail.
+Her sense of belonging is just as direct. When Aeshleen said Dragon Raja was over for her, Ren answered that the memories still made her part of a **\`forever family\`**. When Cookie forgot Slice existed, Ren gave him the practical explanation: **\`Vip don’t got access here\`**. One line keeps the relationship; the other keeps the permissions straight. Ren can hold both without confusing them.
 
-## 2022 — SHE STARTS MAINTAINING BOTH BELONGING AND BOUNDARIES
+She also recognizes people before the intake process finishes. When FuentesKaede came through Lobby in January 2023, Ren was already asking **\`kaede linda eres tuuuu?\`**, then welcoming him back with **\`bienvenida de regreso kaede linda\`**. In July 2026, after Rummy's old Discord account was hacked, Ren told Staff and VIP which new account belonged to her. She did not need to recover the account herself to make sure the house knew who had come back.
 
-In February, Ren hosts an Officers Challenge dare. In May she welcomes Nobu, says **`I’ll set u up`**, and routes her through the Tour, Biodata, and Whiskey. By this point the person who once collected quotes is also helping people find rooms.
+## SHE LIKES A PREMISE
 
-Late 2022 shows how precise that social mapping can become. When Aeshleen says Dragon Raja is over for her, Ren says the memories still make her part of a **`forever family`**. Two months later, when Cookie forgets Slice exists, Ren states the access boundary just as plainly: **`Vip don’t got access here`**.
+Ren does not only preserve the house's jokes; she sometimes supplies the premise that lets somebody else build the object. Mugen credited Snow and Ren for the March 2023 anniversary surprise that opened UL's Mafia anime and bios rooms. In June, Ren proposed getting Platelets to draw on a blank canvas and turning it into a poster. Mia immediately started the file and opened a Staff doodle lane.
 
-One statement says you still belong. The other says that does not automatically give every badge every key. That distinction is much more useful than turning Ren into a generic "community person." She is repeatedly helping the house remember both relationship and structure.
+The role looks like that: notice an interaction people would enjoy, name it, and give the room somewhere to put it. Ren is comfortable being one of the people who starts the thing, even when somebody else makes the finished artifact.
 
-## 2023 — THE INDEX STARTS GENERATING NEW MATERIAL TOO
+## THE PERSON OUTSIDE THE INDEX
 
-Mugen credits Snow and Ren for the March anniversary surprise that opens UL's Mafia anime and bios rooms. In June, Ren proposes a blank canvas where Platelets can draw and the result can become a poster; Mia immediately starts the shared file.
+A short May 2025 Slice sequence takes Ren away from the house machinery. She goes to see the sunrise, camps, sees more stars than she has seen before, and writes **\`Seeing this many stars for the first time made me realize how small we truly are in this world\`**. The woman who spends so much time helping UL remember itself also goes outside, looks up, and has a life the index only catches in flashes.
 
-The creative role is not maker-credit for everything that follows. It is premise generation. Ren sees an interaction the group could have, names it, and somebody else turns it into an object.
+## EPISODES
 
-## 2025 — THE PERSON BEHIND THE MUNICIPAL RECORDS OFFICE IS STILL IN SLICE
+### Example Photos — the reference table nobody appointed her to run
 
-A short May 2025 Slice sequence takes Ren outside the house machinery entirely. She goes to see the sunrise, camps, sees a sky full of stars, and writes **`Seeing this many stars for the first time made me realize how small we truly are in this world`**.
+Ren posted **\`Example Photos\`** at the start of seven Photoshoot dates: January 6, February 15, April 18, May 10, July 4, August 1, and August 15, 2021. The August pairings are especially clear: Gilli posts first, Ren follows 21.905 seconds later on August 1, then 166.962 seconds later on August 15. Gilli opens POPSTAR the following morning. Other people contributed examples too; this was shared setup work, not a one-person visual department.
 
-It is one reflection, not a permanent philosophy. Its value in the bio is simpler: the woman who spends so much archive time helping UL index itself still has a life the index can only glimpse in small personal posts.
+**Episode receipts:** Ren/RV headers \`796493388856688670\`, \`810917283755982878\`, \`833465934517501963\`, \`841462092493881364\`, \`861301163228135434\`, \`871516826079731712\`, \`876519248116219915\`; Gilli's paired headers \`871516734203527198\` and \`876518547826819121\`; POPSTAR opening \`876863548733681695\`.
 
-## 2026 — SOCIAL MEMORY BECOMES IDENTITY REPAIR
+### The sentence that failed the Photo rule — fix it, don't exile it
 
-When Rummy's old Discord account is hacked, Ren announces which replacement account belongs to her. Ren did not recover the account and this is not a cybersecurity role. It is the latest version of the same social function visible since 2020: make sure the room can still connect the label to the person.
+**August 4, 2021 · Photo Submissions · dora/Forsaken's entry.**
 
-That is the progression underneath the Caporegime title. Ren starts as somebody helped by the room, becomes a collector of its language, then increasingly helps other people navigate its care routines, programs, access rules, family language, creative premises, and identity changes. Human Ctrl+F is a joke. The timeline is why the joke works.
+Ren spotted the added sentence in dora's picture and opened with **\`Haii doraaaa, sorry\`**. Thirty-six seconds later she offered the repair: **\`It’s oki if you post the Og pic without the sentence\`**. The stretched greeting and the quick solution belong together. She enforced the rule without turning a friend's entry into a disciplinary hearing.
 
-## EXAMPLE PHOTOS — The reference table nobody appointed her to run
+### Corpse.Inc — lost-body emergency dispatch
 
-Ren kept turning up with `Example Photos` at the start of seven Photoshoot dates: January 6, February 15, April 18, May 10, July 4, August 1, and August 15, 2021. The August pairings are especially clear: Gilli posts first, Ren follows 21.905 seconds later on August 1, then 166.962 seconds later on August 15. Gilli opens POPSTAR the following morning. It is the same small setup job, in the same order, twice in two weeks; no formal office needs to be invented to see the shared work. Other people contributed examples too, and the posts identify who shared the references, not who made or photographed the images.
+On June 25, 2021, Gabu remembered Ansun and RV losing Mugs's corpse. Ren named it **\`the first day of corpse.Inc\`**, then sent out **\`Amber alert LOSE CORPSE\`**. The body had gone missing; Ren gave the disaster a company name and an alert system.
 
-**Episode receipts:** Ren/RV headers `796493388856688670`, `810917283755982878`, `833465934517501963`, `841462092493881364`, `861301163228135434`, `871516826079731712`, `876519248116219915`; Gilli's paired headers `871516734203527198` and `876518547826819121`; POPSTAR opening `876863548733681695`. The sequence is reference-posting participation, not an exclusive visual-director appointment or image-maker credit.
+**Receipts:** \`858064680127037481\`, \`858064810973724702\`, \`858064887895687178\`.
 
-## THE SENTENCE THAT FAILED THE PHOTO RULE — Fix it, don't exile it
+### Wall latency — new record?
 
-**Episode:** August 4, 2021 · Photo Submissions · dora/Forsaken's entry.
+Ren welcomed Zhēnxī with a **\`:DevilGlare:\`**, softened it to **\`*dear*\`**, checked **\`Zhen right?\`**, pointed them toward the Discord Tour, and warned **\`Don’t get lost now UwU\`**. Zhēnxī had just said **\`I am scare\`**. About seven minutes after the visible MEE6 welcome, Ren tagged them on the Wall. The new arrival protested **\`NOT THE WALL OF SHAME FAME\`**; Ansun called it **\`shamed within 6 minutes of entry\`**, and Ren asked **\`New record?\`**.
 
-Ren spotted outside editing in dora's picture, specifically the added sentence. Her correction opened with `Haii doraaaa, sorry`, then explained that outside editing wasn't allowed. Thirty-six seconds later she offered a way back in: `It’s oki if you post the Og pic without the sentence`. The stretched-out greeting and immediate repair instruction belong together. She was enforcing a rule, but she was also making it easy for the person to stay in the contest. Nobody needed a public execution over a caption.
+The joke returned with Baby Lyssa in July. After Lyssa demanded **\`YOU COULDNT WAIT LIKE AT LEAST 5 MINUTES?\`**, Ren replied **\`*the shame doesn’t wait my dear*\`**. Ren treated publication speed like a sport, and the newcomers were already in the game.
 
-**Source:** Photo Submissions miner `site-candidates.md`, “Rules, but make it hun lol.” Ren's correction is a true Discord reply referencing parent `872535327926009928`; that parent's contents have not been recovered. The nearby text must not be substituted as its exact reply target. The exchange does not establish a formal Photoshoot office for Ren.
+**Receipts:** Lobby \`845549948506472468\`, \`845550095118106655\`, \`845550152210448414\`, \`845550309941444668\`, \`845550326572646450\`; Wall \`845551682191884339\`, \`845551777184612382\`, \`845553640622391316\`, \`845553735748419664\`, \`862382943002951680\`, \`862383180513280050\`.
 
-## WALL LATENCY — New record?
+### Kahoot code — the poster correction that needed correcting
 
-**Episode:** May 21 and July 7, 2021 · Lobby / Wall of Shame-Fame.
+**August 7–8, 2021 · Announcements.**
 
-Ren welcomed Zhēnxī with a `:DevilGlare:`, softened it to `*dear*`, confirmed `Zhen right?`, pointed them toward the Discord tour and warned `Don’t get lost now UwU`. Zhēnxī had just said `I am scare`. About seven minutes after the visible MEE6 welcome, Ren tagged them on the Wall. The new arrival protested `NOT THE WALL OF SHAME FAME`; Ansun called it `shamed within 6 minutes of entry`, and Ren asked `New record?`.
+Ren opened the spelling Kahoot with **\`OPEN UWUWUWU!!!\`**. By afternoon she had posted **\`Cause I’m ✨ dumb ✨\`** beside a supposedly corrected code and asked Staff to forgive her. The next day the poster still had the wrong code, so people who had already played needed to redo the challenge. Ren owned the mistake in public rather than leaving everyone to wonder why their entries failed. A one-person help desk, accidentally also the source of the ticket.
 
-The same joke resurfaced with Baby Lyssa in July. After Lyssa demanded `YOU COULDNT WAIT LIKE AT LEAST 5 MINUTES?`, Ren replied `*the shame doesn’t wait my dear*`. Her joke was not simply that she kept receipts; she treated publication speed as something worth celebrating.
+**Receipts:** \`873628678809088010\`, \`873686056938123284\`, \`873686142720024686\`, \`874033999436189746\`.
 
-**Receipts:** Lobby `845549948506472468`, `845550095118106655`, `845550152210448414`, `845550309941444668`, `845550326572646450`; Wall `845551682191884339`, `845551777184612382`, `845553640622391316`, `845553735748419664`, `862382943002951680`, `862383180513280050`. Source: Main HQ `receipt-delta-2026-08-25-1645.md` and `site-candidates-2026-08-25-1645.md`. Ansun's six-minute description is his joke; the visible MEE6-to-Wall interval is approximately 6m53s. Ren's earlier uninspected image `845549197867876414` is **not** attributed to the later Zhēnxī tag, and `New record?` is not an established leaderboard.
+## RELATIONSHIPS
 
-## TAE — THE BESTIE WHO DARED THE WALL
+### Gilli — the second set of hands
 
-**Episode:** July 19, 2021 · Wall of Shame-Fame.
+Ren and Gilli keep appearing on the same practical side of the house. Gilli closes Photo Submissions rounds while Ren brings the examples; Gilli is crossed off Ren's hydration checklist and then shares the reminder lane. Their work overlaps without either needing to announce that the other is there. The result is a familiar two-person rhythm: one keeps the round moving, the other makes sure the next person has something to work from, and both remember to tell everybody to drink water.
 
-Ren introduced a Wall post as `Best pick up lines provided by ma bestie tae`. Eight seconds later, Tae answered `POST ALL IT YOU WONT`; Ren replied `I’ll post something better`. The rhythm is the point: Tae treats being posted as an invitation to escalate, and Ren knows she can answer the dare without turning it into a fight. Five days earlier, Ren had used `With the bestie` for Eos in WALTZ. `Bestie` is clearly part of her easy friendship vocabulary, not a single-occupancy title.
+### Zoshaa — Orb
 
-**Receipts:** `866784597924904995`, `866784631663099914`, `866784675677732864`.
+The September 29, 2020 Organisation index filed **\`RV - Zoshaa (orb) - child shield\`**. Earlier that morning Ren had already said **\`See! Orb is with me\`**. On May 17, 2021, Zoshaa offered a **\`refreshing glass of boiled mayo\`** to **\`my orb\`**, and Ren answered ten seconds later with a peek. By then the word was doing more than filling a row in an index. It was a small shared cue they could drop into the room and expect the other to catch.
 
-## RAJA POLICE DEPARTMENT — Running gag / artifact index
+**Receipts:** Club Only \`760519758914256926\`, \`760564322182103111\`; Wall \`844051938638692403\`, \`844051976953004042\`.
 
-Ren's fake Officer dossiers made the house's private jokes searchable as mock criminal warnings. Gabu's height feud, Mugen's Plutonian nonsense, Sye's small-but-deadly reputation, and Ren's own warning to avoid her all became form fields. The 2025 reposts brought the jokes back into circulation. The cards are a comedy artifact, not evidence of actual offenses or a dated formal appointment.
+### Eos — WALTZ with the bestie
 
-**Receipt IDs:** `1355050884609867788`, `1355050934496923759`, `1355051574958751887`, `1355203583842455683`. Original card creation date and media authorship remain unresolved.
+On July 14, 2021, Ren posted a WALTZ entry captioned **\`With the bestie\`** and tagged Eos. Ren supplied the friendship language herself; the prompt gave them another excuse to stage a two-person picture.
 
-## OFFICERS AS REALITY TV — The cast knows where the camera is
+**Receipt:** Photo Submissions \`865078249850929162\`.
 
-Ren's October 20, 2024 QOTD answer described the Officers as a reality-TV cast that turned toward an imaginary camera whenever something stupid happened. It gives the fake "professional workplace" line a second layer: the joke is not only that the office is a circus, but that the cast knows it is one. This is her ensemble read, not a governance model.
+### Tae — the bestie who dared the Wall
 
-## THE FOUNTAIN OF YOUTH — Running gag
+Ren introduced a Wall post as **\`Best pick up lines provided by ma bestie tae\`**. Eight seconds later, Tae answered **\`POST ALL IT YOU WONT\`**; Ren replied **\`I’ll post something better\`**. Tae treats being posted as an invitation to escalate, and Ren knows she can answer the dare without turning it into a fight.
 
-Snow had apparently been hoarding the youth supply. In an April 2023 Wall exchange, Nobu called Ren a child, Kiro promoted RV to the fountain of youth itself, and Moon supplied the missing culprit: Snow had given it to her. One joke, three people, and Grandpa somehow still gets blamed. It is a small sideways cameo in Snow’s age mythology, not a new biography of Ren’s actual age.
+**Receipts:** \`866784597924904995\`, \`866784631663099914\`, \`866784675677732864\`.
 
-## KAEDE LINDA — Recognition at the door
-
-On January 19, 2023, the Lobby bot started processing FuentesKaede. Ren was already past the paperwork: `kaede linda eres tuuuu?` A little later came `bienvenida de regreso kaede linda`. The stretched-out greeting matters more than the intake form. She recognized the person, switched into affectionate Spanish, and made the return feel like somebody had noticed the door opening. That is the useful Ren detail here: her memory was not confined to collecting screenshots of people being idiots. She also remembered who to welcome back.
-
-**Receipts:** Lobby `1065813484853530644`, `1065821635485118594`. This is a recognized return, not a new appointment or a romance claim.
-
-## BREASTSTROKE — Four-year evidence custody
-
-In May 2022, Ren put Mugen's `hope everyone has eaten their breaststroke` on the Wall. Rich called it a shame war; Rummy was already repeating the mangled word. In August 2026 Ren brought the same visible crop back. A useful little exhibit in how the Wall worked: a typo could outlive the game conversation, and Ren was exactly the person to keep its paperwork.
-
-**Receipts:** Wall `973675315169738804`, `973676738573918298`, `1537087561283928194`. The original game-message date and screenshot capturer remain unknown.
-
-## KAHOOT CODE — The poster correction that needed correcting
-
-**Episode:** August 7–8, 2021 · Announcements · `873628678809088010`, `873686056938123284`, `873686142720024686`, `874033999436189746`.
-
-Ren opened the spelling Kahoot with `OPEN UWUWUWU!!!`. By afternoon she had posted `Cause I’m ✨ dumb ✨` alongside a supposedly corrected code and asked Staff to forgive her. The next day came the actual administrative disaster: the poster still had the wrong code, and anyone who had already played needed to do the challenge again. Ren owned the mistake in public rather than leaving players to wonder why their entries failed. A one-person help desk, accidentally also the source of the ticket.
-
-**Attribution:** Ren posted the announcements and corrections; the poster images were not inspected, and their creator is not identified. The spelling challenge is kept distinct from the earlier club-knowledge Kahoot and from Speeling Bee.
-
-## RELAX — A caption made of two emotes
-
-**Episode:** May 13, 2021 · Photo Submissions · message `842600913633148938` · attachment `842600913410457600`.
-
-Ren's Relax entry paired a photograph of two people lounging on beanbags with `:tmirusnyarelax: :ymiruspandarelaxed:`. Both are animated Discord custom emotes; the stored names carry the mood without an explanatory sentence. She edited the post roughly thirteen seconds later, but the export keeps only its final form. The two people in the image are unidentified, and posting it does not establish who made or captured it.
-
-**Running-gag / platform-language crosslink:** Ghostt used `:worryShrug1::worryShrug2:` as the complete caption on a Scary submission five months later (`900159114997530644`). Two different members could let UL's own emoji vocabulary do the talking. That is a recurring presentation trick, not a documented Photoshoot rule or evidence that either set of emotes originated with these submissions.
-
-## NOODLE — The index nickname that got loose
-
-The September 2020 Organisation index had RV filed as `smol noodle`. In November, while everyone was remembering the time Pride's corpse went missing, Illien called Ren `Noodle` without stopping to explain it. That is the funny part: one of Tumbleweed's labels had made it into ordinary conversation. No need to pretend the entire index became everybody's nickname dictionary.
-
-**Cross-reference:** BACKROOM Pass 32 · Organisation Update (September 29, 2020) / Wall (November 4, 2020), following Ren's lost-corpse Amber Alert messages `773639556544331856` and `773639584143376394`.
-
-## ORB — The label that escaped the index
-
-The September 29, 2020 Organisation index filed **`RV - Zoshaa (orb) - child shield`**. Earlier that morning Ren had already said **`See! Orb is with me`**. On May 17, 2021, Zoshaa offered a **`refreshing glass of boiled mayo`** to **`my orb`**, and Ren answered ten seconds later with a peek. By then the word was doing more than filling a row in Anthos's running list. It was a small shared cue they could drop into the room and expect the other to catch.
-
-**Receipts:** Club Only `760519758914256926`, `760564322182103111`; Wall `844051938638692403`, `844051976953004042`.
-
-**Relationship:** Ren ↔ Zoshaa. The wider room-level Tumbleweed map is indexed in the existing `tumbleweed-family-tree-returns-2026` Episode.
-## WALTZ — With the bestie
-
-**Episode:** July 14, 2021 · Photo Submissions · Ren's entry `865078249850929162`.
-
-Ren posted a WALTZ entry captioned `With the bestie` and tagged Eos. No interpretive gymnastics required: Ren supplied the friendship language herself. The event was a creative pairing; the caption is what makes the relationship visible. The post was edited seven seconds after publication, so the earlier wording cannot be recovered. The attached image `865078249553920000` has not been visually inspected, and posting it does not establish who photographed or made it.
-## SYV — The conversation kept going
+### Syv — the conversation kept going
 
 Ren's attention was not reserved for people who already knew how to be loud. When Syv barely spoke in UL, Ren kept talking to her; Syv remembered that contact as being dragged out of her shy bubble and said it helped her speak more. Two years later, asked who in the server felt most like her, Syv chose Ren. The overlap was their ability to become chaotic on purpose and the favorite-topic rants that were supposedly *little* until Syv corrected the record: *it's not little*. Ren's stored response was happy and love reactions.
 
-The same conversation made Ren a familiar comparison point for somebody else too: Gilli considered naming her, joked that their Bluetooth was often in sync, then worried she'd influenced the answer. Syv told her that still counted. Ren's name was coming up because people recognized a real, repeatable way of being around her.
+The same conversation made Ren a familiar comparison point for Gilli too. Gilli considered naming her, joked that their Bluetooth was often in sync, then worried she had influenced the answer. Syv told her that still counted. Ren's name kept coming up because people recognized a real, repeatable way of being around her.
+
+### Kaede — recognized before the paperwork
+
+On January 19, 2023, the Lobby bot started processing FuentesKaede. Ren was already past the paperwork: **\`kaede linda eres tuuuu?\`** A little later came **\`bienvenida de regreso kaede linda\`**. The stretched greeting matters more than the intake form. She recognized the person, switched into affectionate Spanish, and made the return feel like somebody had noticed the door opening.
+
+**Receipts:** Lobby \`1065813484853530644\`, \`1065821635485118594\`.
+
+## RUNNING GAGS
+
+### Raja Police Department
+
+Ren's fake Officer dossiers turned the house's private jokes into mock criminal warnings. Gabu's height feud, Mugen's Plutonian nonsense, Sye's small-but-deadly reputation, and Ren's own warning to avoid her all became form fields. The 2025 reposts brought the jokes back into circulation.
+
+**Receipt IDs:** \`1355050884609867788\`, \`1355050934496923759\`, \`1355051574958751887\`, \`1355203583842455683\`.
+
+### Officers as reality TV
+
+In an October 20, 2024 QOTD answer, Ren described the Officers as a reality-TV cast who turned toward an imaginary camera whenever something stupid happened. The office knew it was a circus; the cast knew the camera was there.
+
+### The fountain of youth
+
+In an April 2023 Wall exchange, Nobu called Ren a child, Kiro promoted RV to the fountain of youth itself, and Moon supplied the missing culprit: Snow had given it to her. One joke, three people, and Grandpa somehow still gets blamed.
+
+### Breaststroke — four-year custody
+
+In May 2022, Ren put Mugen's **\`hope everyone has eaten their breaststroke\`** on the Wall. Rich called it a shame war; Rummy was already repeating the mangled word. In August 2026 Ren brought the same visible crop back. A typo survived long enough to become a return engagement, and Ren was exactly the person to keep its paperwork.
+
+**Receipts:** Wall \`973675315169738804\`, \`973676738573918298\`, \`1537087561283928194\`.
+
+### Noodle
+
+The September 2020 Organisation index had RV filed as **\`smol noodle\`**. In November, while everyone was remembering the time Pride's corpse went missing, Illien called Ren **\`Noodle\`** without stopping to explain it. One of the index's labels had escaped into ordinary conversation.
+
+**Cross-reference:** BACKROOM Pass 32 · Organisation Update (September 29, 2020) / Wall (November 4, 2020).
 
 ## PETTY CRIMES
 
 - The favorite-topic rants are not little. Syv has amended the record.
+- Ren can turn a hydration reminder into a threat involving bone marrow and still make it sound like a public service announcement.
+
