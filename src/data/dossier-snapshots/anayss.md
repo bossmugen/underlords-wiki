@@ -205,7 +205,7 @@ When Zayvior came through Lobby in May 2022, Anayss did not lead with a form. Sh
 
 When Anayss first came through Lobby, Gilli pointed her toward the guides. Months later Ana was doing the pointing. She recognized people coming back through the door, sorted out roles and directions, and sent newcomers toward the Tour, rules, and whatever room they needed next. This is particularly funny considering her 2020 confession about Dragon Raja's map: `i get lost a lot`. Different map, same Ana. She could be bewildered with Gabu in a private conversation and still become the person who made somebody else's arrival easier.
 
-Noether remembered that welcome as something more than directions. She had felt alone and was losing interest in the game; Ana made her feel included. The two grew comfortable enough to trade affection, compare each other to sunlight, and discuss what Noether ought to cook for everybody. In July 2022 they met in person, and Noether baked her a cake. Noether called it `A date with ana`. The cake was real, and so was the friendship; nobody needs to invent a romance to make either one matter.
+Noether remembered that welcome as something more than directions. She had felt alone and was losing interest in the game; Ana made her feel included. The two grew comfortable enough to trade affection, compare each other to sunlight, and discuss what Noether ought to cook for everybody. In July 2022 they met in person, and Noether baked her a cake. Noether called it `A date with ana`. The cake was real; the teasing had already found its own title.
 
 Ana's care is often brief and useful. When Roti had real-life obligations, she answered `Real life always first Roti!`. With YoChan, she could act as the middleman for a hug, then miss her openly when she was gone. The person coordinating the house was also one of the people who noticed when someone wasn't in it.
 
@@ -221,7 +221,7 @@ Ana draws, too. She worked on a group chibi featuring UL people, experimented wi
 
 She helped post example images for the COLORS Photoshoot before submissions opened, alongside Ansun, Gilli, and Ren. Beach made the overlap even clearer: on June 1, Anayss posted the `Example Photos` divider and attachment; Gilli opened the round forty-eight seconds later. Four days after that, Anayss posted her own Beach entry. She could help make the prompt legible and still join the people answering it.
 
-Her friendships resist tidy labels. The old house map called her Gabu's `boyfriend`, which belonged to UL's fake-relationship nonsense, not a literal dating record. Gabu was also the person who watched Ana's coffee requests disintegrate into typos and responded with the far more responsible `maam drink water too`. They could be mutually confused, mutually ridiculous, and still look out for each other.
+
 
 ## Relationships
 
@@ -229,7 +229,7 @@ Her friendships resist tidy labels. The old house map called her Gabu's `boyfrie
 
 **Gilli:** The nickname travels both ways: Anayss uses `Gillibear`, Gilli answers `😍 Hi My Anabun`, and Anayss later uses the name in a plain `Drive safe` goodbye. Their July 2021 WALTZ pairing puts the familiar shorthand into a shared creative entry.
 
-**Gabu:** When Anayss asks for coffee, Gabu sometimes posts coffee back; after one of the recurring `all the coffee` GIFs, Gabu answers `maam drink water too`. It is a tiny check-in in the same teasing register: the request has become familiar enough that Gabu knows the next line.
+**Gabu:** In September 2020, Anayss described a DM where both of them were lost about what was happening; Mugen nearly choked on her gum, and Gabu laughed. Eleven days later, Anthos's Tumbleweed update filed Anayss under Gabu's `boyfriend`, another piece of the house's running family-map nonsense. The everyday version is quieter: Gabu answers the coffee campaign with a water reminder. They can be equally lost in the plot and still show up for each other.
 
 ## Episodes
 
