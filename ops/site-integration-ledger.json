@@ -573,5 +573,65 @@
     "main_reader_followup_public_person_bodies_verified": 130,
     "main_reader_followup_live_url": "https://underlords.pages.dev/people/ren/",
     "wiki_current_main_head_before_ledger_final_update": "46e5ae8f5dfb6899212f3958c78e1a592039b3af"
+  },
+  {
+    "id": "main-hq-rummy-charcoal-pancake-hearing-run209",
+    "finding": "Rummy's November 2022 pancake defense gains Torr's family 'blackened' line and the anonymous mercy reply; WIKI Cast dossier summary and a structured Episode now carry the scene.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0445.md; hourly-findings-2026-08-25-0445.md; open-questions-2026-08-25-0445-delta.md",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-0445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/open-questions-2026-08-25-0445-delta.md"
+    ],
+    "source_receipt_ids": [
+      "1038238275141386281",
+      "1038321329318920233",
+      "1038356553130057738",
+      "1038447540544208957",
+      "1038462304695615599"
+    ],
+    "source_post_ids": [
+      "1038227442462101635"
+    ],
+    "source_attachment_ids": [
+      "1038227442122375168"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/rummy",
+      "/episodes/rummy-charcoal-pancake-hearing"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/rummy.md",
+      "src/data/integrator-episodes.ts#rummy-charcoal-pancake-hearing"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_path": "src/content/people/rummy.md",
+    "main_reader_commit": "799886a3c1a808bfd77e905261c08e7c335dafc1",
+    "main_workflow_run": 46269610515,
+    "main_workflow_job": 141367354358,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "799886a3c1a808bfd77e905261c08e7c335dafc1",
+    "main_live_url": "https://underlords.pages.dev/people/rummy/",
+    "main_build_pages": 304,
+    "main_internal_links_verified": 10402,
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/rummy.md",
+      "src/data/integrator-episodes.ts#rummy-charcoal-pancake-hearing"
+    ],
+    "wiki_reader_commit": "7450fcffdc718343d8b95efabd8fe0e3ec0bd606",
+    "wiki_build_run": 46269814168,
+    "wiki_build_job": 141367960562,
+    "wiki_pages_run": 46269814170,
+    "wiki_pages_deploy_job": 141368136794,
+    "wiki_pages_report_job": 141368193284,
+    "wiki_pages_build_version": "7450fcffdc718343d8b95efabd8fe0e3ec0bd606",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T13:54:02Z",
+    "source_media_status": "source_blocked_uninspected",
+    "note": "MAIN folds the food-court scene into Rummy's Petty Crimes and removes the visible archive-narrator sentence from her context-defense section. WIKI keeps the Cast dossier summary and adds a searchable Episode rather than mirroring MAIN prose. Marian is POSTED BY only; her attachment remains uninspected. No maker, capturer, featured-person, or cooked-by claim is assigned. The BLING expansion and existing context-defense rail were already present and were not duplicated."
   }
 ]
