@@ -1037,5 +1037,63 @@
     "wiki_live_verification": "success_exact_pages_build_version",
     "verifiedAt": "2026-11-29T18:22:25.055Z",
     "note": "MAIN biography adds the eight hug reactions and next-morning August 23 cutoff. WIKI already carries the detail in the structured POPSTAR Episode; no mirrored prose or WIKI reader edit. Original images remain uninspected; no maker/capture/featured/winner claim."
+  },
+  {
+    "id": "photo-han-popstar-opening-narrative-run226",
+    "status": "integrated_verified",
+    "family": "PHOTO SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Han enters the contest like `okay fine` and then accidentally stays",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/media-index.md#Popstar",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipt-index.md#Han Family and Winter"
+    ],
+    "receipt_ids": [
+      "878749916485283891",
+      "910066620104310825",
+      "917785205962600458"
+    ],
+    "receipt_boundary": "The five-second `XD` follow-up is described by the candidate handoff but has no separate message ID there; none invented.",
+    "main_reader_paths": [
+      "src/content/people/han.md"
+    ],
+    "main_reader_commit": "e029add407798cb06bd3cc9547a655fb9473084b",
+    "main_production_run": 46299214464,
+    "main_production_job": 141460027420,
+    "main_live_verification": "success_exact_master_build_deploy_live_commit",
+    "main_live_commit": "e029add407798cb06bd3cc9547a655fb9473084b",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/han.md"
+    ],
+    "wiki_reader_commit": "93c07f32c7b58f9d5452021c6a7653883d71761e",
+    "wiki_build_run": 46299217791,
+    "wiki_build_job": 141460038910,
+    "wiki_pages_run": 46299217809,
+    "wiki_pages_build_job": 141460039934,
+    "wiki_pages_deploy_job": 141460169553,
+    "wiki_pages_report_job": 141460248503,
+    "wiki_pages_build_version": "93c07f32c7b58f9d5452021c6a7653883d71761e",
+    "wiki_latest_live_commit": "0f4d7f4438f8cb6b21eb8b8f53be74485a0f9b99",
+    "wiki_latest_live_build_run": 46299416546,
+    "wiki_latest_live_pages_run": 46299416621,
+    "wiki_latest_live_pages_jobs": [
+      141460654141,
+      141460838141,
+      141460912202
+    ],
+    "wiki_latest_live_pages_build_version": "0f4d7f4438f8cb6b21eb8b8f53be74485a0f9b99",
+    "wiki_latest_live_verification": "success_exact_pages_build_version",
+    "wiki_concurrent_commit_preserved": "0f4d7f4438f8cb6b21eb8b8f53be74485a0f9b99",
+    "wiki_concurrent_changed_path": "src/data/integrator-episodes.ts",
+    "wiki_concurrent_note": "Concurrent SCARY opening-day caption contrast update was preserved; its build and Pages deployment both succeeded.",
+    "wiki_pages_preview": false,
+    "wiki_verification": "success_exact_pages_build_deploy_pages_build_version",
+    "public_routes": [
+      "/characters/han/",
+      "/episodes/han-photoshoot-one-more-2021/"
+    ],
+    "verified_at": "2026-11-29T19:11:42Z",
+    "notes": "MAIN folds the August 21 Popstar `Ok lets give it a try` / five-seconds-later `XD` entrance into Han's existing creative-return narrative and removes the duplicate Petty Crimes retelling; the claim date is corrected to 2021-08-21 through 2021-12-07 and carries the known Popstar/Family/Winter receipt IDs. WIKI Cast already carried the scene; its claim date and source label are corrected. Existing Episode `han-photoshoot-one-more-2021` remains canonical; no duplicate Episode or mirrored prose. POSTED BY Han is the only grounded image credit; no MADE BY, CAPTURED BY, or FEATURING credit added."
   }
 ]
