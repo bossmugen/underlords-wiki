@@ -8,7 +8,7 @@ export const torrCharacter: Character = {
   role: "Archive-era Underlords cast",
   era: "2022–",
   logline: "Blunt practical fixer and self-aware receipt defendant: Torr knows exactly how the Wall works, occasionally tries to delete the evidence, then turns the defense into fresh evidence anyway. He also has absolutely no patience for light mode, unread red dots, or leaving a bad pun unfired.",
-  tags: ["Archive cast", "Wall", "Daycare", "Gilli", "Tae", "ShiyaX", "Petty Crimes", "Ordinary life", "Dark mode", "Bad puns"],
+  tags: ["Archive cast", "Wall", "Daycare", "Gilli", "Tae", "ShiyaX", "Petty Crimes", "Ordinary life", "Dark mode", "Bad puns", "Table-kun"],
   relationships: [
     {
       name: "Gilli",
@@ -33,6 +33,8 @@ export const torrCharacter: Character = {
     "i tried to delete and they saved my completely ambiguous comment",
     "totally ambiguous",
     "there are limits to what I’ll pun",
+    "table kun fine",
+    "i'm inside table kun where it's nice and warm",
     "the light mode is evil",
     "please mark as read. i hate the red dots almost as much as i hate light mode.",
     "correction",
