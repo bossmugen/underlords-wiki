@@ -935,5 +935,59 @@
     "main_reader_build_run": 46288969322,
     "main_reader_build_job": 141427969595,
     "note": "MAIN already carries the public poster pitch and schedule. The WIKI Episode now connects them to the Jan. 14 meeting. The final poster remains unseen; no final-artifact or creator/captor/featured-person claim is made."
+  },
+  {
+    "id": "backroom-pass49-corpse-inc-main-lore-owner-run223",
+    "finding": "MAIN's missing canonical Corpse.Inc lore owner added; WIKI already carries separate structured Mugen-loss and Pride-loss Episodes.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-49.md, findings-pass-49.md, receipts-pass-49.md, rabbit-holes-pass-49.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-49.md"
+    ],
+    "source_receipt_ids": [
+      "858064680127037481",
+      "858064810973724702",
+      "858064887895687178",
+      "858065134545928192",
+      "773639369633431632",
+      "773639451456831569",
+      "773639556544331856",
+      "773639584143376394",
+      "750406681149833337"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/corpse-inc-mugs-lost-body-2021",
+      "/episodes/pride-lost-corpse-amber-alert-2020"
+    ],
+    "files": [],
+    "main_reader_path": "src/content/records-tropes.json#tropes/corpse-inc",
+    "main_reader_commit": "6349c8db02190c25f7c0768fa34aab94f7db1150",
+    "main_workflow_run": 46293266804,
+    "main_workflow_job": 141441442647,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "6349c8db02190c25f7c0768fa34aab94f7db1150",
+    "main_live_url": "https://underlords.pages.dev/tropes/corpse-inc",
+    "wiki_reader_status": "existing_episodes_verified_no_reader_change",
+    "wiki_reader_paths_checked": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_existing_episode_ids": [
+      "pride-lost-corpse-amber-alert-2020",
+      "corpse-inc-mugs-lost-body-2021",
+      "pretty-corpses-return-2021-2026"
+    ],
+    "wiki_reader_head_before_state_commit": "3150c6c793f599c26a4b413df35c900a4539d509",
+    "wiki_latest_build_run": 46292185734,
+    "wiki_latest_pages_run": 46292185689,
+    "wiki_latest_pages_status": "success",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T18:06:53Z",
+    "note": "MAIN receives the canonical lore-index owner. WIKI's structured Episodes remain separate; no WIKI reader prose is duplicated. The original Mugen-loss date/mechanic remain unresolved, Pride's lost-body incident is separate, and no image or private officers-only source is used."
   }
 ]
