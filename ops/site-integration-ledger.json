@@ -1211,5 +1211,47 @@
       "src/data/dossier-snapshots/yelik.md",
       "src/data/character-biographies-yelik.ts"
     ]
+  },
+  {
+    "id": "backroom-pass35-hami-price-list-run233",
+    "finding": "Noether's July 8 Hamcito mock-crime exchange extends the food-court bit into cooking-state pricing; Anayss reports Hami's same-price ruling.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md#Hamcito mock price list — HOLD / lore expansion",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-35.md"
+    ],
+    "source_receipt_ids": [
+      "994781869201707119",
+      "994782107131969607",
+      "994782339211202633",
+      "994782614244294717",
+      "994782662965342328",
+      "994941235829678110",
+      "995007992120496208",
+      "995129902749728908"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/dossier-snapshots/noether.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_path": "src/content/people/noether.md",
+    "main_reader_commit": "96ae8e8e6ef8088eeb10b6402005d723693cfb1e",
+    "main_production_commit": "772cd575d6ccf0505635e6b8a2f690056af8c83c",
+    "main_workflow_run": 46314088965,
+    "main_workflow_job": 141506857335,
+    "main_live_verification": "success_exact_master_build_deploy_live_commit",
+    "wiki_reader_commit": "b3d204e860e2f78d9790cd640e65e9db9da88c60",
+    "wiki_build_run": 46314519917,
+    "wiki_pages_run": 46314519919,
+    "wiki_pages_build_version": "2e9f086398216e08c9f7895dfde4a13704c07c69",
+    "wiki_pages_preview": false,
+    "verifiedAt": "2026-11-29T21:56:09Z",
+    "note": "Run235 ledger reconciliation. The reader copy was published in Run233 and production-verified in Run234. The current WIKI Pages version 2e9f086 includes the exact WIKI reader commit; the current MAIN live commit 772cd575 includes the exact MAIN reader commit. No reader prose changed in Run235. The exact game/price referent remains unresolved; Anayss reports Hami's answer, and the joke is not literal harm or commerce."
   }
 ]

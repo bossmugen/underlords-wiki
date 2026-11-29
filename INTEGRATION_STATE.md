@@ -1618,3 +1618,12 @@ The prior Gabu pending-verification item was missing from both current readers a
 MAIN production: reader commit `6af9c1fb52a7fe31599b1e5021ca4a51346a6110`, workflow `46305096914` / job `141478515902`, exact live marker success. WIKI: reader commit `9bf6a0422dd467c4573b6a8b9f9a48d8b666e0f1`, build `46305521798` / job `141479851764`, Pages deploy `46305521868` / job `141480003665`, exact `pages_build_version` success.
 
 Full census: 30 active miner refs (26 slash, 4 hyphen), 51 tracked identities, 21 historical refs absent remotely, no new or advanced active heads. No consumed SHA advanced. Five overdue families remain. August has 26 file-level handoffs remaining; Main HQ has 26. Distinct accepted A/B remainder is unknown / not certified / not zero.
+
+
+## Run235 — 2026-11-29 — BACKROOM publication-debt reconciliation
+
+The Pass35 Hamcito price-list sequel is now fully verified: MAIN reader `96ae8e8e6ef8088eeb10b6402005d723693cfb1e` is included in exact Cloudflare live commit `772cd575d6ccf0505635e6b8a2f690056af8c83c` (workflow 46314088965 / job 141506857335); WIKI reader `b3d204e860e2f78d9790cd640e65e9db9da88c60` is included in exact Pages version `2e9f086398216e08c9f7895dfde4a13704c07c69` (build 46314519917, deploy 46314519919, preview=false). WIKI's missing integration-ledger entry has been added. No reader copy changed.
+
+Pass60 Moments Side Door and Pass61 Panda/Eos + Candy text-safe material were checked against current MAIN people pages and WIKI Cast/Episode owners; all were already integrated. The WIKI Episode `moments-submission-side-door-2021` remains the structured incident owner; MAIN keeps person-specific story in Ephxs, Reiinnaa, BobaReii, Panda, and Candy biographies. Attachments remain uninspected.
+
+QOTD/Officers checkpoint-first review confirms DyingFox's September 6 handoff is already in both reader biographies; native Officers/Voice remains source-blocked. Club-Only 2021–2026 and 2020 checkpoints were reread; no new deltas. No consumed SHA advanced. BACKROOM remains review_overdue / pending_reconciliation; accepted A/B remainder remains unknown / not certified / not zero.
