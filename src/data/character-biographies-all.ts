@@ -17,6 +17,7 @@ import * as beaederModule from "./character-biographies-beaeder";
 import * as chibiterasuModule from "./character-biographies-chibiterasu";
 import * as chibiterasuRun37Module from "./character-biographies-chibiterasu-run37";
 import * as celeModule from "./character-biographies-cele";
+import * as cenModule from "./character-biographies-cen";
 import * as clownModule from "./character-biographies-clown";
 import * as cookieModule from "./character-biographies-cookie";
 import * as dayaModule from "./character-biographies-daya";
@@ -132,7 +133,7 @@ import { extendedCharacterBios } from "./character-bios-extended";
 
 const finishedNarrativeModules = [
   akaminModule,
-  alkeyModule, ameModule, anthosModule, babyLyssaModule, beaederModule, chibiterasuModule, chibiterasuRun37Module, celeModule, clownModule, cookieModule, dayaModule,
+  alkeyModule, ameModule, anthosModule, babyLyssaModule, beaederModule, chibiterasuModule, chibiterasuRun37Module, celeModule, cenModule, clownModule, cookieModule, dayaModule,
   feliModule, feliRun38Module, genGreyModule, ghosttModule, gilliModule, hanModule, hishiroCoreModule,
   hyalunaModule, illienModule, kaedeModule, keyModule, kiroModule, lanModule, lillyModule, lillyRun1306Module, miaModule, miihiModule,
   momoModule, moonModule, mugenModule, nelphModule, nemoModule, newModule, nhouModule, nobuModule,

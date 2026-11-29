@@ -680,5 +680,75 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/episodes/aeshleen-wall-name-speedrun-2021/",
     "verifiedAt": "2026-11-29T14:11:02Z",
     "note": "MAIN already carries the richer person-first Aeshleen story; WIKI's Cast dossier already carried the scene but had no structured Episode. This adds only the searchable Episode. The Wall attachment remains uninspected; no image content or creator/capturer/featured-person attribution is asserted. The next-day nickname confirmation is included; exact nickname origin remains unresolved. The Council/S9 self-introduction is not used to infer formal Staff appointment chronology."
+  },
+  {
+    "id": "backroom-pass51-52-cen-visitor-photoshoot-profile-run214",
+    "family": "BACKROOM",
+    "status": "pending_verification",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/people-index-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/people-index-pass-52.md"
+    ],
+    "receipt_ids": [
+      "885628704556982332",
+      "885628789193838613",
+      "885629306565443674",
+      "896927530597097533",
+      "896927530269966366",
+      "900473087999496212",
+      "900473087735234560"
+    ],
+    "main_reader_paths": [
+      "src/content/people/cen.md",
+      "src/content/people/gabu.md"
+    ],
+    "main_reader_commit": "61f61dbba096fe084de6699c2e4a8537bd35865d",
+    "main_reader_status": "pending_verification",
+    "wiki_reader_paths": [
+      "src/data/cast-run1625-backroom-cen.ts",
+      "src/data/cast.ts",
+      "src/data/character-biographies-cen.ts",
+      "src/data/character-biographies-all.ts",
+      "src/data/dossier-snapshots/cen.md"
+    ],
+    "wiki_reader_status": "pending_verification",
+    "wiki_reader_commit": null,
+    "source_media_status": "source_blocked_uninspected",
+    "main_live_verification": "pending",
+    "wiki_build_verification": "pending",
+    "wiki_pages_verification": "pending",
+    "verified_at": null,
+    "note": "Cen was absent from both reader Casts. Pass52 corrects Pass51's Dean attribution: Gabu authored both Lobby follow-ups. MAIN adds Cen's compact person story and corrects three Ceen typos in Gabu's existing biography; WIKI adds a structured Cast entry, relationship edge, narrative, and dossier snapshot. The two image attachments remain uninspected; POSTED BY Cen only, no visual description or maker/capturer/featured credits."
+  },
+  {
+    "id": "backroom-cen-nightlife-scary-original-media-review",
+    "family": "BACKROOM",
+    "status": "source_blocked_uninspected",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-51.md"
+    ],
+    "receipt_ids": [
+      "896927530597097533",
+      "900473087999496212"
+    ],
+    "media_attachment_ids": [
+      "896927530269966366",
+      "900473087735234560"
+    ],
+    "main_reader_status": "not_published",
+    "wiki_reader_status": "not_published",
+    "note": "Exact cached images remain uninspected. Keep media enrichment blocked; do not describe pixels or infer maker/capturer/featured subjects."
   }
 ]
