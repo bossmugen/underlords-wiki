@@ -95,6 +95,16 @@
     ],
     "files": [
       "src/data/integrator-episodes.ts"
-    ]
+    ],
+    "wiki_reader_status": "existing_episode_verified_no_reader_change",
+    "wiki_reader_commit": "b3327aa6ffc40870b8c2db9c3a6163161ed7c80e",
+    "wiki_build_run": 46226123266,
+    "wiki_pages_run": 46226123221,
+    "wiki_pages_build_version": "b3327aa6ffc40870b8c2db9c3a6163161ed7c80e",
+    "main_reader_commit": "2092546245d78fd490bfa55a18d1c73245e5eeeb",
+    "main_workflow_run": 46227361405,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://underlords.pages.dev/",
+    "verifiedAt": "2026-11-29T05:03:01Z"
   }
 ]
