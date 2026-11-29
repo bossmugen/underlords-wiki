@@ -576,6 +576,16 @@ export const integratedEpisodes: Episode[] = [
   },
 
   {
+    id: "colors-prelaunch-example-photos-mood-board-2021",
+    title: "Colors Had a Mood Board Before It Had Contestants",
+    season: "2021",
+    date: "April 2–5, 2021",
+    kind: "Photoshoot / COLORS pre-launch examples / shared visual brief",
+    logline: "Three days before COLORS opened, Ansun put an `Example Photos` header in the room and posted two blank-caption images at 09:03:24 and 09:04:56. Anayss, Gilli, and Ren added their own example/reference uploads to the same pre-launch cluster. On April 5, Mugen opened the round. By the time contestants got the starting gun, four people had already fed the visual brief. The mood board was assembled in public, image by image, rather than handed down as a finished staff packet. These are uploader credits, not claims about who made or captured the pictures. Source: Photo Submissions miner `site-candidates.md`, headings `Ansun was helping build the mood board before Colors even opened` and `The Colors mood board was communal before the contestants ever got the starting gun`.",
+    cast: ["Ansun", "Anayss", "Gilli", "Ren", "Mugen"]
+  },
+
+  {
     id: "beach-example-photos-five-minute-launch-2021",
     title: "Beach Got a Mood Board in Six Minutes",
     season: "2021",
