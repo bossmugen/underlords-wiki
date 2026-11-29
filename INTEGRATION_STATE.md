@@ -4,6 +4,18 @@ Latest detailed run: [Run 140 — 2026-11-28 — BACKROOM Pass1 / Pass42 reader 
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
 
+## Run 141 — 2026-11-28 — Photo Submissions publication-debt recheck
+
+No WIKI reader path changed. This is a checkpoint-first assigned-family audit, not a claim that the Photo family is exhausted or fully consumed.
+
+- **Source branch:** `archive-miner-photo-submissions-2021`; HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`. No miner delta; no raw archive re-mined.
+- **Candidate accounting:** 28/28 named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs remain open; distinct accepted A/B remainder remains unknown / not certified / not zero.
+- **Reader comparison:** the HamitteY entry→Flowers candidate, LEXI/Laila/Miihi early-repeat entry context, Lena/Tamika/Crystalia newcomer chronology, Acoryuie/Lilly/Ten quiet-profile chronology, Gabu/Saber runbook, and Photoshoot Contest launch genealogy already have their MAIN/WIKI owners. The current WIKI Cast/Episode layer remains distinct from MAIN's narrative; no duplicate Episode or dossier prose was added.
+- **Exact holds:** winner→poster result bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; unresolved `🤳｜ul-photoshoot-event` visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- **WIKI build:** [46203811489](https://github.com/bossmugen/underlords-wiki/actions/runs/46203811489), job `141161755393`, SUCCESS. **Pages deployment:** [46203811483](https://github.com/bossmugen/underlords-wiki/actions/runs/46203811483), deploy job `141161894090`, report job `141161949826`, SUCCESS; exact `pages_build_version` `8911ac9faabad9786297a8d8d4e7fd0d7d77ee3d`.
+- **MAIN companion:** production run [46203261055](https://github.com/bossmugen/underlords/actions/runs/46203261055), job `141160045967`, SUCCESS; exact live marker `85b4cc6fa85c45d7873885b49c9bf40e2971b47d`. Fifteen commits between that reader commit and current MAIN master are intake-only.
+- **Disposition:** no WIKI reader change and no MAIN reader change. Photo remains `review_overdue / pending_publication`; no consumed SHA advanced. Full exact source candidate paths, reader owners, receipt IDs, and remaining counts are in MAIN `archive-intake/PHOTO_SUBMISSIONS_PUBLICATION_INVENTORY.md` and [Run160](https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_RUN_160_2026-11-28_PHOTO_PUBLICATION_AUDIT.md).
+
 ## Run 140 — 2026-11-28 — BACKROOM Pass1 / Pass42 reader parity and verification
 
 No WIKI reader path changed. The selected BACKROOM text-safe candidates were already represented in the structured reference surface; this run closes stale verification and records the exact owners rather than duplicating MAIN prose.
