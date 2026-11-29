@@ -141,8 +141,16 @@ claims:
       - label: "QOTD · 1238134291716636722 / 1238146696953729117 / 1238146740880932984"
         href: "/channels/qotd"
     note: "The original prompt is unrecovered. No specific game, spending amount, regret, or financial harm is inferred."
+  - text: "On August 12, 2026, Moon posted a screenshot headed `sleepy glass frog` and wrote `I want to befriend this critter toooooooo`."
+    evidence: "archive-confirmed"
+    date: "2026-08-12"
+    sources:
+      - label: "QOTD · 1537275152788881408 / attachment 1537275152054886541"
+        href: "/channels/qotd"
+    note: "POSTED BY Moon. The screenshot shows small green glass frogs. Original creator and CAPTURED BY remain unresolved; do not attribute the image's creation or photography to Moon."
 antiFanon:
   - "`I am a moon,so i see all` is Moon's self-joke, not evidence of a surveillance, intelligence, moderation, or information-gathering appointment."
+  - "The wildlife scenes establish a wish to befriend animals, not actual handling or feeding. The sleepy-glass-frog screenshot is POSTED BY Moon; its original creator and CAPTURED BY remain unresolved."
   - "`UL Night Shift Barista` is a locked specialist title, but QOTD prompt authorship by itself does not date the formal title's appointment."
   - "Moon's old `marcy` / `marmar` account mappings are user-confirmed. Do not leave those QOTD footer credits unresolved or create separate people for them."
   - "Moon bringing Ryo in as a friend is a confirmed social-introduction relationship, not evidence that Moon held the formal Recruiter appointment or personally executed every admission step."
@@ -202,9 +210,9 @@ By April, Whiskey is carrying her under **`UL's Pocket Size Moon`**. The label i
 
 **Rooms:** Whiskey, August 11; QOTD, August 12. **Participants:** Moon and the room's animal conversation. **Running gag:** everything is a potential friend, including the animals people tell her not to pet.
 
-Moon asked **`Then why friend shape?`** (Whiskey `1536931567740391479`), then admitted a warning sign would make her more tempted to pet the critter (`1536931733692219513`). The next day's QOTD animal list included albino snakes and jellyfish, with Moon concluding **`Basically, I just want to hug all these cute critters`** (`1537155737007038588`). She returned with **`I want to befriend this critter toooooooo`** (`1537275152788881408`).
+Moon asked **`Then why friend shape?`** (Whiskey `1536931567740391479`), then admitted a warning sign would make her more tempted to pet the critter (`1536931733692219513`). The next day's QOTD animal list included albino snakes and jellyfish, with Moon concluding **`Basically, I just want to hug all these cute critters`** (`1537155737007038588`). She returned with **`I want to befriend this critter toooooooo`** (`1537275152788881408`); the attached screenshot is headed **“sleepy glass frog”** and shows small green glass frogs.
 
-The two-room recurrence makes the joke a recognizable Moon habit, not proof that she actually handled or fed wildlife. A posted sleepy-glass-frog screenshot is an external image; its creator and original photographer are not assigned to Moon.
+The two-room recurrence makes the joke a recognizable Moon habit.
 
 ## Relationship — Teri, the bestest-bestie jurisdiction
 
