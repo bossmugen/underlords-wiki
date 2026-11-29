@@ -766,5 +766,54 @@
     "wiki_reader_status": "not_published",
     "note": "Exact cached images remain uninspected. Keep media enrichment blocked; do not describe pixels or infer maker/capturer/featured subjects.",
     "files": []
+  },
+  {
+    "id": "backroom-pass23-korea-woohyuk-february-lifeguard-roast",
+    "family": "BACKROOM",
+    "status": "integrated_verified",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-23.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-23.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-23.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-23.md"
+    ],
+    "receipt_ids": [
+      "R23-03",
+      "R23-04",
+      "R23-02",
+      "862299611249770507",
+      "865351719114113045",
+      "858155661355122689"
+    ],
+    "main_reader_paths": [
+      "src/content/people/korea-milk.md"
+    ],
+    "main_reader_commit": "31be68793a6bfcb71e84814b2611cc0571319393",
+    "main_reader_status": "integrated_verified",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/korea.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_reader_commit": "fa0c31c012fe407dec385769afdab628b7ac460a",
+    "wiki_reader_status": "integrated_verified",
+    "main_live_commit": "31be68793a6bfcb71e84814b2611cc0571319393",
+    "main_workflow_run": 46280181633,
+    "main_workflow_job": 141400346365,
+    "main_live_verification": "success_exact_master_build_deploy_live_commit",
+    "main_deployment_url": "https://95fefddc.underlords.pages.dev",
+    "wiki_build_run": 46280184523,
+    "wiki_build_job": 141400354866,
+    "wiki_pages_run": 46280184449,
+    "wiki_pages_deploy_job": 141400477461,
+    "wiki_pages_build_version": "fa0c31c012fe407dec385769afdab628b7ac460a",
+    "wiki_pages_verification": "success_exact_pages_build_version",
+    "verified_at": "2026-11-29T15:46:03Z",
+    "files": [
+      "src/data/dossier-snapshots/korea.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "note": "Added the missing Feb. 21, 2021 Wall callback: KOREA answers Woohyuk's lifeguard offer with `Coming from captain save a hoe himself~`. Folded it into the existing MAIN Korea/Woohyuk relationship thread and WIKI structured relationship/Episode. June 25 `expose him pls` and July 15 WALTZ were already represented; R23-05 witness-top-up exchange is already in Woohyuk's MAIN/WIKI Petty Crimes and was not duplicated. WALTZ image remains uninspected; no Dark/Light visual assignment, account-authorization claim, romance inference, or image credits."
   }
 ]
