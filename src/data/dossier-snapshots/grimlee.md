@@ -4,7 +4,7 @@ aliases:
   - "father.grim"
 roles: []
 eraStart: 2021
-summary: "Grimlee kept returning to the 2021 Photoshoot room, from summer dances through winter. Four rounds, very little captioning, and a remarkably steady willingness to show up."
+summary: "Four 2021 Photoshoot entries across five months: WALTZ, DUSK TIL DAWN, POPSTAR, and WINTER. The captions stayed empty; the submissions kept arriving."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -38,9 +38,7 @@ tags:
 
 # Grimlee
 
-Grimlee kept coming back. The Waltz round caught him in July, Dusk til Dawn followed, then Popstar, and by December he was still there for Winter. The posts themselves did not come with little speeches explaining his vision. He put the entries in the room and let them stand.
-
-Four appearances across changing themes make a better introduction than pretending one blank caption tells us what kind of person he was. Grimlee was a repeat participant, not a stray name on a single contest roster. The person behind `father.grim` had enough interest in the game of dressing up a prompt to keep returning months later.
+Grimlee was a repeat name in the 2021 Photoshoot rotation. WALTZ came in July, DUSK TIL DAWN and POPSTAR in August, and WINTER in December. Every post was captionless. Four different briefs, spread across five months; the next theme arrived and Grimlee was still taking part.
 
 ## Episodes
 
@@ -51,10 +49,3 @@ Four appearances across changing themes make a better introduction than pretendi
 | Popstar, August 2021 | Photoshoot entry | `878410496716443678` |
 | Winter, December 2021 | Photoshoot entry | `917748209730875403` |
 
-## Gallery / media notes
-
-The entries were posted under Grimlee's account. Their pixels have not been independently reviewed for this dossier. No image-making or depicted-person credits are assigned.
-
-## Source notes
-
-Photo Submissions miner `archive-miner-photo-submissions-2021`, `people-index.md` and `media-index.md`; Popstar receipt `878410496716443678`.
