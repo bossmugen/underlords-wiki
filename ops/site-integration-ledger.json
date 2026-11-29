@@ -1162,7 +1162,7 @@
   {
     "id": "main-hq-yelik-lobby-arrival-visible-copy-run234",
     "family": "AUGUST REUNION + MAIN HQ",
-    "status": "reader_covered_no_duplicate",
+    "status": "integrated_verified",
     "source_branch": "archive-miner/main-hq-hourly",
     "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
     "source_files": [
@@ -1206,6 +1206,10 @@
     "blocked_subitems": [
       "Yelik Sniper participation: raw person-specific Main HQ receipt inaccessible; 1031454284446978118 is Mugen's system proposal only"
     ],
-    "note": "WIKI already carried the May 18 Lobby welcome in the structured Yelik dossier and character biography, so no duplicate prose was added. MAIN previously had the welcome only in frontmatter claims; its visible biography now carries a distinct person-first rendering. The Sniper participation sub-item remains blocked."
+    "note": "WIKI already carried the May 18 Lobby welcome in the structured Yelik dossier and character biography, so no duplicate prose was added. MAIN previously had the welcome only in frontmatter claims; its visible biography now carries a distinct person-first rendering. The Sniper participation sub-item remains blocked. Ledger audit repair: added the required files array. WIKI reader coverage predates this run; no duplicate prose.",
+    "files": [
+      "src/data/dossier-snapshots/yelik.md",
+      "src/data/character-biographies-yelik.ts"
+    ]
   }
 ]
