@@ -1,3 +1,39 @@
+# Run 231 — 2026-11-29 — Photo Submissions: Ren/Anthos example-board chronology
+
+## Branch census and review
+
+- MAIN census: **30 active miner refs** (26 `archive-miner/*`, 4 `archive-miner-*`), 51 tracked identities, 21 historical refs absent remotely, 0 new active refs, 0 missing state entries, 0 stale `last_seen_sha` values. Five review-overdue families remain: Photo Submissions, QOTD Officers, August Reunion/Living Ensemble, BACKROOM, and Main HQ.
+- Photo Submissions branch `archive-miner-photo-submissions-2021`: HEAD / `last_seen_sha` / `last_consumed_sha` `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint-first; read the cumulative hourly candidate handoff and receipt index. No miner delta and no consumed-SHA advance.
+- Club-Only 2021–2026 `e45fb11c9239e236231bb65645dfd0285bc0078b` and Club-Only 2020 `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`: checkpoint-first recovery continuation. Both were already consumed through HEAD; no new delta or SHA advance.
+- QOTD Officers `c51cd1914f65cb8ae65b850b1d0da85ffccb94ed`: checkpoint and integration-state anti-starvation review. DyingFox's school/food/name correction is already integrated; native Officers/Voice ZIP remains source-blocked and the 2023 aggregate-count conflict remains unresolved.
+
+## Photo Submissions reconciliation
+
+- Candidate: `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Ren and Anthos have a tiny repeat assembly line`, cross-checked against `receipt-index.md`.
+- Receipts: Anthos Jan. 6 `Example Photos` `796489628907208704`; Ren Jan. 6 `Example Photos` `796493388856688670`; Anthos `Official Submissions for photos` `796495347044057098`; Feb. 15 repeat `810917283755982878` / `810917505274347530`.
+- The receipt index makes the order clear: Anthos posted her own example block first, Ren added another, and Anthos marked `Official Submissions for photos` eight minutes after Ren's post. On Feb. 15, Ren's examples were followed by Anthos's divider 53 seconds later.
+- MAIN's channel narrative had made Ren sound like the first and only reference-board contributor. It is corrected in `src/lib/photo-submissions-overrides.ts#EXAMPLES FIRST, CONTESTANTS SECOND`. This is a copy repair to an accepted A/B candidate, not a new archive discovery.
+- WIKI reader paths `src/data/dossier-snapshots/ren.md` and `src/data/dossier-snapshots/anthos.md` already contained the structured chronology from reader commit `193282e96584c8f87b758181953d05cee5b7415b`. No WIKI biography duplication or extra Episode was added; MAIN keeps the room-level scene while WIKI keeps searchable Cast/relationship structure.
+- No image was published and no MADE BY / CAPTURED BY / FEATURING credit was inferred. POSTED BY remains distinct.
+
+## Verification
+
+- MAIN `bossmugen/underlords`: reader commit `fd160d42222ca4d997b9875fd31e0573aa141bc5`; current exact production commit `d05b66b4f4c05467485d661d25d397a5750ea6f3`; workflow [46308529039](https://github.com/bossmugen/underlords/actions/runs/46308529039), job `141489351744`: **SUCCESS**, exact Cloudflare live marker matched. Astro built 305 pages; 10,471 internal hrefs across 306 generated HTML files; 132 public person bodies passed. Deployment URL: https://e45bbb14.underlords.pages.dev
+- WIKI current reader commit remains `193282e96584c8f87b758181953d05cee5b7415b`; current live Pages descendant at the time of review was `7e770d11379236305a884765afd98eea9b1cc231`. Build [46307345858](https://github.com/bossmugen/underlords-wiki/actions/runs/46307345858), job `141485613208`: **SUCCESS**. Pages deployment [46307345926](https://github.com/bossmugen/underlords-wiki/actions/runs/46307345926), deploy job `141485750655`, report job `141485810955`: **SUCCESS**; log confirms `preview: false` and exact `pages_build_version` `7e770d11379236305a884765afd98eea9b1cc231`. Live URL: https://bossmugen.github.io/underlords-wiki/
+- MAIN's first three Run231 attempts exposed invalid destinations in the existing Run229 MAIN integration ledger: `/lore/running-bits`, WIKI-only `/characters/gabu`, and WIKI-only `/episodes/tumbleweed`. They were corrected to MAIN `/people/gabu` and `/tropes/running-bits`; the Tumbleweed Episode remains WIKI-only. The final exact-master build above passed.
+
+## Publication debt remains open
+
+- **28/28** named candidate files classified; **34/34** cumulative headings mapped (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded).
+- **0** unrepresented file-level text-safe A/B; **2** aggregate handoffs remain open (`site-candidates.md`, `site-candidates-hourly.md`); distinct accepted A/B remainder remains **unknown / not certified / not zero**.
+- Still held: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility; unsupported media credits. Keep the family `pending_publication / review_overdue`; do not advance the Photo branch's consumed SHA.
+
+## Consumption
+
+No miner `last_consumed_sha` advanced. Photo, both Club-Only recovery branches, and QOTD were already consumed through current HEAD. The two Club-Only recoveries remain open for future evidence/dependency resolution; QOTD remains with its assigned owner.
+
+---
+
 # Run 231 — Main HQ Platelet exemption repair — 2026-11-29
 
 ## Reader repair
