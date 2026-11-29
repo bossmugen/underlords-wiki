@@ -1239,4 +1239,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "Gilli discovers that Rummy and Kiro do not know Kirk Franklin and asks the room as if this is a cultural emergency. Kiro answers, 'Nope—'. Daya cuts in with 'YES NAMO SANG IT', pulling Nemo into the argument as the person she remembers singing. The song stays unnamed; Daya's correction is the punchline.",
     cast: ["Nemo", "Gilli", "Rummy", "Kiro", "Daya"]
   },
+  {
+    id: "aeshleen-wall-name-speedrun-2021",
+    title: "Aeshleen Got Welcomed, Nicknamed, and Filed in 93 Seconds.",
+    season: "2021",
+    date: "April 24–25, 2021",
+    kind: "Lobby / Wall / welcome / nickname",
+    logline: "On April 24, Aeshleen introduced herself in Lobby as Council/S9 and a friend of Mugen and HamitteY (835473435022983239). Thirty-two seconds later Mugen welcomed `aesh van gogb!!`, assigned roles, and pointed her to the server map (835473570783428638). Ninety-three seconds after the introduction, Mugen had already posted `Welcome to the Underlords wall of shame, GOGB` with an attachment (835473825474805770). Aeshleen's answer was `im leaving bye`; Mugen's `LMFOOOAA` followed 6.7 seconds later (835473960783183872, 835473989060263936). The next day Aeshleen explained, `that's why mugen calls me aesh van gogb` (835799818898112512). A perfectly ordinary welcome desk, if the welcome desk also kept a Wall file and a nickname ready.",
+    cast: ["Aeshleen", "Mugen"]
+  },
 ];
