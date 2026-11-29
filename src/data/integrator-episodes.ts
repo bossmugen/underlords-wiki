@@ -360,11 +360,11 @@ export const integratedEpisodes: Episode[] = [
   },
   {
     id: "grimlee-four-rounds-no-caption-2021",
-    title: "Grimlee Submitted Four Times and Said Absolutely Nothing",
+    title: "Four Rounds, Four Pictures, No Caption",
     season: "2021",
     date: "July 11 – December 7, 2021",
-    kind: "Photo Submissions / repeat contestant / quiet participation",
-    logline: "Grimlee's father.grim account submitted a WALTZ entry on July 11, a DUSK TIL DAWN entry on August 5, a POPSTAR entry on August 20, and a WINTER entry on December 7. Four prompts, five months, four images and not a caption in sight. Other people arrived with concepts, apologies and speeches; Grimlee kept dropping a picture and leaving the picture to do the talking. That makes him a repeat participant, not proof that he was personally quiet everywhere else. The posts establish upload credit only; image creation, capture and subjects are not independently identified.",
+    kind: "Photo Submissions / recurring entrant / visual culture",
+    logline: "Grimlee's `father.grim` account entered WALTZ on July 11, DUSK TIL DAWN on August 5, POPSTAR on August 20, and WINTER on December 7. Four prompts across five months, and each entry arrived without a caption. The contest kept changing the assignment; Grimlee kept bringing another picture. No speech announcing a comeback, just the next submission when the next round came around.",
     cast: ["Grimlee"]
   },
   {
