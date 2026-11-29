@@ -1653,3 +1653,14 @@ The MAIN biography now folds Nelph's October 23, 2021 four-minute `Win or Lose` 
 The WIKI Cast dossier already carried this same claim, so no duplicate WIKI reader prose or separate episode was added. The broader Kahoot chronology and August spelling-code fiasco remain with the existing WIKI Episode `ul-kahoot-2021-three-rounds` and MAIN `events/kahoot`.
 
 MAIN reader commit `cd3a94574044e44f56a770bee6e9da7de57ce04a` passed exact Cloudflare production verification (workflow 46316488563 / job 141514438237; live marker matched). WIKI's current Pages version `2089ff34fe17855b90eaacf400445a54399353df` already includes the Nelph Cast claim (build 46316106864, preview=false deployment 46316106869). The WIKI integration ledger now records this complementary surface use.
+
+
+## Run237 — 2026-11-29 — BACKROOM privacy / duplicate reconciliation
+
+The assigned BACKROOM miner branch `archive-miner/backroom-deals-2026-08-24` was reviewed directly at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Pass55 Shimoko and Pass57 Yoza/Qin-Mu are already represented in WIKI Cast dossiers; the public July 1 Club-Only announcement and July 2–3 aftermath are already represented by Episode `full-on-disbanding-announcement-2025`. No duplicate reader copy or new WIKI Episode was added.
+
+Pass53 officer-room/staffing material, Pass55 JAG clauses, and Pass56 DR GAME HQ deliberation / Yassr officer onboarding are from explicitly officers-only sources and remain withheld. The Pass53 permission incident is not permission to republish the restricted room. Pass57 image attachments remain uninspected; no visual or creator/capturer/featured attribution is inferred.
+
+No WIKI reader path changed. Current WIKI `main` reader build succeeded (run 46317099303 / job 141516430751); Pages deployment succeeded (run 46317099319 / job 141516582819, `preview=false`) with exact `pages_build_version` `fe1d174cf02d6e8fe4433b1f8cce74fda3b008cc`, matching the current main head at review time. The corresponding MAIN report is `archive-intake/INTEGRATION_FINAL_2026-11-29_RUN237_BACKROOM_PRIVACY_HOLD.md`.
+
+The full miner census found 30 active refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent, zero new/advanced/stale active heads, and five review-overdue branches. Club-Only 2021–2026 recovery and August Reunion checkpoint-first reviews found no new deltas. No consumed SHA advanced. BACKROOM remains `review_overdue / pending_reconciliation`; 57/60 file-level handoffs are dispositioned, three candidate-level media holds remain, and accepted A/B remainder remains unknown / not certified / not zero. Separate Pass36 `IMG_8410.png` and the raw War Room ZIP remain source-blocked.
