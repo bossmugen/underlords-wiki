@@ -96,13 +96,13 @@ claims:
       - label: "👅 Wall · 2021 reciprocal-participation cluster"
         href: "/channels/wall"
     note: "Illien is POSTED BY for the specific links/attachments attributed to him. Ren owns `dont click that don't`. Attachment contents, maker/capture attribution, and featured subjects remain unresolved without pixel inspection."
-  - text: 'On September 29, 2020, after RV asked to add the addicts, Illien volunteered `I will be an Alcoholic noodle ❤️`; later in the same Organisation update he corrected `addicted players` to `"obsessive"`.'
+  - text: 'On September 29, 2020, Ren asked for Illien to be added `as a noodle to me`; Illien chose `I will be an Alcoholic noodle ❤️`, Anthos confirmed `okay so i added illien`, and a later-edited pinned map preserves the label. Illien later corrected `addicted players` to `"obsessive"`.'
     evidence: "archive-confirmed"
     date: "2020-09-29"
     sources:
-      - label: "Club Only · Organisation update · 760569555323715584 / 760569584234659881 / 760571781034672170"
+      - label: "Club Only · 760569498104627251 / 760569584234659881 / 760570105221873727 / 760564322182103111 / 760571781034672170"
         href: "/channels/club-only"
-    note: "The self-label is a joke, and `obsessive` is Illien's category correction, not a diagnosis."
+    note: "The pinned map was edited on October 19; its surviving wording is not a timestamped copy of the live September 29 conversation. The self-label is a joke, and `obsessive` is a word correction, not a diagnosis."
 antiFanon:
   - "Euros is Illien, not a separate person; Nuien is separate."
   - "`does not leave people behind` is Mugen's peer characterization of recurring behavior, not a perfection claim and not proof Illien never failed someone."
@@ -184,6 +184,8 @@ Wall adds a useful contradiction to that care pattern. Illien is not only somebo
 
 ## Episodes — practical scheduling and imaginary premium pricing
 
+**The noodle field — September 29, 2020.** Ren asks Anthos to add Illien `as a noodle to me`. Illien chooses `I will be an Alcoholic noodle ❤️`; Anthos says `okay so i added illien`. The later-edited pinned map preserves the label, and a later terminology correction changes `addicted players` to `obsessive`. The map was edited on October 19, so its surviving text is not treated as a timestamped September 29 snapshot. Receipts: `760569498104627251`, `760569584234659881`, `760570105221873727`, `760564322182103111`, `760571781034672170`.
+
 **Clash of Swords schedule — June 14, 2020.** Mugen's public schedule thanks Illien for suggesting coordinated jumps across time zones to maximize scoring opportunities. Public announcement message `721831213098205224`. This is an operational contribution, not a dated appointment.
 
 **Premium lunch — September 24, 2020.** Illien/Euros requests lunch with Sota (`758766111209553922`). Sota jokes about charging to see Illien on camera (`758766119015940177`); Gilli escalates the wording (`758766294186721321`); Illien replies that the in-person meeting costs more (`758766304860700733`). Sota agrees and orders beef tartare (`758766412796919869`). Treat as playful pricing banter, not a real transaction or relationship claim.
@@ -193,7 +195,7 @@ Wall adds a useful contradiction to that care pattern. Illien is not only somebo
 - **Follow-through:** rerun, explain, spar, check whether the person actually got there.
 - **Help without fake mastery:** welcome first, ask for directions second.
 - **Active Wall prosecution:** by 2021 he can route the audience and feed the evidence loop rather than existing only as its target.
-- **Category QA:** Illien volunteers himself as **`Alcoholic noodle ❤️`**, corrects `addicted players` to **`"obsessive"`**, then two days later corrects a bot's `nom` to a `bite` and immediately tests the new label on Mugen. He is not trying to stop the nonsense; he wants the terminology right.
+- **Category QA:** Ren asks for Illien to be added **`as a noodle to me`**; Illien volunteers **`Alcoholic noodle ❤️`**, and Anthos confirms the addition. The later-edited pinned map keeps the label. Illien then corrects `addicted players` to **`"obsessive"`**, and two days later corrects a bot's `nom` to a `bite` before testing the new label on Mugen. He is not trying to stop the nonsense; he wants the terminology right.
 - **Domestic leakage:** `BREAKING MY FREAKING BATHROOM` becomes shared room continuity.
 - **Cat OPSEC:** historically poor.
 
