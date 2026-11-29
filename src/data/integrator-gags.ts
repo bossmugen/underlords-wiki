@@ -33,7 +33,7 @@ export const integratedGags = [
     id: "light-mode-punishment",
     name: "Light Mode Punishment",
     logline:
-      "By mid-2021, choosing a bright UI could apparently qualify as self-incrimination on the Wall. On May 10 Rummy posted ‘I have lightmode on my alt’; about four minutes later Sorceress answered ‘LOL LIGHT MODE.’ On July 1 another participant, preserved only under Discord export's pooled Deleted User label, wrote ‘Mon is going to kill be cuz I have light mode.’ That later author stays unresolved. These are surviving documented instances, not a proven origin.",
+      "UL did not invent light-mode slander; the Wall inherited a generic joke and kept upgrading the charge. Ansun called it a curse in August 2020. By May 2021 Rummy was filing her own confession; Ren said the panic haunted everyone; and September replies elevated the screen to sin and Satan. In 2022 Torr called it evil and Rich sent Rummy to her room. Oyasumi later reused the same cat-blind flashbang GIF across 2023 and 2024; Nobu's January 2024 reassurance to Marian collapsed into Nyaa; by May Oyasumi declared that the only shameful thing was being on light mode. Rich was still remembering the dark-side conversion in October. The UL-specific story is the Wall's changing prosecution vocabulary, not coinage of the source meme.",
   },
   {
     id: "grounded-playtime",
