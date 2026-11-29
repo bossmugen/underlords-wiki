@@ -101,7 +101,16 @@ claims:
     date: "2026-08-14"
     sources:
       - label: "Whiskey Room reunion · 2026-08-14"
+  - text: "On January 18, 2024, Marian complained that the white screen was shameful; Nobu replied `Don't worry. I got you.`, then added `*Nyaa*~`; Marian answered that she regretted many things, and Nobu wheezed."
+    evidence: "archive-confirmed"
+    date: "2024-01-18"
+    sources:
+      - label: "Wall · 1197626508567662693 / 1197710609869975632 / 1197711732253134928"
+        href: "/channels/wall"
+    note: "One deliberately ridiculous reassurance scene, not a recurring catboy identity or motif."
+
 antiFanon:
+  - "Nobu's January 2024 Nyaa line is one joke in a white-screen exchange, not a recurring catboy identity or motif."
   - "Nobu is Party Director, not Officer."
   - "Rummy is Nobu's Party Director Apprentice, not co-equal Party Director."
   - "The archive does not currently establish a dated apprenticeship start, a formal teaching curriculum, or a clean delegation chain between Nobu and Rummy; do not manufacture one from the title."
@@ -184,3 +193,8 @@ When Nobu returns during the August reunion, Rummy greets **`Nobbbuuu back`**. M
 Nobody needs to claim there was a literal restaurant. The metaphor works because Nobu's return is being experienced as the return of a familiar social function. But the Gabu line is the important correction to any overly institutional reading: the Party Director comes back as a person with affectionate recognition already loaded into the room.
 
 That is the bio progression: ordinary arrival → appointed specialist → apprentice relationship with peer-level teasing → literal restaurant-name collision → recognized returner → somebody whose later arrival feels like part of the house reopening. The job is formal. The social effect is warmer, stranger, and much less corporate.
+
+
+## Petty Crimes
+
+- **Customer service, cat edition.** Marian complained about the white screen. Nobu offered reassurance, left four blank lines, then supplied **`*Nyaa*~`**. Marian immediately regretted many things; Nobu wheezed. The help desk closed the ticket by making it worse.
