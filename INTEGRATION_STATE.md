@@ -1,8 +1,24 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 161 — 2026-11-29 — Snow's self-file speedrun (MAIN-only reader repair)](#run161--2026-11-29--snows-self-file-speedrun-main-only-reader-repair).
+Latest detailed run: [Run 169 — 2026-11-29 — Rich remembers the Platelets (WIKI-only Cast repair)](#run169--2026-11-29--rich-remembers-the-platelets-wiki-only-cast-repair).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
+
+## Run 169 — 2026-11-29 — Rich remembers the Platelets (WIKI-only Cast repair)
+
+The BACKROOM Pass6 person-level candidate was missing from the WIKI Cast dossier even though MAIN already carried the richer biography scene. WIKI now gives the same source a compact, searchable Cast-dossier treatment rather than copying MAIN's paragraph.
+
+- **Source branch:** `archive-miner/backroom-deals-2026-08-24`; HEAD / `last_seen_sha` / `last_consumed_sha`: `9c143a7c146af4fc90de4b258bee1c848a2818a0`. No miner delta; this was publication-debt repair.
+- **Exact handoffs:** `site-candidates-pass-06.md` — `Funcle Rich Remembers the Platelets`; `findings-pass-06.md`; `receipts-pass-06.md`; supporting `people-index.md`.
+- **Receipts:** `888891722321510431` (Rich's self-edit), `888892742242021396` / `888892751893106718` (Sye echoes the phrase), `888894817621389322` (Ren's `Funcle rich thinking of his 100+ nephews`).
+- **MAIN comparison:** `src/content/people/rich.md` already has the full person-first scene under `FUNCLE RICH REMEMBERS WHO CAN SEE THE PAGE`. Its blob `1904d01f258cdf1cc52d9942008d1728ef39bb33` is identical at live production commit `ad570284734dff2d04190bdc2abdcc6c8c569cab`; no duplicate MAIN edit.
+- **WIKI change:** `src/data/dossier-snapshots/rich.md` adds the source-backed claim, backstage anti-fanon lock, and a short Cast narrative headed `THE PLATELETS WERE IN THE AUDIENCE`. It keeps the scene distinct from the separate Ricochet / `dragonrichard` Fight Club couch recollection.
+- **WIKI reader commit:** `a345f34ebeed19be5ff40bceeaf9346df5fcdd46`.
+- **Verification:** Astro build run `46216126764`, build job `141200544907`, SUCCESS. GitHub Pages preview run `46216126754`: build, deploy, and report jobs all SUCCESS; `wiki-build` and `wiki-preview` statuses SUCCESS. Preview target: `https://bossmugen.github.io/underlords-wiki/`. The live URL could not be independently fetched by the current external-page retrieval path, so deployment is confirmed by the successful Pages workflow/status, not a separate page-text fetch.
+- **Surface split:** WIKI-only. MAIN already owns the rich biography; WIKI now supplies the reference-shaped Cast note without mirroring the MAIN prose.
+- **Dedupe:** Pass3 Anthos self-fight is already in MAIN's Anthos biography and WIKI's Fight Club Episode; Pass3 Stalker round already has a WIKI Episode and MAIN event coverage; Pass6 Snow-old genealogy is already present on both surfaces. No duplicate copy was added.
+- **Held:** the 2021 strip-dungeon joke is not linked to the 2020 `UL REJECT SCRIPT / Underlords Dungeon` or 2023 `Strip Palace`; `Funcle` / `100+ nephews` remains joke-family language, not literal kinship or a formal guardianship/moderation role. Stalker example-image authorship and winner remain source-blocked.
+- **Remaining BACKROOM debt:** 61 numbered passes, 60 site-candidate handoff files, 240 headings are the known raw inventory. Distinct accepted A/B candidates remaining are **unknown / not certified / not zero**; older Pass1–58 candidate-level audit remains open. This run does not consume or close the family.
 
 ## Run 141 — 2026-11-28 — Photo Submissions publication-debt recheck
 
