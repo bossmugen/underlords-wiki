@@ -20,6 +20,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Mugen", "Anthos"]
   },
   {
+    id: "mugen-ansun-phantom-tutoring-2021",
+    title: "Mugen Tried Phantom. Ansun Got Rainbow Math.",
+    season: "2021",
+    date: "January 14–15, 2021",
+    kind: "War Room / Dragon Raja / tutoring / relationship",
+    logline: "Mugen admitted she mostly relied on auto-play while working through Dragon Raja's Phantom class (799351580167766064). The next day she was still stuck, called the class stupid, said Ansun's explanation was good but still wasn't landing, and went back to guide-reading and homework (799569136853975040, 799576366256226671, 799578319946252288, 799579695254601778). Her thanks arrived as `thanks for your yelp`; Anthos immediately answered `Yelp` (799576291744415744, 799576321679949824). Ansun kept explaining, then told WolfPhenix the next morning that teaching Mugen was `rainbow + math` — like explaining `2+2=4` while insisting `2 is red and 4 is blue` (799697262925840385). Mugen could be Boss and still be the student; Ansun could be patient without letting the story go un-roasted.",
+    cast: ["Mugen", "Ansun", "Anthos", "WolfPhenix"]
+  },
+  {
     id: "suzi-voice-expectation-2020",
     title: "Ren Had Invented a Different Suzi in Her Head.",
     season: "2020",
