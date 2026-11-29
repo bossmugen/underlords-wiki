@@ -4,7 +4,7 @@ aliases:
   - "aizzy92016"
 roles: []
 eraStart: 2021
-summary: "Aizzy appears in DarkAsrai's 2021 POPSTAR Photoshoot entry, named as the person posing alongside them on the ferris wheel. One small shared scene, and no need to manufacture a whole romance out of a ride."
+summary: "Aizzy's 2021 Photoshoot entry is a two-name POPSTAR scene: DarkAsrai names them as the person posing alongside her on a ferris wheel."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -16,8 +16,8 @@ claims:
         href: "/channels/photo-submissions"
     note: "The mention resolves to aizzy92016, stable Discord ID 536863103342608385. DarkAsrai posted the caption; image creator, photographer, and depicted-avatar verification remain unassigned."
 antiFanon:
-  - "A named shared photo does not establish romance, exclusivity, or a formal creative role."
-  - "Do not attribute capture or image creation to Aizzy or DarkAsrai without a separate source."
+  - "The caption names a shared scene; it does not establish romance, exclusivity, or a formal creative role."
+  - "POSTED BY DarkAsrai is distinct from image maker, capturer, and depicted-avatar attribution; the original image has not been independently inspected for this dossier."
 relatedPeople:
   - "DarkAsrai"
 tags:
@@ -28,19 +28,19 @@ tags:
 
 # Aizzy
 
-Aizzy gets a wonderfully specific entrance: **a ferris wheel, a POPSTAR prompt, and DarkAsrai deciding the picture needed both of them.** On August 17, 2021, DarkAsrai submitted the entry with the caption `Posing with @Aizzy on the ferris wheel`. No elaborate introduction, just a named companion in a scene somebody wanted to share.
+Aizzy's Photoshoot entry is a two-name scene. On August 17, 2021, DarkAsrai posted a POPSTAR submission captioned **`Posing with @Aizzy on the ferris wheel`**. The caption does the indexing work: it names Aizzy as the person sharing the pose and gives the Cast record a clear link to DarkAsrai's Rose page.
 
 ## Relationships
 
-**DarkAsrai.** The two are named together in that POPSTAR submission. The caption gives us the shared outing in the picture, not a relationship label beyond it.
+**Rose / DarkAsrai.** The caption names Aizzy as DarkAsrai's companion in the ferris-wheel pose. The account mention resolves to `aizzy92016` / `536863103342608385`.
 
 ## Episodes
 
-**August 17, 2021 — POPSTAR ferris wheel.** DarkAsrai posts the entry and tags Aizzy. The surviving text establishes the named pairing; who took or made the image is not assigned.
+**17 August 2021 — POPSTAR ferris wheel.** DarkAsrai posts the submission; Aizzy is named in the caption. Message `877411249099538502`.
 
 ## Gallery / media notes
 
-A photo attachment accompanies the entry. The image has not been independently inspected for this dossier, so the account mention is not used to identify a particular avatar or photographer.
+The post carries an attachment. This dossier records the text and account mention; the image has not been inspected for avatar-level attribution.
 
 ## Source notes
 
