@@ -1,6 +1,6 @@
 # Underlords Wiki Integration State
 
-Latest detailed run: [Run 140 — 2026-11-28 — BACKROOM Pass1 / Pass42 reader parity and verification](#run-140--2026-11-28--backroom-pass1--pass42-reader-parity-and-verification).
+Latest detailed run: [Run 141 — 2026-11-28 — Photo Submissions publication-debt recheck](#run-141--2026-11-28--photo-submissions-publication-debt-recheck).
 
 The Wiki is the structured reference companion to the main Underlords site. It owns Cast dossiers, Episodes, Relationships, Running Gags, Quotes, Locations, and Gallery/media notes; it does not mirror the main site's person-first narrative.
 
