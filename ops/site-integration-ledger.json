@@ -1251,18 +1251,18 @@
     "wiki_pages_run": 46314519919,
     "wiki_pages_build_version": "2e9f086398216e08c9f7895dfde4a13704c07c69",
     "wiki_pages_preview": false,
-    "verifiedAt": "2026-11-29T23:52:45Z",
+    "verifiedAt": "2026-11-29T23:56:04Z",
     "note": "Run235 ledger reconciliation. The reader copy was published in Run233 and production-verified in Run234. The current WIKI Pages version 2e9f086 includes the exact WIKI reader commit; the current MAIN live commit 772cd575 includes the exact MAIN reader commit. No reader prose changed in Run235. The exact game/price referent remains unresolved; Anayss reports Hami's answer, and the joke is not literal harm or commerce.",
     "mainProductionCommit": "c26270d948e6bbe7eda88e5756577ac19880f7b0",
     "mainWorkflowRun": 46325530868,
     "mainWorkflowJob": 141543309701,
     "mainLiveVerification": "success_exact_live_marker",
     "mainDeploymentUrl": "https://baff2a29.underlords.pages.dev",
-    "wikiPagesBuildVersion": "e1cbbfb683376cf07a2092f879bc7dad486d65e6",
-    "wikiProductionRun": 46325424237,
-    "wikiProductionBuildRun": 46325424263,
-    "wikiProductionDeployJob": 141543161434,
-    "wikiProductionReportJob": 141543228805,
+    "wikiPagesBuildVersion": "38cfca9b705d20d677cbffbc6eac2538578ccb49",
+    "wikiProductionRun": 46325904439,
+    "wikiProductionBuildRun": 46325904418,
+    "wikiProductionDeployJob": 141544606311,
+    "wikiProductionReportJob": 141544679573,
     "wikiProductionVersionVerification": "success_exact_pages_build_version_preview_false",
     "notes": "Run243 exact-production recheck: MAIN reader commit 96ae8e8 is an ancestor of Cloudflare live commit c26270d; workflow 46325530868/job 141543309701 passed the exact live-marker check. WIKI reader commit b3d204e is an ancestor of production Pages version e1cbbfb; build 46325424263 and Pages deploy 46325424237/job 141543161434 succeeded with preview=false. The current price/game referent remains unresolved; Anayss reports Hami's answer, and no literal harm, sale, or real tariff is claimed."
   },
@@ -1500,16 +1500,18 @@
       "src/data/dossier-snapshots/tae.md"
     ],
     "wikiReaderCommit": "02574e8809e6d7ccfef980abfce0d96fbde385c4",
-    "wikiPagesBuildVersion": "e1cbbfb683376cf07a2092f879bc7dad486d65e6",
-    "wikiProductionRun": 46325424237,
-    "wikiProductionDeployJob": 141543161434,
+    "wikiPagesBuildVersion": "38cfca9b705d20d677cbffbc6eac2538578ccb49",
+    "wikiProductionRun": 46325904439,
+    "wikiProductionDeployJob": 141544606311,
     "wikiProductionVersionVerification": "success_exact_pages_build_version_preview_false",
-    "verifiedAt": "2026-11-29T23:52:45Z",
+    "verifiedAt": "2026-11-29T23:56:04Z",
     "canonLocks": [
       "Ren's public wording ma bestie tae is preserved as her wording, not upgraded into literal family or romance.",
       "The pickup-line material itself is not reproduced; only the public exchange is narrated.",
       "No maker, capturer, or featured-person credit is inferred from the post."
     ],
-    "note": "MAIN uses the exchange inside Ren and Tae's person-first biographies; WIKI uses separate structured Cast dossier sections. Both reader commits are ancestors of the current exact production versions. No separate Episode and no duplicated MAIN/WIKI prose."
+    "note": "MAIN uses the exchange inside Ren and Tae's person-first biographies; WIKI uses separate structured Cast dossier sections. Both reader commits are ancestors of the current exact production versions. No separate Episode and no duplicated MAIN/WIKI prose.",
+    "wikiProductionBuildRun": 46325904418,
+    "wikiProductionReportJob": 141544679573
   }
 ]
