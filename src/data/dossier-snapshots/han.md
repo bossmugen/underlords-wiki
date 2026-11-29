@@ -85,9 +85,9 @@ claims:
         href: "/archive/wall"
   - text: "Han opened his surviving 2021 Photoshoot run with an August 21 Popstar submission captioned `Ok lets give it a try`, then posted `XD` five seconds later. He continued through NightLife, Scary, Family, and Winter. His November 15 Family caption said `probably gonna be the last submission for me`; on December 7 he returned with `still have something left hehe`."
     evidence: "archive-confirmed"
-    date: "2021-11-15 – 2021-12-07"
+    date: "2021-08-21 – 2021-12-07"
     sources:
-      - label: "Photo Submissions · Family and Winter"
+      - label: "Photo Submissions · Popstar / Family / Winter · 878749916485283891 / 910066620104310825 / 917785205962600458"
         href: "/events/photo-submissions"
     note: "A contest-submission fake-out, not retirement from UL. Han posted the images; maker, photographer and depicted-subject credits remain unverified."
   - text: "Han is not Mia and is not a Platelet."
