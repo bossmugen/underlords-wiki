@@ -1253,5 +1253,59 @@
     "wiki_pages_preview": false,
     "verifiedAt": "2026-11-29T21:56:09Z",
     "note": "Run235 ledger reconciliation. The reader copy was published in Run233 and production-verified in Run234. The current WIKI Pages version 2e9f086 includes the exact WIKI reader commit; the current MAIN live commit 772cd575 includes the exact MAIN reader commit. No reader prose changed in Run235. The exact game/price referent remains unresolved; Anayss reports Hami's answer, and the joke is not literal harm or commerce."
+  },
+  {
+    "id": "photo-cookie-crop-episode-voice-repair-run236",
+    "finding": "Cookie's Mafia crop scene now reads as a compact, archive-native WIKI Episode; MAIN already carries the richer person-first version.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md#Cookie vs. the crop: fix the receipt before publishing the joke",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipt-index.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/open-questions.md"
+    ],
+    "source_receipt_ids": [
+      "835940155058946059",
+      "835940165959811103",
+      "835940185379438653",
+      "835981780900642876",
+      "836029703533625374",
+      "836029741970620456",
+      "836029764804149298",
+      "836029867464065054",
+      "835940038549569627"
+    ],
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/juicy-cookie-crop-editor-paradox-2021"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "episode_id": "juicy-cookie-crop-editor-paradox-2021",
+    "main_reader_status": "existing_person_first_bio_covered_no_change",
+    "main_reader_path": "src/content/people/cookie.md",
+    "wiki_reader_path": "src/data/integrator-episodes.ts",
+    "wiki_reader_commit": "5c2edcbb0e6931d3b84c327d863f7550f6064874",
+    "wiki_build_run": 46315622665,
+    "wiki_build_job": 141511725986,
+    "wiki_build_status": "success",
+    "wiki_preview_initial_run": 46315622685,
+    "wiki_preview_initial_deploy_status": "cancelled",
+    "wiki_current_main_head": "45759961c7ee3959167f2a6875287690dc24f403",
+    "wiki_current_head_build_run": 46315675967,
+    "wiki_current_head_build_job": 141511893319,
+    "wiki_current_head_build_status": "success",
+    "wiki_preview_status": "success_on_current_main_descendant",
+    "wiki_preview_target": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_pages_build_version": null,
+    "wiki_verification": "Build passed on the reader commit and current main descendant; wiki-preview status succeeded on current main. Exact pages_build_version was not exposed.",
+    "verifiedAt": "2026-11-29T22:06:21Z",
+    "note": "WIKI-only copy repair: MAIN's person-first Cookie biography already carries the scene. Public Episode copy keeps Gilli's later rule reminder without claiming the missing reply parent; the separate anonymous follow-up remains anonymous. The original media and unsupported image credits remain blocked."
   }
 ]
