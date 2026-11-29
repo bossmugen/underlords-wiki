@@ -351,9 +351,9 @@ That is the useful part of the exchange: Mugen could be Boss and still ask the p
 
 ## Episodes: The art department has standards
 
-Ansun helped set up COLORS by posting **`Example Photos`** and two attachments before the April 2021 opening. Months later, on NightLife's opening morning, he posted another blank-caption image between Mugen's known sample and the 09:09 launch. It looks like the same kind of preflight help, though no `Example Photos` label survives for that post. Later, he told people the art he posted in PR was made with Canva Free, and he was happy for them to save it or use it personally. Passing it off professionally as their own was another matter. He can joke that UL's polished image is **`Good looking but brain empty HAHAHA`** and still care very much who gets credit.
+Ansun helped set up COLORS by posting **`Example Photos`** and two attachments before the April 2021 opening. Months later, on NightLife's opening morning, he was back in the preflight bustle, dropping another blank-caption image between Mugen's known sample and the 09:09 launch. Later, he told people the art he posted in PR was made with Canva Free, and he was happy for them to save it or use it personally. Passing it off professionally as their own was another matter. He can joke that UL's polished image is **`Good looking but brain empty HAHAHA`** and still care very much who gets credit.
 
-WolfPhenix's STALKER entry arrived with the caption **`Ansun uwu`** and seven `fatlaugh` reactions. Ansun became part of the visual joke without anybody needing to invent who made, photographed or appeared in the attachment.
+WolfPhenix's STALKER entry arrived with the caption **`Ansun uwu`** and seven `fatlaugh` reactions. The caption put Ansun in the joke; the room supplied the laughter.
 
 ## Episodes: Bee Movie gave him antennae
 
@@ -381,4 +381,4 @@ Daya proposed a fur-suit petition. Ansun immediately wanted to know who was fund
 
 Ansun once typed **`the toot of al evil LOL`** and Ren immediately wanted to pin it. He helped organize a weekend poll after years of turning rooms into bits. He also knew when to say **`Give me a second`** instead of making somebody wait in silence. The same person who invents an entire Wall prosecution can remember that a newcomer just wants to know where to go.
 
-The structured claims above preserve dates, credits and the difference between posting an image and making it. The character underneath them is the one who will explain the rules, help make the poster, roast the poster, and then demand that the Wall recognize his contribution to local fame.
+He'll explain the rules, help make the poster, roast the poster, and then demand that the Wall recognize his contribution to local fame.
