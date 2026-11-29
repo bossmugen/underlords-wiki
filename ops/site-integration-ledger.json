@@ -1353,5 +1353,55 @@
     "wiki_pages_preview": false,
     "verifiedAt": "2026-11-29T22:14:10Z",
     "note": "WIKI's Nelph Cast dossier already contains the Oct. 23 four-minute Win or Lose claim; no WIKI reader edit or duplicate prose was needed. MAIN added the receipt to Nelph's existing action-first announcement biography. MAIN events/kahoot and WIKI Episode ul-kahoot-2021-three-rounds already own the broader Kahoot program and spelling-code incident."
+  },
+  {
+    "id": "main-hq-kitsune-deputy-stripclub-location-run238",
+    "family": "AUGUST REUNION + MAIN HQ",
+    "status": "integrated_verified",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1045.md#Kitsune deputy wallet",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1045.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/open-questions-2026-08-25-1045-delta.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-index.md"
+    ],
+    "receipt_ids": [
+      "894874684951248937"
+    ],
+    "attachment_ids": [
+      "894874684779298856"
+    ],
+    "clearance": "PUBLIC TEXT ONLY; attachment uninspected",
+    "main_reader_paths": [
+      "src/pages/lore/the-stripclub-was-an-org-chart.astro"
+    ],
+    "main_reader_status": "existing_reader_coverage_verified_no_change",
+    "main_reader_commit": "67d2e2ddfc86da590dd4607c7e2bb7467a1443c3",
+    "main_live_commit": "67d2e2ddfc86da590dd4607c7e2bb7467a1443c3",
+    "main_workflow_run": 46316852517,
+    "main_workflow_job": 141515594195,
+    "main_live_verification": "success_exact_live_production_marker_and_existing_source_path",
+    "wiki_reader_paths": [
+      "src/data/wiki.ts"
+    ],
+    "wiki_reader_commit": "f211871cf4559e4570be34ea6c5a096805cc83eb",
+    "wiki_build_run": 46319734749,
+    "wiki_build_job": 141524814198,
+    "wiki_pages_run": 46319734734,
+    "wiki_pages_deploy_job": 141524947112,
+    "wiki_pages_report_job": 141525011752,
+    "wiki_pages_build_version": "f211871cf4559e4570be34ea6c5a096805cc83eb",
+    "wiki_pages_preview": false,
+    "wiki_verification": "success_exact_pages_build_version_preview_false",
+    "public_routes": [
+      "/locations/#underlords-stripclub"
+    ],
+    "files": [
+      "src/data/wiki.ts"
+    ],
+    "verified_at": "2026-11-29T22:48:19Z",
+    "note": "MAIN already carries Mugen's October 5, 2021 caption in the full Stripclub culture page, so no duplicate MAIN prose was added. WIKI now indexes the Stripclub as a structured Domain/Location and preserves the caption as house fiction: no literal sex work or real payment. The attachment remains uninspected; Kitsune's deputy is not identified. The other 10:45 subitems (Marian/Eos fake-household material and Nobu's nube/nubecita cloud joke) were already covered on both surfaces. WOO/Nobu traitor remains an unresolved rabbit because the screenshot is uninspected and the target/cause are not established."
   }
 ]

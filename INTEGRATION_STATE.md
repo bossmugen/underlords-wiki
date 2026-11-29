@@ -1669,3 +1669,18 @@ The full miner census found 30 active refs (26 slash / 4 hyphen), 51 tracked ide
 ### Run237 recovery addendum — 2020 Club-Only
 
 Also reread `archive-miner-clubonly-2020-hourly` at HEAD / `last_consumed_sha` `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`: checkpoint first, then the base and dated site-candidates, latest findings/receipts/rabbit-holes/people, and integration-state handoffs. Danny, Carlene, and B-chan remain thin-profile seeds with their existing publication owner; Feli↔Mugs Tumbleweed remains unresolved. No new delta, raw archive re-mining, WIKI reader write, or consumed-SHA advance.
+
+
+## Run238 — 2026-11-29 — Main HQ Stripclub visitor entry in WIKI Domains
+
+The 2026-08-25 10:45 Main HQ handoff contains Mugen's October 5, 2021 Wall caption: `Kitsune's deputy walks in, is greeted by strippers, hands over wallet.` The MAIN culture page already carries the full scene at `src/pages/lore/the-stripclub-was-an-org-chart.astro`; no duplicate MAIN copy was added. WIKI had no Stripclub card in its structured `locations` index, so `src/data/wiki.ts` now adds the `underlords-stripclub` Domain entry. The entry keeps the scene as house fiction, not literal sex work or a real payment.
+
+- Source branch: `archive-miner/main-hq-hourly`, HEAD / last_seen / last_consumed `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c` (no branch delta; consumed SHA unchanged).
+- Source handoffs: `checkpoint.md`, `site-candidates-2026-08-25-1045.md#Kitsune deputy wallet`, `hourly-findings-2026-08-25-1045.md`, `open-questions-2026-08-25-1045-delta.md`, and `receipt-index.md` (no matching row; the exact caption and attachment metadata are in the hourly findings).
+- Receipt: Mugen's caption `894874684951248937`; attachment `894874684779298856` remains uninspected. No visual contents, maker, capturer, or featured subject are inferred.
+- Other 10:45 candidates: Marian/Eos fake-household material and Nobu's `nube` / `nubecita` cloud joke were already covered on both surfaces. WOO/Nobu `TRAITOR` remains unresolved: the screenshot is uninspected and the cause/target are not established.
+- MAIN live check: production commit `67d2e2ddfc86da590dd4607c7e2bb7467a1443c3`, workflow [46316852517](https://github.com/bossmugen/underlords/actions/runs/46316852517), job `141515594195`, success. The exact Stripclub source page exists at that live commit. Current MAIN master is a metadata-only descendant; comparison from production to current master lists only `archive-intake/*` paths.
+- WIKI reader commit: `f211871cf4559e4570be34ea6c5a096805cc83eb`; changed path `src/data/wiki.ts`. Build [46319734749](https://github.com/bossmugen/underlords-wiki/actions/runs/46319734749), job `141524814198`, success. Pages deployment [46319734734](https://github.com/bossmugen/underlords-wiki/actions/runs/46319734734), deploy job `141524947112`, report job `141525011752`, success with `preview=false` and exact `pages_build_version=f211871cf4559e4570be34ea6c5a096805cc83eb` at https://bossmugen.github.io/underlords-wiki/.
+- Surface split: WIKI-only location index addition because MAIN already had the full culture scene; no duplicate Episode or mirrored prose.
+- File-level backlog after dispositioning this handoff: August Reunion `26`; Main HQ `23` of `47`. Combined handoff files remaining: `49`. Distinct accepted A/B candidate remainder remains `unknown / not certified / not zero`; neither family is exhausted.
+- Full census: 30 active refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent, 0 new / advanced / stale active heads, 5 overdue. No miner consumed SHA advanced because reviewed branch HEADs already equalled their consumed SHAs.
