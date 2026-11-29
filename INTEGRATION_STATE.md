@@ -1664,3 +1664,8 @@ Pass53 officer-room/staffing material, Pass55 JAG clauses, and Pass56 DR GAME HQ
 No WIKI reader path changed. Current WIKI `main` reader build succeeded (run 46317099303 / job 141516430751); Pages deployment succeeded (run 46317099319 / job 141516582819, `preview=false`) with exact `pages_build_version` `fe1d174cf02d6e8fe4433b1f8cce74fda3b008cc`, matching the current main head at review time. The corresponding MAIN report is `archive-intake/INTEGRATION_FINAL_2026-11-29_RUN237_BACKROOM_PRIVACY_HOLD.md`.
 
 The full miner census found 30 active refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent, zero new/advanced/stale active heads, and five review-overdue branches. Club-Only 2021–2026 recovery and August Reunion checkpoint-first reviews found no new deltas. No consumed SHA advanced. BACKROOM remains `review_overdue / pending_reconciliation`; 57/60 file-level handoffs are dispositioned, three candidate-level media holds remain, and accepted A/B remainder remains unknown / not certified / not zero. Separate Pass36 `IMG_8410.png` and the raw War Room ZIP remain source-blocked.
+
+
+### Run237 recovery addendum — 2020 Club-Only
+
+Also reread `archive-miner-clubonly-2020-hourly` at HEAD / `last_consumed_sha` `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`: checkpoint first, then the base and dated site-candidates, latest findings/receipts/rabbit-holes/people, and integration-state handoffs. Danny, Carlene, and B-chan remain thin-profile seeds with their existing publication owner; Feli↔Mugs Tumbleweed remains unresolved. No new delta, raw archive re-mining, WIKI reader write, or consumed-SHA advance.
