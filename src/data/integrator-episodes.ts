@@ -529,14 +529,14 @@ export const integratedEpisodes: Episode[] = [
     logline: "On July 10 dora/Forsaken submits a WALTZ picture captioned with KuroAren. Two days later Lapis posts another WALTZ entry naming dora as the partner. Same dance prompt, same dora, two different people choosing to stage pictures together. It's a tiny but useful snapshot of how casually a paired contest could move between friends. Neither caption appoints a permanent couple, identifies the photographer, or makes the dance anything more than a dated creative collaboration.",
     cast: ["dora", "KuroAren", "Lapis"]
   },
-  {
+    {
     id: "stalker-photoshoot-round-open-extension-close-2021",
-    title: "STALKER Ran. The Calendar Needed an Extension.",
+    title: "STALKER's Deadline Moved. The Old Calendar Stayed Put.",
     season: "2021",
     date: "June 14–28, 2021",
-    kind: "Photoshoot / challenge mechanic / contest schedule / deadline extension",
-    logline: "Gilli's original Stalker (Challenge) note made the assignment plain: take a sneaky photo of a judge without them knowing. When the June 2021 round opened, Anthos posted an example pack and opened submissions less than two minutes later. Ren's practical proposal was to announce an AFK window after club event and leave the officers' characters around Raja for members to find. Then the calendar started moving: Anthos extended submissions to June 27, repeated the new deadline, and closed June 28 with results pushed to July 1. WolfPhenix, Qin-Mu, and Tofu still entered before the revised close. The judges were the quarry; the calendar was the casualty.",
-    cast: ["Gilli", "Anthos", "Gabu", "Ren", "WolfPhenix", "Qin-Mu", "Tofu"]
+    kind: "Photo Submissions / STALKER / public deadline revision / contest schedule",
+    logline: "STALKER opened June 14 with a tidy calendar: submissions through June 20, judging June 21–26, and the winner due June 27 (854029437342056510). The room kept posting anyway: WolfPhenix dropped `Ansun uwu` on June 24 (857726839391518722), Qin-Mu added a blank-caption entry the next day (858218763420827658), and Tofu arrived June 26 with `Breaking Raja logic for this pic` (858525835572281363). On June 27 Anthos announced `Last day for submissions` (858794516618149937); she closed the room June 28 and moved the results announcement to July 1 (859080523488690176). The old launch calendar never caught up, but the public deadline did. The surviving schedule does not explain why it moved or who made the decision, and the posts do not establish which entries were ultimately judged.",
+    cast: ["Anthos", "WolfPhenix", "Qin-Mu", "Tofu"]
   },
   {
     id: "family-photoshoot-deadline-revision-2021",
