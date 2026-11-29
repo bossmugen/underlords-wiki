@@ -44,6 +44,13 @@ claims:
   - text: "On July 7, 2022, Anayss tags Noether and HamitteY together on the Wall and writes `ty for so much material`. Noether answers `hamcito onfire` and later `Im innocent , hamcito dont believe in me`; Eos picks up `hamcito` in Spanish, replying that hamcito is not innocent. A Noether nickname becomes a shared courtroom joke rather than remaining one person's wording."
     evidence: "archive-confirmed"
     date: "2022-07-07"
+  - text: "On July 8, 2022, Anayss sorted the fake Wall charge by cooking state (`Depends if is crispy or sautéed`); Rich asked whether being burnt changed his price, and Anayss later attributed the same-price ruling to Hami."
+    evidence: "archive-confirmed"
+    date: "2022-07-08"
+    sources:
+      - label: "🧱 Wall · 2022-07-08 · 994941235829678110 / 995007992120496208 / 995129902749728908"
+        href: "/locations#the-wall"
+    note: "The exact game/price referent remains unresolved. Anayss reports Hami's answer; these receipts do not contain a direct Hami statement."
   - text: "On February 12, 2022, Noether thanked Anayss for welcoming her when she felt alone and had lost the desire to keep playing; meeting UL made the game enjoyable again. Anayss answered 'TQM amiga' and Noether returned the affection. On March 6 they compared each other to warm sunset and bright sunlight, with Noether joking that most of what she says is nonsense."
     evidence: "archive-confirmed"
     date: "2022-02-12 – 2022-03-06"
@@ -78,6 +85,7 @@ antiFanon:
   - "Historical age data from Noether's Lobby intake is deliberately not republished."
   - "Do not promote `baker`, `chef`, `caterer`, `dessert officer`, `sugar auditor`, or similar jokes into formal roles."
   - "`Sugar daddy`, `unsugar`, and related wording are joke-language in the cited Wall scenes and do not establish romance, finances, or family relationships."
+  - "The July 7–8 burning-kids language is cartoon Wall/game banter, not literal harm or commerce; Anayss reports Hami's answer rather than quoting him directly, and the price referent remains unresolved."
   - "`A date with ana` plus the offline cake scene does not establish romance between Noether and Anayss."
   - "The cake scene does not publish where the meetup occurred, current location, or who else may have been present."
   - "Do not claim the strawberry ice cream was physically made within the 23m52s between Discord messages."
@@ -111,7 +119,7 @@ Noether is a Game Officer, but the title explains very little about the woman wh
 
 With HamitteY, Noether developed an impressive commitment to prosecuting food crimes that nobody had actually committed. Anayss started an `Unsugar hami` bit; Noether contributed enormous keyboard-spilling laughter, `50 gold`, and `Unsugar hamihami`. Soon the room had `Unsugared snow`, `Salty Ham`, and a sugar economy with absolutely no responsible adult in charge.
 
-By February 2022, HamitteY was on trial for allegedly withholding dessert. Noether's response to a defense was simply `Lies`. She could declare that she didn't judge dessert preferences and then immediately announce that Hami was not a good option. It is a spectacularly short journey from impartial judge to personal vendetta. Later, when the joke swung around and accused *her*, she pleaded `Im innocent , hamcito dont believe in me`. Eos picked up the hamcito verdict too. Noether was perfectly happy to be a defendant if it meant the bit could keep going.
+By February 2022, HamitteY was on trial for allegedly withholding dessert. Noether's response to a defense was simply `Lies`. She could declare that she didn't judge dessert preferences and then immediately announce that Hami was not a good option. It is a spectacularly short journey from impartial judge to personal vendetta. By July 2022 the joke had become a fake criminal case. The Wall exchange opened with `Hammi's burning kids!`; Noether answered with `hamcito onfire` and then pleaded `Im innocent , hamcito dont believe in me`. Eos carried the nickname into Spanish without needing an invitation. The next day Anayss sorted the cartoon charge by cooking state—`Depends if is crispy or sautéed`—while Rich wondered whether being burnt changed his price. Anayss later cited Hami as saying the mock price stayed the same. The exact game mechanic behind the price is still a mystery, but the joke now has a menu, a valuation question, and a secondhand ruling attributed to the defendant. Noether was perfectly happy to be a defendant if it meant the bit could keep going.
 
 And she wasn't all imaginary pastry law. She announced strawberry ice cream after complaining about unshared desserts. Anayss kept asking what she would cook for everybody; Noether answered with bread, pizza, chocolate cake, focaccia, and cupcakes in chocolate, lemon, and apple-walnut. She also posted a *completo italiano* recipe in QOTD and followed it with `Completo ❤️`. The woman had a menu ready whenever somebody gave her an excuse.
 
