@@ -1158,5 +1158,54 @@
       "src/data/dossier-snapshots/syv.md",
       "src/data/integrator-episodes.ts"
     ]
+  },
+  {
+    "id": "main-hq-yelik-lobby-arrival-visible-copy-run234",
+    "family": "AUGUST REUNION + MAIN HQ",
+    "status": "reader_covered_no_duplicate",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-10-30-2224.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-10-30-2224.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-10-30-2224.md"
+    ],
+    "receipt_ids": [
+      "976668171761229914",
+      "976669853903626240",
+      "976670030777426020"
+    ],
+    "main_reader_paths": [
+      "src/content/people/yelik.md"
+    ],
+    "main_reader_commit": "f61c39cca5120b822257f408d143dd98df69b209",
+    "main_workflow_run": 46313510505,
+    "main_workflow_job": 141505037609,
+    "main_live_verification": "success_exact_master_build_deploy_live_commit",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/yelik.md",
+      "src/data/character-biographies-yelik.ts"
+    ],
+    "wiki_reader_commit": "ad5df97d2005431f575145ef1128d26af7ba4c19",
+    "wiki_build_run": 46311941395,
+    "wiki_build_job": 141500150850,
+    "wiki_pages_run": 46311941475,
+    "wiki_pages_jobs": [
+      141500297231,
+      141500361293
+    ],
+    "wiki_pages_build_version": "ad5df97d2005431f575145ef1128d26af7ba4c19",
+    "wiki_verification": "success_exact_pages_build_version; existing WIKI reader coverage; no prose edit",
+    "wiki_state_commit": "a4749003747ac21ce41e6964593021aab8f92992",
+    "wiki_state_build_run": 46313963483,
+    "wiki_state_preview_run": 46313963355,
+    "verified_at": "2026-11-29T21:41:54Z",
+    "main_hq_remaining_candidate_files": 24,
+    "august_remaining_candidate_files": 26,
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
+    "blocked_subitems": [
+      "Yelik Sniper participation: raw person-specific Main HQ receipt inaccessible; 1031454284446978118 is Mugen's system proposal only"
+    ],
+    "note": "WIKI already carried the May 18 Lobby welcome in the structured Yelik dossier and character biography, so no duplicate prose was added. MAIN previously had the welcome only in frontmatter claims; its visible biography now carries a distinct person-first rendering. The Sniper participation sub-item remains blocked."
   }
 ]

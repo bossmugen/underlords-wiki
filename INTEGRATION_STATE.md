@@ -1,3 +1,13 @@
+# Run234 — MAIN HQ / August Reunion: Yelik visible-copy repair
+
+See [the Main HQ / August Reunion subrun report](integration-state/run-234-2026-11-29-main-hq-yelik-visible-copy.md) for exact source candidate filenames, receipt IDs, reader paths, commits, build/deployment runs, and remaining candidate counts.
+
+MAIN now carries the May 18 Lobby welcome in Yelik's person-first biography; the source was already present in WIKI's structured dossier and character biography, so WIKI received no duplicate reader prose. MAIN production run 46313510505/job 141505037609 succeeded and confirmed the exact live master commit. WIKI's existing reader version ad5df97d2005431f575145ef1128d26af7ba4c19 passed build 46311941395 and Pages deployment 46311941475 with preview=false. The later Sniper participation sub-item remains source-blocked because 1031454284446978118 is only Mugen's system proposal, not Yelik's person-specific assignment.
+
+The assigned families remain open: 26 August Reunion and 24 Main HQ file-level handoffs remain; distinct accepted A/B remainder unknown / not certified / not zero. No miner consumed SHA advanced.
+
+---
+
 # Run234 — 2026-11-29 — BACKROOM: Hami price-list verification
 
 See [the Run234 verification report](integration-state/run-234-2026-11-29-backroom-hamito-verification.md) for exact source handoffs, receipt IDs, reader paths, commits, and the remaining publication debt.
