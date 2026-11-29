@@ -106,5 +106,39 @@
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
     "main_live_url": "https://underlords.pages.dev/",
     "verifiedAt": "2026-11-29T05:03:01Z"
+  },
+  {
+    "id": "backroom-ansun-first-shame-cast-fold-2026-11-29",
+    "finding": "Ansun's May 2022 first-shame retrospective folded into his WIKI Cast narrative",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-36.md, findings-pass-36.md, receipts-pass-36.md",
+    "source_receipt_ids": [
+      "973669323992346624",
+      "973669463058681896",
+      "973670119530188800",
+      "973670794263674910",
+      "973676124162895912"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ansun"
+    ],
+    "files": [
+      "src/data/character-biographies-ansun.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_reader_change",
+    "main_reader_path": "src/content/people/ansun.md",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "45c4f3b867e02874e2b0f1d1f305a96b2b0e8e0e",
+    "wiki_build_run": 46230299714,
+    "wiki_build_job": 141244384561,
+    "wiki_pages_run": 46230299710,
+    "wiki_pages_build_job": 141244384800,
+    "wiki_pages_deploy_job": 141244479179,
+    "wiki_pages_report_job": 141244543551,
+    "wiki_pages_build_version": "45c4f3b867e02874e2b0f1d1f305a96b2b0e8e0e",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-29T05:43:20Z"
   }
 ]
