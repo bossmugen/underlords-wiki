@@ -91,12 +91,13 @@ claims:
     sources:
       - label: "Wall of Shame/Fame recovered export"
         href: "/channels/wall"
-  - text: "On November 4–5, 2022, Rummy insisted `IT A PANCAKEEEE`; Nobu answered `RUMMY IT'S BURNT`; HamitteY called it a charcoal pancake and Anayss said she had thought it was chocolate. The screenshot that anchors the thread remains visually uninspected."
+  - text: "On November 4–5, 2022, a Wall food dispute put Rummy in the role of pancake defender: she insisted `IT A PANCAKEEEE`; Nobu answered `RUMMY IT'S BURNT`; Torr offered his family's biscuit defense, `they are not burnt they are blackened`; a Deleted User told her `dw rummy your pancake is beautiful`; HamitteY called it a charcoal pancake, and Anayss said she thought it was chocolate."
     evidence: "archive-confirmed"
     date: "2022-11-04 – 2022-11-05"
     sources:
       - label: "Wall of Shame/Fame recovered export"
         href: "/channels/wall"
+    note: "Text receipts: Rummy 1038238275141386281; Nobu 1038321329318920233; Torr 1038356553130057738; Deleted User 1038447540544208957; HamitteY 1038462304695615599. Marian's attachment-only post 1038227442462101635 / attachment 1038227442122375168 is POSTED BY Marian only and remains uninspected; neither the maker/capturer nor who cooked the pancake is assigned."
   - text: "On February 28, 2023, Nobu asked `Rummy has rizz??`; Mia answered `yusss`, and Mia's answer received six `Fat_Wheeze` reactions."
     evidence: "archive-confirmed"
     date: "2023-02-28"
@@ -192,6 +193,7 @@ antiFanon:
   - "The October 11, 2020 Lobby sequence dates Rummy's surviving UL Discord intake; it does not date any later Sniper, Party Director Apprentice, Parterre Gardener, or Game Officer appointment."
   - "Do not infer appointment chronology from role arrays on either Rummy's hacked account or replacement account."
   - "The Wall's rizz/bleach/pancake/etc. allegations are peer characterization and jokes, not proof that an unseen screenshot depicts the claimed event or that Rummy had a romantic relationship with anyone."
+  - "The November 2022 pancake exchange is text-only. Marian's attachment-only post is POSTED BY Marian and remains uninspected; do not assign its maker/capturer or claim Rummy cooked the pancake."
   - "Reaction participation, directed teasing, and reunion co-presence are not friendship or closeness rankings."
   - "The recurring Gilli→Rummy callouts establish a durable joke/attention pattern, not a friendship tier or special relationship title."
   - "Rummy's August 15, 2023 clarification explicitly says Panda was not bullying her and calls the situation a misunderstanding. Do not reverse the scene into a bullying allegation or claim the archive proves what private conversations preceded her clarification."
@@ -249,9 +251,9 @@ By February 2023 the Wall had named Rummy's typing problem **rumfection**. Rich 
 
 By 2022, Rummy is no longer appearing in onboarding material. She is appearing in the kind of nonsense that only works once everybody already knows the cast.
 
-In May, Rich asks how much bleach she has touched; Rummy answers **`BruH- I touch nOnE`**, then **`ZerO`**. In November, a food dispute escalates into Rummy insisting **`IT A PANCAKEEEE`** while Nobu answers **`RUMMY IT'S BURNT`**, HamitteY calls it a charcoal pancake, and Anayss admits she thought it was chocolate.
+In May, Rich asks how much bleach she has touched; Rummy answers **`BruH- I touch nOnE`**, then **`ZerO`**. In November, the Wall opens a food-court case. Rummy insists **`IT A PANCAKEEEE`**; Nobu calls it burnt; Torr reaches for his family's dinner-biscuit defense — **`they are not burnt they are blackened`**. A Deleted User offers the mercy ruling, **`dw rummy your pancake is beautiful`**; HamitteY calls it **`itss a charcoal pancake`**; Anayss thought it was chocolate. Nobody can settle the food's classification, but Rummy gets a full public hearing.
 
-The unseen screenshots stay unseen. What these scenes establish is simpler: by 2022 Rummy is socially legible enough that the room has a rhythm with her. She protests, people pile on, she keeps protesting, and the joke survives because nobody needs an introduction first.
+By then the room knows the rhythm: Rummy protests, people pile on, and she keeps the case alive. Nobody needs an introduction; they already know how to wind her up.
 
 ## The short-person appeal
 

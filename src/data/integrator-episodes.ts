@@ -711,6 +711,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rummy", "Gabu", "Marian", "Daya", "Tae", "Moon"]
   },
   {
+    id: "rummy-charcoal-pancake-hearing",
+    title: "Rummy Takes the Pancake to Court",
+    season: "2022",
+    date: "November 4–5, 2022",
+    kind: "Wall food-court hearing / pancake classification",
+    logline: "Rummy insists `IT A PANCAKEEEE` (1038238275141386281). Nobu answers Marian's post with `RUMMY IT'S BURNT` (1038321329318920233). Torr brings his family's dinner-biscuit defense — `they are not burnt they are blackened` (1038356553130057738). A Deleted User replies to Rummy with `dw rummy your pancake is beautiful` (1038447540544208957); HamitteY delivers `itss a charcoal pancake` (1038462304695615599); Anayss thinks it is chocolate. Marian's attachment-only post is 1038227442462101635. The room never settles the classification, but Rummy gets a full public hearing.",
+    cast: ["Rummy", "Marian", "Nobu", "Torr", "HamitteY", "Anayss"]
+  },
+  {
     id: "rummy-darkasrai-look-away-2023",
     title: "Rummy Tells the Wall to Look Away",
     season: "2023",
