@@ -1403,5 +1403,55 @@
     ],
     "verified_at": "2026-11-29T22:48:19Z",
     "note": "MAIN already carries Mugen's October 5, 2021 caption in the full Stripclub culture page, so no duplicate MAIN prose was added. WIKI now indexes the Stripclub as a structured Domain/Location and preserves the caption as house fiction: no literal sex work or real payment. The attachment remains uninspected; Kitsune's deputy is not identified. The other 10:45 subitems (Marian/Eos fake-household material and Nobu's nube/nubecita cloud joke) were already covered on both surfaces. WOO/Nobu traitor remains an unresolved rabbit because the screenshot is uninspected and the target/cause are not established."
+  },
+  {
+    "id": "photo-stalker-deadline-episode-correction-run239",
+    "finding": "STALKER's revised public submission deadline and post-cutoff entry sequence are explicit in the WIKI Episode; no entrant is mislabeled late.",
+    "source": "archive-miner-photo-submissions-2021 · site-candidate-2026-08-25-0845-stalker-schedule-overrun.md + site-candidate-2026-08-26-2110-schedule-revisions-crosscheck.md",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-0845-stalker-schedule-overrun.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2110-schedule-revisions-crosscheck.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipt-index.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/manifest.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/integration-state.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/open-questions.md"
+    ],
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_receipt_ids": [
+      "854029437342056510",
+      "857726839391518722",
+      "858218763420827658",
+      "858525835572281363",
+      "858794516618149937",
+      "859080523488690176"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/stalker-photoshoot-round-open-extension-close-2021"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "episode_id": "stalker-photoshoot-round-open-extension-close-2021",
+    "main_reader_status": "existing_event_coverage_no_change",
+    "main_reader_path": "src/lib/photo-submissions-overrides.ts#THE CALENDAR HAD EDITS. THE ORIGINAL POST DID NOT",
+    "wiki_reader_path": "src/data/integrator-episodes.ts#stalker-photoshoot-round-open-extension-close-2021",
+    "wiki_reader_commit": "d114f75acdf4db447243596e8cb9110d7ee057d2",
+    "wiki_build_run": 46321160025,
+    "wiki_build_job": 141529354408,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46321159952,
+    "wiki_pages_deploy_job": 141529478893,
+    "wiki_pages_report_job": 141529555488,
+    "wiki_pages_build_version": "d114f75acdf4db447243596e8cb9110d7ee057d2",
+    "wiki_pages_preview": false,
+    "wiki_verification": "success_exact_pages_build_version_preview_false",
+    "verifiedAt": "2026-11-29T23:04:06Z",
+    "note": "WIKI-only Episode correction. MAIN already carries the fuller event chronology in its Photoshoot override; Anthos's WIKI dossier already carries the public June 27 deadline correction. The structured Episode had compressed the change to a generic extension without naming the public final-day notice or preserving the specific post-cutoff sequence. The rewrite adds the June 14 launch calendar, WolfPhenix/Qin-Mu/Tofu entries, Anthos's June 27 final-day notice, June 28 closure and July 1 result date. It does not explain the reason/decision-maker, claim judging eligibility, call anyone late, or infer image authorship/capture/depicted subjects. This is a copy/detail repair to an existing accepted candidate, not a new A/B discovery. Photo remains open."
   }
 ]
