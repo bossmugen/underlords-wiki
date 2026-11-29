@@ -432,5 +432,38 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29",
     "note": "The WIKI Cast dossier already had the October 16 claim/narrative; this adds the missing dated beat to the structured Episode and extends its date range. MAIN already tells the fuller biography version. Preserve source labels as written; Kuki's identity and Snow's triggering remark remain unresolved. No formal Wall role or image attribution is inferred."
+  },
+  {
+    "id": "main-hq-snow-jag-public-records-2020-run201",
+    "finding": "Snow's August 2020 JAG draft treated Discord Chat, World Chat, and Club Chat as public records, then immediately withdrew the Dragon Raja game-child endangerment charge. WIKI Cast dossier narrative enrichment; MAIN already carries the fuller person-first version.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1545.md; hourly-findings-2026-08-25-1545.md; receipt-delta-2026-08-25-1545.md; open-questions-2026-08-25-1545-delta.md",
+    "source_receipt_ids": [
+      "741453146529857618",
+      "741476655830401114"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/snow"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/snow.md"
+    ],
+    "main_reader_status": "existing_main_bio_coverage_no_change",
+    "main_reader_path": "src/content/people/snow.md",
+    "main_reader_commit": "3e4fa59daafbcf33e501cf870d0e4a43352846d5",
+    "main_reader_blob_sha": "4d7abc47a72b13e99120f67bd49606eece0ed792",
+    "wiki_reader_commit": "d84dddf23b316e45e7955ae25274075267ec7a69",
+    "wiki_build_run": 46260452010,
+    "wiki_build_job": 141338667897,
+    "wiki_build_status": "success",
+    "wiki_pages_check": "wiki-preview",
+    "wiki_pages_status": "success",
+    "wiki_pages_build_version": "d84dddf23b316e45e7955ae25274075267ec7a69",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_live_verification": "success_exact_commit_build_and_wiki_preview_status",
+    "verifiedAt": "2026-11-29",
+    "note": "MAIN's Snow biography already has the richer JAG scene, so no duplicate MAIN edit was made. WIKI's existing August 2020 dossier section now names the three chat record types and includes the Charge 14 Dragon Raja punchline. The source file also contains three separate holds: uninspected Gilli/Anayss images and the unrecovered Mia/Momo parent; Nobu's comedy-duo partner remains unresolved. These are not promoted into claims."
   }
 ]
