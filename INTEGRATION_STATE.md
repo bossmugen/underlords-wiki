@@ -1172,3 +1172,11 @@ Photo remains `review_overdue / pending_publication`; no consumed SHA advances a
 - **Holds:** winner→poster artifact bridge; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media; maker/captor/featured-person credits; rules/tips origin and exact Saber setup chronology. Do not infer visual or authorship claims.
 - **Surface split:** MAIN-only biography expansion because MAIN lacked the first five recurrence dates; WIKI's person-shaped Cast dossier and structured August Episode already carried the chronology. No WIKI reader duplication.
 - **Consumption:** no miner SHA advanced. Photo HEAD already equalled `last_consumed_sha`; the other reviewed branch heads also equalled their consumed SHAs.
+
+
+### Run 205 verification addendum — 2026-11-29
+
+- The initial ledger entry commit `4a6bf4a4bec48f2465021bcd416d04b3adac45da` built successfully (run `46261914451`); its Pages preview attempt was cancelled when the following state commit superseded it.
+- The state commit `068f992eaf2bd1f98804d72de78888bc6efabbcd` then passed Build run [46261969782](https://github.com/bossmugen/underlords-wiki/actions/runs/46261969782) and Pages preview run [46261969809](https://github.com/bossmugen/underlords-wiki/actions/runs/46261969809); the deployment log confirmed exact `pages_build_version=068f992eaf2bd1f98804d72de78888bc6efabbcd`.
+- The ledger's final verification metadata update is commit `10970d72f6c1ed751deeb7895b623b7b891ebc82`. Build run [46262502282](https://github.com/bossmugen/underlords-wiki/actions/runs/46262502282), job `141345126594`, succeeded. Pages preview run [46262502289](https://github.com/bossmugen/underlords-wiki/actions/runs/46262502289) succeeded: build job `141345126802`, deploy job `141345263118`, report job `141345331517`; deployment log confirmed exact `pages_build_version=10970d72f6c1ed751deeb7895b623b7b891ebc82` at https://bossmugen.github.io/underlords-wiki/.
+- No WIKI reader bytes changed. Ren's Cast dossier already contains all seven Example Photos dates; the existing August Gilli/Ren Episode remains the searchable scene owner. The publication is intentionally MAIN-only biography enrichment, not duplicated WIKI prose.
