@@ -177,5 +177,41 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T05:48:00Z",
     "note": "Voice repair only; no new Episode, no duplicated biography prose. Image creator/capturer/featured-person remain unassigned."
+  },
+  {
+    "id": "photo-aizzy-dossier-copy-repair-run183",
+    "finding": "Aizzy's WIKI Cast dossier copy separated from MAIN's richer biography; visible anti-fanon wording removed from the summary",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md · “DarkAsrai takes Aizzy to the ferris wheel for Popstar”",
+    "source_receipt_ids": [
+      "877411249099538502"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/aizzy",
+      "/characters/rose",
+      "/episodes/darkasrai-aizzy-popstar-ferris-wheel-2021"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/aizzy.md"
+    ],
+    "main_reader_status": "existing_person_story_verified_no_change",
+    "main_reader_paths": [
+      "src/content/people/rose.md",
+      "src/content/people/aizzy.md"
+    ],
+    "main_reader_live_commit": "e4771f5361a09ebdd083c324f392395dd926ad68",
+    "wiki_reader_status": "integrated_verified_copy_repair",
+    "wiki_reader_commit": "60b88a65a2f9059075c30515558d918bc6f2d9a7",
+    "wiki_build_run": 46232367321,
+    "wiki_build_job": 141250785075,
+    "wiki_pages_run": 46232367303,
+    "wiki_pages_build_job": 141250910518,
+    "wiki_pages_report_job": 141250969560,
+    "wiki_pages_build_version": "60b88a65a2f9059075c30515558d918bc6f2d9a7",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/characters/aizzy/",
+    "verifiedAt": "2026-11-29T06:12:23Z",
+    "note": "The structured Cast dossier now serves as a distinct reference surface rather than a second copy of MAIN's person story. No new source claim, Episode, relationship label, or media attribution was added. Photo family remains open: 28/28 named files and 34/34 headings dispositioned, 2 aggregate handoffs open, and distinct accepted A/B remainder unknown / not certified / not zero."
   }
 ]
