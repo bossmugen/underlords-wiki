@@ -1023,3 +1023,12 @@ Photo remains `review_overdue / pending_publication`; no consumed SHA advances a
 - **Photo family remains open:** 28/28 named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered / 16 workflow-verified / 3 source/provenance-blocked / 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs remain open; distinct accepted A/B remainder unknown / not certified / not zero.
 - **Anti-starvation:** Club-Only 2021–2026 and Club-Only 2020 checkpoint-first candidate reviews found no new delta; their current HEADs equal consumed SHAs. Eleven locked 2021–2026 A/B findings retain existing owners; Danny/Carlene/B-chan remain with their assigned owner; Feli↔Mugs remains unresolved.
 - **Full census:** 30 active miner refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent remotely, 0 newly discovered, 0 advanced; five review-overdue families remain. No consumed SHA advanced.
+
+
+
+### Run184 verification addendum
+
+- Reader commit `82cc1eb880966814cf744ababe8e2b6be9084880`: Astro build succeeded in run [46234840289](https://github.com/bossmugen/underlords-wiki/actions/runs/46234840289), job `141258481521`; the **Build Astro wiki** step passed. The `wiki-preview` status is also success, targeting `https://bossmugen.github.io/underlords-wiki/`.
+- This does **not** expose a separate production Pages deployment/build version for the reader commit. The WIKI ledger commit `f1ae5c95c095131ad57579f19362fefdefad2275` has a successful Astro build in run [46235520294](https://github.com/bossmugen/underlords-wiki/actions/runs/46235520294), job `141260560776`.
+- MAIN commit `f216f71aef362f39ad1bb63d2986bcdaa4fb5189` still has no combined-status checks; Cloudflare live commit remains unverified.
+- Keep the publication inventory item `photo-grimlee-voice-repair-run184` at `pending_verification`; do not advance the Photo miner consumed SHA until both production surfaces are confirmed.
