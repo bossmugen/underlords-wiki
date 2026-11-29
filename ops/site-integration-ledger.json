@@ -214,5 +214,79 @@
     "verifiedAt": "2026-11-29T06:24:51Z",
     "note": "Final WIKI copy cleanup removes the visible Source notes section and keeps only the Gallery / media note in reader copy; source receipt, stable account ID, POSTED BY distinction, uninspected-media caveat, and relationship-status boundaries remain in frontmatter claims/antiFanon metadata. No new A/B claim, Episode, Cast row, or image attribution. MAIN already carries the richer person story.",
     "prior_reader_commit": "60b88a65a2f9059075c30515558d918bc6f2d9a7"
+  },
+  {
+    "id": "photo-lexi-early-repeat-copy-repair-run196",
+    "finding": "LEXI's January LoliParadise/S8 entry context and LOVE→Lonely→Flowers return pattern are now narrated without defensive visible caveats; the WIKI Cast dossier is separately structured around relationships, episodes, and quotes.",
+    "source": "archive-miner-photo-submissions-2021 · site-candidate-2026-08-27-0010-early-repeat-entry-context.md + site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+    "source_receipt_ids": [
+      "798420339910377504",
+      "805668415489835008",
+      "811621070733049886",
+      "818519188774977577",
+      "800197411184050256",
+      "800197418440327239",
+      "805686930972737556",
+      "812055517882613810",
+      "818481503155650623",
+      "769955396320231434",
+      "769955774154801173",
+      "769955847752777728",
+      "805842449753833482",
+      "812025598058561578",
+      "819449931655807026",
+      "800632487029112863",
+      "800632681950871552",
+      "800632847504769055",
+      "819966871330750494"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/lexi",
+      "/characters/laila",
+      "/characters/miihi",
+      "/characters/hamittey"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/lexi.md"
+    ],
+    "main_reader_status": "integrated_verified_copy_repair_and_file_level_candidate_verification",
+    "main_reader_paths": [
+      "src/content/people/hamittey.md",
+      "src/content/people/lexi.md",
+      "src/content/people/laila.md",
+      "src/content/people/miihi.md"
+    ],
+    "main_reader_paths_changed": [
+      "src/content/people/lexi.md"
+    ],
+    "main_reader_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_workflow_run": 46250690062,
+    "main_workflow_job": 141308011482,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_live_url": "https://underlords.pages.dev/",
+    "wiki_reader_status": "integrated_verified_copy_repair_and_file_level_candidate_verification",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/dossier-snapshots/laila.md",
+      "src/data/dossier-snapshots/miihi.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/dossier-snapshots/lexi.md"
+    ],
+    "wiki_reader_commit": "f4944d8e524901f41797dd89042023d7ab0bf569",
+    "wiki_build_run": 46250760027,
+    "wiki_build_job": 141308229104,
+    "wiki_pages_run": 46250760049,
+    "wiki_pages_build_job": 141308361288,
+    "wiki_pages_report_job": 141308447922,
+    "wiki_pages_build_version": "f4944d8e524901f41797dd89042023d7ab0bf569",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/characters/lexi/",
+    "verifiedAt": "2026-11-29T10:08:30Z",
+    "note": "The two named candidate files were already represented in reader copy; this run closes their current build/deploy verification and repairs LEXI's visible voice. MAIN remains the fuller biography; WIKI is structured reference. No new factual claim, Episode, role, relationship label, or image attribution. Age remains withheld; LEXI's Jan 11 club/server self-report is not projected into a later membership transition; Laila/Miihi self-ID remains unresolved; affection is not upgraded to romance."
   }
 ]
