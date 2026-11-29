@@ -301,7 +301,7 @@
       "2021-10-04 09:05 — Ansun posts a blank-caption image",
       "2021-10-04 09:09 — Mugen opens NightLife Magazine"
     ],
-    "status": "integrated",
+    "status": "integrated_verified",
     "integratedDate": "2026-11-29",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -315,28 +315,29 @@
     "main_reader_status": "existing_main_bio_verified_no_change",
     "main_reader_path": "src/content/people/ansun.md",
     "main_reader_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
-    "main_workflow_run": 46250690062,
-    "main_workflow_job": 141308011482,
+    "main_workflow_run": 46293959062,
+    "main_workflow_job": 141443601599,
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
-    "main_live_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_live_commit": "969fb4030661fb8e93339d415ae9211ea413c116",
     "main_live_url": "https://underlords.pages.dev/",
     "wiki_reader_status": "integrated_verified",
     "wiki_reader_paths_changed": [
       "src/data/dossier-snapshots/ansun.md",
       "src/data/integrator-episodes.ts"
     ],
-    "wiki_reader_commit": "456a4f19ae39bc4de28f6dd4e83538eadff7005f",
-    "wiki_build_run": 46253076685,
-    "wiki_build_job": 141315481457,
-    "wiki_pages_run": 46253076679,
+    "wiki_reader_commit": "944b7f495ebd341694aa32f974ce64c428e15b72",
+    "wiki_build_run": 46293862046,
+    "wiki_build_job": 141443296902,
+    "wiki_pages_run": 46293861961,
     "wiki_pages_build_job": 141315481510,
-    "wiki_pages_deploy_job": 141315595199,
-    "wiki_pages_report_job": 141315661022,
-    "wiki_pages_build_version": "456a4f19ae39bc4de28f6dd4e83538eadff7005f",
+    "wiki_pages_deploy_job": 141443434738,
+    "wiki_pages_report_job": 141443499234,
+    "wiki_pages_build_version": "944b7f495ebd341694aa32f974ce64c428e15b72",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "episode_route": "/episodes/ansun-nightlife-prelaunch-image-2021/",
-    "verifiedAt": "2026-11-29T10:36:21Z",
-    "note": "The candidate handoff supplies the 09:03/09:05 timestamps but not message IDs for those two posts; only Mugen's 09:09 opening ID 894617321711210547 is explicit in the linked timeline. Ansun's upload is pre-opening, not an official entry; reference-image status is inferred from adjacency, not an explicit Example Photos label. POSTED BY Ansun only; no maker, photographer, or featured-person credit."
+    "verifiedAt": "2026-11-29T18:22:25.055Z",
+    "note": "Run222 current-reader verification: MAIN ansun.md and photo-submissions-overrides.ts contain the text-only NightLife pre-opening sequence; WIKI ansun dossier and ansun-nightlife-prelaunch-image-2021 Episode contain the same event as Cast/Episode. The 09:05 POSTED BY Ansun image is placed between Mugen's 09:03 sample and 09:09 opening; likely reference-image role is contextual, not an explicit Example Photos label. No message ID for Ansun's upload was recovered. Original binary uninspected; no maker/capture/featured attribution; not an official entry.",
+    "wiki_live_verification": "success_exact_pages_build_version"
   },
   {
     "id": "photo-grimlee-voice-repair-run184",
@@ -989,5 +990,52 @@
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T18:06:53Z",
     "note": "MAIN receives the canonical lore-index owner. WIKI's structured Episodes remain separate; no WIKI reader prose is duplicated. The original Mugen-loss date/mechanic remain unresolved, Pride's lost-body incident is separate, and no image or private officers-only source is used."
+  },
+  {
+    "id": "photo-valantina-popstar-eight-hug-reactions-run222",
+    "finding": "Valantina's August 22 POPSTAR submission gets eight hug reactions; Gilli revises the closing cutoff the next morning. The new reaction/deadline detail is folded into the existing MAIN person-first biography; WIKI already owns the structured Episode.",
+    "source": "archive-miner-photo-submissions-2021 · site-candidates.md#Valantina: deadline unclear, submit anyway; Backroom pass46 site-candidates-pass-46.md#The POPSTAR Deadline Scramble; receipts-pass-46.md#Valantina / tyffani",
+    "source_receipt_ids": [
+      "879227238904647712",
+      "879366584458698843",
+      "879411671125352568"
+    ],
+    "source_timestamp_notes": [
+      "2021-08-22 21:55 — Valantina POPSTAR post",
+      "2021-08-23 — Gilli revised closing notice",
+      "2021-08-23 — Anthos closes round"
+    ],
+    "reaction_evidence": "beehive_k_hugss ×8",
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/people/valantina",
+      "/episodes/popstar-deadline-moved-2021"
+    ],
+    "files": [],
+    "main_reader_status": "updated",
+    "main_reader_path": "src/content/people/valantina.md",
+    "main_reader_commit": "969fb4030661fb8e93339d415ae9211ea413c116",
+    "main_workflow_run": 46293959062,
+    "main_workflow_job": 141443601599,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "969fb4030661fb8e93339d415ae9211ea413c116",
+    "main_live_url": "https://underlords.pages.dev/people/valantina",
+    "wiki_reader_status": "existing_episode_and_cast_verified_no_reader_change",
+    "wiki_reader_paths_existing": [
+      "src/data/integrator-episodes.ts#popstar-deadline-moved-2021",
+      "src/data/dossier-snapshots/valantina.md"
+    ],
+    "wiki_reader_commit": "944b7f495ebd341694aa32f974ce64c428e15b72",
+    "wiki_build_run": 46293862046,
+    "wiki_build_job": 141443296902,
+    "wiki_pages_run": 46293861961,
+    "wiki_pages_deploy_job": 141443434738,
+    "wiki_pages_report_job": 141443499234,
+    "wiki_pages_build_version": "944b7f495ebd341694aa32f974ce64c428e15b72",
+    "wiki_live_verification": "success_exact_pages_build_version",
+    "verifiedAt": "2026-11-29T18:22:25.055Z",
+    "note": "MAIN biography adds the eight hug reactions and next-morning August 23 cutoff. WIKI already carries the detail in the structured POPSTAR Episode; no mirrored prose or WIKI reader edit. Original images remain uninspected; no maker/capture/featured/winner claim."
   }
 ]
