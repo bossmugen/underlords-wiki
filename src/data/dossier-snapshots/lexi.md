@@ -60,18 +60,39 @@ tags:
 
 # LEXI
 
-LEXI enters the clean record through paperwork and escapes it almost immediately.
+## Cast
 
-On January 11, Gilli asks for **IGN, club, server, age**. Stable account `strawburrilexi` answers **Okaa-san, LoliParadise, S8**, followed by a historical age the public Wiki does not need. The first three fields are enough to pin down the scene without making the usual administrative hallucination: she is at UL's Discord door while explicitly presenting another club. That is presence, not an admission timestamp.
+LEXI came through the Lobby in January 2021 as **Okaa-san of LoliParadise / S8**. Gilli sent her toward the Discord Tour; within minutes, LEXI was already in Whiskey with an anime reaction GIF. Clipboard, map, anime reaction. Orientation lasted about one commercial break.
 
-Gilli points her toward the Discord Tour. Minutes later, the earliest surfaced Whiskey media row is already LEXI speaking fluent reaction-GIF. Clipboard, map, anime reaction. Orientation appears to have lasted approximately one commercial break.
+She returned for **LOVE**, **Lonely**, and **Flowers**. Three prompts, three entries, and a new face becoming a familiar name in the submissions room.
 
-She also keeps showing up for the Photoshoot: LOVE, then Lonely, then Flowers. Three separate themes, three returns to a room that did not require her to pretend she belonged to UL in-game. She came through the Discord door as Okaa-san of LoliParadise / S8 and still made herself part of the room's creative routine. The uploads are hers; who made or photographed the images is another question.
+## Relationships
 
-The more useful pattern is what she repeatedly aims at Staff afterward. Valentine's Day gets a greeting. March 2 gets a small craft disaster: LEXI says something she wrote with Japanese pens smudged because she forgot to let them dry, complains about her own mistake, then sends the good-day wish anyway. The attachment stays sealed, so the Wiki does not pretend to know what the page looked like. The behavior is already visible in the sentence: **imperfection does not cancel the gesture**.
+LEXI was generous with affection in public. She wished Staff a happy Valentine's Day, then sent them a good-day note on March 2. The Japanese-pen ink had smudged because she forgot to let it dry; she was annoyed with herself, but still wanted everybody to have a good day. On March 3 she wrote:
 
-The next morning she makes the point explicit: **`love you all be safe, know that you are loved and you are worth it.`** Repetition across separate dates turns this from random room niceness into a person-specific habit of using the public room to push care outward.
+> love you all be safe, know that you are loved and you are worth it
 
-Then there is Meowk. Existing Wiki canon resolves that 2021 display account to **Alkey**, but the relationship reading does not depend on the bridge. February already has repeated `I love you` language in the dyad. On March 6 LEXI leaves with **`I have to go now I love you idiot`**; twenty seconds later comes **`I love you too shorty`**.
+The care kept its appointment even when the handwriting didn't.
 
-The nouns are insults. The sentence is not. `Idiot` and `shorty` are affectionate packaging around an explicit reciprocal handoff, and that is exactly where the Wiki stops. No romance upgrade, no exclusivity, no `Shorty` alias, no ranking of the relationship. Just two people whose house-language apparently requires tenderness to arrive wearing tiny boxing gloves.
+**Meowk / Alkey.** Their February exchanges already carried repeated `I love you` language. On March 6, LEXI said:
+
+> I have to go now I love you idiot
+
+Twenty seconds later, Meowk answered:
+
+> I love you too shorty
+
+The affection came back without a pause or a speech. `Idiot` and `shorty` are the two people's familiar packaging around it.
+
+## Episodes
+
+- **Lobby → Whiskey (January 11, 2021):** Gilli handles the welcome and tour; LEXI answers with an anime reaction GIF almost immediately.
+- **LOVE → Lonely → Flowers (January–March 2021):** three rounds of Photo Submissions participation.
+- **The smudged good-day note (March 2–3):** the pen mishap, then the message to Staff.
+- **The Meowk goodbye (March 6):** `I love you idiot` / `I love you too shorty`.
+
+## Quotes
+
+- `love you all be safe, know that you are loved and you are worth it`
+- `I have to go now I love you idiot`
+- `I love you too shorty`
