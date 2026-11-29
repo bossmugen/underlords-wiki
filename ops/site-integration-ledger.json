@@ -634,5 +634,51 @@
     "source_media_status": "source_blocked_uninspected",
     "note": "MAIN folds the food-court scene into Rummy's Petty Crimes and removes the visible archive-narrator sentence from her context-defense section. WIKI keeps the Cast dossier summary and adds a searchable Episode rather than mirroring MAIN prose. Marian is POSTED BY only; her attachment remains uninspected. No maker, capturer, featured-person, or cooked-by claim is assigned. The BLING expansion and existing context-defense rail were already present and were not duplicated.",
     "wiki_episode_id": "rummy-charcoal-pancake-hearing"
+  },
+  {
+    "id": "backroom-pass37-aeshleen-wall-name-speedrun-2026-11-29",
+    "finding": "Aeshleen's Council/S9 self-introduction, Mugen's aesh van gogb welcome, and 93-second Wall filing; WIKI Episode fills the structured gap while MAIN biography already carries the person story",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-37.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-37.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-37.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-37.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-37.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-37.md"
+    ],
+    "source_receipt_ids": [
+      "835473435022983239",
+      "835473570783428638",
+      "835473825474805770",
+      "835473960783183872",
+      "835473989060263936",
+      "835799818898112512"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/aeshleen-wall-name-speedrun-2021",
+      "/characters/aeshleen"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "existing_main_person_bio_verified_no_reader_change",
+    "main_reader_path": "src/content/people/aeshleen.md",
+    "main_reader_sha": "06329548a391eb92b2548b60ef4cd0e8c9605d4f",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_path": "src/data/integrator-episodes.ts",
+    "wiki_reader_commit": "10679f17b4e294668413ea422db75402d7e4ca4a",
+    "wiki_build_run": 46271331612,
+    "wiki_build_job": 141372693023,
+    "wiki_pages_run": 46271331594,
+    "wiki_pages_build_job": 141372693460,
+    "wiki_pages_deploy_job": 141372827236,
+    "wiki_pages_report_job": 141372893602,
+    "wiki_pages_build_version": "10679f17b4e294668413ea422db75402d7e4ca4a",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/episodes/aeshleen-wall-name-speedrun-2021/",
+    "verifiedAt": "2026-11-29T14:11:02Z",
+    "note": "MAIN already carries the richer person-first Aeshleen story; WIKI's Cast dossier already carried the scene but had no structured Episode. This adds only the searchable Episode. The Wall attachment remains uninspected; no image content or creator/capturer/featured-person attribution is asserted. The next-day nickname confirmation is included; exact nickname origin remains unresolved. The Council/S9 self-introduction is not used to infer formal Staff appointment chronology."
   }
 ]
