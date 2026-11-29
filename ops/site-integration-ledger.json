@@ -1251,20 +1251,8 @@
     "wiki_pages_run": 46314519919,
     "wiki_pages_build_version": "2e9f086398216e08c9f7895dfde4a13704c07c69",
     "wiki_pages_preview": false,
-    "verifiedAt": "2026-11-29T23:40:12Z",
-    "note": "Run235 ledger reconciliation. The reader copy was published in Run233 and production-verified in Run234. The current WIKI Pages version 2e9f086 includes the exact WIKI reader commit; the current MAIN live commit 772cd575 includes the exact MAIN reader commit. No reader prose changed in Run235. The exact game/price referent remains unresolved; Anayss reports Hami's answer, and the joke is not literal harm or commerce.",
-    "mainProductionCommit": "9a0af675baed22af4f5f00e0d123ab08dcc2602d",
-    "mainWorkflowRun": 46324491183,
-    "mainWorkflowJob": 141540022538,
-    "mainLiveVerification": "success_exact_live_marker",
-    "mainDeploymentUrl": "https://e33031b3.underlords.pages.dev",
-    "wikiPagesBuildVersion": "4c2c16e13c042c90810f3775575fc9a970642df4",
-    "wikiProductionRun": 46324494850,
-    "wikiProductionBuildRun": 46324494801,
-    "wikiProductionDeployJob": 141540136585,
-    "wikiProductionReportJob": 141540225102,
-    "wikiProductionVersionVerification": "success_exact_pages_build_version_preview_false",
-    "notes": "Run241 exact-production recheck: MAIN reader commit 96ae8e8 is an ancestor of Cloudflare live commit 9a0af675; workflow 46324491183/job 141540022538 passed the exact live-marker check. WIKI reader commit b3d204e is an ancestor of production Pages version 4c2c16e; build 46324494801 and Pages deploy 46324494850/job 141540136585 succeeded with preview=false. The current price/game referent remains unresolved; Anayss reports Hami's answer, and no literal harm, sale, or real tariff is claimed."
+    "verifiedAt": "2026-11-29T21:56:09Z",
+    "note": "Run235 ledger reconciliation. The reader copy was published in Run233 and production-verified in Run234. The current WIKI Pages version 2e9f086 includes the exact WIKI reader commit; the current MAIN live commit 772cd575 includes the exact MAIN reader commit. No reader prose changed in Run235. The exact game/price referent remains unresolved; Anayss reports Hami's answer, and the joke is not literal harm or commerce."
   },
   {
     "id": "photo-cookie-crop-episode-voice-repair-run236",
@@ -1465,53 +1453,5 @@
     "wiki_verification": "success_exact_pages_build_version_preview_false",
     "verifiedAt": "2026-11-29T23:04:06Z",
     "note": "WIKI-only Episode correction. MAIN already carries the fuller event chronology in its Photoshoot override; Anthos's WIKI dossier already carries the public June 27 deadline correction. The structured Episode had compressed the change to a generic extension without naming the public final-day notice or preserving the specific post-cutoff sequence. The rewrite adds the June 14 launch calendar, WolfPhenix/Qin-Mu/Tofu entries, Anthos's June 27 final-day notice, June 28 closure and July 1 result date. It does not explain the reason/decision-maker, claim judging eligibility, call anyone late, or infer image authorship/capture/depicted subjects. This is a copy/detail repair to an existing accepted candidate, not a new A/B discovery. Photo remains open."
-  },
-  {
-    "id": "backroom-pass35-ren-tae-bestie-wall-run241-verification-reconciliation",
-    "finding": "Ren called Tae her bestie while introducing a Wall exhibit; Tae dared her to post the material and Ren promised something better. Their exchange reads as comfortable mutual escalation, while the actual pickup lines stay offstage.",
-    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md, findings-pass-35.md, receipts-pass-35.md",
-    "source_receipt_ids": [
-      "866784597924904995",
-      "866784631663099914",
-      "866784675677732864"
-    ],
-    "status": "integrated_verified",
-    "integratedDate": "2026-11-28",
-    "clearance": "PUBLIC",
-    "publicRoutes": [
-      "/characters/ren",
-      "/characters/tae"
-    ],
-    "files": [
-      "src/data/dossier-snapshots/ren.md",
-      "src/data/dossier-snapshots/tae.md"
-    ],
-    "mainReaderPaths": [
-      "src/content/people/ren.md",
-      "src/content/people/tae.md"
-    ],
-    "mainReaderCommit": "4bab51d55b4271d8ceb628f40e5d3cf531cdb27a",
-    "mainProductionCommit": "9a0af675baed22af4f5f00e0d123ab08dcc2602d",
-    "mainWorkflowRun": 46324491183,
-    "mainWorkflowJob": 141540022538,
-    "mainLiveVerification": "success_exact_live_marker",
-    "wikiReaderPaths": [
-      "src/data/dossier-snapshots/ren.md",
-      "src/data/dossier-snapshots/tae.md"
-    ],
-    "wikiReaderCommit": "02574e8809e6d7ccfef980abfce0d96fbde385c4",
-    "wikiBuildRun": 46161029799,
-    "wikiPagesRun": 46161029810,
-    "wikiPagesBuildVersion": "4c2c16e13c042c90810f3775575fc9a970642df4",
-    "wikiProductionRun": 46324494850,
-    "wikiProductionDeployJob": 141540136585,
-    "wikiProductionVersionVerification": "success_exact_pages_build_version_preview_false",
-    "verifiedAt": "2026-11-29T23:40:12Z",
-    "canonLocks": [
-      "Ren's public wording 'ma bestie tae' is preserved as her wording, not upgraded into literal family or romance.",
-      "The pickup-line material itself is not reproduced; only the public exchange is narrated.",
-      "No maker, capturer, or featured-person credit is inferred from the post."
-    ],
-    "note": "MAIN uses the exchange inside Ren and Tae's person-first biographies; WIKI uses separate structured Cast dossier sections. Both reader commits are ancestors of the current exact production versions. No separate Episode and no duplicated MAIN/WIKI prose."
   }
 ]

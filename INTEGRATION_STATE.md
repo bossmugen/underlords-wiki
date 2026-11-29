@@ -1751,3 +1751,14 @@ The 2026-08-25 10:45 Main HQ handoff contains Mugen's October 5, 2021 Wall capti
 - **Census / anti-starvation:** 30 active miner refs (26 slash, 4 hyphen), 51 tracked identities, 21 historical refs absent, 138 remote branches total; 0 new, 0 advanced, 0 stale last_seen SHA; 5 review-overdue branches. QOTD Officers was the additional checkpoint-first anti-starvation review; its HEAD equals consumed SHA. No miner branch was merged.
 - **Production at review time:** MAIN exact live marker `9a0af675baed22af4f5f00e0d123ab08dcc2602d`, run `46324491183`. WIKI exact production Pages version `4c2c16e13c042c90810f3775575fc9a970642df4`, run `46324494850`, `preview=false`. This Run241 WIKI metadata update is reader-neutral and will be checked by the ensuing Pages build/deploy.
 - **Full run record:** MAIN `archive-intake/INTEGRATION_FINAL_2026-11-29_RUN241_BACKROOM_VERIFICATION_RECONCILIATION.md`.
+
+
+## Run241 — Main HQ / Nelph's cute-emote invite (2026-11-29)
+
+- Full census: 138 remote branches; 30 active miners (26 slash-style, 4 hyphen-style); 51 tracked identities; 21 historical refs absent; 0 new/advanced/stale heads; 5 overdue branches.
+- Reviewed `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`, `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`, and both Club-Only recovery branches at their already-consumed heads. No consumed SHA advanced.
+- MAIN `src/content/people/nelph.md` and WIKI `src/data/dossier-snapshots/nelph.md` now carry the June 8, 2023 LuCiel cute-emote invite scene in complementary prose. Receipts: `1116563498915344495`, `1116563963447091280`.
+- MAIN reader commit `9a0af675baed22af4f5f00e0d123ab08dcc2602d`; production workflow `46324491183` / job `141540022538`; exact live marker matched. WIKI reader commit / Pages version `4c2c16e13c042c90810f3775575fc9a970642df4`; build `46324494801`; Pages deploy `46324494850`, `preview=false`.
+- Cookie startup and 2FA PSA were already covered. Mean Tree attachment `791286428838658048` and cookie-pitch image `911520687640948756` remain separately source-blocked; no image contents or credits inferred.
+- Main HQ 22/47 file-level handoffs remain; August Reunion 26/27. Distinct accepted A/B remainder remains unknown/not certified/not zero. Neither family is closed.
+- Detailed report: `integration-state/run-241-2026-11-29-main-hq-nelph-cute-emotes.md`.
