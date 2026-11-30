@@ -2729,3 +2729,11 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 ### Run290 Club-Only 2020 sibling recheck
 
 - Re-read the root checkpoint on `archive-miner-clubonly-2020-hourly`, HEAD / consumed SHA `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; no new branch delta. Danny/Carlene/B-chan chronology and the Feli↔Mugs Tumbleweed hold remain with the separate 2020 integration owner. Feli↔Mugs still requires item-level/pinned-artifact evidence; `.z02–.z07` remain unavailable. No WIKI reader edit, raw archive re-mining, or consumed-SHA change. The 2020 sibling remains separate from the complete 2021–2026 corpus.
+
+
+### Run290 Main HQ follow-up — 04:45 Rummy / Rich dark-mode probation
+
+- Direct miner handoff: `archive-miner/main-hq-hourly` → `site-candidates-2026-08-25-0445.md` and `hourly-findings-2026-08-25-0445.md`. Rich/Rummy receipts: `1037522036379111447`, `1037540309510393906`, `1050948571643515000`, `1294301478542118923`, `1294333582164234321`, `1294496149339635733`; 2021 white-screen prelude `877716913311064064`.
+- MAIN `src/content/people/rummy.md` already narrates the full multi-year campaign. WIKI's relationship section previously stopped at the 2022 orders and `l i g h t`; it now includes the 2024 `dark side` callback, Rummy's “months ago” admission, and Rich's `:BONK:`. The WIKI dossier claim was expanded to the 2021–2024 arc and tagged `dark-mode-probation`.
+- WIKI reader commit `4a85c572e9d9baa6ab22bf7dc76962268d29ffd0`; build `46495697423` / job `142119900583` SUCCESS; Pages `46495697407`, build job `142119902425`, deploy job `142120262782`, report job `142120458286` SUCCESS; `preview=false`; exact `pages_build_version=4a85c572e9d9baa6ab22bf7dc76962268d29ffd0`; artifact `15413592850`.
+- The other 04:45 subcandidates (Rummy context defense, charcoal pancake, Oyasumi evidence-caption voice, homethey_ visual defense) were already represented on both reader owners. This closes the 04:45 handoff file; Main HQ file-level remainder moves from 20/47 to 19/47. Distinct accepted A/B remainder remains unknown / not certified / not zero.

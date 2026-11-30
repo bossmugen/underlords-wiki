@@ -54,3 +54,11 @@
 ## Club-Only 2020 sibling recheck
 
 - Re-read `archive-miner-clubonly-2020-hourly` root checkpoint at HEAD / consumed `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`. No new delta; Danny/Carlene/B-chan and Feli↔Mugs remain with the separate 2020 integrator. Feli↔Mugs still needs item-level/pinned-artifact evidence; `.z02–.z07` remain unavailable. No WIKI reader edit, no raw archive re-mining, no cursor change. The 2020 sibling remains separate from the complete 2021–2026 corpus.
+
+
+## Main HQ recovery — 04:45 Rummy / Rich dark-mode probation
+
+- Source: `archive-miner/main-hq-hourly` → `site-candidates-2026-08-25-0445.md` / `hourly-findings-2026-08-25-0445.md`; receipts `877716913311064064`, `1037522036379111447`, `1037540309510393906`, `1050948571643515000`, `1294301478542118923`, `1294333582164234321`, `1294496149339635733`.
+- MAIN `src/content/people/rummy.md` already had the full 2021–2024 Rich campaign. WIKI-only completion: `src/data/character-biographies-rummy.ts` now carries the 2024 dark-side / “months ago” / `:BONK:` ending; `src/data/dossier-snapshots/rummy.md` now records the full multi-year enforcement bit and its non-continuous-use boundary.
+- Reader commit `4a85c572e9d9baa6ab22bf7dc76962268d29ffd0`; build `46495697423` / job `142119900583` SUCCESS; Pages `46495697407`, deploy `142120262782`, report `142120458286` SUCCESS; `preview=false`; exact pages build version matched; artifact `15413592850`.
+- The other four 04:45 subcandidates were already covered; the handoff file is now dispositioned. Main HQ file-level handoffs: **19/47 remain**; distinct accepted A/B remainder remains unknown / not certified / not zero.
