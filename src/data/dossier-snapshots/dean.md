@@ -40,6 +40,13 @@ claims:
       - label: "Wall of Shame-Fame recovered export"
         href: "/archive/wall"
     note: "The attachment itself was not visually inspected in this pass. The line establishes an early named Dean presence, not the unseen attachment's subject or meaning."
+  - text: "On January 5 and February 12, 2021, Dean reported two elaborate UL dreams: a whole-club wedding where Mugen ordered him into a suit and Gabu handled matchmaking, and an animated Council battle that moved to a beach, where a dragon turned everything into bacon and Dean and Anthos sang to baby Underlords. Anthos pitched the second dream as potential UL fanfic; Dean protested that it was a dream; Anthos answered `its potential 🤩`."
+    evidence: "archive-confirmed"
+    date: "2021-01-05 – 2021-02-12"
+    sources:
+      - label: "Club Only · Dean dream receipts"
+        href: "/archive/club-only"
+    note: "These are dream anecdotes, not literal events. Period-sensitive adult/sexual details are intentionally omitted because the 2020 onboarding establishes Dean in the underage category and no exact later age progression is established here."
   - text: "On March 23, 2021, Dean asked `Is this where you expose Peopl` and followed it with `Ehehehhehe`."
     evidence: "archive-confirmed"
     date: "2021-03-23"
@@ -122,6 +129,7 @@ antiFanon:
   - "The September 29, 2020 `add dean to mugs` line belongs to the UL family Tumbleweed / mind map. Do not use it as evidence that Mugen or Anthos was recruiting Dean."
   - "Ren's `my bro` / sister-calculation scene is separate UL family-tree joking unless a relationship in that branch is independently confirmed."
   - "Dean's casual `my OCD my ADHD whatever` wording is not a clinical diagnosis receipt. The site may preserve the exact self-expression and the notification-dot annoyance without converting it into medical canon."
+  - "Dean's 2021 UL dreams are anecdotes, not literal events. The 2020 onboarding establishes him in the underage category; period-sensitive adult/sexual details from the dream are excluded unless a safe age chronology is independently established."
   - "Do not describe unseen attachments from reactions or follow-up lines."
   - "Do not infer appointment chronology from export-time role arrays."
 relatedPeople:
@@ -173,6 +181,10 @@ The Wall catches Dean on the receiving end again in June. On June 3 his protest 
 That `mum` is small and decisive. No family-tree chart is needed in that moment. Dean simply addresses Mugen the way he already did in their older online-family relationship. The old bond has become ordinary enough inside UL that it can sit in the middle of a pizza-man joke without explanation.
 
 By July, even peer characterization starts to preserve Dean's comic presence. Woohyuk writes `lmao dean cracks me up`. The surrounding attachment context is incomplete, so the site does not pretend to know the precise joke. The useful point is the social position: Dean is not merely a name on Mugen's old-family branch. Other people in UL are reacting to him as an active source of amusement in their own right.
+
+## Relationships — Anthos turns a dream into a pitch
+
+Dean brings Anthos an absurd story from his sleep; Anthos does not wave it away or ask him to make it sensible. In February 2021, after Dean describes an animated Council battle that ends with a beach, a bacon-making dragon, and a song for baby Underlords, Anthos calls him a potential **`content creator for the underlords fanfics`**. Dean tries the obvious defense — **`wh-wha but it a dream-`** — and Anthos answers **`its potential 🤩`**. Their little rhythm is the point: Dean supplies the material, Anthos spots the bit, and the room gets a story.
 
 ## 2022 — the name no longer needs setup
 
