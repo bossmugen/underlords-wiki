@@ -2105,3 +2105,38 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - MAIN and WIKI reader paths edited: none. No public source changed in either repository.
 - Verification: MAIN latest production commit `1afc9487a8cf511ed6a93155e959665555f5fca4` passed Actions run `46387604131`; current MAIN master changes since that deployment are intake-only. WIKI main `d025764458afe9b5b828036f6392352748e896ea` passed build run `46396561837` and Pages deployment run `46396561855`; the Pages workflow deploy job succeeded. This state-only update will trigger a fresh WIKI build/Pages deployment and must be checked before calling the new state commit deployed.
 - Consumption: BACKROOM, birthdays, and core-rooms cursors remain null; no miner branch was merged. The Photo Submissions `pending_publication` aggregate remains with its separate owner and was not modified.
+
+
+## Run260 — 2026-11-30 — Photo Submissions cross-surface verification + Slice handoff review
+
+### Branch census and rotation
+
+- MAIN full census: 138 remote refs; 30 miner branches (26 slash-style, 4 hyphen-style); 0 missing entries, 0 stale `last_seen_sha`, 0 new refs, 0 advanced miner HEADs.
+- Persisted status distribution after this run: 19 `pending_review`, 5 `review_overdue`, 3 `recovery_reviewed_current`, 2 `pending_publication_delegated`, 1 `source_blocked_reviewed_current`.
+- Overdue branches: `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/main-hq-hourly`, `archive-miner-photo-submissions-2021`.
+- Main census/consumption state is in `bossmugen/underlords/archive-intake/INTEGRATOR_BRANCH_STATE.json`. Run260 census/consumption commit: `6c82c2d3b9546ef8b11c315261da6dcb2ccadd88`; receipt-reference correction: `d09a3eaeedd1d6b01f1837607ed198cc000cd805`.
+
+### Assigned Photo Submissions family
+
+- Source branch: `archive-miner-photo-submissions-2021`, HEAD / `last_consumed_sha` `d45d441feca0110e9495f49b13df9666982bb45c`. Re-read checkpoint first, both cumulative candidate handoffs, integration state, manifest, prior exhaustion handoff, and mining-pass audit directly on the branch. No branch delta; no consumed-SHA advance.
+- Candidate accounting remains open: 28/28 named files classified; 34/34 cumulative headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B headings. The two aggregate handoffs remain open; distinct accepted A/B remainder is unknown / not certified / not zero. The family is not exhausted.
+- `site-candidates.md#The Colors mood board was communal before the contestants ever got the starting gun`: MAIN `src/lib/photo-submissions-overrides.ts` already has the April 2 Ansun / Anayss / Gilli / Ren pre-opening reference cluster; WIKI `src/data/integrator-episodes.ts#colors-moodboard-before-opening-2021` and Ansun/Anayss Cast dossiers already carry the structured scene.
+- `site-candidate-2026-08-26-2010-love-theme-resolved.md`: WIKI `photoshoot-love-theme-announcement-2021` already records Anthos's Feb. 5 and Mugen's Feb. 7 LOVE announcements plus all eight entrants. Receipts: `807324522075652176`, `807911063990566912`, `805668415489835008`, `805686930972737556`, `805735157038186536`, `805824317862051890`, `805842449753833482`, `805863441695899669`, `808039373513293834`, `808178746934034482`. MAIN's February LOVE section and repeat-participant chronology already carry the corresponding story.
+- ShiyaX's Photo-caption texture is already in MAIN `src/content/people/shiyax.md` and WIKI `src/data/character-biographies-shiyax.ts`; WIKI Cast claims already exist in `src/data/cast-run1531-wall-shiyax.ts`. No duplicate paragraph or Episode.
+- Exact unresolved dependencies remain: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported `MADE BY` / `CAPTURED BY` / `FEATURING` credits.
+- No MAIN or WIKI reader path changed. No duplicate prose or Episode was created. The exact blocker is unresolved aggregate subclaim reconciliation plus the source dependencies above, not a lack of candidate interest.
+
+### Additional anti-starvation branch review
+
+- `archive-miner/slice-z90-final-2026-08-24-2325`: reviewed from merge-base `387458166e32c0e67735aeca504b206507778bd3` through HEAD `60fa35d698c1acbeb02490aa7067ca51fd98641d`. All 7 changed intake handoffs were reviewed: checkpoint, findings, motifs, people, rabbit holes, receipts, and site candidates. No raw archive was re-mined.
+- Findings held/delegated to the separate Slice/people integrator: Em's false-birthday correction (culprit unresolved); 2022 Platelet age-out/optional retention (historical conflict; current permanent-Platelet canon wins); Platelet baby/food-extortion joke (do not resolve `Ricochet` to Rich); Snow weather-liability bit (Slice-only earliest, not global origin); Aeshleen prune-cake mini-era; Rooks engagement→wedding arc (Whiskey `|| this ||` origin unresolved; wedding-day image not default publication); WOO crochet run (grad-cap credit POSTED BY only); Tae Chef/Chief Tae self-title; Sye `SAMMICH STATUS` personal quirk.
+- MAIN branch state advances the Slice review cursor through `60fa35d698c1acbeb02490aa7067ca51fd98641d` with `pending_publication_delegated`; no public edits were made by the Photo owner.
+- Active Club-Only recovery checkpoints were rechecked: `archive-miner/club-only-2021-2026-hourly` and `archive-miner-clubonly-2020-hourly` remain consumed through their current heads. The 2021–2026 checkpoint still holds eleven A/B findings and source-locality retrieval blockers; 2020 still has Feli↔Mugs item-level proof and unavailable `.z02–.z07` dependencies. No new delta; no raw re-mining or duplicate publication.
+
+### Verification and consumption
+
+- MAIN latest successful production workflow: `46387604131`, live commit `1afc9487a8cf511ed6a93155e959665555f5fca4`. MAIN master changes since that live commit are limited to `archive-intake/` operational files; no Cloudflare reader deployment was needed.
+- WIKI pre-state-update main head: `187fc4d83168237384b6d261f87709fa795fa1e4`. Build `46410268629` succeeded; Pages deployment `46410268664` succeeded, including the `Deploy to GitHub Pages` job. This build contains the checked WIKI Episodes and Cast pages. Exact Pages `pages_build_version` marker was not independently exposed by the connector for this run.
+- WIKI reader paths edited: none. The current WIKI state/ledger update is operational only and will be validated by its own Actions run.
+- Photo `last_consumed_sha` remains `d45d441feca0110e9495f49b13df9666982bb45c`; the family remains `pending_publication` / `review_overdue`, not exhausted.
+

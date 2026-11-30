@@ -2063,7 +2063,25 @@
     "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
     "publicRoutes": [],
     "files": [],
-    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits."
+    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. Run260 cross-surface verification: MAIN src/lib/photo-submissions-overrides.ts already contains the April 2 COLORS mood-board scene and February LOVE section; WIKI existing Episodes colors-moodboard-before-opening-2021 and photoshoot-love-theme-announcement-2021 plus Ansun/Anayss dossiers and ShiyaX narrative/Cast claims already cover the corresponding candidate material. No new reader path or duplicate prose was created. Verified against WIKI main 187fc4d83168237384b6d261f87709fa795fa1e4 (build 46410268629 success; Pages deploy 46410268664 success) and MAIN live commit 1afc9487a8cf511ed6a93155e959665555f5fca4 (production run 46387604131 success). Aggregate remains pending_publication; do not infer exhaustion.",
+    "last_verified_at": "2026-11-30T11:39:02.889Z",
+    "last_verified_head_sha": "187fc4d83168237384b6d261f87709fa795fa1e4",
+    "build_run_id": 46410268629,
+    "build_conclusion": "success",
+    "deploy_run_id": 46410268664,
+    "deploy_conclusion": "success",
+    "verified_existing_routes": [
+      "/episodes/colors-moodboard-before-opening-2021/",
+      "/episodes/photoshoot-love-theme-announcement-2021/",
+      "/characters/shiyax/"
+    ],
+    "verified_source_paths": [
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/ansun.md",
+      "src/data/dossier-snapshots/anayss.md",
+      "src/data/character-biographies-shiyax.ts",
+      "src/data/cast-run1531-wall-shiyax.ts"
+    ]
   },
   {
     "id": "main-hq-wall-origin-ren-person-first-run259",
