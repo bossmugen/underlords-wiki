@@ -2288,7 +2288,7 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - BACKROOM `last_consumed_sha` remains **null**; Core Rooms/Events `last_consumed_sha` remains **null**. No miner branch was merged. Club-Only 2021–2026 and Club-Only 2020 remain consumed through their current heads per MAIN's latest state.
 - Surface split: MAIN keeps the richer person-first Rich/Gilli biographies; WIKI keeps the structured Cast/index correction and the existing Ricochet Episode. No identical prose was mirrored.
 
-## 2026-11-30 — Main HQ / Wall scene repair (WIKI-only; verification pending)
+## 2026-11-30 — Main HQ / Wall scene repair (WIKI-only; integrated and verified)
 
 - Source branch: archive-miner/main-hq-hourly.
 - Intake: archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1445.md, hourly-findings-2026-08-26-1445.md, and receipt-delta-2026-08-26-1445.md.
@@ -2296,4 +2296,4 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - WIKI reader changes: src/data/dossier-snapshots/gabu.md, src/data/dossier-snapshots/rich.md, and src/data/integrator-episodes.ts. Two distinct incidents were added; they were not merged into one scene.
 - Receipts: Gabu/Rich 884570250576789564, 884572371103653939, 884573446904889354; Rich/Ren 884558665024151603, 884559468929646592.
 - Boundaries: Gabu's line is not treated as proof of physical conduct. The earlier Gilli attachment 884557954601349120 remains uninspected and is not described. The separate Momo 2fer1 referent remains unresolved.
-- Verification: pending GitHub Actions build and live WIKI deployment; keep publication status pending until both are confirmed.
+- Verification: GitHub Actions build run 46427619934 / job 141878573859 SUCCESS; Pages run 46427619729 / build job 141878573323 SUCCESS / deploy job 141878838992 SUCCESS / report job 141879058097 SUCCESS. Exact pages_build_version: 141e568179d6589fb3830ddfdf30292b26488e5a. Pages deployment: https://bossmugen.github.io/underlords-wiki/. Status: integrated / verified.
