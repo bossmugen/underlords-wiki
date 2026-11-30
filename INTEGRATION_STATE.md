@@ -3103,7 +3103,7 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 
 - WIKI ledger commit `5946e647869d3a6a3fad8f632f39b504c7712e7a` passed `wiki-build` run `46530256370` (SUCCESS). Its `wiki-preview` run `46530256321` completed the Pages build and artifact upload successfully, but deploy job `142242371573` was cancelled by the follow-up metadata-only state commit; the report job succeeded. This cancellation did not affect the already-successful reader deployment on commit `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f`.
 - Earlier metadata ledger commit `a41bd48eb143a440d7107689643e05e015def5c7` also passed build `46529771728`; its `wiki-preview` run `46529771704` was cancelled during npm install when the subsequent metadata-only state commit arrived. The report job completed, but no deployment is claimed from that cancelled run.
-- The initial commit-attached `wiki-preview` check on `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f` is not sufficient deployment evidence because the artifact inspection showed the Cast narrative was absent. The current explicit-wiring fix remains pending a fresh artifact and successful deploy.
+- The initial commit-attached `wiki-preview` check on `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f` is not sufficient deployment evidence because the artifact inspection showed the Cast narrative was absent. This pending state was superseded by Run304: the fresh artifact contains the Cast narrative and the Pages deployment succeeded; see the Run304 verification details below.
 
 
 
