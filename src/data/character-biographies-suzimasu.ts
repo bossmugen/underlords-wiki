@@ -38,7 +38,8 @@ export const suzimasuNarrativeCharacterBios: Record<string, CharacterNarrative> 
         paragraphs: [
           "Suzimasu is especially good at the second move in a joke. On July 1, 2020, Mugen announces that for the night the name is **`mugsiwawa`**. Suzimasu does not simply laugh and leave the object intact. The response is **`more like mugsiuwuwa`**, then **`mugsiwawa lmao`**. Mugen eventually points out that it sounds like a chihuahua. The name has become community property in under a minute.",
           "That is a useful recurring mechanism. Suzimasu does not need to originate the premise to become part of its machinery. A weird word appears; Suzi remixes it. A Gemini threat appears; Suzi asks for the roster, stares sideways with `>.>`, then produces the spiritual-removal visual. The joke is participatory rather than spectator sport.",
-          "The same thing happens with the unexplained Gilli emote incident. Suzimasu says **`I'm sorry @New Account Gilli#3226`** *before* posting the thing, then follows with **`I HAD TO TRY IT LMAOOOO`**. The advance apology is the whole mechanism: awareness has arrived on time; restraint has missed the meeting."
+          "The same thing happens with the unexplained Gilli emote incident. Suzimasu says **`I'm sorry @New Account Gilli#3226`** *before* posting the thing, then follows with **`I HAD TO TRY IT LMAOOOO`**. The advance apology is the whole mechanism: awareness has arrived on time; restraint has missed the meeting.",
+          "That same instinct gives one of his own Photoshoot entries a little opening sequence. On September 17, 2021, Suzi posts **`🐉 Festival of the Future 🧧`**; ten seconds later, the FESTIVAL image arrives. He names the concept before showing the frame, leaving just enough space for the title to do its little drumroll. Even his submission gets opening credits."
         ]
       },
       {
