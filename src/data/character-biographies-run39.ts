@@ -136,24 +136,24 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
 
   hamittey: {
     intro: [
-      "HamitteY / Wichita is older UL than the later Wall deli counter makes him look. Wichita is HamitteY's direct Dragon Raja IGN, and the older archive places that name in UL's earliest-member layer. The January 2021 Lobby welcome is therefore a Discord-door scene, not the beginning of his relationship with the group. By February he can identify ShiyaX as `the auuuuu guy`, which is exactly the sort of old-house fluency a bare message count misses: the recurring noise is already enough to name the person.",
-      "Run 44 sharpens the much stranger middle of the file. On one November day Anayss says `Unsugar hami`, Sycee produces `Salty Ham`, Snow escalates to `CHEAP HAM!!!`, and Noether eventually returns with `Unsugar hamihami`. Nearby `cheap red packets` and `50 gold` language makes a game-resource / price joke the probable fuel beneath the label machine. Hami's contribution is not a formal correction. He answers the pile-on with cat emotes and lets the room keep packaging him."
+      "HamitteY / Wichita is older UL than the later Wall deli counter makes him look. `Wichita` is Hami's Dragon Raja IGN, and that name already belongs to UL's earliest-member layer. By February he can identify ShiyaX as `the auuuuu guy`: the recurring noise is already enough to point the room toward the person it means.",
+      "Hami's name becomes a communal food-processing project. Anayss, Sycee, Snow, and Noether keep revising the label—Unsugar, Salty, CHEAP, then back again—while Hami answers with cat emotes and lets the room keep packaging him. The joke is not that Hami disappears into the label; it is that he stays in the conversation while everybody else tries to set the price."
     ],
     sections: [
       {
         period: "2020 – early 2021",
         title: "Wichita was here before the deli labels",
         paragraphs: [
-          "HamitteY directly self-files Wichita as his Raja name, and Wichita belongs to the early-member layer. That pushes his social history left of the 2021 Discord intake without inventing an exact admission date, rank, or Staff appointment. When the Bouncer later welcomes him, the software is catching a door event that the human relationship has already outrun.",
-          "The February `get the auuuuu guy` line is tiny but revealing. Hami does not ask who ShiyaX is; he points at the member through a sound the house already associates with him. It does not prove Hami coined AUUUUU or rank their closeness. It proves the recurring bit was usable shorthand in Hami's mouth."
+          "At the Lobby desk on January 17, 2021, Hami answers the usual IGN / club / age prompt with `Wichita / Underlords / 23`. Mugen cheers `Yaaaay it worked xD`, points him toward the server map, and moves on; by March 12, the same account is posting in the Flowers Photoshoot round. The form is a Discord-door moment in an already-established UL life, not the beginning of Hami's time in the house.",
+          "The February `get the auuuuu guy` line is tiny but revealing. Hami does not ask who ShiyaX is; he points at the member through a sound the house already associates with him. It is the kind of shorthand that works because the room has heard it enough times to recognize the person before the username."
         ]
       },
       {
         period: "November 2, 2021",
         title: "The Wall runs Hami through the deli counter",
         paragraphs: [
-          "The label cascade is almost industrial. `Unsugar hami` becomes `Salty Ham`, then Snow arrives with `CHEAP HAM!!!`, then Noether circles back to `Unsugar hamihami`. The nearby cheap-red-packet / `50 gold` language makes an economic joke the likely engine, but the source image is still uninspected, so the wiki does not invent the exact game mechanic behind it.",
-          "What is already clear without the pixels is the social ease. Four people keep revising Hami's product label in public; Hami answers from inside the joke with cat reactions rather than trying to establish a canonical flavor. The names stay scene language, not permanent aliases. The funny character beat is that Hami's own name has become communal packaging material and he apparently understands the assignment well enough to emote through quality control."
+          "The label cascade is almost industrial. `Unsugar hami` becomes `Salty Ham`, then Snow arrives with `CHEAP HAM!!!`, then Noether circles back to `Unsugar hamihami`. The nearby `cheap red packets` and `50 gold` talk gives the whole thing a price-tag energy, like a deli counter where the currency keeps changing.",
+          "Four people keep revising Hami's label in public; Hami answers from inside the joke with cat reactions instead of trying to settle on one flavor. The names become the room's temporary packaging, and Hami is right there supplying quality-control emotes."
         ]
       },
       {
@@ -161,7 +161,7 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "When context arrives, use the emergency exit",
         paragraphs: [
           "Across three Wall dates Hami reuses the same Peepo walking-out-the-door GIF. The February use is especially clean: Noether tries to explain the scene with `Someone want eat hami, i only said that , context pls`; twenty-eight seconds later Hami posts the exit-door GIF. No counterargument. No revised filing. Due process has arrived and the defendant has left the building.",
-          "The recurrence is enough to call the GIF reusable defense language and not enough to say Hami always fled every embarrassing scene. It also fits the deli episode beautifully: when the room renames him, he reacts from inside the packaging; when somebody tries to explain why he is in evidence, sometimes the only contribution needed is a tiny person walking out a door."
+          "The GIF becomes a reusable defense move. It fits the deli episode beautifully: when the room renames Hami, he reacts from inside the packaging; when somebody tries to explain why he is in evidence, sometimes the only contribution needed is a tiny person walking out a door."
         ]
       },
       {
@@ -169,13 +169,13 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Noether and Hami become a renewable Wall commodity",
         paragraphs: [
           "By July Anayss tags Noether and HamitteY together and thanks them for `so much material`. Ansun immediately adds another absurd Hami line and Noether keeps the exchange moving. The exact surrounding images stay attribution-fenced, but the peer recognition is explicit: this recurring interaction has become dependable Wall fuel.",
-          "That does not create a duo appointment, romance, or claim that either person authored every exhibit. It gives the relationship a safe public mechanism instead: by then the room expects Noether/Hami interaction to produce evidence. One of UL's earliest members has somehow become a renewable commodity, available in unsugar, salty, cheap, dessert-dispute, and emergency-exit editions."
+          "By then the room expects Noether/Hami interaction to produce evidence. One of UL's earliest members has somehow become a renewable commodity, available in unsugar, salty, cheap, dessert-dispute, and emergency-exit editions."
         ]
       }
     ],
     closing: [
       "Hami's file is a nice reminder that longevity does not have to look solemn. The early layer is Wichita and house fluency. The later layer is a group of adults turning his name into a deli-price system and thanking him for the resulting screenshot supply.",
-      "The labels are not aliases. The price jokes are not finances. The fake food economy is not biography. The real character evidence is how comfortably Hami stays inside the bit — sometimes with a cat, sometimes with a Peepo already halfway out the door."
+      "The labels keep changing, but Hami stays recognizable inside the bit—sometimes with a cat, sometimes with a Peepo already halfway out the door. The house keeps finding new ways to put the same name on the menu."
     ]
   },
 

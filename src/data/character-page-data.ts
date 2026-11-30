@@ -91,6 +91,7 @@ const richRequired = new Set([
 const narrativeRequired = new Set([
   "sye", "gilli", "oyasumi", "snow", "anthos", "daya", "ren", "ephxs", "reiinnaa",
   "hyaluna", "ritha", "suzimasu", "yumi", "key", "nelph", "kaede", "hishiro", "eos", "crystalia", "miihi", "qin-mu",
+  "dean", "gabu", "hamittey",
 ]);
 
 export const resolveCharacterPageData = (character: Character) => {
