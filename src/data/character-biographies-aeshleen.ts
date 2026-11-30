@@ -27,10 +27,10 @@ export const aeshleenNarrativeCharacterBios: Record<string, CharacterNarrative> 
         ]
       },
       {
-        period: "2023 → 2025",
+        period: "2021 → 2025",
         title: "JOKES ARE A COPING MECHANISM, UNFORTUNATELY",
         paragraphs: [
-          "Aeshleen is unusually explicit about where some of the nonsense comes from. In 2023 she says **`making jokes is my way to cope`**, then gives her own strategy the least flattering performance review possible: **`my way of coping is bad jokes`**. The downgrade is extremely her. She is not crowning herself the room comedian or pretending every stressful moment becomes profound because she can make it funny; she is admitting that reaching for a joke is one of her first reflexes and then making the joke partly about how questionable that reflex is.",
+          "Aeshleen had already said it in April 2021: **`making jokes is my way to cope.`** She laughs, makes the point explicit, and Anthos answers **`eli pat @aεsh¡!`**. The response is tiny but not empty: no sermon, just a little comfort. By 2023, Aeshleen is still naming the reflex, then gives it the least flattering performance review possible: **`my way of coping is bad jokes`**. The downgrade is extremely her. She is not crowning herself the room comedian or pretending every stressful moment becomes profound because she can make it funny; she is admitting that reaching for a joke is one of her first reflexes and then making the joke partly about how questionable that reflex is.",
           "Her warmth has the same teeth. With Anthos in 2025 she can go from **`I still love you thooo`** and **`My favorite anthos`** to a pat GIF, hear **`Maybe sorry isn’t enough`**, and answer **`That sounds like a you problem`**. The affection is not cancelled by the snap; the familiarity is what lets both exist in the same pocket. Around people she is comfortable with, care does not require a permanently soft voice. Sometimes it gets a pat. Sometimes it gets roasted while the pat is still warm."
         ]
       },
