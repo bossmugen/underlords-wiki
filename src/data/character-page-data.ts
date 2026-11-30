@@ -85,7 +85,7 @@ const richRequired = new Set([
   "mugen", "gabu", "anayss", "ansun", "wolfphenix", "ritha",
   "scar", "dyingfox", "ryo", "dean", "tae", "zoshaa", "candy", "cele", "eos",
   "rich", "zyrcant", "woohyuk", "syv", "woosung", "beowulf",
-  "new", "aeshleen", "panda", "rose", "laila",
+  "new", "aeshleen", "panda", "rose", "laila", "marsy",
 ]);
 
 const narrativeRequired = new Set([
