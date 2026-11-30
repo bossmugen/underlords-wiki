@@ -3206,7 +3206,6 @@
     "integratedDate": "2026-11-30",
     "clearance": "PUBLIC",
     "publicRoutes": [
-      "/people/gilli/",
       "/characters/gilli/"
     ],
     "files": [
@@ -3243,6 +3242,21 @@
     "wikiPreviewStatus": "success",
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/gilli/",
     "verifiedAt": "2026-11-30T18:56:27Z",
-    "note": "MAIN folds the Pond→DyingFox link into Gilli's existing profile-collection story; WIKI records it as a structured Cast claim and relatedPeople link. The prose is not mirrored. No new Episode was created because this is a nickname/relationship detail, not a standalone incident. Nickname coinage, assigner, and date remain unresolved; no ownership, kinship, or closeness rank is inferred. The Anthos↔Rooks comfort, Ansun hydration takeover, and Ansun Wall Shame/Fame subcandidates from the same file were already reader-covered and were not duplicated. Main HQ remains pending publication at 21/47 file-level handoffs."
+    "note": "MAIN folds the Pond→DyingFox link into Gilli's existing profile-collection story; WIKI records it as a structured Cast claim and relatedPeople link. The prose is not mirrored. No new Episode was created because this is a nickname/relationship detail, not a standalone incident. Nickname coinage, assigner, and date remain unresolved; no ownership, kinship, or closeness rank is inferred. The Anthos↔Rooks comfort, Ansun hydration takeover, and Ansun Wall Shame/Fame subcandidates from the same file were already reader-covered and were not duplicated. Main HQ remains pending publication at 21/47 file-level handoffs. WIKI ledger validation: initial metadata commit d15feb69b78894c118123de8b8dacd436f6e642b failed audit:site because files incorrectly included the MAIN-only src/content/people/gilli.md path. Corrected to WIKI-local src/data/dossier-snapshots/gilli.md in 64697cf641594a19a256967bc569caa857e8ea96; corrected build and Pages deploy passed. publicRoutes now lists only /characters/gilli/; MAIN route is recorded separately in mainPublicRoutes.",
+    "mainPublicRoutes": [
+      "/people/gilli/"
+    ],
+    "wikiMetadataCommit": "64697cf641594a19a256967bc569caa857e8ea96",
+    "wikiMetadataBuildRun": 46490368661,
+    "wikiMetadataBuildJob": 142101041772,
+    "wikiMetadataBuildStatus": "success",
+    "wikiMetadataPagesRun": 46490368600,
+    "wikiMetadataDeployJob": 142101339762,
+    "wikiMetadataReportJob": 142101502158,
+    "wikiMetadataPagesBuildVersion": "64697cf641594a19a256967bc569caa857e8ea96",
+    "wikiMetadataPagesArtifactId": 15411417047,
+    "wikiMetadataPagesPreview": false,
+    "wikiMetadataStatus": "success",
+    "metadataVerifiedAt": "2026-11-30T19:00:47Z"
   }
 ]

@@ -2660,3 +2660,12 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - **Dedupe:** Anthos↔Rooks comfort, Ansun hydration takeover, and Ansun Wall Shame/Fame from the same candidate file were already present on their canonical reader owners. No duplicate prose was added.
 - **Backlog:** this Main HQ file is fully dispositioned; 21/47 file-level handoffs remain. Accepted A/B remainder is not certified and is not zero. August Reunion remains 25/27 in the central inventory vs 26/27 in the branch note; discrepancy preserved.
 - **Consumption:** no miner `last_consumed_sha` advanced. Full census refreshed all 30 `last_seen_sha` values; no branch was merged. Additional checkpoint-first review covered Daycare and both Club-Only recovery branches; their cursors remain unchanged.
+
+
+### Run287 WIKI ledger verification and correction
+
+- The first WIKI metadata commit `d15feb69b78894c118123de8b8dacd436f6e642b` failed the `audit:site` check because its `files` array incorrectly included the MAIN-only path `src/content/people/gilli.md`. The failure was isolated to the ledger metadata; the reader commit `dd8039bdb8e1a46575999932eeaed9b60726ba7e` had already passed build and Pages deployment.
+- Corrected the ledger in `64697cf641594a19a256967bc569caa857e8ea96`: `files` now contains only the WIKI-local `src/data/dossier-snapshots/gilli.md`; `publicRoutes` contains only `/characters/gilli/`, with MAIN's `/people/gilli/` recorded separately as `mainPublicRoutes`.
+- Corrected metadata build `46490368661`, job `142101041772`: success. `sync:dossiers` rebuilt 119 committed character dossiers (82,027 narrative words, 1,177 receipt claims); `audit:site` passed with two pre-existing orphan warnings (`/characters/key`, `/characters/torr`); built-site audit passed 662 HTML files and 26,833 internal references.
+- Corrected Pages deployment `46490368600`: deploy job `142101339762` success, report job `142101502158` success, preview=false, `pages_build_version=64697cf641594a19a256967bc569caa857e8ea96`, artifact `15411417047`, environment `https://bossmugen.github.io/underlords-wiki/`.
+- The failed `d15feb69` metadata build/deploy was not treated as success; it was corrected and the corrected metadata build/deploy is verified. The reader content remains live and no revert was needed.
