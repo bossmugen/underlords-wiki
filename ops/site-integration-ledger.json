@@ -2284,5 +2284,86 @@
       "src/data/character-bios-run1364-miihi.ts",
       "src/data/character-page-data.ts"
     ]
+  },
+  {
+    "id": "backroom-fight-club-ricochet-attribution-correction-run264",
+    "family": "BACKROOM",
+    "finding": "Corrected the Rich / Ricochet conflation in the WIKI Cast narrative and index. The Dec. 31, 2022 Fight Club couch memory belongs to Ricochet / dragonrichard, not Rich / DragonRich; Rich's biography now centers his own stripclub couch-potato and later voice-room behavior. The correct Fight Club-to-Ricochet episode remains the sole structured episode for that couch callback.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md"
+    ],
+    "receipt_ids": [
+      "696926320357277777",
+      "696926349499039764",
+      "697342774764372028",
+      "699798390858448969",
+      "707408767339331645",
+      "756650337028276244",
+      "756650372411687056",
+      "756650632152088629",
+      "1059017270162108416"
+    ],
+    "files": [
+      "src/data/character-biographies-rich.ts",
+      "src/data/wiki.ts"
+    ],
+    "main_reader_paths_checked": [
+      "src/content/people/rich.md",
+      "src/content/people/gilli.md",
+      "src/content/people/anthos.md",
+      "src/content/records-events.json"
+    ],
+    "main_reader_paths_changed": [
+      "src/content/people/rich.md",
+      "src/content/people/gilli.md"
+    ],
+    "main_reader_commits": [
+      "6e64a7e2806bf009968a76ecd40c5def035bfd62",
+      "2d59725543b623232ed701a6a8438e7e5859acb8"
+    ],
+    "main_live_commit": "2d59725543b623232ed701a6a8438e7e5859acb8",
+    "main_production_run": 46425478669,
+    "main_production_job": 141871234438,
+    "main_live_verification": "success_exact_live_marker",
+    "reader_commit": "95fce2bf397c47cd4628a2fa930318595c316117",
+    "wiki_reader_commits": [
+      "e2765d92de07bb195310a34bcb45307979e8c734",
+      "c19d036460cb0af8df4c59633b9275b6d0a336fd",
+      "95fce2bf397c47cd4628a2fa930318595c316117"
+    ],
+    "wiki_build_run": 46425648011,
+    "wiki_build_job": 141871781083,
+    "wiki_pages_run": 46425647985,
+    "wiki_pages_jobs": [
+      141871781422,
+      141872024447,
+      141872168760
+    ],
+    "wiki_pages_build_version": "ed4961426226c766b04cd99cb478cc79112504b0",
+    "wiki_latest_build_run": 46425884533,
+    "wiki_latest_build_job": 141872584509,
+    "wiki_latest_pages_run": 46425884545,
+    "wiki_latest_deploy_job": 141872868171,
+    "wiki_latest_report_job": 141873031284,
+    "wiki_latest_pages_build_version": "02feae286e8fad5848c3cfadb81b52d9b6c3d74e",
+    "wiki_latest_artifact_id": 15381755840,
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "status": "integrated_verified",
+    "publicRoutes": [
+      "/characters/rich/",
+      "/episodes/fight-club-to-ricochet-couch-2020-2022/"
+    ],
+    "verified_at": "2026-11-30T13:12:12Z",
+    "remainingBackroomFileHandoffs": 3,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "notes": "WIKI-only Cast/index correction plus separate MAIN biography voice cleanup; no duplicate Episode and no identical prose mirror. The 2022 couch message 1059017270162108416 is Ricochet / dragonrichard (stable account 459696170759880745), not Rich / DragonRich. MAIN already carried the identity split. Removed stale core episode fight-club-upholstered; the correct WIKI episode fight-club-to-ricochet-couch-2020-2022 remains with Ricochet, Gilli, Sota, and Anthos. STALKER and Anthos-vs-Anthos material were already covered on both surfaces. No image content or maker/capture credits inferred. The BACKROOM family remains open; 3/60 file-level handoffs remain exact-media holds and distinct accepted A/B remainder is uncertified."
   }
 ]
