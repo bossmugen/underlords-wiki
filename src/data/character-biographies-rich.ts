@@ -51,7 +51,7 @@ export const richNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "By late 2024 the couch had become less a punchline than a social habitat. Sye spent time reacting to what sounds like Rich cooking and talking; Momo said his voice startled her awake; Tae considered downloading a game Rich was showing and joining another stream. Rich can leave almost no typed monologue while the room keeps orbiting the sound of him being there. Presence does not require typing when people already know who is sitting in the room."
         ]
       },
-{
+      {
         title: "Petty Crimes",
         paragraphs: [
           "Was assigned an ornate communal reprimand-name whose intended trigger was, essentially, Rich doing Rich shit. Has apparently accepted that `strip club` can be a venue rule. Will calculate the minimum possible time-to-Wall if somebody invents the metric. Once diagnosed the Drink Water Reminder with insufficient watah. Has described himself as a `ramen butt`, volunteered `snoring and tooting asmr`, and responded to being commemoratively swept to his couch by checking where the tooting fell in the timeline. If Woosung objects to the joke he started, apparently the appeals process is one pat-head penguin. Systems brain, couch potato, same citizen."
