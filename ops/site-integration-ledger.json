@@ -2687,5 +2687,41 @@
     "remainingBackroomFileHandoffs": 3,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
     "notes": "The three visitor submissions were already present in MAIN biographies/event data and the WIKI Episode; this run removed visible source-housekeeping from the public story and made the social mechanism clearer. MAIN keeps the richer event/person prose; WIKI keeps the structured Episode. No image content, maker, photographer, capturer, or featured-person credit was inferred. The three source attachments remain uninspected. The first Pages run for reader commit ab63a392 was superseded by a concurrent state commit; descendant 67560996 includes the reader commit and was built/deployed with preview=false. BACKROOM remains open and unconsumed; do not treat this repair as a family-completion claim."
+  },
+  {
+    "id": "main-hq-anayss-otter-videos-run274",
+    "finding": "Anayss's one-off otter-video interest is recorded as a small Petty Crimes detail, not a recurring motif.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-0245.md",
+    "source_receipt_ids": [
+      "752227579771224124",
+      "752227616878100551"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/anayss/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/anayss.md"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_path": "src/content/people/anayss.md",
+    "main_reader_commit": "a2aad87bed4118df9fec5d7c9a1df646946a757a",
+    "wiki_reader_commit": "98ff2a5b92a72bd4c9db9a5ccf020b8198842246",
+    "wiki_build_run": 46454339535,
+    "wiki_build_job": 141973069628,
+    "wiki_build_status": "success",
+    "wiki_pages_check": "wiki-preview",
+    "wiki_pages_status": "success",
+    "wiki_pages_run": 46454339677,
+    "wiki_pages_deploy_job": 141973465584,
+    "wiki_pages_report_job": 141973633408,
+    "wiki_pages_build_version": "98ff2a5b92a72bd4c9db9a5ccf020b8198842246",
+    "wiki_pages_preview": false,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/anayss/",
+    "wiki_live_verification": "success_exact_head_build_and_github_pages_deploy",
+    "verifiedAt": "2026-11-30T15:48:15Z",
+    "note": "MAIN uses a short Petty Crimes bullet; WIKI uses a concise structured dossier detail with distinct copy. No separate Episode because this is one personal-interest disclosure."
   }
 ]
