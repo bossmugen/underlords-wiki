@@ -2985,8 +2985,8 @@
   },
   {
     "id": "backroom-pass58-zyrcant-akariel-hard-canon-correction",
-    "finding": "Corrected the WIKI Cast narrative so Zyrcant remains separate from Akariel; removed Akariel-only Wall, WALTZ, DUSK, and Voice Challenge material from Zyrcant's story while retaining independently grounded Zyrcant QOTD, return, Kahoot, and old-server callback material.",
-    "source": "Direct user-confirmed identity split; BACKROOM archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-58.md, findings-pass-58.md, receipts-pass-58.md; MAIN src/content/people/zyrcant.md and src/content/people/akariel.md.",
+    "finding": "Kept Akariel and Zyrcant separate under hard user-confirmed canon; removed Akariel-specific Wall/WALTZ/DUSK material from Zyrcant's Cast story, held uncertain Voice Challenge/2020 task attribution rather than assigning it to either person, and restored the independent Mugen Server 1-to-Server 2 migration context naming Zyrcant alongside Apollo and Chilly.",
+    "source": "Direct user-confirmed identity split; BACKROOM archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-58.md, findings-pass-58.md, receipts-pass-58.md; prior WIKI Cast narrative at src/data/character-biographies-zyrcant.ts@2a4539f77194fb250092ba962f7ea614511783f8 for the previously published Mugen migration note; MAIN src/content/people/zyrcant.md and src/content/people/akariel.md.",
     "source_candidate_disposition": "reconciled_against_user_confirmed_canon_not_published_as_identity_merge",
     "source_receipt_ids": [
       "799125253363073034",
@@ -3001,24 +3001,38 @@
       "/characters/zyrcant"
     ],
     "files": [
-      "src/data/character-biographies-zyrcant.ts"
+      "src/data/character-biographies-zyrcant.ts",
+      "src/data/dossier-snapshots/zyrcant.md"
     ],
-    "main_reader_status": "already_correct_no_change",
+    "main_reader_status": "verified",
     "main_reader_paths": [
-      "src/content/people/zyrcant.md",
-      "src/content/people/akariel.md"
+      "src/content/people/zyrcant.md"
     ],
-    "wiki_reader_status": "integrated_verified",
-    "wiki_reader_commit": "2fa25e50da6db251d8af5520c622e678a0c6e545",
-    "wiki_build_run": 46475713831,
+    "wiki_reader_status": "verified",
+    "wiki_reader_commit": "03cd991ef94bb31e60fada3ccf013c516a7e85c6",
+    "wiki_build_run": 46477689557,
     "wiki_build_job": 142049192741,
-    "wiki_pages_run": 46475713831,
-    "wiki_pages_deploy_job": 142049509651,
-    "wiki_pages_report_job": 142049718364,
-    "wiki_pages_build_version": "2fa25e50da6db251d8af5520c622e678a0c6e545",
+    "wiki_pages_run": 46477689264,
+    "wiki_pages_deploy_job": 142056535403,
+    "wiki_pages_report_job": 142056706910,
+    "wiki_pages_build_version": "03cd991ef94bb31e60fada3ccf013c516a7e85c6",
     "wiki_pages_preview": false,
-    "wiki_pages_artifact_id": 15403739431,
-    "verifiedAt": "2026-11-30T17:40:15Z",
-    "note": "WIKI-only reader correction. The Pass58 stable-ID bridge belongs to Akariel's account and conflicts with hard user-confirmed identity separation; it is not a valid merge. The independent July 15, 2021 Kahoot announcement names Zyrcant directly among the top three and remains in her story without assigning an ordinal rank. MAIN already kept both biographies separate. No media was newly inspected."
+    "wiki_pages_artifact_id": 15407140555,
+    "verifiedAt": "2026-11-30T17:52:55Z",
+    "note": "Both reader surfaces now carry the independent Mugen migration context in different forms: MAIN biography paragraph/claim; WIKI Cast narrative plus structured dossier claim. The identity merge itself is not published. Akariel-only Wall/WALTZ/DUSK material was removed from Zyrcant. Voice Challenge and the October 2020 task remain unattributed pending direct author/receipt mapping. The former Amaurot deputy role remains user-confirmed for Zyrcant; it is not a UL Officer appointment. The earlier main build failures were caused by unrelated Run281 Sye destination / screenshot-withheld metadata; the other integrator corrected those, and final production run 46477963957 succeeded on exact live marker 679b2d4.",
+    "receiptIds": [
+      "799125253363073034",
+      "799125329297145866",
+      "799125366220390411",
+      "865313236172537866"
+    ],
+    "main_reader_commit": "269c8f363d422438cb385187b8ada0d5c441f7ec",
+    "main_workflow_run": 46477963957,
+    "main_workflow_job": 142057157809,
+    "main_production_commit": "679b2d4bf1be2ca45142ec0dad7d12ced0cc3150",
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_built_pages": 306,
+    "main_built_internal_hrefs": 10503,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/zyrcant/"
   }
 ]
