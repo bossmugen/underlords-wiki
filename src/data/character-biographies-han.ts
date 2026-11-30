@@ -45,6 +45,14 @@ export const hanNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        period: "August–December 2021",
+        title: "The Photoshoot retirement lasted three weeks",
+        paragraphs: [
+          "Han's own run at the camera starts with a very small commitment. On August 21 he posts a POPSTAR entry with **\`Ok lets give it a try\`**, then follows it five seconds later with **\`XD\`**. The second message takes the edge off the first; the picture is out, and Han immediately gives himself room to laugh about having sent it.",
+          "By November 15, after NIGHTLIFE and SCARY, FAMILY is apparently the last submission: **\`probably gonna be the last submission for me\`**. WINTER opens on December 7 and Han is back with **\`still have something left hehe\`**. The little \`hehe\` is the whole comeback speech. The Media Director who spends so much time framing other people's work steps in front of the camera himself, then keeps finding one more picture to send."
+        ]
+      },
+      {
         period: "November 17, 2021",
         title: "Dragon Raja can end without taking the media dude with it",
         paragraphs: [
