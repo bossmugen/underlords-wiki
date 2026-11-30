@@ -3021,3 +3021,15 @@ WIKI reader files were intentionally unchanged. `src/data/integrator-episodes.ts
 Run299 also checked selected August Reunion Run17–28 candidate handoffs against both reader surfaces; the sampled Alkey, Moon, Cele, Momo, #FreeSnow, Persephone, SaraBunny, and Seth material was already represented or integrated. No duplicate publication. Preserve the central August count 25/27 versus branch checkpoint 26/27 discrepancy; accepted A/B remainder is still unknown/not certified/not zero. Main HQ now has 17/47 file-level handoffs remaining; exact accepted A/B remainder remains unknown/not certified/not zero. Gabu Health Mafia's exact speaker/message chain, Mugen/Sye Plutonian exact message ID, raw HQ ZIP, and Aesh nickname origin remain held.
 
 Anti-starvation continuation: Daycare checkpoint-first review confirms the quarry is exhausted at its accessible boundary; Gilli's paid voice-effect/tool tinkering remains a probable B-level Petty Crimes candidate with the Daycare publication owner. Club-Only 2021–2026 retains eleven locked A/B findings and RH-001–010; Club-Only 2020 retains Danny/Carlene/B-chan chronology and the Feli↔Mugs item-level/pinned-artifact hold. Those branches remain at their consumed HEADs; no raw archives were re-mined and no consumed SHA was advanced.
+
+
+## Run300 — BACKROOM Pass20/27: Baby Lyssa and Eos (2026-11-30)
+
+- Source branch: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Candidate files: `site-candidates-pass-20.md` and `site-candidates-pass-27.md`; supporting findings/receipts: `findings-pass-20.md`, `receipts-pass-20.md`.
+- Receipt `862419333966987274`, public Wall, 2021-07-07. Pass20/27 are derivative handoffs for the same evidence family; one publication only.
+- WIKI reader paths: `src/data/dossier-snapshots/baby-lyssa.md` and `src/data/character-biographies-baby-lyssa.ts`. The Cast dossier now records Eos as the person Lyssa teasingly says is “too vanilla to shame me”; the visible biography folds the joke into Lyssa's awareness that Wall coverage depends on willing witnesses. No global personality verdict, no new Episode, no image description.
+- Reader commit: `45c76c2c53ae83679bb2a170fcc9febeae174f05`.
+- Build run `46520945129`: success. Main-branch Pages deployment run `46520944961`, deploy job `142209539968`: success; artifact `15426816868`. Built artifact inspection confirmed the new text in `characters/baby-lyssa/index.html`. Target: `https://bossmugen.github.io/underlords-wiki/characters/baby-lyssa/`.
+- MAIN companion: `src/content/people/baby-lyssa.md`, commit `f84f03aaa7dbf56a11b0d7bd4c7b3b266422e929`; Cloudflare production run `46520873742`, job `142208976160`: exact master commit deployed and live marker matched.
+- Backroom `last_consumed_sha` remains null. This is a reader-gap repair, not completion of the miner's one-time baseline.
