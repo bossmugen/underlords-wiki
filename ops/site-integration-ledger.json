@@ -1714,5 +1714,66 @@
     "verification": "success_exact_pages_build_version_preview_false",
     "verifiedAt": "2026-11-30T00:17:43Z",
     "note": "WIKI Cast dossier now records Anthos in Dean's relationships and explains the dream-to-fanfic exchange; the existing Episode carries the structured dream sequence. Period-sensitive sexualized outfit/pole-dancing detail is omitted because Dean's 2020 onboarding establishes the underage category and no safe later age chronology is established. Dream/baby-Underlords language remains nonliteral. MAIN carries the fuller person-first narrative."
+  },
+  {
+    "id": "photo-laila-wiki-cast-bio-gap-repair-run245",
+    "finding": "Laila's WIKI Cast route now has a structured, person-first biography instead of the generic fallback; MAIN already carried the fuller story.",
+    "source": "archive-miner-photo-submissions-2021 · site-candidate-2026-08-27-0010-early-repeat-entry-context.md + people-index-addendum-2026-08-27-0010.md + incident-index.md#LOVE-Round",
+    "source_receipt_ids": [
+      "800197411184050256",
+      "800197418440327239",
+      "805686930972737556",
+      "812055517882613810",
+      "818481503155650623"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/laila",
+      "/episodes/photoshoot-love-theme-announcement-2021"
+    ],
+    "files": [
+      "src/data/character-bios-run245-photo-laila.ts",
+      "src/data/character-page-data.ts",
+      "src/data/dossier-snapshots/laila.md"
+    ],
+    "sourceFiles": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-early-repeat-entry-context.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index-addendum-2026-08-27-0010.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/incident-index.md#LOVE-Round"
+    ],
+    "main_reader_status": "existing_person_first_bio_verified_no_change",
+    "main_reader_path": "src/content/people/laila.md",
+    "main_reader_commit": "3ca4e2332383ad3f29408cef457a5df274d342e6",
+    "main_workflow_run": 46327934077,
+    "main_workflow_job": 141551009131,
+    "main_live_verification": "success_exact_live_marker",
+    "main_live_commit": "3ca4e2332383ad3f29408cef457a5df274d342e6",
+    "main_live_url": "https://underlords.pages.dev/people/laila/",
+    "wiki_reader_status": "new_structured_cast_bio_added",
+    "wiki_reader_paths_changed": [
+      "src/data/character-bios-run245-photo-laila.ts",
+      "src/data/character-page-data.ts",
+      "src/data/dossier-snapshots/laila.md"
+    ],
+    "wiki_reader_commit": "5ab392d0185aaea2ccfb883868fe57ab54245352",
+    "wiki_build_run": 46329763199,
+    "wiki_build_job": 141556634484,
+    "wiki_build_status": "success",
+    "wiki_preview_status": "success",
+    "wiki_preview_target_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_pages_build_version": null,
+    "wiki_pages_preview": null,
+    "verification": "success_wiki_build_and_wiki_preview_status_on_exact_commit; exact_pages_build_version_not_exposed_by_available_actions_interface",
+    "verifiedAt": "2026-11-30T00:35:35Z",
+    "note": "The Cast entry and LOVE Episode already named Laila, and the dossier snapshot existed, but the visible character route fell back to generic copy because no character-bios module existed for her. Added a rich-required WIKI biography and rewrote the snapshot as a structured reference. The build emitted /characters/laila/index.html; Astro built 657 pages and the built-site audit passed with 26,600 internal references. MAIN already owns the fuller person-first biography, so this is intentionally WIKI-only. No new identity, role, visual style, or image-credit claim was introduced.",
+    "wiki_current_live_commit": "5ab392d0185aaea2ccfb883868fe57ab54245352",
+    "wiki_current_live_build_run": 46329763199,
+    "wiki_current_live_build_job": 141556634484,
+    "wiki_current_live_verification": "success_wiki_build_and_wiki_preview_status_on_exact_commit",
+    "wiki_current_live_target_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_current_live_verified_at": "2026-11-30T00:35:35Z"
   }
 ]
