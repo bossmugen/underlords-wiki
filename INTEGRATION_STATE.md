@@ -2028,3 +2028,43 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - Production GitHub Pages deployment run 46377196125 / deploy job 141707616915 / report job 141707706552 succeeded. The deploy log explicitly records preview=false, pages_build_version c2f60578a7c19f24417cc4a10b0372814dd07ec6, and artifact 15357445164.
 - This final check supersedes the earlier Run257 7fea547 Pages marker in the operations ledger. The Pass60 Ephxs/Reiinnaa WIKI narratives, concurrent HamitteY narrative, and all current reader routes were present in the c2f605 build.
 - The current state/report append is metadata-only; no WIKI reader file changed after the verified c2f605 reader build. Any resulting descendant Pages deployment must be checked before treating it as the latest production marker.
+
+
+---
+
+## Run258 — 2026-11-30 Photo Submissions audit and cross-surface handoff review
+
+### Branch census and review
+
+- Full main-site miner census: **30 active branches** (26 slash-style, 4 hyphen-style) across 138 remote refs / 2 API pages; 0 newly discovered, 0 advanced, 0 missing, 0 stale `last_seen_sha` values.
+- Assigned Photo branch `archive-miner-photo-submissions-2021`: HEAD and consumed frontier remain `d45d441feca0110e9495f49b13df9666982bb45c`. Re-read the checkpoint, both cumulative candidate handoffs, integration state, manifest, and exhaustion audit directly on that branch. No delta and no consumed-SHA advance.
+- Photo candidate inventory: 28/28 named files classified; 34/34 cumulative headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B headings. The two aggregate handoffs remain open and the distinct accepted A/B remainder remains unknown / not certified / not zero. The family is still `pending_publication`, not exhausted.
+- WIKI ledger now includes `photo-submissions-aggregate-handoffs-open-run258` as `pending_publication`; this records the aggregate wait without pretending there is a discrete new reader edit. The 16 pre-existing Photo ledger entries remain `integrated` or `integrated_verified`.
+
+### Photo cross-surface checks
+
+- `site-candidate-2026-08-26-2310-quiet-profile-spines.md`: MAIN Acoryuie, Lilly, Ten person pages and WIKI dossier snapshots already carry their chronology.
+- `site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md`: MAIN and WIKI Lena, Tamika, Crystalia pages already carry onboarding → creative-entry chronology. Receipts include `811307210042638386`, `811307380625244212`, `819661719185129504`, `819092697377013790`, `819094043824619540`, `819094231175266315`, `820766022272811008`, `808952044291227658`, `808952593152999434`, `812217820729311255`.
+- `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`: MAIN/WIKI LEXI, Laila, and Miihi pages already carry the entry/repeat context; key receipts are `798420339910377504`, `805668415489835008`, `800197418440327239`, `805686930972737556`, `769955847752777728`, `805842449753833482`.
+- `site-candidates.md#HamitteY`: MAIN/WIKI HamitteY pages already carry the Lobby-to-FLOWERS bridge; `800632681950871552`, `819966871330750494`.
+- `site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md`: MAIN `src/lib/photo-submissions-overrides.ts` and WIKI Episode `photoshoot-contest-launch-from-poll-to-poster-2020-2021` already carry the launch genealogy; receipts `747259861523365980`, `747261485528383638`, `786703100148056065`, `793921733169905694`, `795646309440815114`, `796494831949185034`, `797596292485742612`. The winner→poster bridge remains unresolved.
+- `site-candidates.md#Valantina`: MAIN Valantina bio and WIKI Cast dossier/Episode already carry the moving POPSTAR cutoff, Anthos closure, and FESTIVAL return; receipts `879227238904647712`, `879366584458698843`, `879411671125352568`, `888631944601038908`.
+- No MAIN or WIKI reader path was edited in Run258. No duplicate bio prose or Episode was created.
+
+### Exact waiting / blocked dependencies
+
+- Winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; unresolved event-channel audience/visibility; no unsupported `MADE BY`, `CAPTURED BY`, or `FEATURING` credits.
+
+### Additional anti-starvation / recovery review
+
+- `archive-miner/meems-2020-2025`: reviewed all 8 changed intake handoffs from merge-base `a57b74c6e7431e45af26f66746dbe9a600692060` through HEAD `1f0d773ef881dd5b3fb31e82e8701a2678c8675d`; advanced `last_consumed_sha` to that HEAD. MAIN `/channels/meems` already has the Rooks attribution, Mafia-causality, and Meme Wars→Meems corrections. WIKI Cast does not yet carry the Meems-specific Torr learning, Nobu care, and Rooks/Woohyuk / Daya/Rummy relationship scenes. This is delegated to the separate Meems integrator; no reader edits were made by the Photo owner.
+- `archive-miner/club-only-2021-2026-hourly`: re-read checkpoint, deep findings/receipts, rabbit holes, and site candidates. Eleven A/B locks remain; later target-room retrieval is still source-locality blocked, not evidence of absence.
+- `archive-miner-clubonly-2020-hourly`: re-read checkpoint and site candidates. Existing priority A/B handoffs remain with the separate 2020 integration owner; Feli↔Mugs item-level proof and missing `.z02–.z07` remain open.
+
+### Build / deployment and consumption
+
+- MAIN latest successful production workflow: `46387604131`, exact live commit `1afc9487a8cf511ed6a93155e959665555f5fca4`. Current master changes in this pass are limited to `archive-intake/` state/inventory files; no public reader bytes changed and no new Cloudflare build was required.
+- WIKI main reader head remains `f1c8b1b5224deb39df3a315a009ff0e23ff76f13`; Build `46378284807` and Preview deploy `46378284751` succeeded on that exact head. No new WIKI reader build was required because no reader source changed; no separate production deployment was observed.
+- Consumption updates: Meems `last_consumed_sha` advanced to `1f0d773ef881dd5b3fb31e82e8701a2678c8675d` after complete review; Photo remains at `d45d441feca0110e9495f49b13df9666982bb45c` with no advance; Club-Only 2021–2026 and 2020 cursors remain at their current heads.
+- Branch-state counts after this review: 20 `pending_review`, 5 `review_overdue` (including Photo), 3 `recovery_reviewed_current`, 1 `source_blocked_reviewed_current`, and 1 `pending_publication_delegated`.
+- Publication is intentionally limited to the operational waiting inventory; no new public reader content was published on either surface.
