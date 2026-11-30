@@ -2690,3 +2690,10 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - WIKI state/ledger metadata commit `f4dc97d1bc0f0cea9f82e5fbde8b35dff7946429` passed **Build Underlords Wiki** run `46491556394` (build job `142105190582`) and **Deploy Underlords Wiki Preview** run `46491556366` (build job `142105345294`, deploy job `142105651186`, report job `142105827545`); all jobs succeeded. This is the current WIKI main head at the time of this note. No reader-facing WIKI path changed; the two Photo aggregate handoffs remain pending.
 - MAIN state/inventory/ledger metadata commit `19dd384398e0d5f97cafe9969d9f88d7e902c714` passed **UL Production Build + Deploy** run `46491480353`, job `142104926738`; exact-master checkout, verify/build/deploy, and live-commit confirmation all succeeded. No MAIN reader-facing page changed in Run288.
 - No miner cursor advanced: Photo remains consumed through `d45d441feca0110e9495f49b13df9666982bb45c`; Wall remains null-consumed pending full recovery-baseline review; both Club-Only checkpoints remain at their existing consumed SHAs.
+
+
+### Concurrent WIKI update observed after Run288
+
+- Another integration advanced WIKI main from `01802808ea79ad85e9442d3032e0e19f64db30d2` to `6f026bf348016c39a676ab780e3f2f497717dba1`, changing only `src/data/character-biographies-gilli.ts`. This Gilli biography work is outside the assigned Photo Submissions family and was not edited by Run288.
+- Exact-head WIKI build `46492424445` succeeded; Pages deployment `46492424644` succeeded (build job `142108254810`, deploy job `142108602057`, report job `142108917762`). Current WIKI main/deployed reader commit at this observation is `6f026bf`.
+- The Photo aggregate waiting row, source holds, and consumed SHA are unchanged; no Photo reader page or episode was added.
