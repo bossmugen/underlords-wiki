@@ -2507,3 +2507,39 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 ## Backlog status
 - BACKROOM remains 57/60 file-level handoffs dispositioned; three exact-media holds remain. Separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, and Officers Only material remain blocked/withheld.
 - Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not mark BACKROOM consumed or exhausted from this repair.
+
+
+---
+
+# Run277 — 2026-11-30 — PHOTO Ren RELAX Cast narrative fold
+
+## Photo Submissions publication repair
+- Source branch: archive-miner-photo-submissions-2021, HEAD d45d441feca0110e9495f49b13df9666982bb45c (unchanged; consumed SHA not advanced).
+- Exact candidate: archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1945-ren-relax-custom-emotes.md.
+- Primary receipt: 842600913633148938; attachment 842600913410457600; cross-person companion receipt 900159114997530644.
+- MAIN comparison: src/content/people/ren.md already carries Ren's May RELAX custom-emote caption and the seven-date Example Photos work; no duplicate MAIN prose and no MAIN reader edit.
+- WIKI comparison: src/data/dossier-snapshots/ren.md already held the structured claim and attribution boundary; src/data/integrator-episodes.ts#ren-ghostt-custom-emote-photo-captions-2021 already owns the Ren/Ghostt cross-person custom-emote pattern. The visible Cast narrative module src/data/character-biographies-ren.ts omitted Ren's own use of the visual vocabulary. Folded one short, person-first sentence into the existing quote/language section; no new Episode and no receipt-report paragraph.
+- Attribution remains distinct: SAID BY Ren = two custom emotes; POSTED BY Ren = attachment; MADE BY / CAPTURED BY / identities of the two people pictured remain unresolved. The 12.7-second edit is not narrated as a personality trait because the pre-edit body is unavailable.
+- WIKI reader commit: 479eff215f8caaf3ed2a75f6f4665c0cc66d04e0.
+- Build 46468576154, job 142023906524: SUCCESS; 660 pages built; built-site audit passed for 660 HTML files and 26,743 internal references.
+- Pages deployment 46468576215, deploy job 142024303911, report job 142024454125: SUCCESS; preview=false; artifact 15401543340; exact pages_build_version=479eff215f8caaf3ed2a75f6f4665c0cc66d04e0; live URL https://bossmugen.github.io/underlords-wiki/characters/ren/.
+- This is one WIKI-only Cast narrative-completeness repair; MAIN already had the scene. No new A/B discovery, no new Episode, and no Photo-family closure.
+
+## Additional branch review / anti-starvation
+- Branch: archive-miner/slice-2020-2021-20260824-2325, merge-base 6a39067bbb9f680e05a1c5d171495411fbad765b, HEAD d779b82a7b242fb26d0a6afb360933b6dadb1a40; 5 commits ahead of merge-base.
+- Inspected only changed intake handoffs after checkpoint-first review: checkpoint.md, findings-hourly-20260824-2325.md, receipt-index-hourly-20260824-2325.md, site-candidates.md. No raw archive was re-mined.
+- The handoff contains strong A/B candidates for ShiyaX's WOMB EVICTION DAY and COME HITHER language; Gilli's near-drowning callback; Rooks' Bartholomew / Groper Daddy 2000 and Stitch household lore; Ren↔Tae's explicit bestie register; ShiyaX↔Ren/Rummy FATHA/DOUGHTAA fake-family language; and the Slice no-saving-without-permission consent rule, plus ShiyaX's covfefe habit and Mugen's forgotten-phone/wallet/boba anecdote.
+- These are outside this run's assigned Photo publication family and belong to the separate Slice/people integrator. No WIKI reader edit was made from this branch. Keep fake-family language nonliteral; preserve unresolved Feli/family-tree genealogy and earliest-origin questions; Bartholomew image content remains uninspected; no Deleted User identity joins.
+- Full changed intake delta reviewed; durable no-public-change reason is delegation to the Slice/people owner. Branch consumption is recorded in MAIN branch state through HEAD; no miner branch was merged.
+
+## Recovery continuation and unresolved Photo inventory
+- Club-Only 2021–2026 checkpoint re-read directly at its current consumed HEAD e45fb11c9239e236231bb65645dfd0285bc0078b; the target-room source-locality failure remains. No new intake delta, no raw archive re-mining, no cursor change.
+- Club-Only 2020 checkpoint re-read directly at its current consumed HEAD ed66714f8d2c18f23bbb2b951bf305f0fa913f21; Danny/Carlene/B-chan additions and the Feli↔Mugs unresolved tree edge remain as recorded. No new intake delta, no raw archive re-mining, no cursor change.
+- Photo family inventory remains open: 28/28 named candidate files classified; 34/34 headings dispositioned; 14 reader-covered; 16 workflow-verified; 3 source/provenance-blocked; 1 superseded. The two aggregate handoffs site-candidates.md and site-candidates-hourly.md remain open. Distinct accepted A/B remainder is unknown / not certified / not zero. Exact unresolved dependencies remain the winner-to-poster bridge, missing reply parents 835940038549569627 and 872535327926009928, inaccessible media 835598011547516950 and 850373606083919892, Type-X context, Mërcy identity/context, event-channel audience/visibility, and unsupported maker/capturer/featured-person credits.
+- Photo remains review_overdue / pending_publication; do not mark the family exhausted or advance its consumed SHA because this one WIKI Cast paragraph shipped.
+
+## Branch census
+- Full census: 138 repository refs; 30 active miner refs (26 archive-miner/*, 4 archive-miner-*); 30/30 tracked identities and last_seen_sha values; no new, missing, stale, or advanced miner heads.
+- After the additional Slice review, branch-state counts are 8 review_overdue, 4 pending_review, 9 pending_publication_delegated, 8 recovery_reviewed_current, and 1 source_blocked_reviewed_current.
+- Overdue branches remain: All Characters, August Reunion, BACKROOM, Birthdays/PR/VC, Louvre/AI Art, Main HQ, Whiskey, and Photo Submissions.
+- Consumed SHA updates: archive-miner/slice-2020-2021-20260824-2325 advanced from null to d779b82a7b242fb26d0a6afb360933b6dadb1a40 after complete changed-intake review and a durable delegated/no-public-change reason. Photo and both Club-Only cursors unchanged.
