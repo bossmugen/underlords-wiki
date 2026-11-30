@@ -3258,5 +3258,51 @@
     "wikiMetadataPagesPreview": false,
     "wikiMetadataStatus": "success",
     "metadataVerifiedAt": "2026-11-30T19:00:47Z"
+  },
+  {
+    "id": "photo-ghostt-nightlife-scary-cast-bio-fold-run293",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Ghostt's visible WIKI Cast narrative now carries the October 5 image-only NightLife entry into the October 19 Scary two-emote post, folding the contrast into the existing Wall-mode character read rather than creating another event-shaped paragraph.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1445-ghostt-scary-worryshrug.md",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1445-ghostt-scary-worryshrug.md"
+    ],
+    "receipt_ids": [
+      "895202127616569365",
+      "900159114997530644"
+    ],
+    "status": "integrated_verified",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/character-biographies-ghostt.ts"
+    ],
+    "publicRoutes": [
+      "/characters/ghostt/"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/ghostt.md"
+    ],
+    "mainReaderStatus": "already_person_first_and_live_no_reader_change",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-ghostt.ts"
+    ],
+    "readerCommit": "10b881a6a71ab2669bf069b481b14d69c0ed6912",
+    "buildRunId": 46503436907,
+    "buildJobId": 142147262250,
+    "buildConclusion": "success",
+    "pagesRunId": 46503437214,
+    "pagesBuildJobId": 142147262568,
+    "pagesDeployJobId": 142147591728,
+    "pagesReportJobId": 142147796213,
+    "pagesBuildVersion": "10b881a6a71ab2669bf069b481b14d69c0ed6912",
+    "pagesArtifactId": 15418652334,
+    "pagesPreview": false,
+    "verification": "success_exact_pages_build_version_preview_false",
+    "liveUrl": "https://bossmugen.github.io/underlords-wiki/characters/ghostt/",
+    "verifiedAt": "2026-11-30T20:12:36Z",
+    "notes": "WIKI-only Cast narrative completeness repair. MAIN src/content/people/ghostt.md already carries the NightLife-to-Scary contrast; WIKI dossier claims and the existing ren-ghostt-custom-emote-photo-captions-2021 Episode already carried the structured facts, but the visible Cast narrative had only the Scary emote/reaction beat. No duplicate Episode or dossier claim was added. Images remain visually uninspected; no creator, capturer, featured person, or contest placement is inferred. This is a copy repair to an accepted candidate, not a new A/B discovery or Photo-family closure."
   }
 ]
