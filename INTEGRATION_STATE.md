@@ -1996,3 +1996,15 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - Family remains `pending_publication / review_overdue`: 28/28 named files classified; 34/34 headings dispositioned (14 reader-covered / 16 workflow-verified / 3 source/provenance-blocked / 1 superseded); 0 unrepresented file-level text-safe A/B; 2 cumulative handoffs open; accepted A/B remainder unknown / not certified / not zero. No consumed-SHA advance.
 - Detailed record: `integration-state/run-253-2026-11-30-photo-valantina-copy-repair.md` (commit `db6c565b2b62c428e54e269cf5f69aae23594bf9`).
 
+
+
+### Run254 — 2026-11-29 — BACKROOM Pass60 WIKI biography-route repair
+
+- WIKI-only reader repair for Ephxs and Reiinnaa; MAIN already carries the fuller person-first biographies.
+- Reader commit 67059e946b86892f6db3da501001e4be05c204af; build 46372579420 / job 141692610555 succeeded; Pages deploy 46372579421 / deploy job 141692867218 / report job 141692961309 succeeded.
+- Concurrent WIKI HamitteY biography commits 1b1a3fa2803466836af3cc4ee3b8becf112e2c76 and 40a977470c58b9a40c2c6bb097f52ef99c8832db were preserved. Latest main head 40a977470c58b9a40c2c6bb097f52ef99c8832db also passed build 46372970005 and Pages deployment 46372969983; wiki-build and wiki-preview status contexts are success.
+- Source: BACKROOM Pass60 person chronology and Pass61 novelty check; exact receipts and source filenames are in integration-state/run-254-2026-11-29-backroom-ephxs-reiinnaa-wiki-bio-repair.md and the WIKI ledger.
+- MAIN pages checked and already covered: src/content/people/ephxs.md, src/content/people/reiinnaa.md. WIKI pages repaired: src/data/character-biographies-run254-backroom-visitors.ts, src/data/character-biographies-all.ts, src/data/character-page-data.ts.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned; 3 exact-media holds (Cen, Celeana, Tae), separate Pass36 IMG_8410.png, unavailable 6 war room.zip, and Officers Only/private HQ material withheld. Accepted A/B remainder remains unknown / not certified / not zero.
+- Pass61 Panda/Eos WALTZ and Candy WINTER were already represented; no duplicate content added. No BACKROOM consumed SHA advanced.
+- Full census: 30 active refs (26 slash / 4 hyphen), 138 remote branches, 30 tracked identities, 21 historical refs absent; no new/advanced/stale heads. Five review-overdue branches after the partial All Characters HR review: All Characters HR, August Living Ensemble, BACKROOM, Main HQ, and Photo Submissions.

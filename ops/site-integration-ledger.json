@@ -753,7 +753,10 @@
     "source_branch": "archive-miner/backroom-deals-2026-08-24",
     "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
     "source_files": [
-      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-51.md"
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-51.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-52.md"
     ],
     "receipt_ids": [
       "896927530597097533",
@@ -766,7 +769,12 @@
     "main_reader_status": "not_published",
     "wiki_reader_status": "not_published",
     "note": "Exact cached images remain uninspected. Keep media enrichment blocked; do not describe pixels or infer maker/capturer/featured subjects.",
-    "files": []
+    "files": [],
+    "attachment_ids": [
+      "896927530269966366",
+      "900473087735234560"
+    ],
+    "notes": "Two uncaptioned Cen submissions (NightLife and Scary) remain visually uninspected. POSTED BY Cen only; MADE BY / CAPTURED BY / FEATURING unresolved."
   },
   {
     "id": "backroom-pass23-korea-woohyuk-february-lifeguard-roast",
@@ -1921,5 +1929,130 @@
       "src/data/character-bios-run255-photo-marsy.ts",
       "src/data/character-page-data.ts"
     ]
+  },
+  {
+    "id": "backroom-pass60-ephxs-reiinnaa-person-first-wiki-bio-gap-run254",
+    "status": "integrated_verified",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/people-index-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/incident-index-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/chronology-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/people-index-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/incident-index-pass-61.md"
+    ],
+    "receipt_ids": [
+      "871220461395124304",
+      "871220484782567425",
+      "871220485453651979",
+      "879237597300408341",
+      "928732197270220860",
+      "887091618992242740",
+      "887091961109049395",
+      "887271925544546344",
+      "891842910838988800",
+      "891843127713890355"
+    ],
+    "files": [
+      "src/data/character-biographies-run254-backroom-visitors.ts",
+      "src/data/character-biographies-all.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "reader_commit": "67059e946b86892f6db3da501001e4be05c204af",
+    "reader_build_run_id": 46372579420,
+    "reader_build_job_id": 141692610555,
+    "reader_pages_run_id": 46372579421,
+    "reader_deploy_job_id": 141692867218,
+    "reader_report_job_id": 141692961309,
+    "latest_pages_build_version": "40a977470c58b9a40c2c6bb097f52ef99c8832db",
+    "latest_build_run_id": 46372970005,
+    "latest_build_job_id": 141693857108,
+    "latest_pages_run_id": 46372969983,
+    "latest_deploy_job_id": 141694091298,
+    "latest_report_job_id": 141694199578,
+    "artifact_id": 15354074740,
+    "verified_at": "2026-11-30T07:21:26Z",
+    "notes": "WIKI-only biography-route repair. MAIN already has person-first src/content/people/ephxs.md and reiinnaa.md. WIKI already had structured Cast overlays, dossier snapshots, Quotes/Relationships and the shared Moments Submission Side Door Episode, but neither character had a dedicated narrative module or narrativeRequired guard; the character routes therefore fell back to generic profile copy. Added distinct WIKI-specific narratives for Ephxs and Reiinnaa and made both required. No MAIN prose or duplicate Episode was added. Pass61 Panda/Eos WALTZ and Candy WINTER were checked and are already represented; no duplicate changes. Reader commit 67059e9 passed Build Underlords Wiki run 46372579420 and Pages run 46372579421. Concurrent WIKI HamitteY biography commits 1b1a3fa and 40a9774 were preserved; the latest main head 40a9774 also passed build run 46372970005 and Pages run 46372969983, with wiki-build and wiki-preview statuses success."
+  },
+  {
+    "id": "backroom-pass35-celeana-trigger-image",
+    "status": "source_blocked_uninspected",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-35.md"
+    ],
+    "receipt_ids": [
+      "850499110141558814",
+      "850498788299636747"
+    ],
+    "attachment_ids": [
+      "850498788299636747"
+    ],
+    "files": [],
+    "notes": "The reverse-Marie-Kondo line is Ren's joke characterization. Trigger screenshot remains uninspected; do not turn it into literal animal preferences, taxidermy, or a hobby."
+  },
+  {
+    "id": "backroom-pass35-tae-roach-casualty-screenshot",
+    "status": "source_blocked_uninspected",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-35.md"
+    ],
+    "receipt_ids": [
+      "870839877246275625",
+      "870839877002993684"
+    ],
+    "attachment_ids": [
+      "870839877002993684"
+    ],
+    "files": [],
+    "notes": "Anthos posted 'tae got sacrificed by roaches'; screenshot remains uninspected, so exact mechanics and image contents stay unpublished."
+  },
+  {
+    "id": "backroom-pass36-img-8410-visual-hold",
+    "status": "source_blocked_uninspected",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-36.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-36.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-36.md"
+    ],
+    "receipt_ids": [
+      "973675315169738804"
+    ],
+    "attachment_ids": [
+      "IMG_8410.png"
+    ],
+    "files": [],
+    "notes": "The image is a visual hold. Preserve surrounding text separately; do not describe image content before inspection."
+  },
+  {
+    "id": "backroom-war-room-2022-2023-raw-zip",
+    "status": "source_blocked_unavailable",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-61.md"
+    ],
+    "receipt_ids": [],
+    "files": [],
+    "notes": "The original 6 war room.zip is named in metadata, but its raw backing bytes are unavailable in this runtime. Reopen only if the ZIP or an equivalent recoverable transcript is supplied; do not substitute public announcements."
   }
 ]
