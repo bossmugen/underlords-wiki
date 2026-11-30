@@ -2697,3 +2697,14 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - Another integration advanced WIKI main from `01802808ea79ad85e9442d3032e0e19f64db30d2` to `6f026bf348016c39a676ab780e3f2f497717dba1`, changing only `src/data/character-biographies-gilli.ts`. This Gilli biography work is outside the assigned Photo Submissions family and was not edited by Run288.
 - Exact-head WIKI build `46492424445` succeeded; Pages deployment `46492424644` succeeded (build job `142108254810`, deploy job `142108602057`, report job `142108917762`). Current WIKI main/deployed reader commit at this observation is `6f026bf`.
 - The Photo aggregate waiting row, source holds, and consumed SHA are unchanged; no Photo reader page or episode was added.
+
+
+## Run290 — 2026-11-30 — Main HQ Gilli / Spicy Hotpot relationship narrative
+
+- WIKI-only reader repair: `src/data/character-biographies-gilli.ts` now folds the Spicy Hotpot Wall summons, the 28-mention notification avalanche, Gilli laughing along, and the earlier hydration threat into one person-first relationship section. MAIN `src/content/people/gilli.md` already carried the full story; WIKI `src/data/dossier-snapshots/gilli.md` already had the structured Cast claim, so no duplicate claim or Episode was created.
+- Source handoff: `archive-miner/main-hq-hourly` → `site-candidates-2026-08-25-0545.md` + `hourly-findings-2026-08-25-0545.md`; receipts `832127093286502400`, `832127117155893269`, `885376581143519263`, `885376660394881024`, `889015818749366282`, `889016098341666816`, and hydration reminder `845753541066489926`. No Reply edge is invented; both attachments remain uninspected.
+- WIKI reader commit `6f026bf348016c39a676ab780e3f2f497717dba1`; build `46492424445` / job `142108254810` SUCCESS; Pages run `46492424644`, deploy job `142108602057`, report job `142108917762` SUCCESS; `preview=false`; exact `pages_build_version` matches the reader commit; artifact `15411184748`.
+- Dedupe: Ansun Wall Fame and Moon lunar-omniscience are already on both reader owners. Tofu's underlying offense remains receipt-pending. Rummy's separate light-mode handoff was not changed in this pass.
+- Main HQ file-level handoffs: **20/47 remain** after classifying the 05:45 handoff; distinct accepted A/B remainder remains unknown / not certified / not zero. August remains 25/27 central vs 26/27 branch-note discrepancy. Neither family is closed.
+- Full census: 138 refs, 30 active miner branches (26 slash / 4 hyphen), 0 new / missing / advanced; all `last_seen_sha` refreshed. Main HQ, August, and Club-Only 2021–2026 were reviewed at already-consumed HEADs; no `last_consumed_sha` advanced.
+- Full per-run record: `INTEGRATION_STATE_RUN_290_AUGUST_MAIN_HQ_GILLI_SPICY.md`.
