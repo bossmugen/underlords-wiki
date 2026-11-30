@@ -2722,6 +2722,24 @@
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/anayss/",
     "wiki_live_verification": "success_exact_head_build_and_github_pages_deploy",
     "verifiedAt": "2026-11-30T15:48:15Z",
-    "note": "MAIN uses a short Petty Crimes bullet; WIKI uses a concise structured dossier detail with distinct copy. No separate Episode because this is one personal-interest disclosure."
+    "note": "MAIN uses a short Petty Crimes bullet; WIKI uses a concise structured dossier detail with distinct copy. No separate Episode because this is one personal-interest disclosure.",
+    "main_state_commit": "ffb41cf60eefc6016d1f8f259804cfde57b41dfb",
+    "main_state_workflow_run": 46455262946,
+    "main_state_workflow_job": 141976394463,
+    "main_state_verification": "success_exact_master_build_deploy_live_marker",
+    "main_metadata_initial_commit": "06f381099717aa6f6514ef8ecae54163617e2281",
+    "main_metadata_initial_workflow_run": 46455023288,
+    "main_metadata_initial_failure": "verify-site-integration.mjs:53 TypeError: ledger.statuses was an object, expected an iterable array; clearanceLevels was restored to its required array schema.",
+    "main_metadata_repair_commit": "ffb41cf60eefc6016d1f8f259804cfde57b41dfb",
+    "main_metadata_repair_workflow_run": 46455262946,
+    "wiki_state_commit": "e5cedd518a0e0b1cdda82e4f3abfc177a32a1702",
+    "wiki_state_build_run": 46455099791,
+    "wiki_state_build_job": 141975802669,
+    "wiki_state_pages_run": 46455099795,
+    "wiki_state_pages_build_job": 141976103455,
+    "wiki_state_pages_report_job": 141976265414,
+    "wiki_state_pages_build_version": "e5cedd518a0e0b1cdda82e4f3abfc177a32a1702",
+    "wiki_state_pages_preview": false,
+    "wiki_state_verified_at": "2026-11-30T15:52:06Z"
   }
 ]
