@@ -326,7 +326,7 @@ Ren is a current Caporegime and works as a hospital interpreter. She calls herse
 
 Ren started collecting the things people said because she liked the things people said. In August 2020 she announced **\`I don’t have other people’s quotes for nothing\`**; Anthos described her making *tag yourself* posts from questionable member quotes, and Ren told him she wanted a favorite-quote collection like the one she had already made for Ansun.
 
-She had originally imagined the Wall as a **hall of fame**, then accepted that *wall of shame* worked too. By January 2022 she was calling it a place for **People’s history**. That is a very Ren combination: keep the joke, keep the person, and make sure somebody can find the thing again later.
+The Wall’s opening puts Ren in the saving work without making her its sole inventor. On August 22, Mugen tagged her **`@RΣN here ya go bb ❤️`**; fifteen minutes later Rooks thanked her for **`saving these`**. Three days later Ren said she had imagined a **hall of fame** before agreeing that *wall of shame* worked too. By January 2022 she had the room’s best description: **`This is where shame worthfull moments of People’s history`**. She liked the lines enough to keep them, and liked the room enough to let it be both a roast and a trophy shelf. The longer arc lives in [Shame Worthfull Moments of People’s History](/episodes/wall-shame-worthfull-history).
 
 The memory work is social rather than sterile. Ren remembers the label, the person who used it, and the moment it escaped into ordinary conversation. She also remembers that people sometimes need the room more than they need another organized list.
 
