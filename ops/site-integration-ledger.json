@@ -2365,5 +2365,49 @@
     "remainingBackroomFileHandoffs": 3,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
     "notes": "WIKI-only Cast/index correction plus separate MAIN biography voice cleanup; no duplicate Episode and no identical prose mirror. The 2022 couch message 1059017270162108416 is Ricochet / dragonrichard (stable account 459696170759880745), not Rich / DragonRich. MAIN already carried the identity split. Removed stale core episode fight-club-upholstered; the correct WIKI episode fight-club-to-ricochet-couch-2020-2022 remains with Ricochet, Gilli, Sota, and Anthos. STALKER and Anthos-vs-Anthos material were already covered on both surfaces. No image content or maker/capture credits inferred. The BACKROOM family remains open; 3/60 file-level handoffs remain exact-media holds and distinct accepted A/B remainder is uncertified."
+  },
+  {
+    "id": "august-reunion-wall-throwback-shames-genealogy-run267",
+    "family": "AUGUST_REUNION",
+    "finding": "The Wall's retrospective/shame language is already self-aware by March 2021, with a February 2022 self-audit by Key; the later reunion-era archaeology is a mutation of an older habit, not its beginning.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#4-wall-throwback-shames-did-not-start-in-2026"
+    ],
+    "receipt_ids": [
+      "820514157710671882",
+      "946484073768054815"
+    ],
+    "status": "integrated_verified",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/wall-shame-worthfull-history/"
+    ],
+    "files": [
+      "src/data/integrator-episodes-wall-20260829.ts"
+    ],
+    "main_reader_paths_checked": [
+      "src/pages/archive/wall.astro",
+      "src/lib/wall-archive-exhibits.ts"
+    ],
+    "main_reader_status": "already_reader_covered_no_edit",
+    "wiki_reader_paths_changed": [
+      "src/data/integrator-episodes-wall-20260829.ts"
+    ],
+    "reader_commit": "d9607d9431db8b8918802dd1737bf5cbb9f1b50a",
+    "build_run_id": 46431861142,
+    "build_job_id": 141893421982,
+    "build_conclusion": "success",
+    "pages_run_id": 46431861140,
+    "deploy_job_id": 141893698279,
+    "report_job_id": 141893870545,
+    "pages_conclusion": "success",
+    "pages_build_version": "d9607d9431db8b8918802dd1737bf5cbb9f1b50a",
+    "artifact_id": 15383983906,
+    "verified_at": "2026-11-30T13:47:36Z",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "notes": "WIKI-only repair. MAIN already carries the March 2021 Woohyuk line and February 2022 Key self-audit in src/pages/archive/wall.astro / src/lib/wall-archive-exhibits.ts. WIKI's existing wall-shame-worthfull-history Episode lacked this early retrospective genealogy, so the existing Episode was extended and Woohyuk + Key were added to cast; no duplicate Episode or copied MAIN prose. No media was inspected or inferred. Family remains open; this is one subcandidate, not closure of the August Reunion intake."
   }
 ]
