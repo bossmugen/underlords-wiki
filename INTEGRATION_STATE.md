@@ -2570,3 +2570,31 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - **Main HQ cross-check:** latest `site-candidates-2026-10-30-2224.md` Yelik arrival/Sniper candidate is already integrated. No duplicate MAIN/WIKI copy; Main HQ remains 22/47 file-level handoffs with distinct accepted A/B remainder unknown / not certified / not zero.
 - **Backlog:** August has 27 site-candidate handoff files. Run09 is now fully dispositioned across its three subcandidates (Ghoulie threshold, same-day Rooks echo, Discord guild date). Existing inventory snapshots disagree between 25/27 and 26/27 remaining; preserve that one-file discrepancy pending reconciliation rather than silently normalizing. Distinct accepted A/B remainder remains unknown / not certified / not zero. Main HQ remains 22/47.
 - **No family closure:** neither August Reunion nor Main HQ is exhausted or consumed by this single reader repair. Both miner cursors remain unchanged.
+
+
+---
+
+## Run282 — 2026-11-30 — BACKROOM Zyrcant / Akariel identity correction
+
+### Publication repair
+- **Source family:** `archive-miner/backroom-deals-2026-08-24`, current HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- **Exact candidate files:** `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-58.md`, `findings-pass-58.md`, and `receipts-pass-58.md`.
+- Pass58 proposes joining Akariel™ and Zyrcant from stable account `257294164746698763`, especially Lobby message `799125366220390411` (`my ign is still Zyrcant`). This conflicts with hard user-confirmed canon: **Akariel and Zyrcant are separate people**. The source identity merge is therefore not published. The WIKI narrative had nevertheless absorbed Akariel's Lobby, Wall, WALTZ, DUSK TIL DAWN, and Voice Challenge material into Zyrcant's biography.
+- **WIKI reader path repaired:** `src/data/character-biographies-zyrcant.ts`. Removed the conflicting Akariel-derived chronology/relationships and restored a Zyrcant-only story. Kept the independently named July 15, 2021 Kahoot top-three receipt `865313236172537866`, without inventing an ordinal placement; retained Zyrcant's 2022 first-impression/protectiveness/return material and 2023 comfort-threshold self-description.
+- **MAIN comparison:** `src/content/people/zyrcant.md` and `src/content/people/akariel.md` already keep the people separate; no MAIN reader edit and no identical prose mirror.
+- **WIKI reader commit:** `2fa25e50da6db251d8af5520c622e678a0c6e545`.
+- **WIKI build:** run [46475713831](https://github.com/bossmugen/underlords-wiki/actions/runs/46475713831), build job `142049192741`, SUCCESS.
+- **WIKI Pages deployment:** same run, deploy job `142049509651`, report job `142049718364`, SUCCESS; `preview=false`; exact `pages_build_version=2fa25e50da6db251d8af5520c622e678a0c6e545`; artifact `15403739431`; live route `https://bossmugen.github.io/underlords-wiki/characters/zyrcant/`.
+- Ledger row: `backroom-pass58-zyrcant-akariel-hard-canon-correction` (integrated only after the exact production Pages build/deploy succeeded).
+
+### BACKROOM inventory
+- Checkpoint-first continuation: `checkpoint.md`, `checkpoint-pass-61.md`, `site-candidates-pass-61.md`, `findings-pass-61.md`, `receipts-pass-61.md`, `rabbit-holes.md`, `manifest.md`, aggregate `site-candidates.md`, and targeted candidate clusters Pass03–12, Pass48–61.
+- Pass60 Ephxs/Reiinnaa/BobaReii, Pass59 Nelph/Kahoot, Pass58 Akariel/Zyrcant, Pass57 Yoza, Pass55 Shimoko, Pass54 Amexistir, and Pass61 Panda/Eos + Candy were compared against both readers. Existing reader coverage was not duplicated; Pass53/55/56 Officers Only material remains withheld.
+- BACKROOM remains **57/60 file-level handoffs dispositioned**; the three exact-media holds remain Cen NightLife/Scary, Celeana trigger, and Tae roach screenshot. Separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, and Officers Only material remain blocked/withheld. Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not consume or close the family.
+
+### Anti-starvation and recovery
+- Additional overdue branch reviewed checkpoint-first: `archive-miner/daycare-2020-2026-hourly`, HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`, merge-base `81cd9b092aae121352a616d9201dadd8b2051e95`. Read root `checkpoint.md` and the final 2026-09-22 checkpoint/findings/receipts/people/rabbit-holes/site-candidates handoffs plus manifest. The miner declares its quarry exhausted at the current archive boundary; the remaining Gilli paid voice-effect tinkering is a Daycare-owner Petty Crimes candidate, not this run's publication family. No Daycare reader edit; one-time baseline reconciliation remains incomplete, so `last_consumed_sha` stays null and the branch remains review-overdue.
+- Club-Only 2021–2026 and Club-Only 2020 checkpoints were reread directly on their miner branches, followed by accumulated findings/receipts/rabbit-holes/site-candidates/open questions and the latest 2020 Danny/Carlene/B-chan handoffs. Both heads still equal their consumed SHAs; no new delta, no raw archive re-mining, no cursor change. The 2021–2026 target-room source-locality blocker and the 2020 Feli↔Mugs item-level/pinned-artifact plus unavailable `.z02`–`.z07` dependencies remain.
+- Full miner census: **30 active refs** (26 `archive-miner/*`, 4 `archive-miner-*`); 30/30 tracked; 0 new, missing, stale, or advanced heads. Current statuses: 11 review-overdue, 10 pending-publication-delegated, 8 recovery-reviewed-current, 1 source-blocked-reviewed-current, 0 pending-review.
+- Overdue branches: All Characters, August Reunion, BACKROOM, Birthdays/PR/VC, Daycare, Louvre/AI Art, Main HQ, Main HQ secondary, Whiskey, Photo Submissions, Wall.
+- **Consumed SHA updates:** none. BACKROOM remains null; Daycare remains null; Club-Only 2021–2026 and 2020 remain at `e45fb11c9239e236231bb65645dfd0285bc0078b` and `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`, respectively.

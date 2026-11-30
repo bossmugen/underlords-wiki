@@ -2982,5 +2982,43 @@
     "wiki_media_status_pages_preview": false,
     "wiki_media_status_artifact_id": 15404355652,
     "wiki_media_status_verifiedAt": "2026-11-30T17:19:21Z"
+  },
+  {
+    "id": "backroom-pass58-zyrcant-akariel-hard-canon-correction",
+    "finding": "Corrected the WIKI Cast narrative so Zyrcant remains separate from Akariel; removed Akariel-only Wall, WALTZ, DUSK, and Voice Challenge material from Zyrcant's story while retaining independently grounded Zyrcant QOTD, return, Kahoot, and old-server callback material.",
+    "source": "Direct user-confirmed identity split; BACKROOM archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-58.md, findings-pass-58.md, receipts-pass-58.md; MAIN src/content/people/zyrcant.md and src/content/people/akariel.md.",
+    "source_candidate_disposition": "reconciled_against_user_confirmed_canon_not_published_as_identity_merge",
+    "source_receipt_ids": [
+      "799125253363073034",
+      "799125329297145866",
+      "799125366220390411",
+      "865313236172537866"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/zyrcant"
+    ],
+    "files": [
+      "src/data/character-biographies-zyrcant.ts"
+    ],
+    "main_reader_status": "already_correct_no_change",
+    "main_reader_paths": [
+      "src/content/people/zyrcant.md",
+      "src/content/people/akariel.md"
+    ],
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "2fa25e50da6db251d8af5520c622e678a0c6e545",
+    "wiki_build_run": 46475713831,
+    "wiki_build_job": 142049192741,
+    "wiki_pages_run": 46475713831,
+    "wiki_pages_deploy_job": 142049509651,
+    "wiki_pages_report_job": 142049718364,
+    "wiki_pages_build_version": "2fa25e50da6db251d8af5520c622e678a0c6e545",
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15403739431,
+    "verifiedAt": "2026-11-30T17:40:15Z",
+    "note": "WIKI-only reader correction. The Pass58 stable-ID bridge belongs to Akariel's account and conflicts with hard user-confirmed identity separation; it is not a valid merge. The independent July 15, 2021 Kahoot announcement names Zyrcant directly among the top three and remains in her story without assigning an ordinal rank. MAIN already kept both biographies separate. No media was newly inspected."
   }
 ]
