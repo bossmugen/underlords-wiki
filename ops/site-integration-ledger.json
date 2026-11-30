@@ -2518,5 +2518,51 @@
     "pagesPreview": false,
     "verifiedAt": "2026-11-30T14:52:49Z",
     "notes": "WIKI-only narrative-completeness repair. MAIN already carries the person-first scene in src/content/people/oyasumi.md; WIKI's structured Cast dossier already carried the claim in src/data/dossier-snapshots/oyasumi.md, but the visible narrative biography did not. Folded into the existing Evidence cop keeps reopening his own case section rather than adding an event-ledger paragraph. The quote is SAID BY Oyasumi; five Nusna_Yippee reactions. No original item, game mechanic, other participant, reply parent, or media content was inferred. Astro built /characters/oyasumi/index.html; 660 HTML files and 26,743 internal references passed audit. Pages deployed with preview=false and exact pages_build_version. August Reunion remains 26/27 file-level handoffs; distinct accepted A/B remainder remains unknown / not certified / not zero."
+  },
+  {
+    "id": "photo-sye-new-year-frontstage-backstage-cast-bio-fold-run271",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Fold Sye's New Year Photoshoot post—the hundred-try production note beside its quoted hopeful line, followed by her Example Photos reference set—into the existing WIKI Cast narrative.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md#Sye logs in for the photoshoot itself",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-1445-sye-new-year-frontstage-backstage.md"
+    ],
+    "receipt_ids": [
+      "796514531010019328"
+    ],
+    "source_attachment_ids": [
+      "796514530498576414"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/sye/"
+    ],
+    "files": [
+      "src/data/character-biographies-sye.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/sye.md"
+    ],
+    "mainStatus": "already_reader_covered",
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/sye.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-sye.ts"
+    ],
+    "readerCommit": "ab428d11974dc45f8ff5040ed5a5d3285aa1ba49",
+    "buildRunId": 46447321888,
+    "buildJobId": 141948103218,
+    "buildConclusion": "success",
+    "pagesBuildVersion": "ab428d11974dc45f8ff5040ed5a5d3285aa1ba49",
+    "pagesPreview": false,
+    "wikiPreviewStatus": "success",
+    "verifiedAt": "2026-11-30",
+    "notes": "WIKI-only narrative-completeness repair. MAIN's Sye biography already carries the full person-first scene, and WIKI's structured dossier already carried the claim; the visible Cast narrative module omitted it. Folded into the existing 2021 section rather than adding a second Episode or an archive-report paragraph. The message is POSTED BY Sye; the quoted New Year line's original author is not assigned. The three Example Photos images are POSTED BY Sye; no MADE BY, CAPTURED BY, or FEATURING credit or visual description was added. Reader build and the same-commit wiki-preview status both succeeded. This is one completed subcandidate, not closure of the Photo family."
   }
 ]
