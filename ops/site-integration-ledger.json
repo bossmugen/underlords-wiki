@@ -1513,5 +1513,113 @@
     "note": "MAIN uses the exchange inside Ren and Tae's person-first biographies; WIKI uses separate structured Cast dossier sections. Both reader commits are ancestors of the current exact production versions. No separate Episode and no duplicated MAIN/WIKI prose.",
     "wikiProductionBuildRun": 46325904418,
     "wikiProductionReportJob": 141544679573
+  },
+  {
+    "id": "photo-dean-supporttech-bridge-main-bio-repair-run244",
+    "finding": "Dean/Beansprout's stable supporttech900 account and three Photoshoot entries are folded into the MAIN biography; WIKI already has the structured Cast dossier and Episode.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2310-dean-support-tech-bridge.md",
+    "source_receipt_ids": [
+      "826306036632649749",
+      "826306043750907914",
+      "826306057352642591",
+      "828856418080653342",
+      "835356396219269200",
+      "849485682870583316"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/dean",
+      "/episodes/dean-beansprout-supporttech-photoshoot-2021"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/dean.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "updated_verified_copy_repair",
+    "main_reader_path": "src/content/people/dean.md",
+    "main_reader_commit": "05431240d37474a488656ec27ce4e0fd04da9558",
+    "main_workflow_run": 46326979532,
+    "main_workflow_job": 141547937423,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "05431240d37474a488656ec27ce4e0fd04da9558",
+    "main_live_url": "https://underlords.pages.dev/people/dean/",
+    "wiki_reader_status": "existing_cast_and_episode_verified_no_reader_change",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/dean.md",
+      "src/data/integrator-episodes.ts#dean-beansprout-supporttech-photoshoot-2021"
+    ],
+    "wiki_reader_commit": "98b47317f7ed90e408bdef213ff4d5070fc1398d",
+    "wiki_build_run": 46326052836,
+    "wiki_build_job": 141544981386,
+    "wiki_pages_run": 46326052824,
+    "wiki_pages_deploy_job": 141545132008,
+    "wiki_pages_report_job": 141545193644,
+    "wiki_pages_build_version": "98b47317f7ed90e408bdef213ff4d5070fc1398d",
+    "wiki_pages_preview": false,
+    "wiki_verification": "success_exact_pages_build_version_preview_false",
+    "verifiedAt": "2026-11-30T00:08:00Z",
+    "note": "MAIN copy repair removes the visible source-housekeeping sentence and folds the three POSTED BY entries into Dean's existing person story. The stable account is 770767336780070913 / supporttech900 / ✔️ Support Tech; no MADE BY, CAPTURED BY, or FEATURING credit is inferred. WIKI's structured Cast dossier and dean-beansprout-supporttech-photoshoot-2021 Episode already cover the scene, so no duplicate WIKI prose was added. The older 2020 jk031 account and other same-label accounts remain unmerged absent a stable-ID bridge; Support Tech is not a formal technical office."
+  },
+  {
+    "id": "photo-quiet-profile-spines-main-copy-repair-run244",
+    "finding": "Acoryuie, Lilly, and Ten already had accepted person-first coverage; MAIN copy repairs remove visible archive-report caveats while keeping the WIKI Cast dossiers structured and distinct.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2310-quiet-profile-spines.md",
+    "source_receipt_ids": [
+      "829140715128094720",
+      "835675459324870656",
+      "854860607747391548",
+      "937176973833285712",
+      "727964643922018324",
+      "727964930682126368",
+      "811708075354226768",
+      "743806415860400228",
+      "760607629973782531",
+      "760607647371624549",
+      "811388130233679872"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/acoryuie",
+      "/characters/lilly",
+      "/characters/ten"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/acoryuie.md",
+      "src/data/dossier-snapshots/lilly.md",
+      "src/data/dossier-snapshots/ten.md"
+    ],
+    "main_reader_status": "updated_verified_person_first_copy_repair",
+    "main_reader_paths_changed": [
+      "src/content/people/acoryuie.md",
+      "src/content/people/lilly.md",
+      "src/content/people/ten.md"
+    ],
+    "main_reader_commit": "05431240d37474a488656ec27ce4e0fd04da9558",
+    "main_workflow_run": 46326979532,
+    "main_workflow_job": 141547937423,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "05431240d37474a488656ec27ce4e0fd04da9558",
+    "main_live_url": "https://underlords.pages.dev/",
+    "wiki_reader_status": "existing_cast_dossiers_verified_no_reader_change",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/acoryuie.md",
+      "src/data/dossier-snapshots/lilly.md",
+      "src/data/dossier-snapshots/ten.md"
+    ],
+    "wiki_reader_commit": "98b47317f7ed90e408bdef213ff4d5070fc1398d",
+    "wiki_build_run": 46326052836,
+    "wiki_build_job": 141544981386,
+    "wiki_pages_run": 46326052824,
+    "wiki_pages_deploy_job": 141545132008,
+    "wiki_pages_report_job": 141545193644,
+    "wiki_pages_build_version": "98b47317f7ed90e408bdef213ff4d5070fc1398d",
+    "wiki_pages_preview": false,
+    "wiki_verification": "success_exact_pages_build_version_preview_false",
+    "verifiedAt": "2026-11-30T00:08:00Z",
+    "note": "MAIN repairs remove visible archive narration and anti-fanon caveats while preserving the person-level reads: Acoryuie's quiet return pattern and Cinders/Juniper name sequence without inventing a transition mechanism; Lilly's Aether introduction without promoting it to UL in-game membership, her participatory social style, and the ordinary eggplant-recipe care scene; Ten's self-mythologizing legacy joke and repeat return. No new role, identity, relationship-status, or image-credit claim. WIKI's Cast dossiers already carry the structured reference treatment."
   }
 ]
