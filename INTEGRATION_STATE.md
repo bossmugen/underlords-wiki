@@ -2750,3 +2750,49 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - **Backlog:** the 18:45 Main HQ handoff file is fully dispositioned; Main HQ now 18/47 file-level handoffs remain. The accepted A/B remainder remains unknown / not certified / not zero. August Run28 was rechecked and its Momo/Anansa/Fire Legacy material was already reader-covered; August remains 25/27 central inventory versus 26/27 branch-note discrepancy, preserved. No miner `last_consumed_sha` advanced.
 - **Additional review / recovery:** Club-Only 2021–2026 and 2020 checkpoints were re-read at their consumed HEADs with no new delta. `archive-miner/all-characters-hr-20260828` checkpoint, Run109 site-candidates/findings/rabbit-holes/exhaustion ledger were partially reviewed; its 100/100 canonical non-Mugen HR quarries are exhausted at the current source boundary and Run109 warrants no public mutation. Its null `last_consumed_sha` remains null because the full historical intake baseline was not completed; status remains `review_overdue`.
 - **Census:** 138 repository refs; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 new, missing, or advanced refs. No miner branch merged; no consumed SHA changed.
+
+
+---
+
+## Run292 — 2026-11-30 — BACKROOM Pass41 Ghoulie / Lilly
+
+**Source:** `bossmugen/underlords` miner branch `archive-miner/backroom-deals-2026-08-24`, intake `archive-intake/chat-2026-08-24-backroom-batch-miner/`. Read checkpoint first, then `checkpoint-pass-41.md`, `site-candidates-pass-41.md`, `findings-pass-41.md`, `receipts-pass-41.md`, `rabbit-holes.md`, and `manifest.md` directly from the miner branch. No miner branch was merged.
+
+### Cast reader repairs
+
+- **Ghoulie / Baby Lyssa:** corrected the March 24 challenge attribution. Sota says `if you keep going you can outdo me Ghoulie`; Ghoulie answers `wanna bet?`; Ansun follows with `BET its our wall of FAME baby`. The April 22 `why am i always here` / `Girl its like you live here😟` exchange is Ghoulie and Tae. Updated the WIKI dossier claim and Cast narrative so the speakers remain distinct. The hour in Gilli's `less then an hour` remains unexplained and is not converted into a join/first-Wall clock.
+- **Lilly:** folded the Tumbleweed `(simp)` → October 8 simping-police irony into her existing Cast narrative. Anthos's Sep. 29 joke-taxonomy entry (`760564322182103111`) and Lilly's Oct. 8 line to Danny (`763956701102997546`) now read as one person-level callback, followed by Ansun's welcome (`763956714671439922`) and Lilly's `heheheheh thank you` (`763956734557421578`). This is not literal romance or a moderation role.
+
+**Source files:** `checkpoint-pass-41.md`, `site-candidates-pass-41.md`, `findings-pass-41.md`, `receipts-pass-41.md`.
+
+**Ghoulie receipts:** `824393327595880479`, `824393363838861332`, `824501922379595786`, `824502021343150101`, `824502085885755412`, `824502141905010718`, `834951061424832562`, `834952870038208574`.
+
+**Lilly receipts:** `760564322182103111`, `763956701102997546`, `763956714671439922`, `763956734557421578`.
+
+**WIKI reader paths changed:**
+- `src/data/dossier-snapshots/baby-lyssa.md`
+- `src/data/character-biographies-baby-lyssa.ts`
+- `src/data/character-biographies-lilly.ts`
+
+**WIKI reader commit:** `57b713fb86e4ee5b72781f2ba1d0cdf60645af32`.  
+**Build:** run `46502671620`, job `142144559863`, success; 662 pages and built-site audit passed with 26,833 internal references.  
+**Pages deployment:** run `46502671712`, build job `142144682972`, deploy job `142145012698`, report job `142145193099`; all success. `preview=false`, exact `pages_build_version=57b713fb86e4ee5b72781f2ba1d0cdf60645af32`, artifact `15418308162`, live URL `https://bossmugen.github.io/underlords-wiki/`.
+
+### MAIN companion repair
+
+MAIN keeps the longer Ghoulie Wall-residency story in `src/content/people/baby-lyssa.md`, with the Sota/Ansun/Tae speakers corrected. MAIN already carried Lilly's `(simp)` callback; no duplicate MAIN Lilly paragraph was added. MAIN reader commit `fea41eed57bab51e4891aaf1c05c9a2a8440c3fc`; production run `46502525705`, job `142144045672`, success with exact live marker.
+
+### Remaining / withheld
+
+- BACKROOM remains **57/60 file-level handoffs dispositioned; 3 remain unresolved**. The accepted A/B remainder is **unknown / not certified / not zero**; do not close the family or advance its null consumed SHA.
+- Pass41 Mugen image `unknown-1e2d9569ed2afeca.png` / attachment `824393215565365278` remains uninspected. Pass41 Tofu From → To screenshots remain source-blocked pending accessible exact bytes; the text handoff did not provide the binary or a safe visual description.
+- Existing Cen NightLife/SCARY, Celeana trigger, Tae roach-casualty, Pass36 IMG_8410, unavailable six `war room.zip` bytes, and Pass53/55/56 Officers Only holds remain separate. No Officers Only material was published.
+- Pass41's Moments-submission mechanism and Drink Water/Eat Food Reminder role-creation chronology remain unresolved.
+
+### Anti-starvation / recovery
+
+- Daycare checkpoint and final 2026-09-22 10:02 handoffs re-read. Gilli's probable paid voice-effect-tool tinkering remains delegated to the Daycare owner; no WIKI change.
+- Club-Only 2021–2026 checkpoint and cumulative findings/receipts/rabbits/site-candidates re-read at HEAD = consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; no new intake delta. Eleven A/B locks remain; candidate-family publication audit stays with its assigned owner.
+- Club-Only 2020 checkpoint re-read at consumed HEAD `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; Feli↔Mugs still depends on an item-level/pinned-artifact answer.
+
+No consumed SHA advanced. No new WIKI Episode was warranted; MAIN narrative and WIKI Cast/dossier remain complementary rather than mirrored.
