@@ -84,6 +84,7 @@ claims:
       - label: "🥃 Whiskey reunion · 2026-08-14"
         href: "/channels/whiskey-room"
 antiFanon:
+  - "Akariel and Zyrcant are separate people. The July 2021 Kahoot result names Zyrcant; it does not create an alias bridge."
   - "Do not narrate 2021→2026 as five uninterrupted years of total disappearance. The 2023 Lobby invite reference proves at least one meaningful intervening social bridge."
   - "LuCiel saying they asked Nelph for an invite does not create a formal Recruiter title or prove which account actually executed Discord admission permissions."
   - "Historical VIP / Officer / Staff role arrays are export-time metadata and are not appointment chronology. October 5, 2021 confirms onboarding by that date, not an invented earlier appointment."
@@ -101,7 +102,7 @@ tags:
   - "announcements"
   - "operational-pings"
   - "kahoot"
-  - "akariel"
+  - "zyrcant"
   - "security-guidance"
 ---
 
@@ -119,15 +120,21 @@ Nelph could turn a four-minute event warning into a minor public emergency. A re
 
 ## Relationships
 
-**Sye:** When Mugen expanded their photoshoot and judging access, Sye said **`Nelph has done amazing`**. Nelph returned the compliment, heart included. Neither tried to keep the praise for herself.
+**Sye:** When Mugen expanded their photoshoot and judging access, Sye said **`Nelph has done amazing`**. Nelph returned the compliment, heart included. The little **as well** shared the spotlight.
 
-**Mugen:** The Officer welcome came with expectations and a floor plan. At the 2026 reunion, Mugen's **`NELPHIE`** got **`HI MUGS!!`** and **`IM ALIVE`** right back. Apparently that was all the reintroduction required.
+**Mugen:** The Officer welcome came with expectations and a floor plan. At the 2026 reunion, Mugen's **`NELPHIE`** got **`HI MUGS!!`** and **`IM ALIVE`** right back. When Nelph needed a break, Mugen said she would miss **`nelphies chicken pics`**; even the chickens had become part of the relationship.
 
-**LuCiel:** After quitting the game, LuCiel saw cute emotes and asked **`@N E L P H`** for an invite: **`i quit the game saw cute emotes and asked @N E L P H for invite ez`**. It is a small doorway scene, not a Recruiter appointment; Nelph was simply the person LuCiel knew to ping.
+**Snow:** When Nelph asked for time away, Snow told her **`you always have a home with us`** and that the **`doors always open`**. The reassurance was simple and immediate.
+
+**Mërcy:** A fresh-box-of-cookies post turned into a pretend storefront when Nelph answered **`Support your local business 😌`** and **`AKA me and koi`**. Neither needed to explain the shop.
+
+**ShiyaX:** Nelph kept filing ShiyaX into Screenshot Court; he answered with edit-and-alibi theater and stayed in the bit across multiple dates.
+
+**LuCiel:** After quitting the game, LuCiel saw cute emotes and asked **`@N E L P H`** for an invite: **`i quit the game saw cute emotes and asked @N E L P H for invite ez`**. LuCiel knew Nelph as the person to ask for a way back in.
 
 ## Episodes
 
-**Second Kahoot, July 2021:** Sou named Nelphie, Shinn and Zyrcant among the three winners. No individual placements were given. Zyrcant was Akariel™'s Dragon Raja name, supplied by Akariel at the Lobby door in January 2021; the same person later appeared in Yoza's WALTZ caption.
+**Second Kahoot, July 2021:** Sou named Nelphie, Shinn and Zyrcant among the three winners. No individual placements were given.
 
 **The cookie startup, November 2021:** Mërcy advertised fresh cookies, Nelph immediately demanded everyone **`Support your local business 😌`**, and then supplied the management roster: **`AKA me and koi`**. Three days later she was back telling Staff how to turn on 2FA. Apparently the bakery had an IT department.
 
@@ -135,6 +142,10 @@ Nelph could turn a four-minute event warning into a minor public emergency. A re
 
 **Family reunion, August 2026:** `NELPHIE` / `HI MUGS!!` / `IM ALIVE`. No elaborate speech, just the old names at full volume.
 
-## Running Gags and Petty Crimes
+## Running Gags
 
 Nelph's event reminders could sound like an emergency broadcast from a casino run by dragon-spanking idiots. She also knew how to make a plain security reminder genuinely useful. Both were very much the same person.
+
+## Petty Crimes
+
+The chickens became household programming: Mugen said she would miss **`nelphies chicken pics`**, the room threatened to eat them, and Nelph answered **`My chickens aren't to be eaten 😭`** before casually adding **`I own goats`**. When Mugen misread **`satellite WiFi`** as **`satellite wife`**, Nelph corrected her with **`I MEANT WIFI😭`**.
