@@ -1,6 +1,7 @@
 import type { Character } from "./wiki";
 import { getCharacterBio, type CharacterBio } from "./character-bios";
 import type { CharacterNarrative } from "./character-biographies-narrative";
+import { grimleeNarrativeCharacterBios } from "./character-biographies-grimlee";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -12,6 +13,9 @@ type LooseModule = Record<string, unknown>;
 
 const richModules = import.meta.glob("./character-bios*.ts", { eager: true }) as Record<string, LooseModule>;
 const narrativeModules = import.meta.glob("./character-biographies*.ts", { eager: true }) as Record<string, LooseModule>;
+const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
+  ...grimleeNarrativeCharacterBios,
+};
 
 const richScore = (path: string): number => {
   const ranking: Array<[RegExp, number]> = [
@@ -96,7 +100,7 @@ const narrativeRequired = new Set([
 
 export const resolveCharacterPageData = (character: Character) => {
   const resolvedRich = resolveFromModules<PublicCharacterBio>(richModules, character.id, richScore);
-  const narrative = resolveFromModules<CharacterNarrative>(narrativeModules, character.id, narrativeScore);
+  const narrative = explicitNarrativeOverrides[character.id] ?? resolveFromModules<CharacterNarrative>(narrativeModules, character.id, narrativeScore);
   const bio = resolvedRich ?? (getCharacterBio(character) as PublicCharacterBio);
 
   if (richRequired.has(character.id) && !resolvedRich) {
