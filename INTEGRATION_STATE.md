@@ -3086,3 +3086,16 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 - **Attribution/canon:** displayed `Rich/Ricochet` speaker remains unresolved; do not assign it to Rich or Ricochet. Gilli and Mugen are named as people to ask, not sole Tumbleweed custodians. Family-tree language is a joke/social map, not literal kinship.
 - **Remaining BACKROOM debt:** 57/60 file handoffs dispositioned; three exact-media handoffs remain; accepted A/B candidate remainder remains `unknown_not_certified_not_zero`. The separate Pass40 Rich dead-account image set remains source-blocked because its three exact binaries are absent/uninspected. No BACKROOM consumed SHA advance; the one-time baseline remains incomplete.
 - **No WIKI-only publication:** MAIN owns the longer person-story fold; WIKI owns the structured Episode. No prose was mirrored.
+
+## Run303 — Photo Submissions: Grimlee Cast narrative repair (2026-11-30)
+
+- **Source candidate:** `archive-miner-photo-submissions-2021` → `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Grimlee was quietly in this thing for months`.
+- **Receipts:** `864030989507624960` (WALTZ, Jul. 11), `872752786582937600` (DUSK TIL DAWN, Aug. 5), `878410496716443678` (POPSTAR, Aug. 20), `917748209730875403` (WINTER, Dec. 7). All four posts are under the `father.grim` account and blank-captioned.
+- **MAIN:** no reader change. `src/content/people/grimlee.md` and `src/lib/photo-submissions-overrides.ts` already carry the repeat-participation story.
+- **WIKI gap:** `src/data/dossier-snapshots/grimlee.md` and Episode `grimlee-four-rounds-no-caption-2021` already carried the structured material, but the visible Cast route had no narrative module and `grimlee` was absent from `narrativeRequired`.
+- **WIKI reader paths changed:** `src/data/character-biographies-grimlee.ts` and `src/data/character-page-data.ts`. The Cast copy frames Grimlee as a recurring entrant and uses `Petty Crimes` for the four empty caption fields. No new Episode; no pronoun, image-maker, photographer, or featured-person inference.
+- **Reader commit:** `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f`.
+- **Verification:** `wiki-build` run `46529444357`, job `142239145439`, SUCCESS; commit-attached `wiki-preview` status SUCCESS, target `https://bossmugen.github.io/underlords-wiki/`. The build run exposed no downloadable artifact and the live URL could not be fetched through this runtime, so the deployment check is the available production evidence.
+- **Candidate disposition:** this concrete Cast gap is `integrated_verified`; the pre-existing structured dossier/Episode were retained. This is a reader-completeness repair, not a new A/B discovery.
+- **Photo family remains OPEN / pending_publication:** 28/28 named candidate files and 34/34 cumulative headings remain dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); two aggregate handoffs remain open; accepted A/B remainder remains unknown / not certified / not zero. Keep the aggregate row pending and do not advance the Photo miner consumed SHA.
+
