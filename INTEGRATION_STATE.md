@@ -2008,3 +2008,14 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - BACKROOM remains open: 57/60 file-level handoffs dispositioned; 3 exact-media holds (Cen, Celeana, Tae), separate Pass36 IMG_8410.png, unavailable 6 war room.zip, and Officers Only/private HQ material withheld. Accepted A/B remainder remains unknown / not certified / not zero.
 - Pass61 Panda/Eos WALTZ and Candy WINTER were already represented; no duplicate content added. No BACKROOM consumed SHA advanced.
 - Full census: 30 active refs (26 slash / 4 hyphen), 138 remote branches, 30 tracked identities, 21 historical refs absent; no new/advanced/stale heads. Five review-overdue branches after the partial All Characters HR review: All Characters HR, August Living Ensemble, BACKROOM, Main HQ, and Photo Submissions.
+
+
+## Run257 — 2026-11-29 — BACKROOM Pass60/61 cross-surface verification + Raja Photobooth anti-starvation review
+
+- Full miner census: 138 remote branches; 30 active miner refs (26 slash / 4 hyphen); 21 pending_review, 5 review_overdue, 3 recovery_reviewed_current, 1 source_blocked_reviewed_current. Review-overdue: All Characters HR, August Living Ensemble, BACKROOM, Main HQ, Photo Submissions.
+- BACKROOM Pass60 Ephxs/Reiinnaa WIKI biography-route gap remains repaired in the distinct WIKI narrative module; MAIN already had person-first pages. Current WIKI production Pages version 7fea547092e78f7d65c8c10432b1e768dba17448 passed Build 46373802366 and Pages deployment 46373802345 (preview=false, exact version matched). The WIKI operations ledger was refreshed at 717aa97838c014a676dad4205c3201e0bf474a1f.
+- Pass61 Panda/Eos WALTZ and Candy WINTER were checked and are already represented on both readers. No duplicate prose or second scene was added.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned; three exact-media holds (Cen NightLife/Scary, Celeana trigger image, Tae roach screenshot), plus separate Pass36 IMG_8410.png, unavailable 6 war room.zip, and withheld Officers Only/private HQ material. Distinct accepted A/B remainder remains unknown / not certified / not zero. Its last_consumed_sha remains null.
+- Additional branch review: archive-miner/raja-photobooth-z01-z22-2026-09-04, HEAD a85421a70c71b071f6ad152f838f05aabcb99af5. All 13 changed archive-intake paths were reviewed from merge-base 12d92d67998e247380bcb61c01b93d2277a22d45. No new A/B; quarry remains source-blocked pending z23+, final ZIP/central directory, transcript, or readable selected-media bytes. MAIN branch state advances last_consumed_sha to the current Raja HEAD; no miner branch was merged.
+- MAIN exact live marker remains 1f100209db556301ceff77b9c97b0af7063273eb (workflow 46358294509 / job 141647433536, success); current MAIN changes are archive-intake metadata only.
+- No new reader copy was safe this run. Full details and receipt IDs: integration-state/run-257-2026-11-29-backroom-cross-surface-verification.md.
