@@ -3101,7 +3101,7 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 
 ### Run303 metadata verification addendum
 
-- WIKI ledger commit `5946e647869d3a6a3fad8f632f39b504c7712e7a` passed `wiki-build` run `46530256370` (SUCCESS). This commit only records integration metadata; no Pages preview was triggered.
+- WIKI ledger commit `5946e647869d3a6a3fad8f632f39b504c7712e7a` passed `wiki-build` run `46530256370` (SUCCESS). Its `wiki-preview` run `46530256321` completed the Pages build and artifact upload successfully, but deploy job `142242371573` was cancelled by the follow-up metadata-only state commit; the report job succeeded. This cancellation did not affect the already-successful reader deployment on commit `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f`.
 - Earlier metadata ledger commit `a41bd48eb143a440d7107689643e05e015def5c7` also passed build `46529771728`; its `wiki-preview` run `46529771704` was cancelled during npm install when the subsequent metadata-only state commit arrived. The report job completed, but no deployment is claimed from that cancelled run.
 - The reader deployment evidence remains the successful commit-attached `wiki-preview` check on reader commit `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f`; metadata-only commits did not change the Cast reader files.
 
