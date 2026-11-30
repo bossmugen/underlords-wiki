@@ -1767,13 +1767,19 @@
     "wiki_pages_build_version": null,
     "wiki_pages_preview": null,
     "verification": "success_wiki_build_and_wiki_preview_status_on_exact_commit; exact_pages_build_version_not_exposed_by_available_actions_interface",
-    "verifiedAt": "2026-11-30T00:35:35Z",
-    "note": "The Cast entry and LOVE Episode already named Laila, and the dossier snapshot existed, but the visible character route fell back to generic copy because no character-bios module existed for her. Added a rich-required WIKI biography and rewrote the snapshot as a structured reference. The build emitted /characters/laila/index.html; Astro built 657 pages and the built-site audit passed with 26,600 internal references. MAIN already owns the fuller person-first biography, so this is intentionally WIKI-only. No new identity, role, visual style, or image-credit claim was introduced.",
-    "wiki_current_live_commit": "5ab392d0185aaea2ccfb883868fe57ab54245352",
-    "wiki_current_live_build_run": 46329763199,
-    "wiki_current_live_build_job": 141556634484,
-    "wiki_current_live_verification": "success_wiki_build_and_wiki_preview_status_on_exact_commit",
+    "verifiedAt": "2026-11-30T00:43:00Z",
+    "note": "The Cast entry and LOVE Episode already named Laila, and the dossier snapshot existed, but the visible character route fell back to generic copy because no character-bios module existed for her. Added a rich-required WIKI biography and rewrote the snapshot as a structured reference. The build emitted /characters/laila/index.html; Astro built 657 pages and the built-site audit passed with 26,600 internal references. MAIN already owns the fuller person-first biography, so this is intentionally WIKI-only. No new identity, role, visual style, or image-credit claim was introduced. Final metadata/report commit 8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b6 also passed build run 46330512575/job 141559004829; /characters/laila/index.html was emitted again and built-site audit passed (657 HTML files, 26,600 internal references). wiki-preview status succeeded on that commit and points to the public Pages root; exact pages_build_version remains unavailable.",
+    "wiki_current_live_commit": "8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b6",
+    "wiki_current_live_build_run": 46330512575,
+    "wiki_current_live_build_job": 141559004829,
+    "wiki_current_live_verification": "success_wiki_build_and_wiki_preview_status_on_exact_metadata_commit",
     "wiki_current_live_target_url": "https://bossmugen.github.io/underlords-wiki/",
-    "wiki_current_live_verified_at": "2026-11-30T00:35:35Z"
+    "wiki_current_live_verified_at": "2026-11-30T00:43:00Z",
+    "wiki_final_metadata_commit": "8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b6",
+    "wiki_final_metadata_build_run": 46330512575,
+    "wiki_final_metadata_build_job": 141559004829,
+    "wiki_final_metadata_build_status": "success",
+    "wiki_final_metadata_preview_status": "success",
+    "wiki_final_metadata_preview_target_url": "https://bossmugen.github.io/underlords-wiki/"
   }
 ]
