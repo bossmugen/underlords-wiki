@@ -1,3 +1,34 @@
+Run295 — BACKROOM Pass42 Cast-narrative repair (2026-11-30)
+
+### Census and branch-aware intake
+- Prefix census refreshed **30/30** miner refs: **26** `archive-miner/*`, **4** `archive-miner-*`; 0 new, missing, or advanced heads. The last all-ref census recorded 138 repository refs.
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24` remains at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `last_consumed_sha` remains **null**. This was a targeted publication-debt repair, not a full one-time baseline completion.
+- Pass42 was reviewed checkpoint-first from `checkpoint-pass-42.md`, then `site-candidates-pass-42.md`, `findings-pass-42.md`, and `receipts-pass-42.md` on the miner branch. No miner branch was merged.
+
+### Reader repair
+- Tae/Sota receipt IDs: `946594818614788096`, `946595539112321064`, `946595875495489577`, `946595965199065129`, `946596138033774652`, `946596349007257601`.
+- MAIN `src/content/people/tae.md` already contained the scene and is live on exact production commit `1ab45b798b3007dae154c82efe15feb013d74396` (run **46505996991**, job **142156268627**, exact Cloudflare live-marker verification).
+- WIKI's dossier `src/data/dossier-snapshots/tae.md` and Episode `tae-sota-wall-context-dignity-2022` already existed, but the Cast narrative did not. Folded the exchange into the existing Screenshot Court section of `src/data/character-biographies-tae.ts`; no new Episode and no duplicate dossier claim.
+- Reader commit `be4eb7e9a83380371aad627134932eaae5098e43`; Astro build **46507348948** / job **142161056700** succeeded. Pages run **46507348898** / deploy job **142161447457** / report job **142161680463** succeeded with `preview=false`, exact Pages version `be4eb7e9a83380371aad627134932eaae5098e43`, artifact **15421930551**.
+- The subsequent WIKI Pages deployment on head `2532202407998cf2ef9e53400c0598b55a5d2526` also succeeded (build **46509487234**, Pages **46509487110**, artifact **15421249346**, `preview=false`) and includes the Tae reader commit as an ancestor.
+- The three attached screenshots remain visually uninspected. The roleplay context is described without repeating the historical real-age claim. No maker/capturer/featured-person credit is inferred.
+
+### Dedupe and unresolved material
+- Pass42 Key self-audit (`946484073768054815`) and Gilli's direct `OG wall of shamer here uwu` reply (`946563974328119307`) were already present on MAIN/WIKI; no duplicate prose. Mugen's `Litrally started it` (`946556605019856976`) still lacks a resolved antecedent and is not treated as Wall-origin proof.
+- Cross-surface checks of Pass43–50 found their text-safe people/scenes already covered on current readers: Suzi voice expectation, Kiro's unserious Wall bit, Torr's Table-kun line, Nhou/Lexi/FUSKAmeme, SaraBunny/Syveon, Valantina, Persephone/Marsy, Ten, Corpse.Inc/Zoshaa/Laila, and Rummy's eleven 2021 Photoshoot submissions. No duplicate reader prose was added.
+- Kiro/HicUUOOOOGH remains the user-confirmed identity. The Pass43 `Who's kiro` exchange is preserved as a joke, not used to undo that lock.
+- Existing holds remain separate: Ceen NightLife/SCARY original media; Celeana trigger image; Tae roach-casualty screenshot. Pass36 IMG_8410, unavailable War Room ZIP bytes, and Pass53/55/56 Officers Only material remain blocked/withheld.
+- BACKROOM remains **57/60** file-level handoffs dispositioned with **3** exact-media holds. Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not mark the family exhausted or advance its null consumed SHA from this one reader repair.
+
+### Anti-starvation review
+- Whiskey and Club-Only checkpoint rechecks were also recorded by the current recovery stream; the Whiskey null-cursor baseline remains incomplete and its other-owner candidates are not published here. Club-Only 2021–2026 and 2020 remain at their already-consumed HEADs with no delta.
+
+### Surface summary
+- MAIN reader paths changed: **0** (already present/live). WIKI reader paths changed: **1** — `src/data/character-biographies-tae.ts`.
+- WIKI reader commit and build/deploy results are recorded above. No BACKROOM miner consumed SHA advanced.
+
+---
+
 # Run255 — 2026-11-29 — Photo Submissions: Marsy Cast biography repair
 
 ## Branch census and source review

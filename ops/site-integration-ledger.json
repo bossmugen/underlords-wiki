@@ -3394,5 +3394,69 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-30T20:42:23Z",
     "note": "WIKI-only narrative repair. Existing BLING expansion was already present. The Plague Inc. callback remains a probable connection pending its parent context; it was not rewritten as a confirmed spelling callback. The 2022 Rich parent behind `LEAVE RUMMY ALONE` also remains unresolved, so no intimacy label was added."
+  },
+  {
+    "id": "backroom-pass42-tae-sota-context-dignity-cast-fold-run295",
+    "family": "BACKROOM",
+    "finding": "Tae's Wall exhibit had an explanatory Context footnote; she disliked Sota's sentimental 'for your dignity' framing but refused when he offered to remove the context. Folded into the existing Cast narrative rather than creating another event-shaped paragraph.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-42.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-42.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-42.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-42.md"
+    ],
+    "source_receipt_ids": [
+      "946594818614788096",
+      "946595539112321064",
+      "946595875495489577",
+      "946595965199065129",
+      "946596138033774652",
+      "946596349007257601"
+    ],
+    "source_attachment_ids": [
+      "946594817763328060",
+      "946594818082082826",
+      "946594818379894874"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/tae/",
+      "/episodes/tae-sota-wall-context-dignity-2022/"
+    ],
+    "files": [
+      "src/data/character-biographies-tae.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/tae.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "mainLiveCommit": "1ab45b798b3007dae154c82efe15feb013d74396",
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainProductionRun": 46505996991,
+    "mainProductionJob": 142156268627,
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/tae.md",
+      "src/data/integrator-episodes.ts#tae-sota-wall-context-dignity-2022"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-tae.ts"
+    ],
+    "wikiReaderCommit": "be4eb7e9a83380371aad627134932eaae5098e43",
+    "wikiBuildRun": 46507348948,
+    "wikiBuildJob": 142161056700,
+    "wikiPagesRun": 46507348898,
+    "wikiPagesDeployJob": 142161447457,
+    "wikiPagesReportJob": 142161680463,
+    "wikiPagesBuildVersion": "be4eb7e9a83380371aad627134932eaae5098e43",
+    "wikiPagesArtifactId": 15421930551,
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/tae/",
+    "readerVerifiedAt": "2026-11-30T20:34:14Z",
+    "verifiedAt": "2026-11-30T20:43:39Z",
+    "note": "WIKI-only Cast narrative-completeness repair. MAIN already had the scene; WIKI already had the structured Episode and dossier claim, but the Cast biography omitted it. Added the exchange to Tae's existing Screenshot Court section. The three screenshots remain visually uninspected; no visual description, no historical real-age claim, and no creator/capturer/featured-person inference. Key's self-audit and Gilli's direct OG-wall-shamer reply from the same Pass42 file were already present on both surfaces. Mugen's 'Litrally started it' antecedent remains unresolved and is not used as Wall-founder/origin proof. Kiro/HicUUOOOOGH remains the user-confirmed identity; the Pass43 'Who's kiro' line is not used to undo that lock. Current WIKI Pages production version 2532202407998cf2ef9e53400c0598b55a5d2526 (run 46509487110, artifact 15421249346, preview=false) included this reader commit as an ancestor. BACKROOM remains open: 57/60 file-level handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero, last_consumed_sha remains null."
   }
 ]
