@@ -194,6 +194,15 @@ claims:
       - label: "🥃 Whiskey 2023 H1 recovered screenshot corpus"
         href: "/channels/whiskey-room"
     note: "These are self-presented profile labels preserved in one screenshot. `Mug's Husbando` and the collection terms are not automatically literal romantic/family relationships or formal UL roles."
+  - text: "The `Pond` entry in Gilli's April 21, 2023 Emotional Support Collection is linked to DyingFox at the rendered nickname layer: stable account `471370475050762251` appears as `DyingFox(Gilli's Pond)` in Lobby and Wall exports."
+    evidence: "archive-confirmed"
+    date: "2023-04-21"
+    sources:
+      - label: "🏮 Lobby · rendered nickname · 763958467207102494"
+        href: "/channels/lobby"
+      - label: "🧱 Wall · rendered nickname · 1005656275528454184"
+        href: "/channels/wall"
+    note: "The rendered nickname may reflect export-time/current state; the older message dates do not date coinage or assignment. No literal ownership or relationship rank is inferred."
   - text: "Across the same 2023 Whiskey screenshot corpus, object-like Gilli relationship labels recur inside other display names, including `Gilli's Pebble`, `Gilli's Apple`, `Gilli's Tsun Tree`, `Gilli's Pie`, and `Gilli's Twin`."
     evidence: "archive-confirmed"
     date: "2023"
@@ -236,6 +245,7 @@ antiFanon:
   - "Gilli repeatedly digging through old photos supports a camera-roll / back-catalog habit, not a formal archivist title. Do not infer the subjects or dates of her May 2020 old photos, or who captured / appears in the July 2021 screenshot, from filename or tag adjacency."
   - "A screenshot posted by Gilli to the Wall proves POSTED BY Gilli; it does not establish who captured or created the screenshot unless another source says so."
   - "`Mug's Husbando`, the `Emotional Support Collection`, and display-name forms such as `Gilli's Pie` are social/self-presentation labels. Do not silently convert them into literal romance, kinship, ownership, formal offices, or a ranked closeness graph."
+  - "`DyingFox(Gilli's Pond)` is an account nickname/display label; it does not make DyingFox literal property, family, or a ranked relationship, and its origin, assigner, and date remain unresolved."
 relatedPeople:
   - "gabu"
   - "ren"
@@ -243,6 +253,7 @@ relatedPeople:
   - "rummy"
   - "aeshleen"
   - "key"
+  - "dyingfox"
 tags:
   - "consigliere"
   - "officer"
@@ -313,6 +324,8 @@ The same period is also fully unserious. DiStratus(Torr) blames Gilli as a bad i
 ## THE HEIGHT WAR BECOMES A USERNAME
 
 By April 2023, Gilli's own profile display name is **`Gabu's Non-existent inches`**, promoting the height dispute into identity metadata. Her About Me begins **`Mug's Husbando`** and includes an **`Emotional Support Collection`** full of object-like labels: Pebble, Apple, Empress, Pond, Tree, Jewel, Pie, Pizza Dough, Pillow, Fire.
+
+The `Pond` label has a person-shaped echo: DyingFox's account also appears as **`DyingFox (Gilli's Pond)`**. That connects the list to a recognizable person without turning the nickname into a deed or a family title; who coined it and when remain unknown.
 
 The archive sees matching structures in other display names—**`Gilli's Pebble`**, **`Gilli's Apple`**, **`Gilli's Tsun Tree`**, **`Gilli's Pie`**, **`Gilli's Twin`**. None of these automatically become literal kinship or romance. What they show is the mature version of a habit visible back in the Tumbleweed era: UL keeps making relationships legible in stupid public metadata.
 
