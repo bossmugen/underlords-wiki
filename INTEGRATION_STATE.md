@@ -1948,3 +1948,5 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - MAIN `src/data/site-integration-ledger.json`: 48 entries, all `INTEGRATED`; no pending-publication, pending-verification, or withheld row.
 - WIKI `ops/site-integration-ledger.json`: 38 entries — 17 `integrated`, 20 `integrated_verified`, and 1 `source_blocked_uninspected` (Cen original media, owned by BACKROOM); no pending-publication or pending-verification row.
 - The Photo family's pending-publication / waiting-for-source / waiting-for-reconciliation items are held in MAIN's `archive-intake/INTEGRATOR_BRANCH_STATE.json#publication_inventory`, not in the reader integration ledgers. Those family-level holds remain open; no candidate was silently marked complete.
+
+- Run251 detailed report with the exact source-candidate → receipt-ID crosswalk: `integration-state/run-251-2026-11-29-photo-submissions-reconciliation.md` (report commit `cdf07885ab42f30b43be906824daeab9cc2118fd`).
