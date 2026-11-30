@@ -3753,9 +3753,9 @@
     "mainReaderPaths": [
       "src/content/people/anthos.md"
     ],
-    "mainReaderStatus": "pending_verification",
+    "mainReaderStatus": "verified",
     "mainReaderCommit": "6f9e12c98e2c498f4e0431154fc348cbe5d0eb23",
-    "mainLiveVerification": "pending_cloudflare_live_commit_confirmation",
+    "mainLiveVerification": "success_exact_live_marker",
     "wikiExistingReaderPaths": [
       "src/data/integrator-episodes.ts"
     ],
@@ -3768,8 +3768,14 @@
     "wikiPagesPreview": false,
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/episodes/tumbleweed-family-tree-returns-2026/",
     "readerVerifiedAt": "2026-11-30T22:00:07Z",
-    "verifiedAt": "2026-11-30T22:00:07Z",
-    "notes": "This entry marks only the WIKI side: the structured Episode already existed and its file blob is unchanged from verified reader commit 45c76c2c53ae83679bb2a170fcc9febeae174f05 (Build 46520945129; Pages 46520944961; preview=false; artifact 15426816868). The current WIKI main still contains the same Episode. The concurrent WIKI reader commit ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb was separately verified by Run301 Build 46525086648 and Pages 46525086813, artifact 15429600769. No WIKI reader edit or duplicate prose by this integration run. MAIN has a new person-first paragraph in Anthos's biography, but remains pending verification until exact Cloudflare production commit/build is confirmed. The speaker label Rich/Ricochet remains unresolved; no identity is assigned."
+    "verifiedAt": "2026-11-30T22:11:22.701Z",
+    "notes": "This entry marks only the WIKI side: the structured Episode already existed and its file blob is unchanged from verified reader commit 45c76c2c53ae83679bb2a170fcc9febeae174f05 (Build 46520945129; Pages 46520944961; preview=false; artifact 15426816868). The current WIKI main still contains the same Episode. The concurrent WIKI reader commit ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb was separately verified by Run301 Build 46525086648 and Pages 46525086813, artifact 15429600769. No WIKI reader edit or duplicate prose by this integration run. MAIN has a new person-first paragraph in Anthos's biography, but remains pending verification until exact Cloudflare production commit/build is confirmed. The speaker label Rich/Ricochet remains unresolved; no identity is assigned. MAIN cross-surface verification closed Run301's pending item: Cloudflare production run 46524415350/job 142221486975 built/deployed exact MAIN reader commit 6f9e12c98e2c498f4e0431154fc348cbe5d0eb23 and confirmed the live marker. WIKI's own Episode remains at reader commit 45c76c2c53ae83679bb2a170fcc9febeae174f05; no WIKI reader change. Current WIKI main bdf2665d2a706b60d20f5e29e93c790bafab29f2 passed build 46526797040 and preview/deploy 46526796596.",
+    "mainProductionCommit": "6f9e12c98e2c498f4e0431154fc348cbe5d0eb23",
+    "mainWorkflowRun": 46524415350,
+    "mainWorkflowJob": 142221486975,
+    "mainBuiltPages": 306,
+    "mainBuiltInternalHrefs": 10508,
+    "mainDeploymentUrl": "https://4d43f7c8.underlords.pages.dev"
   },
   {
     "id": "backroom-pass40-rich-dead-account-visual-source-blocked-run301",
