@@ -2,7 +2,7 @@
 name: "HamitteY"
 aliases:
   - "Wichita"
-summary: "An early UL member who could supply a screenshot and become the screenshot's next victim. HamitteY's name got processed into glazed ham, confused hamster, cheap ham, and finally a five-star loaf; his preferred legal defense was sometimes an emote or an exit-door GIF."
+summary: "An early UL member who could supply a screenshot and become the screenshot's next victim. HamitteY's name got processed into glazed ham, confused hamster, cheap ham, and finally a five-star loaf; the preferred legal defense was sometimes an emote or an exit-door GIF."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -17,7 +17,7 @@ claims:
     sources:
       - label: "Lobby · 800632681950871552 / 800632847504769055"
         href: "/channels/lobby"
-  - text: "On March 12, 2021 HamitteY posted a Flowers Photoshoot entry, following his January 17 Lobby self-identification as Wichita of Underlords. The upload does not establish who made, captured, or appears in the image."
+  - text: "On March 12, 2021 HamitteY posted a Flowers Photoshoot entry, following the January 17 Lobby self-identification as Wichita of Underlords. The upload does not establish who made, captured, or appears in the image."
     evidence: "archive-confirmed"
     date: "2021-03-12"
     sources:
@@ -28,7 +28,7 @@ claims:
     date: "2021-02-17"
     sources:
       - label: "Club-Only · 811546119955546151"
-  - text: "In January 2022 Anayss called HamitteY Glazed Ham, Nemo echoed it, and Anayss subsequently described him as a hamster mistaken for pork; HamitteY said he was even more confused."
+  - text: "In January 2022 Anayss called HamitteY Glazed Ham, Nemo echoed it, and Anayss then recast HamitteY as a hamster mistaken for pork; HamitteY answered, "Im even more confused now.""
     evidence: "archive-confirmed"
     date: "2022-01-07 – 2022-01-09"
     sources:
@@ -40,7 +40,7 @@ claims:
     sources:
       - label: "QOTD · 1238134291716636722 / 1238146696953729117"
         href: "/channels/qotd"
-  - text: "HamitteY rejected cheese, volunteered to be a loaf of bread when asked what five-star dish he would be, and joked that he forgets he can speak."
+  - text: "HamitteY rejected cheese, volunteered to be a loaf of bread when asked for a five-star dish, and joked about sometimes forgetting how to speak."
     evidence: "archive-confirmed"
     date: "2023-04-04 – 2023-11-04"
     sources:
@@ -58,7 +58,7 @@ claims:
     sources:
       - label: "Wall · 994781869201707119 / 994782107131969607 / 994782339211202633 / 994782475530272848 / 994782614244294717 / 994782662965342328"
         href: "/channels/wall"
-  - text: "On February 3, 2022 Noether accused HamitteY of hoarding desserts; he insisted he had none, and the two traded 'listen women' / 'Listen man' demands. Noether later posted that she made strawberry ice cream because he had not shared."
+  - text: "On February 3, 2022 Noether accused HamitteY of hoarding desserts; HamitteY insisted there were none to share, and the two traded 'listen women' / 'Listen man' demands. Noether later posted that strawberry ice cream had been made because Hami had not shared."
     evidence: "archive-confirmed"
     date: "2022-02-03"
     sources:
@@ -73,6 +73,7 @@ claims:
         href: "/channels/wall"
 antiFanon:
   - "Wichita is a direct in-game name, not a location. Do not conflate HamitteY with the separate homethey_ account."
+  - "HamitteY's pronouns are unconfirmed in user canon; use the name or neutral phrasing. Peer joke wording about a hamster is not a pronoun lock."
   - "Historical role arrays do not date a Staff appointment or establish a current officer seat."
   - "Glazed Ham, hamster and pork are running jokes, not species, permanent identity bridges or literal food claims."
   - "The January 2022 hamster image was posted by Anayss; creation, capture and depicted subject remain unverified."
@@ -97,27 +98,27 @@ tags:
 
 ## Cast
 
-**Wichita** is HamitteY's Dragon Raja IGN. He was already part of UL's early-member layer when the January 17 Lobby desk asked for IGN, club, and age; he supplied **Wichita / Underlords / 23**. The Wall's sustained campaign to turn his name into a grocery category came later. He could recognize ShiyaX from an AUUUUU without needing a full introduction, and could also hand material to Cookie that later became a public Wall exchange.
+**Wichita** is HamitteY's Dragon Raja IGN. Hami was already part of UL's early-member layer when the January 17 Lobby desk asked for IGN, club, and age; Hami supplied **Wichita / Underlords / 23**. The Wall's sustained campaign to turn the name into a grocery category came later. Hami recognized ShiyaX from an AUUUUU without needing a full introduction, and could also hand material to Cookie that later became a public Wall exchange.
 
 ## Relationships
 
-**Anayss** helped turn the name into a recurring food-and-animal identity crisis. Her January 2022 Glazed Ham designation acquired an echo from Nemo, then evolved into the allegation that Hami was actually a hamster mistaken for pork. Hami's response was not a counterargument: he was more confused than before. **Noether** was another regular participant in the dessert and ham proceedings. When Noether upgraded Hami to **hamcito**, Eos immediately picked up the name in Spanish and found him guilty of a crime nobody had committed. Apparently even the prosecution was multilingual. **Moon** took the opposite side of a different trial, defending the appeal of beautiful 2D people after Hami reduced his spending to mere pixels.
+**Anayss** helped turn the name into a recurring food-and-animal identity crisis. Her January 2022 Glazed Ham designation acquired an echo from Nemo, then evolved into the allegation that Hami was actually a hamster mistaken for pork. Hami's response was not a counterargument: the whole thing left Hami more confused than before. **Noether** was another regular participant in the dessert and ham proceedings. When Noether upgraded Hami to **hamcito**, Eos immediately picked up the name in Spanish and found Hami guilty of a crime nobody had committed. Apparently even the prosecution was multilingual. **Moon** took the opposite side of a different trial, defending the appeal of beautiful 2D people after Hami called the purchase spending money on pixels.
 
-**Baby Lyssa** could accuse him of friendship betrayal after he resurfaced an old screenshot, and he could answer with a hearted refusal to apologize before welcoming her back. That is an affectionate joke exchange, not literal treachery.
+**Baby Lyssa** could accuse Hami of friendship betrayal after an old screenshot resurfaced; Hami answered with a hearted refusal to apologize before welcoming Lyssa back. That is an affectionate joke exchange, not literal treachery.
 
 ## Episodes
 
-**The glazed-ham hearing (January 7–9, 2022).** Anayss labels, Nemo repeats, Hami reacts, Anayss revises the species, and Hami is left wondering what he even is. A whole little court case in five messages.
+**The glazed-ham hearing (January 7–9, 2022).** Anayss labels, Nemo repeats, Hami reacts, Anayss revises the species, and Hami is left wondering what the room has decided. A whole little court case in five messages.
 
 **The hamcito trial (July 7, 2022).** Ansun starts with a ridiculous charge about burning children, Noether supplies `hamcito onfire`, then pleads innocence on hamcito’s behalf. Eos takes the newly minted name into Spanish and declares hamcito not innocent. Hami gets a new name and a criminal record in the same conversation; neither is an actual allegation.
 
 **The pixels defense (May 9, 2024).** Hami calls it spending money on pixels; Moon insists the pixels contain beautiful 2D men and women. One witness is self-deprecating, the other refuses to let the art go undefended.
 
-**Flowers, no fuss (March 12, 2021).** After answering the Lobby paperwork as Wichita of Underlords in January, Hami also turned up in the Flowers Photoshoot round. He was there for the pretty-picture department too, long before the Wall turned his name into a deli counter.
+**Flowers, no fuss (March 12, 2021).** After answering the Lobby paperwork as Wichita of Underlords in January, Hami also turned up in the Flowers Photoshoot round. Hami was there for the pretty-picture department too, long before the Wall turned the name into a deli counter.
 
 ## Running Gags
 
-**The dessert shortage (February 2022).** Noether accused Hami of keeping every dessert for himself. He maintained he had no desserts to share, even after she called him a liar. His `listen women` was met with her `Listen man share desserte`, a perfectly symmetrical argument in which neither party was about to concede the last word. Noether eventually posted that she had made strawberry ice cream since Hami refused to share. Hami answered with an emote. By July, Anayss was thanking the two of them for supplying so much Wall material; the bickering had become its own recurring attraction.
+**The dessert shortage (February 2022).** Noether accused Hami of keeping every dessert for Hami's own use. Hami maintained there were no desserts to share, even after Noether called Hami a liar. Hami's `listen women` was met with Noether's `Listen man share desserte`, a perfectly symmetrical argument in which neither party was about to concede the last word. Noether eventually posted that strawberry ice cream had been made since Hami refused to share. Hami answered with an emote. By July, Anayss was thanking the two of them for supplying so much Wall material; the bickering had become its own recurring attraction.
 
 **Exit-door Peepo.** Three surviving Wall dates reuse the same walk-out GIF. One February use arrives right after Noether tries to supply context for somebody wanting to eat Hami. Sometimes the explanation is the cue to leave.
 
@@ -125,11 +126,11 @@ tags:
 
 ## Petty Crimes
 
-**Cheese Evacuation.** Hami doesn't like cheese, and his response came with enough disgust-and-exit emotes to make the departure part of the review.
+**Cheese Evacuation.** Hami doesn't like cheese, and the response came with enough disgust-and-exit emotes to make the departure part of the review.
 
-**Five-Star Loaf.** Asked what five-star dish he would be, he nominated himself as a loaf of bread. This is the same man the room kept trying to classify as ham, pork, or hamster. Apparently the bakery was his own idea.
+**Five-Star Loaf.** Asked what five-star dish would suit the prompt, Hami nominated a loaf of bread. This is the same person the room kept trying to classify as ham, pork, or hamster. Apparently the bakery was Hami's own idea.
 
-**Speech Optional.** Asked about his earliest memory, he admitted he sometimes forgets he can speak. He also likes the sound of waves on the beach, had a whale-shark skin fact ready when prompted, and named *Subnautica*'s Ghost Leviathan. The sea keeps turning up in his answers, though he never declared himself its spokesman.
+**Speech Optional.** Asked about the earliest memory, Hami admitted to sometimes forgetting how to speak. Hami also likes the sound of waves on the beach, had a whale-shark skin fact ready when prompted, and named *Subnautica*'s Ghost Leviathan. The sea keeps turning up in Hami's answers, though the sea never got a spokesman out of Hami.
 
 ## Sources
 
