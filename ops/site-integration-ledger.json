@@ -1916,6 +1916,10 @@
     "remainingSourceBlockedHeadings": 3,
     "supersededHeadings": 1,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
-    "notes": "WIKI-only rich-biography repair. The existing dossier and searchable Cast entry already carried Marsy's scene, but no character-bios module existed and marsy was absent from richRequired, so the route would use generic fallback copy. Added a compact WIKI-specific person-first biography and required the rich module. MAIN's src/content/people/marsy.md already carries the richer story and its Run254 copy repair is live. No duplicate Episode or MAIN prose was added. The candidate is one reader-quality subtask, not exhaustion of the Photo family."
+    "notes": "WIKI-only rich-biography repair. The existing dossier and searchable Cast entry already carried Marsy's scene, but no character-bios module existed and marsy was absent from richRequired, so the route would use generic fallback copy. Added a compact WIKI-specific person-first biography and required the rich module. MAIN's src/content/people/marsy.md already carries the richer story and its Run254 copy repair is live. No duplicate Episode or MAIN prose was added. The candidate is one reader-quality subtask, not exhaustion of the Photo family.",
+    "files": [
+      "src/data/character-bios-run255-photo-marsy.ts",
+      "src/data/character-page-data.ts"
+    ]
   }
 ]
