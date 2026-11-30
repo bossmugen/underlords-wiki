@@ -28,3 +28,9 @@ The Pass56 Yassr / Sniperwolfxx upgrade is **WITHHELD**. It comes from the restr
 ## WIKI verification
 
 This report is metadata-only. The WIKI reader was not changed. The pre-report Pages version `86f0af899ee86a356a075312b9ddff3ab6d77836` had successful build `46427914428` and deploy `46427914418` with `preview=false`; the metadata commit's exact build/deploy result is recorded after its workflow completes.
+
+
+## Exact WIKI Pages verification
+
+- WIKI state/report commit `c5011e4a5917dc3a546c51a248424874c0160891`: build run `46431633172`, job `141892637289`, SUCCESS; Pages run `46431633516`, build job `141892847653`, deploy job `141893131892`, report job `141893267857`, all SUCCESS. `preview=false`; exact Pages version `c5011e4a5917dc3a546c51a248424874c0160891`; artifact `15384439351`.
+- A separate concurrent WIKI commit `d9607d9431db8b8918802dd1737bf5cbb9f1b50a` changed `src/data/integrator-episodes-wall-20260829.ts`; it was not part of Run266. Its build run `46431861142`, job `141893421982`, and Pages run `46431861140`, deploy job `141893698279`, report job `141893870545`, succeeded. `preview=false`; current Pages version `d9607d9431db8b8918802dd1737bf5cbb9f1b50a`; artifact `15383983906`.
