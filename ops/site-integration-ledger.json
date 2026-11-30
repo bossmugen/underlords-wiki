@@ -2895,5 +2895,71 @@
     "files": [
       "src/data/character-biographies-ren.ts"
     ]
+  },
+  {
+    "id": "aug-run09-ghoulie-wall-threshold-wiki-narrative-run280",
+    "family": "AUGUST_REUNION",
+    "finding": "Fold Ghoulie's March 13, 2021 Wall threshold scene into the visible WIKI Cast narrative and add a structured Incident entry. MAIN already carries the person-first scene.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run09-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run09-receipts.md"
+    ],
+    "receipt_ids": [
+      "820328769863942214",
+      "820328791925719054",
+      "820328829204955186",
+      "820328892085829661",
+      "820328998470680626",
+      "820329005218529310",
+      "820408470394109983",
+      "820408504392089680",
+      "820409830212108308",
+      "820409843197411388",
+      "820508486822920213",
+      "820508501516091432"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/people/baby-lyssa/",
+      "/characters/baby-lyssa/",
+      "/episodes/ghoulie-strip-club-threshold-2021/"
+    ],
+    "files": [
+      "src/data/character-biographies-baby-lyssa.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "already_present_no_reader_change",
+    "main_reader_path": "src/content/people/baby-lyssa.md",
+    "main_reader_commit": "7d80af8310c8a7ab23b2eced55d12a96802bde87",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-baby-lyssa.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/baby-lyssa.md"
+    ],
+    "wiki_reader_commit": "49bdd44c8326749d208db64b5c75c40500474c9a",
+    "wiki_verified_commit": "952af703c4a9a004494e2673310bf61950889141",
+    "wiki_build_run": 46469586491,
+    "wiki_build_job": 142027510986,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46469586657,
+    "wiki_pages_deploy_job": 142028015261,
+    "wiki_pages_report_job": 142028171219,
+    "wiki_pages_build_version": "952af703c4a9a004494e2673310bf61950889141",
+    "wiki_pages_artifact_id": 15400984693,
+    "wiki_pages_preview": false,
+    "wiki_preview_status": "success",
+    "wiki_build_pages": 661,
+    "wiki_internal_references_audited": 26786,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/baby-lyssa/",
+    "verifiedAt": "2026-11-30T17:07:53Z",
+    "note": "WIKI-only narrative-completeness repair. The MAIN Baby Lyssa biography already carried the March 13 strip-club threshold scene; its Chronicle also already dates the Discord guild object to April 3, 2020 at 5:40 PM PDT and distinguishes that from March club founding. WIKI's structured Baby Lyssa dossier already had the March 13 claim, but the visible Cast narrative omitted the morning scene. Folded it into the existing 'She gets dragged toward UL while still saying MAYBE?' section and added one discrete Wall threshold Incident with the same-day Rooks 'you saw nothing' / 'I SAW IT' echo. This is a same-day callback, not a durable-duo claim. The image attachment 820328769654620230 remains uninspected and was not described or published. The guild-object timestamp stays MAIN-only because WIKI has no History/chronology route; no identical prose was mirrored. The first build on reader commit 49bdd44 failed because the pre-existing Run277 Ren ledger row lacked its required top-level files array; this was a ledger-schema failure, not a source compile error. The current metadata repair commit 952af added that array and successfully built/deployed the reader content. Exact final Pages deployment used preview=false and pages_build_version matched 952af."
   }
 ]
