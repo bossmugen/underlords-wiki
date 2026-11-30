@@ -1,3 +1,42 @@
+# Run244 — 2026-11-29 — PHOTO SUBMISSIONS: Dean + quiet-profile copy repair
+
+## Source and reconciliation
+
+- Primary branch: `archive-miner-photo-submissions-2021`, HEAD / last_seen / last_consumed `d45d441feca0110e9495f49b13df9666982bb45c`. The branch was unchanged; the consumed frontier was already at HEAD.
+- Checkpoint-first review then covered both cumulative handoffs, the candidate files, people index, manifest, findings, motifs, receipt index, media index, integration state, and open questions. No raw archives were re-mined.
+- Exact candidate files: `site-candidate-2026-08-26-2310-dean-support-tech-bridge.md` and `site-candidate-2026-08-26-2310-quiet-profile-spines.md`.
+- Dean / Beansprout / `supporttech900` / `✔️ Support Tech`: receipts `826306036632649749`, `826306043750907914`, `826306057352642591` (the March 29 identity exchange), plus Photoshoot entries `828856418080653342` (COLORS), `835356396219269200` (MAFIA), and `849485682870583316` (BEACH).
+- Quiet-profile spines: Acoryuie `829140715128094720`, `835675459324870656`, `854860607747391548`, `937176973833285712`; Lilly `727964643922018324`, `727964930682126368`, `811708075354226768`; Ten `743806415860400228`, `760607629973782531`, `760607647371624549`, `811388130233679872`.
+
+## Reader treatment
+
+- MAIN changed `src/content/people/dean.md`, `src/content/people/acoryuie.md`, `src/content/people/lilly.md`, and `src/content/people/ten.md`.
+- Dean's three blank-caption Photoshoot entries are folded into the existing Beansprout story. The stable `supporttech900` account is Dean; the public copy does not assign MADE BY, CAPTURED BY, or FEATURING credit.
+- Acoryuie's quiet return pattern, Cinders/Juniper name sequence, and relationship warmth stay person-first without an invented rename/alt mechanism or archive housekeeping. Lilly's Aether introduction is not promoted into an in-game UL membership claim; her participatory social style and ordinary eggplant-recipe care scene remain the story. Ten's legacy joke and return pattern remain character texture, not a résumé.
+- WIKI reader files did not need a duplicate rewrite. The structured Cast dossiers for Dean, Acoryuie, Lilly, and Ten already carry their reference treatment; `dean-beansprout-supporttech-photoshoot-2021` already carries the Dean identity bridge and three-round sequence as a WIKI Episode.
+- WIKI ledger entries added: `photo-dean-supporttech-bridge-main-bio-repair-run244` and `photo-quiet-profile-spines-main-copy-repair-run244` in commit `9042f3b1c4838c0769ded28608d8b3f7b91b0d04`.
+
+## Verification
+
+- MAIN reader commit: `05431240d37474a488656ec27ce4e0fd04da9558`. Production workflow [46326979532](https://github.com/bossmugen/underlords/actions/runs/46326979532), job `141547937423`, SUCCESS. The build verified 132 public person Markdown bodies as substantive, non-meta biographies; Cloudflare's live production marker matched the exact commit. Live: https://underlords.pages.dev/.
+- WIKI reader content was already live at `98b47317f7ed90e408bdef213ff4d5070fc1398d`: Build [46326052836](https://github.com/bossmugen/underlords-wiki/actions/runs/46326052836), Pages [46326052824](https://github.com/bossmugen/underlords-wiki/actions/runs/46326052824), `preview=false`, exact `pages_build_version` `98b47317f7ed90e408bdef213ff4d5070fc1398d`. The Run244 ledger/state metadata commits are being verified by the final Pages workflow for this state update.
+- Local repository cloning was unavailable because the shell could not resolve `github.com`; the exact GitHub Actions build/deploy path was used instead.
+
+## Remaining Photo Submissions debt
+
+- 28/28 named candidate files are classified; 34/34 cumulative headings are dispositioned: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded.
+- Known unrepresented file-level text-safe A/B candidates: **0**. The two cumulative handoffs remain open because the distinct accepted A/B remainder is still unknown / not certified / not zero. Do not mark the family exhausted or advance its consumed SHA.
+- Remaining source/provenance dependencies include the January winner-to-poster bridge, two missing reply parents, two inaccessible original media files, Type-X context, Mërcy identity/context, Photoshoot event-channel visibility, and unsupported MADE BY / CAPTURED BY / FEATURING credits. No private officers-only material or uninspected media was published.
+- Photo remains `pending_publication / review_overdue`. No Photo consumed-SHA advance.
+
+## Anti-starvation and census
+
+- Additional branch reviewed checkpoint-first: `archive-miner-qotd-officers-20260824`, HEAD / last_seen / last_consumed `c51cd1914f65cb8ae65b850b1d0da85ffccb94ed`. No new delta; DyingFox remains reader-covered; the native Officers/Voice challenge ZIP remains source-blocked and the QOTD aggregate-count conflict remains unresolved. No consumed-SHA advance.
+- Census: 138 remote branches; 30 active miners (26 `archive-miner/*`, 4 `archive-miner-*`); 51 tracked identities, including 21 historical refs absent remotely. Zero missing state entries, new branches, advanced heads, or stale `last_seen_sha` values. Five branches remain review-overdue: Photo Submissions, QOTD/Officers, August Living Ensemble, Backroom Deals, and Main HQ.
+- No miner branch was merged. Club-Only 2021–2026 and Club-Only 2020 remain at their consumed frontiers; this run kept substantive work on the assigned Photo family.
+- Consumed-SHA updates: none. Photo and QOTD were already consumed through their current HEADs.
+
+
 # Run239 — 2026-11-29 — PHOTO SUBMISSIONS: STALKER deadline Episode correction
 
 ## Source and reconciliation
