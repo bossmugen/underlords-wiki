@@ -18,7 +18,7 @@ The account's Lobby welcome and its LOVE / Lonely / Flowers posts are already re
 
 ## Reader changes
 
-**MAIN — no reader change.** `src/content/people/laila.md` already carries the fuller person-first biography. MAIN's last exact live reader commit remains `3ca4e2332383ad3f29408cef457a5df274d342e6`; workflow [46327934077](https://github.com/bossmugen/underlords/actions/runs/46327934077), job `141551009131`, completed successfully and logged an exact production-marker match.
+**MAIN — no reader change.** `src/content/people/laila.md` already carries the fuller person-first biography. The last exact MAIN production reader marker verified for Laila is `3ca4e2332383ad3f29408cef457a5df274d342e6`; workflow [46327934077](https://github.com/bossmugen/underlords/actions/runs/46327934077), job `141551009131`, logged an exact production-marker match. A later concurrent master reader commit `ad08a4eea2c8d08232a186f42a642aa03399da39` changed `src/content/people/candy.md`; no Actions run/status for that commit was retrievable, so the latest global MAIN production marker is not independently confirmed after it. This belongs to the other integrator and was left untouched.
 
 **WIKI — three paths changed.**
 - `src/data/character-bios-run245-photo-laila.ts` — added a structured Cast biography centered on the Lobby welcome, Gilli's quick handoff, and the three-round return.
