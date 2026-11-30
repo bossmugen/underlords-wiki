@@ -3351,13 +3351,11 @@
   {
     "id": "main-hq-rummy-courtroom-petty-crimes-cast-fold-run295",
     "finding": "Rummy's homethey_ Wall defense→prosecution reversal and Cookie's one-off `Rummy moments xD` wording folded into the existing WIKI Cast biography; MAIN already carries the fuller person-first story.",
-    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0345.md, hourly-findings-2026-08-25-0345.md, receipt-delta-2026-08-26-0345.md, open-questions-2026-08-25-0345.md, open-questions-2026-08-26-0345-delta.md",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0345.md, hourly-findings-2026-08-25-0345.md, open-questions-2026-08-25-0345.md",
     "source_candidate_files": [
       "site-candidates-2026-08-25-0345.md",
       "hourly-findings-2026-08-25-0345.md",
-      "receipt-delta-2026-08-26-0345.md",
-      "open-questions-2026-08-25-0345.md",
-      "open-questions-2026-08-26-0345-delta.md"
+      "open-questions-2026-08-25-0345.md"
     ],
     "source_receipt_ids": [
       "973671748769812510",
@@ -3384,16 +3382,48 @@
     "wiki_reader_commit": "aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0",
     "wiki_build_run": 46508734296,
     "wiki_build_job": 142165970670,
-    "wiki_pages_run": 46508734220,
-    "wiki_pages_build_job": 142166083363,
-    "wiki_pages_deploy_job": 142166511194,
-    "wiki_pages_report_job": 142166661396,
-    "wiki_pages_build_version": "aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0",
-    "wiki_pages_artifact_id": 15422585253,
+    "wiki_pages_run": 46509744764,
+    "wiki_pages_build_job": 142169532166,
+    "wiki_pages_deploy_job": 142169864552,
+    "wiki_pages_report_job": 142170090528,
+    "wiki_pages_build_version": "11c522a613e5e0978d32e61b12c6686caf80b2a2",
+    "wiki_pages_artifact_id": 15423205873,
     "wiki_pages_preview": false,
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
-    "verifiedAt": "2026-11-30T20:42:23Z",
-    "note": "WIKI-only narrative repair. Existing BLING expansion was already present. The Plague Inc. callback remains a probable connection pending its parent context; it was not rewritten as a confirmed spelling callback. The 2022 Rich parent behind `LEAVE RUMMY ALONE` also remains unresolved, so no intimacy label was added."
+    "verifiedAt": "2026-11-30T20:47:55Z",
+    "note": "WIKI-only narrative repair. MAIN already carries the richer person-first story. Existing BLING expansion was already present. `IMG_1535.png` remains source-blocked pending accessible, approved original bytes. The Plague Inc. line remains a probable contagion-joke mutation pending its parent context; it was not rewritten as a confirmed spelling callback. The 2022 Rich parent behind `LEAVE RUMMY ALONE` remains unresolved; no intimacy label was added.",
+    "source_files_read": [
+      "checkpoint.md",
+      "manifest.md",
+      "integration-state.md",
+      "site-candidates-2026-08-25-0345.md",
+      "hourly-findings-2026-08-25-0345.md",
+      "receipt-delta-2026-08-26-0345.md",
+      "open-questions-2026-08-25-0345.md",
+      "open-questions-2026-08-26-0345-delta.md"
+    ],
+    "source_blocked_assets": [
+      "IMG_1535.png"
+    ],
+    "wiki_reader_build_run": 46508734296,
+    "wiki_reader_build_job": 142165970670,
+    "wiki_reader_pages_run": 46508734220,
+    "wiki_reader_pages_build_job": 142166083363,
+    "wiki_reader_pages_deploy_job": 142166511194,
+    "wiki_reader_pages_report_job": 142166661396,
+    "wiki_reader_pages_build_version": "aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0",
+    "wiki_reader_pages_artifact_id": 15422585253,
+    "wiki_reader_pages_preview": false,
+    "wiki_verified_commit": "11c522a613e5e0978d32e61b12c6686caf80b2a2",
+    "wiki_metadata_build_run": 46509744919,
+    "wiki_metadata_build_job": 142169532565,
+    "wiki_metadata_pages_run": 46509744764,
+    "wiki_metadata_pages_build_job": 142169532166,
+    "wiki_metadata_pages_deploy_job": 142169864552,
+    "wiki_metadata_pages_report_job": 142170090528,
+    "wiki_metadata_pages_build_version": "11c522a613e5e0978d32e61b12c6686caf80b2a2",
+    "wiki_metadata_pages_artifact_id": 15423205873,
+    "wiki_metadata_pages_preview": false
   },
   {
     "id": "backroom-pass42-tae-sota-context-dignity-cast-fold-run295",

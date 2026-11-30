@@ -2913,3 +2913,9 @@ No consumed SHA advanced. No new WIKI Episode was warranted; MAIN narrative and 
 - Daycare: no cursor advance; `last_consumed_sha=null` because the historical one-time baseline remains incomplete.
 - No miner branch was merged. No new MAIN reader page was required; this was intentionally WIKI-only because the MAIN biography already carried the story while the WIKI Cast narrative was missing the two callbacks.
 
+## Run295 Rummy verification close — WIKI metadata commit
+
+- WIKI metadata/state commit `11c522a613e5e0978d32e61b12c6686caf80b2a2` passed Astro build run `46509744919`, job `142169532565` (662 HTML files; built-site audit passed with 26,833 internal references).
+- GitHub Pages run `46509744764` passed build job `142169532166`, deploy job `142169864552`, and report job `142170090528`; `preview=false`; exact `pages_build_version=11c522a613e5e0978d32e61b12c6686caf80b2a2`; artifact `15423205873`; live URL `https://bossmugen.github.io/underlords-wiki/`.
+- The Rummy ledger row now separates the Rummy-specific source candidates from other 03:45 receipt/open-question deltas that were read but concern Snow/shared-braincell/Mean Tree/Nelph. `IMG_1535.png` is separately source-blocked; the text-safe Cast repair remains published.
+
