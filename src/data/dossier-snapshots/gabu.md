@@ -184,62 +184,48 @@ tags:
 
 # Gabu
 
-Gabu is now one of UL's two Underbosses. She is Brazilian, ethnically Japanese, does taiko, and works in coding / technology. None of those facts need to be reverse-engineered into a personality. Her own archive gives a better progression: she remembers entering the group shy and language-conscious, then gradually becoming comfortable enough to be unmistakably herself inside it.
+Gabu is one of UL's two Underbosses. She's Brazilian, ethnically Japanese, plays taiko, and works in coding and technology. The title is the official part; the story is how a shy newcomer became one of the people everyone expects to know where the answer is.
 
-## The shy girl who learned to be dumdum
+## The shy girl who became dumdum
 
-In February 2022, Gabu looks backward at joining UL and says English had been a barrier for her. Anthos encouraged her, and Souta was one of the first people she talked to while both were newer. Gabu describes the change in her own vocabulary: she started shy and later became more **`dumdum`**.
+In February 2022, Gabu looked back at joining UL and said English had been a barrier. Anthos encouraged her, and Souta was one of the first people she talked to while they were both new. Gabu described the change in her own vocabulary: she started shy and later became more **`dumdum`**. That is a very Gabu way to announce that she had settled in.
 
-An earlier Wall exchange shows that she was already comfortable enough to play with the house's family arithmetic. On October 26, 2020, Rooks says `That is alabama`; Gabu quotes the line and answers `uwu dw look at me anthos and ansun`. She doesn't explain the diagram. She names herself, Anthos and Ansun, then lets the room fill in the rest.
+An earlier Wall exchange already catches her playing comfortably with the room's running family arithmetic. On October 26, 2020, Rooks says `That is alabama`; Gabu quotes the line and answers `uwu dw look at me anthos and ansun`. She drops herself, Anthos and Ansun into the same little diagram and lets everybody else run with it.
 
-That is the safest foundation for the bio because it is not somebody else assigning her an arc. Gabu is telling us that familiarity changed how much of herself she let the room see.
+Her account later appears as **`Drink water reminder`**. A love-language quiz gives Quality Time as her strongest result. She mentions a Bulbasaur plush; Souta says she is **`most likely a Bulbasaur nuff said`**, and Gilli eventually shortens the whole case to **`Gabu is bulbasaur`**. The plant frog has escaped private ownership. By then it belongs to the room too.
 
-The same year, QOTD starts filling in the social shorthand that follows her once that comfort exists. Her account is displayed as **`Drink water reminder`**. A love-language quiz gives Quality Time as her strongest result. She mentions a Bulbasaur plush; then the room keeps handing Bulbasaur back to her until it becomes a shared association rather than one private preference. Souta says she is **`most likely a Bulbasaur nuff said`**. Gilli eventually compresses the entire case into **`Gabu is bulbasaur`**.
+## The human behind the bot reminders
 
-None of that is a formal title. It is what happens when a person becomes familiar enough for the room to build shorthand around her.
+The Photoshoot contests had themes, submissions, judges, and eventually a little command manual with Gabu's fingerprints all over it. On August 9, 2021, a late entry arrived because submissions had not been formally closed. Gabu suggested asking Saber to remind the officers; Gilli answered **`I forget we have bot servants`**. By August 15 the close event was on the calendar, and by August 29 the judges had their own reminder. The bot had a shift. Somebody still had to watch the dates.
 
-## The reminder bot had a human babysitter
+FAMILY gave her the same job with a live deadline. Gabu set the close event `g5oay` for November 15, then moved that same event to November 19 on November 14. Anthos's public notice still carried the old date that morning; by November 18 it had the new one. Gabu moved the machinery while Anthos changed the instructions people saw. The door moved; the people walking toward it got the new address.
 
-The Photoshoot contests had themes, submissions, judges, and eventually a little command manual with Gabu's fingerprints all over it. By December 2021, she had pinned **`Photoshoot Event commands`**: reusable Saber reminders for opening a round, asking for example pictures, warning judges about deadlines, and closing submissions. August 9, 2021 is where the reminder job gets its punchline. A late Photoshoot entry arrived because submissions had not been formally closed; Gabu suggested asking Saber to remind the officers, and Gilli answered **`I forget we have bot servants`**. By August 15 the close event was on the calendar; by August 29 judges had their own reminder. Gabu did not need to be the bot's programmer to become the person making sure the contest's machinery worked.
+On December 2, Gabu scheduled a reminder for the December 6 opening. Saber returned an event starting on December 2 instead. **Twenty-three and a half seconds later**, Gabu corrected the date. Not a grand crisis: she saw the wrong day, fixed it, and kept going.
 
-Somebody had to remember when the pretty pictures were due, and apparently that somebody was Gabu.
+By December 22 she had pinned a reusable block headed **`Photoshoot Event commands`**: templates for opening submissions, asking for example pictures, warning judges about deadlines, closing the round, and posting results. The contest had a runbook, and the runbook still needed somebody to notice when the robot thought December 6 meant today. Gabu noticed.
 
-FAMILY had already tested the same skill with a live deadline. Gabu set the close object `g5oay` for November 15, then moved that same object to November 19 on November 14. Anthos's public notice was still on the old date that morning; by November 18 it carried the new one. Gabu changed the machine, Anthos changed the instructions people saw. The deadline moved without the event being rebuilt.
+The September FESTIVAL setup shows how she worked with other people. She first tried separate opening and closing events. Sye suggested making one event switch on and off instead; Gabu answered **`Ohhh yeahhh, I didn't think about that!! Tysm sye`** and adopted the cleaner plan. For FESTIVAL she test-fired the full **`SUBMISSIONS CLOSED`** banner through a disposable Saber event before scheduling the production closure. By SCARY, Saber itself posted the public close. Sota posted the public FESTIVAL close on September 24, four days after the scheduled bot close.
 
-On December 2 she scheduled a reminder for the December 6 opening. Saber promptly returned an event starting on December 2 instead. **Twenty-three and a half seconds later**, Gabu corrected the date. Not a grand crisis; just a woman who knew the calendar and refused to let the bot win. It is a particularly Gabu sort of competence: the work is practical, the correction is immediate, and most people only notice the machinery when it stops working. She maintained the reminders; that does not mean she programmed Saber.
+**Barrels became Broken Contests:** Snow's September 2020 Saber event `ic3gk1` was named `Barrels` after the cross-server barrel-collecting chore. On January 21, 2021, Gabu noticed the game no longer asked for barrels and renamed that same event **`Broken Contests`**. Members were still saying **`Rip barrels`** in July, while the replacement title kept appearing in bot alerts for years. The chore ended; the name stayed.
 
-**Photoshoot bot design review (September 2021):** Gabu initially set up separate opening and closing events. Sye suggested making one event switch on and off instead; Gabu answered **`Ohhh yeahhh, I didn't think about that!! Tysm sye`** and adopted the cleaner plan. For FESTIVAL she then test-fired the full `SUBMISSIONS CLOSED` banner through a disposable Saber event before scheduling a separate production closure. By SCARY, Saber itself posted the public close. Sota posted the public FESTIVAL close on September 24, four days after the scheduled bot close. The handoff between the two is still unexplained. **Receipts:** Sye `876635477782966353`, Gabu `876670397666439219`, test `887154953485955084`, production edit `887166930052579388`, public SCARY close `902240809565446245`. The exchange shows Gabu taking useful advice from Sye, not a formal handover or a claim that either woman authored the bot.
-
-**Barrels became Broken Contests (2020–2025):** Snow's September 2020 Saber event `ic3gk1` was originally named `Barrels`, after the cross-server barrel-collecting chore. On January 21, 2021, Gabu noticed the name was obsolete (`its not barrels anymore...`) and renamed **that same event object** `Broken Contests`. Members were still mourning `Rip barrels` in July, and the replacement title survived in bot alerts for years, including Gabu's 2023 QA checklist. The continuity is in the event ID, not an invented explanation for why contests were called *broken*. **Receipts:** `710670445157941249`, `758005502767661078`, `758005503531024434`, `801989422614315059`, `802000221223518269`, `802000222199742504`, `861309700079616050`, `861309851070365706` (BACKROOM `site-candidates-pass-04.md`).
-
-**Alert migration (April 17, 2023):** Gabu's pinned weekday checklist tested the ten-minute and start alerts before any Saber-to-Carl switch. `Broken Contests` and `Spank Mugs Booty` got the same pass/fail treatment as the ordinary event names. Receipt `1097737951720513546`. The titles were inherited house vocabulary, not proof of a new game mode.
-
-**Episode receipts:** `904887320279396372` (November judges reminder), `915994853228281897` / `915994854578864148` / `915994951878340658` / `915994952721395753` (December correction), `923268688151445544` (pinned command runbook).
+By April 2023, the same habit had expanded beyond Photoshoot. Gabu pinned **`Gabu's alerts check`** and worked through a full week of Saber reminders before attempting to replace the bot with Carl. **`Broken Contests`** and **`Spank Mugs Booty`** got the same pass/fail treatment as the ordinary event names. She was not letting the robot out of the garage until the alerts worked.
 
 ## Soft voice, sharp teeth
 
-In 2023, Gabu's own Mafia self-mythology still describes a quiet/shy werewolf. The protective line underneath it is much louder: **`hurt my family and imma eat you alive`**. The werewolf is fiction; the attachment is not appearing from nowhere. Elsewhere Woosung describes Gabu as somebody who validates feelings, gives advice, and makes people comfortable.
+In 2023 Mafia, Gabu cast herself as a quiet, shy werewolf. The protective line underneath was much louder: **`hurt my family and imma eat you alive`**. Elsewhere, Woosung describes her as somebody who validates feelings, gives advice, and makes people comfortable. She can be soft with somebody who needs it and absolutely feral on their behalf.
 
-The same year she chooses Pokémon as a world she would want to inhabit and, naturally, wants the biggest Bulbasaur. By this point the motif is reciprocal: Gabu uses it, peers use it, and everybody understands the reference without needing a biography card attached.
-
-This is also where the hydration joke makes more sense as character texture. `Drink water reminder` is not merely a funny nickname floating above an account. It sits beside repeated archive evidence of care being expressed in tiny practical forms: notice the person, remind them to eat or drink, make the room easier to be in.
+The **`Drink water reminder`** name fits that practical kind of care. Gabu notices when somebody needs an ordinary thing—food, water, reassurance—and makes it easier to get. She does not have to turn it into a speech.
 
 ## The sea animals she almost chose
 
-In October 2024, Gilli imagines Gabu working with sea animals. Gabu says she would have liked that and adds that she had wanted to go into the **`sea animal area`** before becoming a **`tech nerd`**.
-
-The coding career is separately confirmed. The marine-animal path stays as broad as she stated it: an earlier interest, not an invented degree or abandoned profession. It adds a useful piece of continuity to the person rather than trying to explain the Underboss role.
+In October 2024, Gilli imagines Gabu working with sea animals. Gabu says she would have liked that and that she had wanted to go into the **`sea animal area`** before becoming a **`tech nerd`**. Coding became her work; the sea-animal detour is still part of the person she was before it.
 
 ## Everybody followed Gabu
 
 During the 2026 favorite-memory QOTD, Oyasumi remembers Gabu as the person **`who knows all the answers`**. Mugen says they did the activity every day for years and still never learned the answers themselves because everybody simply followed Gabu. The next morning Gabu appears and says she had been very proud of her memory back then.
 
-That late recollection completes a much better arc than "coder becomes leader." Gabu remembers arriving unsure of her English and shy around the room. Years later the room remembers outsourcing certainty to her.
+The Underboss title fits the version of Gabu the room remembers: the woman who knew where the answer was, and whom everybody was happy to follow.
 
-Her current Underboss seat is locked canon, but the archive does not date the appointment from old role arrays. What it does show is the person becoming progressively easier for UL to rely on: first socially, then as part of the house's care language and technical life, and eventually in memory as the woman everyone followed because she already knew where the answer was.
+## Lobby — the paperwork came with uwu
 
-## Lobby — the paperwork came with uwu (September 9, 2021)
-
-Cen arrived to the standard IGN/club/age prompt. Gabu followed up herself with **`Heeya @Cen uwu`** and **`plsss tks!`**, then, once Cen answered, confirmed **`Role assigned`** and pointed them toward the server map. The person doing the routing was Gabu, not Dean. This is the practical version of her house-welcome style: get the access sorted, give the newcomer directions, and refuse to sound like a help-desk ticket while doing it.
-
-**Episode receipts:** Lobby messages `885628704556982332`, `885628789193838613`, `885629306565443674`. The role itself was not named in the exchange.
+Cen arrived to the standard IGN/club/age prompt. Gabu followed up herself with **`Heeya @Cen uwu`** and **`plsss tks!`**. Once Cen answered, she assigned the role and pointed them toward the server map. The access gets sorted, but it never sounds like a help-desk ticket. Gabu can do the paperwork and still make the door feel like somebody is home.
