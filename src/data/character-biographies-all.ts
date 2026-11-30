@@ -50,6 +50,7 @@ import * as noetherModule from "./character-biographies-noether";
 import * as nuienModule from "./character-biographies-nuien";
 import * as oyasumiModule from "./character-biographies-oyasumi";
 import * as pandaModule from "./character-biographies-panda";
+import * as qinMuModule from "./character-biographies-qin-mu";
 import * as plateletModule from "./character-biographies-platelets";
 import * as renModule from "./character-biographies-ren";
 import * as rithaModule from "./character-biographies-ritha";
@@ -139,7 +140,7 @@ const finishedNarrativeModules = [
   feliModule, feliRun38Module, genGreyModule, ghosttModule, gilliModule, hanModule, hishiroCoreModule,
   hyalunaModule, illienModule, kaedeModule, keyModule, kiroModule, lanModule, lillyModule, lillyRun1306Module, miaModule, miihiModule,
   momoModule, moonModule, mugenModule, nelphModule, nemoModule, newModule, nhouModule, nobuModule,
-  noetherModule, nuienModule, oyasumiModule, pandaModule, plateletModule, renModule, rithaModule,
+  noetherModule, nuienModule, oyasumiModule, pandaModule, qinMuModule, plateletModule, renModule, rithaModule,
   rooksModule, rummyModule, richModule, scarModule, shikiModule, shiyaxModule, snowModule, suzimasuModule, syeModule,
   tenModule, tofuModule, tonyTonyChopperModule, xephyModule, yassrModule, yelikModule, yumiModule, zeppModule, zyrcantModule,
   run40Module,

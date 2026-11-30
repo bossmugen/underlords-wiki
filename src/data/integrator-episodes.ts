@@ -2,6 +2,15 @@ import type { Episode } from "./wiki";
 
 export const integratedEpisodes: Episode[] = [
   {
+    id: "yoza-lobby-to-stalker-2021",
+    title: "Twenty-One Minutes from Lobby to STALKER",
+    season: "2021",
+    date: "June 25 – July 7, 2021",
+    kind: "Episode / Lobby / Photo Submissions / arrival and return",
+    logline: "On June 25, 2021, Qin-Mu introduced themself in Lobby as YozoraYagami (858213570532737044). Mugen asked Over 18 or nah, got 24, welcomed Yo, assigned an unnamed server role, and pointed them to the Discord tour (858213623759765514, 858213646202044447, 858214084313612319). Twenty-one minutes and fourteen seconds after the welcome bot, Qin-Mu posted a STALKER submission (858218763420827658). Twelve days later, the same account returned for WALTZ and captioned the entry Yoza and @Akariel (862475078327336980, 862475248473210940).",
+    cast: ["Yoza", "Mugen", "Akariel"]
+  },
+  {
     id: "sewer-ten-photoshoot-morning-2021",
     title: "The Server 10 Poster Meeting Became Sewer Ten Before Breakfast.",
     season: "2021",

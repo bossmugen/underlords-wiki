@@ -2,6 +2,7 @@ import { allCharacters, castGroups, characterById } from "./cast";
 import type { Character } from "./wiki";
 
 type ExtendedCharacter = Character & {
+  stableDiscordIds?: string[];
   claims?: string[];
   antiFanon?: string[];
 };
@@ -15,54 +16,54 @@ const qinMuIndex = allCharacters.findIndex((character) => character.id === qinMu
 
 const qinMuCharacter: ExtendedCharacter = {
   id: qinMuId,
-  name: "Qin-Mu",
-  aliases: ["yoza6592", "Yoza", "YozoraYagami"],
+  name: "Yoza",
+  aliases: ["Qin-Mu", "yoza6592", "YozoraYagami"],
   billing: "legacy",
-  role: "Archive-era Louvre / Where Winds Meet cast",
-  era: "Dragon Raja era–2025+",
+  role: "Archive-era participant",
+  era: "2021–2025+",
   logline:
-    "Qin-Mu can be gone long enough to talk about the `OG dragon Raja days` and still come back with the logistics and the feeling in the same sentence: `I need a guild lol I miss you guys`. The game changes; the social address does not.",
+    "Yoza got from Mugen's Lobby welcome to STALKER in twenty-one minutes, returned for WALTZ with Akariel, and years later came back asking where the Where Winds Meet guild was.",
   tags: [
-    "Archive cast",
-    "Louvre",
-    "Where Winds Meet",
-    "Return",
-    "Cross-game continuity",
+    "Photoshoot",
     "STALKER",
     "WALTZ",
+    "Where Winds Meet",
+    "Returns",
+    "Archive cast",
     "Petty Crimes",
   ],
+  stableDiscordIds: ["489482344869396490"],
   relationships: [
     {
-      name: "Akariel / Zyrcant",
-      note: "Qin-Mu captioned the July 7, 2021 WALTZ submission `Yoza and @Akariel™`. This names a Photoshoot pairing, not a romantic relationship.",
+      name: "Akariel",
+      note: "Yoza's July 7, 2021 WALTZ caption names Akariel as the partner in the entry.",
+      href: "/characters/akariel",
     },
     {
       name: "Mugen",
       note:
-        "Qin-Mu's 2025 Where Winds Meet return is low-ceremony and practical: `I need a guild lol I miss you guys`; Mugen answers `We have an Underlords guild yes 😄.` The exchange reads like an open return path, not proof they stayed continuously close while Qin-Mu was away.",
+        "Mugen welcomed Yoza as Yo in June 2021; in December 2025 she answered the Where Winds Meet guild question with a simple yes. Four years apart, same front door.",
       href: "/characters/mugen",
     },
   ],
   quotes: [
+    "Yoza and @Akariel™",
     "I need a guild lol I miss you guys",
-    "OG dragon Raja days",
   ],
   claims: [
-    "On June 25, 2021 Qin-Mu introduced themself as YozoraYagami in the Lobby. Mugen asked whether they were over 18, called them Yo, and assigned an unnamed Discord role. Backroom Pass 57: Lobby messages 858213570532737044 and 858214084313612319.",
-    "Qin-Mu posted a STALKER Photoshoot attachment on June 25, 2021, 21 minutes and 14 seconds after the welcome bot. Backroom Pass 57: submission 858218763420827658. Image contents and authorship are uninspected.",
-    "On July 7, 2021 Qin-Mu returned with a WALTZ submission captioned `Yoza and @Akariel™`. Backroom Pass 57: messages 862475078327336980 and 862475248473210940.",
-    "The assigned Qin-Mu archive body currently contains 85 messages across Louvre and Where Winds Meet, with 55 media-bearing posting events; those media events establish POSTED BY Qin-Mu's stable account unless stronger object-level attribution exists.",
-    "On 2025-12-21 Qin-Mu framed a Where Winds Meet guild request with `I miss you guys`, making the surviving return scene explicitly social rather than simple game-shopping nostalgia.",
-    "Mugen's immediate answer that an Underlords guild already existed supports a modest open-door / re-entry lane without requiring a formal reintroduction in the surviving exchange.",
+    "Stable Discord account 489482344869396490 appears as Qin-Mu / yoza6592 and introduced itself as YozoraYagami in the June 25, 2021 Lobby exchange. Mugen asked Over 18 or nah; the answer was 24; she called them Yo, assigned an unnamed Discord role, and pointed them to the tour. Receipts 858213570532737044, 858213623759765514, 858213646202044447, 858214084313612319.",
+    "Qin-Mu posted a STALKER Photoshoot submission on June 25, 2021, 21 minutes and 14 seconds after the welcome-bot message. Receipt 858218763420827658; attachment 858218762905059338.",
+    "On July 7, 2021, Qin-Mu returned for WALTZ and captioned the pairing Yoza and @Akariel™. Receipts 862475078327336980 and 862475248473210940.",
+    "The assigned Qin-Mu archive body contains 85 staged rows across Louvre and Where Winds Meet, with 55 media-bearing posting events; these are posting events, not 55 attributed artworks.",
+    "On December 21, 2025, Yoza asked whether UL had a Where Winds Meet branch, said I need a guild lol I miss you guys, and Mugen answered We have an Underlords guild yes.",
   ],
   antiFanon: [
-    "The 2021 Lobby sequence does not establish in-game Underlords membership, a Staff appointment, or the name of the assigned Discord role.",
-    "The STALKER and WALTZ attachments are uninspected: POSTED BY does not imply MADE BY, CAPTURED BY, or FEATURING. The WALTZ pairing does not establish romance.",
-    "The 2025 exchange does not establish a formal UL rejoin date, uninterrupted contact, continuous closeness, or a four-year relationship chronology.",
-    "`OG dragon Raja days` is remembered-era language, not an origin certificate for when Qin-Mu first met UL.",
-    "Fifty-five media-bearing posts are not fifty-five Qin-Mu artworks. POSTED BY does not become MADE BY, CAPTURED BY, or FEATURING without object-level support.",
-    "The Where Winds Meet exchange does not establish a UL governance role, appointment chronology, or permanent main-game preference.",
+    "Akariel and Zyrcant are separate people. Do not transfer Akariel, Akariel™, or akariel_star identity/material to Zyrcant.",
+    "The 2021 Lobby exchange does not establish in-game Underlords membership, a Staff appointment, or the name of the assigned Discord role.",
+    "The STALKER and WALTZ attachments remain uninspected. POSTED BY does not establish MADE BY, CAPTURED BY, or FEATURING.",
+    "The WALTZ caption names a Photoshoot partner; do not turn it into a literal romance claim.",
+    "The 2025 exchange does not establish a formal UL rejoin date, uninterrupted contact, or continuous closeness during the gap.",
+    "OG dragon Raja days is remembered-era language, not an origin date for when Yoza first met UL.",
   ],
 };
 
@@ -73,6 +74,7 @@ if (qinMuIndex >= 0) {
     ...qinMuCharacter,
     aliases: appendUnique(current.aliases, qinMuCharacter.aliases ?? []),
     tags: appendUnique(current.tags, qinMuCharacter.tags ?? []),
+    stableDiscordIds: appendUnique(current.stableDiscordIds, qinMuCharacter.stableDiscordIds ?? []),
     quotes: appendUnique(current.quotes, qinMuCharacter.quotes ?? []),
     claims: appendUnique(current.claims, qinMuCharacter.claims ?? []),
     antiFanon: appendUnique(current.antiFanon, qinMuCharacter.antiFanon ?? []),
