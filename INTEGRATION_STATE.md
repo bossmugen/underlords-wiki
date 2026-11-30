@@ -2114,7 +2114,7 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - MAIN full census: 138 remote refs; 30 miner branches (26 slash-style, 4 hyphen-style); 0 missing entries, 0 stale `last_seen_sha`, 0 new refs, 0 advanced miner HEADs.
 - Persisted status distribution after this run: 19 `pending_review`, 5 `review_overdue`, 3 `recovery_reviewed_current`, 2 `pending_publication_delegated`, 1 `source_blocked_reviewed_current`.
 - Overdue branches: `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/main-hq-hourly`, `archive-miner-photo-submissions-2021`.
-- Main census/consumption state is in `bossmugen/underlords/archive-intake/INTEGRATOR_BRANCH_STATE.json`. Run260 census/consumption commit: `6c82c2d3b9546ef8b11c315261da6dcb2ccadd88`; receipt-reference correction: `d09a3eaeedd1d6b01f1837607ed198cc000cd805`.
+- Main census/consumption state is in `bossmugen/underlords/archive-intake/INTEGRATOR_BRANCH_STATE.json`. Run260 census/consumption commit: `6c82c2d3b9546ef8b11c315261da6dcb2ccadd88`; receipt-reference correction: `d09a3eaeedd1d6b01f1837607ed198cc000cd805`; final MAIN state/inventory sync: `800671ecb6c244e2c73fe9cb546aa394f0063021`.
 
 ### Assigned Photo Submissions family
 
@@ -2135,8 +2135,8 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 
 ### Verification and consumption
 
-- MAIN latest successful production workflow: `46387604131`, live commit `1afc9487a8cf511ed6a93155e959665555f5fca4`. MAIN master changes since that live commit are limited to `archive-intake/` operational files; no Cloudflare reader deployment was needed.
-- WIKI pre-state-update main head: `187fc4d83168237384b6d261f87709fa795fa1e4`. Build `46410268629` succeeded; Pages deployment `46410268664` succeeded, including the `Deploy to GitHub Pages` job. This build contains the checked WIKI Episodes and Cast pages. Exact Pages `pages_build_version` marker was not independently exposed by the connector for this run.
-- WIKI reader paths edited: none. The current WIKI state/ledger update is operational only and will be validated by its own Actions run.
+- MAIN latest successful production workflow: `46411089061`, exact live commit `76da09c4bbcb4edb5f9ea0cf0a59c50275495ce1`. Current MAIN master `800671ecb6c244e2c73fe9cb546aa394f0063021` differs from that live reader commit only in `archive-intake/` state/inventory files; no further Cloudflare reader deployment was needed.
+- WIKI verified reader head: `88efb26a67eb323bbb46a5b6dec8accaac82ea65`. Build `46411286081` succeeded; Pages deployment `46411286084` succeeded. This deployed build includes the concurrent Wall Episode logline cleanup from `187fc4d83168237384b6d261f87709fa795fa1e4` and the Run260 operational state/ledger. Exact Pages `pages_build_version` marker was not independently exposed by the connector for this run.
+- WIKI reader paths edited by this Photo owner: none. Concurrent WIKI commit `187fc4d83168237384b6d261f87709fa795fa1e4` trimmed archive-report caveats from `src/data/integrator-episodes-wall-20260829.ts#wall-shame-worthfull-history`; that reader edit was built/deployed in the successful `88efb26a67eb323bbb46a5b6dec8accaac82ea65` workflow above. The Run260 Photo change here is operational state/ledger only.
 - Photo `last_consumed_sha` remains `d45d441feca0110e9495f49b13df9666982bb45c`; the family remains `pending_publication` / `review_overdue`, not exhausted.
 
