@@ -3095,5 +3095,78 @@
     "wiki_pages_artifact_id": 15408308275,
     "wiki_pages_preview": false,
     "wiki_metadata_fix_commit": "9a7cc809ef00d711ba55df35f334ae1ad0ea9e63"
+  },
+  {
+    "id": "backroom-pass27-ghoulie-panda-cast-relationship-run286",
+    "family": "BACKROOM",
+    "finding": "Added reciprocal Cast relationship links and lived relationship notes for Ghoulie/Panda. MAIN already carries the person-first scene; WIKI already had the September self-filing Episode and Panda-side receipt claim, but the reciprocal Cast relationship graph and Ghoulie's side of the dossier were incomplete. Restored the orphan Tofu receipt-claim text heading in the Baby Lyssa dossier.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-27.md"
+    ],
+    "receipt_ids": [
+      "850529949764419614",
+      "850530007591026738",
+      "862431231978766367",
+      "862431406012629042",
+      "862431450477494282",
+      "862431535348449300",
+      "862431599744385064",
+      "885359004728049695",
+      "885359019974340638",
+      "885359256193364009",
+      "885359294772555817",
+      "885363732761423932"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/baby-lyssa/",
+      "/characters/panda/"
+    ],
+    "files": [
+      "src/data/cast.ts",
+      "src/data/cast-run1628-backroom-ghoulie-panda.ts",
+      "src/data/dossier-snapshots/baby-lyssa.md",
+      "src/data/dossier-snapshots/panda.md"
+    ],
+    "mainReaderStatus": "already_present_no_reader_change",
+    "mainReaderPaths": [
+      "src/content/people/baby-lyssa.md",
+      "src/content/people/panda.md"
+    ],
+    "mainLiveCommit": "a6461aa655c8f0a79f98de013c74f98292f9262d",
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainProductionRun": 46482392216,
+    "mainProductionJob": 142072892275,
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderPathsChanged": [
+      "src/data/cast.ts",
+      "src/data/cast-run1628-backroom-ghoulie-panda.ts",
+      "src/data/dossier-snapshots/baby-lyssa.md",
+      "src/data/dossier-snapshots/panda.md"
+    ],
+    "wikiReaderCommit": "ef9d8c70943b6bf5cfae596b32330b0603aff6b5",
+    "wikiBuildRun": 46486681008,
+    "wikiBuildJob": 142088005645,
+    "wikiBuildStatus": "success",
+    "wikiBuildPages": 662,
+    "wikiInternalReferencesAudited": 26833,
+    "wikiAuditWarnings": [
+      "/characters/key",
+      "/characters/torr"
+    ],
+    "wikiPagesStatus": "success",
+    "wikiPreviewStatus": "success",
+    "wikiPagesBuildVersion": "ef9d8c70943b6bf5cfae596b32330b0603aff6b5",
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-30T18:40:00Z",
+    "note": "WIKI-only relationship-graph repair because MAIN already has the richer person-first story. The active Cast now links Ghoulie ↔ Panda with a note describing the June return greeting, July kitchen/dishes blame-shift, and September self-filing callback. The WIKI dossier snapshots now cross-link both people; Baby Lyssa's June/July claim was added and the orphan Tofu metadata block was restored to a text-bearing claim. Existing Wall self-filing Episode was reused; no duplicate Episode or copied MAIN prose. The three Tofu attachment binaries remain uninspected and are not described. Domestic-comedy language is not literal cohabitation, romance, or family status. The WIKI build's two existing site-audit warnings are the orphan routes /characters/key and /characters/torr, unrelated to these changes. Pages status wiki-preview=success is attached to the exact reader commit; the Pages workflow's separate run ID/artifact ID was not surfaced by the status connector."
   }
 ]
