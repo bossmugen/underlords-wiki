@@ -2970,6 +2970,17 @@
         "status": "source_blocked",
         "reason": "The exact archived binary is absent from the archive-miner branch tree and remains uninspected; no visual description or image was published. Text-safe scene copy is integrated."
       }
-    ]
+    ],
+    "wiki_media_status_commit": "80f659ab13eb521a7a84e050fef8717dc84f77cb",
+    "wiki_media_status_build_run": 46471827075,
+    "wiki_media_status_build_job": 142035430165,
+    "wiki_media_status_build_status": "success",
+    "wiki_media_status_pages_run": 46471827074,
+    "wiki_media_status_deploy_job": 142035714052,
+    "wiki_media_status_report_job": 142035869306,
+    "wiki_media_status_pages_build_version": "80f659ab13eb521a7a84e050fef8717dc84f77cb",
+    "wiki_media_status_pages_preview": false,
+    "wiki_media_status_artifact_id": 15404355652,
+    "wiki_media_status_verifiedAt": "2026-11-30T17:19:21Z"
   }
 ]
