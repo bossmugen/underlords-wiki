@@ -3770,5 +3770,44 @@
     "readerVerifiedAt": "2026-11-30T22:00:07Z",
     "verifiedAt": "2026-11-30T22:00:07Z",
     "notes": "This entry marks only the WIKI side: the structured Episode already existed and its file blob is unchanged from verified reader commit 45c76c2c53ae83679bb2a170fcc9febeae174f05 (Build 46520945129; Pages 46520944961; preview=false; artifact 15426816868). The current WIKI main still contains the same Episode. The concurrent WIKI reader commit ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb was separately verified by Run301 Build 46525086648 and Pages 46525086813, artifact 15429600769. No WIKI reader edit or duplicate prose by this integration run. MAIN has a new person-first paragraph in Anthos's biography, but remains pending verification until exact Cloudflare production commit/build is confirmed. The speaker label Rich/Ricochet remains unresolved; no identity is assigned."
+  },
+  {
+    "id": "backroom-pass40-rich-dead-account-visual-source-blocked-run301",
+    "family": "BACKROOM",
+    "finding": "Xuseio posted three images tagging Rich, Mugen, and Ren; Mugen replied that she only did 'this' to dead accounts and thought Rich was not coming back. The exact action remains inside uninspected images.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-40.md"
+    ],
+    "source_receipt_ids": [
+      "1089078883174862900",
+      "1089207785553661986"
+    ],
+    "media_attachment_ids": [
+      "1089078882428276846",
+      "1089078882742833172",
+      "1089078883019665468"
+    ],
+    "media_file_names": [
+      "IMG_2016-4b11b855eff6663e.png",
+      "IMG_2017-bd7cd6c3a53258fb.png",
+      "IMG_2018-25e34d66b4d7edcc.png"
+    ],
+    "status": "source_blocked_uninspected",
+    "clearance": "PUBLIC",
+    "publicRoutes": [],
+    "files": [],
+    "main_reader_status": "source_blocked_uninspected_binary",
+    "wiki_reader_status": "source_blocked_uninspected_binary",
+    "attachment_ids": [
+      "1089078882428276846",
+      "1089078882742833172",
+      "1089078883019665468"
+    ],
+    "notes": "Pass40 visual-only subcandidate. Xuseio posted the images; Mugen replied with the text, but the action denoted by 'this' remains unresolved. The exact binaries are not present in the accessible handoff. Do not describe pixels, claim Mugen cleared inventory, or infer the prank/mechanic. This hold does not block the separate text-safe Tumbleweed candidate."
   }
 ]
