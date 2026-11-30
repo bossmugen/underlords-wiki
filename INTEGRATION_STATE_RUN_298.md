@@ -29,3 +29,16 @@ Club-Only 2021–2026 and 2020: current consumed HEADs rechecked; no new delta; 
 Reader paths changed: none. The current pre-write WIKI main build 46512831210/job 142180435715 and Pages deploy 46512831394 (deploy job 142180808810, report job 142180986177) succeeded. This commit updates only INTEGRATION_STATE.md and ops/site-integration-ledger.json plus this report.
 
 Consumed SHA updates: none. Photo remains d45d441feca0110e9495f49b13df9666982bb45c. No WIKI-only publication this run.
+
+
+### Run298 final verification follow-up
+
+Verified: 2026-11-30T21:19:11.152Z
+
+MAIN metadata/report commit 9021375219bc670b300dc29e9d8c39347feb36a2 passed UL Production Build + Deploy run 46514967999/job 142187970551: exact-master checkout, Verify, Astro build, Cloudflare deploy, and exact live-marker confirmation all succeeded.
+
+WIKI metadata/report commit cf0ac7f1702194551926f5f700701ff25d0cd745 passed Build Underlords Wiki run 46515097823 and Pages deploy run 46515098029. The wiki-build and wiki-preview commit statuses are success; the GitHub Pages deployment step completed successfully.
+
+Neither surface changed reader-facing files. These commits updated integration state, ledgers, and reports only. Photo remains pending_publication with two aggregate handoffs open and no consumed-SHA advance.
+
+MAIN has since received a second state/report-only verification record commit ba71924217afef3d34726615b3725688f39a0869; its exact-master production workflow is being verified separately.
