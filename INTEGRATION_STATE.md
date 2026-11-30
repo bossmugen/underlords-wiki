@@ -2068,3 +2068,29 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - Consumption updates: Meems `last_consumed_sha` advanced to `1f0d773ef881dd5b3fb31e82e8701a2678c8675d` after complete review; Photo remains at `d45d441feca0110e9495f49b13df9666982bb45c` with no advance; Club-Only 2021–2026 and 2020 cursors remain at their current heads.
 - Branch-state counts after this review: 20 `pending_review`, 5 `review_overdue` (including Photo), 3 `recovery_reviewed_current`, 1 `source_blocked_reviewed_current`, and 1 `pending_publication_delegated`.
 - Publication is intentionally limited to the operational waiting inventory; no new public reader content was published on either surface.
+
+---
+
+## Run259 — 2026-11-30: Main HQ Wall opening / Ren’s capture habit
+
+### Assigned family and source
+
+- Source branch: `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`.
+- Candidate: `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-2045.md` (Wall opening, Hall of Fame / Wall of Shame framing, and the 2021 Fame audit), with `receipt-delta-2026-08-25-2045.md`.
+- Receipts: `746933977511624736`, `746937809880875018`, `746937826645639209`, `747910237121413300`, `747910257187094629`, `890248339898134548`, `890248638931038258`, `890248742769406003`, `890249377589907466`, `890249410246766693`, `927030617122701352`.
+
+### Cross-surface disposition
+
+- MAIN already has the opening and dual-purpose Wall framing in `src/pages/archive/wall.astro` / `src/lib/wall-archive-exhibits.ts`; `src/content/people/ren.md` already carries the Hall-of-Fame and People’s-history read. No MAIN reader edit was needed.
+- WIKI was missing the opening exchange from Ren’s visible Cast dossier, and the existing Wall history Episode started later. Updated `src/data/dossier-snapshots/ren.md` with the Mugen→Ren tag, Rooks thanking her for saving the material, Ren’s Hall-of-Fame / Wall-of-Shame double vision, and a link to the existing Episode. Extended `src/data/integrator-episodes-wall-20260829.ts#wall-shame-worthfull-history` with the opening and 2021 Fame audit; added Mugen, Rooks, Marian, Gilli, and Eos to the cast. No duplicate Episode was created.
+- Reader commit: `55c926e90a039cefba5d0231630b1aa9563eacd9`. Build run `46409627884` succeeded (658 pages; built-site audit 26,658 internal references; `/episodes/wall-shame-worthfull-history/` emitted). Pages deploy run `46409627926` succeeded; deploy log records `preview=false` and `pages_build_version=55c926e90a039cefba5d0231630b1aa9563eacd9`. This is the current live GitHub Pages build for the WIKI.
+
+### Backlog remains open
+
+- The family is **not consumed**. Current file-level backlog remains August Reunion **26/27** and Main HQ **22/47**; distinct accepted A/B candidate remainder is still **unknown / not certified / not zero**. This item is one disposition inside a larger candidate file and does not close the family.
+- Held: Gabu Health Mafia’s exact speaker chain remains unresolved; the Mugen/Sye Plutonian candidate still lacks the exact January 2024 message ID. No private or uninspected attachment content was published.
+- Selected duplicate checks found Alkey’s bag-cart scene, Akuma/Matsu/Seb identity spine, Moon’s friend-shaped wildlife, Key/Woohyuk, Tae’s search crash, Noether/HamitteY, Nhou’s coffee-enema callback, Gilli/Spicy Hotpot, and Nobu’s nube already represented on the relevant surfaces; none was duplicated.
+
+### Additional anti-starvation review
+
+- `archive-miner/all-characters-hr-20260828`: checkpoint-first partial review through Run109 plus the current findings, receipts, rabbit holes, site-candidates, coverage, exhaustion, and manifest handoffs. The current checkpoint/exhaustion ledger says 100/100 non-Mugen person files are exhausted at the current archive boundary and no new A/B reader change is ready. The manifest still says 90 non-Mugen characters; this stale-count contradiction is recorded and not silently reconciled. The branch has 1,209 commits since merge-base and many intake handoffs remain outside this limited review, so its consumed SHA is not advanced; it remains `review_overdue`.

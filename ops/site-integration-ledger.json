@@ -2064,5 +2064,54 @@
     "publicRoutes": [],
     "files": [],
     "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits."
+  },
+  {
+    "id": "main-hq-wall-origin-ren-person-first-run259",
+    "status": "integrated_verified",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-2045.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-2045.md"
+    ],
+    "receipt_ids": [
+      "746933977511624736",
+      "746937809880875018",
+      "746937826645639209",
+      "747910237121413300",
+      "747910257187094629",
+      "890248339898134548",
+      "890248638931038258",
+      "890248742769406003",
+      "890249377589907466",
+      "890249410246766693",
+      "927030617122701352"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/ren.md",
+      "src/data/integrator-episodes-wall-20260829.ts"
+    ],
+    "main_reader_paths_checked": [
+      "src/pages/archive/wall.astro",
+      "src/lib/wall-archive-exhibits.ts",
+      "src/content/people/ren.md"
+    ],
+    "main_reader_status": "already_reader_covered_no_edit",
+    "reader_commit": "55c926e90a039cefba5d0231630b1aa9563eacd9",
+    "reader_build_run_id": 46409627884,
+    "reader_build_job_id": 141816848686,
+    "reader_pages_run_id": 46409627926,
+    "reader_deploy_job_id": 141817080437,
+    "reader_report_job_id": 141817214143,
+    "latest_pages_build_version": "55c926e90a039cefba5d0231630b1aa9563eacd9",
+    "latest_build_run_id": 46409627884,
+    "latest_build_job_id": 141816848686,
+    "latest_pages_run_id": 46409627926,
+    "latest_deploy_job_id": 141817080437,
+    "latest_report_job_id": 141817214143,
+    "artifact_id": 15372564282,
+    "verified_at": "2026-11-30T11:29:05Z",
+    "notes": "WIKI-only person-first repair. MAIN already publishes the Wall opening and dual Hall-of-Fame/Wall-of-Shame framing in src/lib/wall-archive-exhibits.ts and src/pages/archive/wall.astro; Ren's MAIN bio already carries the Hall-of-Fame/People's-history read. WIKI Ren dossier had the summary but omitted the opening exchange: Mugen tags Ren, then Rooks thanks her for saving the material. Added that lived handoff and linked the existing Wall arc. Extended the existing wall-shame-worthfull-history Episode with the opening, the 2021 Fame audit, and the additional participants rather than creating a duplicate Episode. Build succeeded: 658 pages, built-site audit 26,658 internal references, including /episodes/wall-shame-worthfull-history/. Pages deployment succeeded with preview=false and pages_build_version exactly equal to reader_commit. No attachment contents were inferred; POSTED BY, MADE BY, CAPTURED BY, and FEATURING remain distinct."
   }
 ]
