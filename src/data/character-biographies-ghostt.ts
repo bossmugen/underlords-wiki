@@ -41,7 +41,7 @@ export const ghosttNarrativeCharacterBios: Record<string, CharacterNarrative> = 
         paragraphs: [
           "Ghostt's compact Wall voice is still real; it is simply no longer the whole biography. On March 23 Ghostt drops `It’s a conspiracy` and follows ten seconds later with a sipping emote. The line has no safe solved referent and does not need one. It is a complete little defense frame with no interest in becoming a serious allegation.",
           "September produces `Gilli really said I say this everyday` followed by two digital table flips. The missing exhibit stays missing. Gilli's alleged characterization does not become fact merely because Ghostt reports being called out by it. What matters for the dossier is the response style: Ghostt can be publicly accused of repetition and answer by overturning the furniture in emote form instead of filing a rebuttal.",
-          "October moves the same economy into Photo Submissions. Ghostt posts an image with only two shrug emotes and receives seven `wowghost` reactions. The image itself remains visually uninspected, so POSTED BY is the safe attribution and the wiki leaves creator, capturer and subjects alone. Socially, though, the scene is legible: Ghostt can hand the room very little caption and trust the room to know how to react."
+          "October moves the same economy into Photo Submissions. Ghostt's October 5 NightLife entry is image-only; two weeks later, Scary gets the two-piece custom-emoji shrug `:worryShrug1::worryShrug2:`. Seven `wowghost` reactions turn the little shrug into a call-and-response. No explanatory sentence, no dramatic speech: Ghostt gives the room a tiny cue and lets the room finish the joke."
         ]
       },
       {
