@@ -52,3 +52,23 @@ The WIKI family stays open. Do not advance the Photo miner's consumed SHA or dec
 - Club-Only 2021–2026 and Club-Only 2020 checkpoints were also reviewed for recovery continuity; both heads equal their consumed frontiers. No raw archives were re-mined.
 - No new finding was integrated; all reviewed material already has its canonical owner.
 - MAIN owns the person-first story and event prose; WIKI owns the structured Cast/Episode references. No one-surface-only publication was needed.
+
+
+## Exact candidate receipt crosswalk
+
+| Source candidate | Receipt IDs |
+|---|---|
+| `site-candidate-2026-08-27-0010-early-repeat-entry-context.md` — LEXI | `798420116374552596`, `798420201569517598`, `798420225716518932`, `798420339910377504`, `798420570072416277`, `805668415489835008`, `811621070733049886`, `818519188774977577` |
+| Same candidate — Laila | `800197411184050256`, `800197418440327239`, `805686930972737556`, `812055517882613810`, `818481503155650623` |
+| Same candidate — Miihi | `769955396320231434`, `769955774154801173`, `769955847752777728`, `805842449753833482`, `812025598058561578`, `819449931655807026` |
+| `site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md` | `800632487029112863`, `800632681950871552`, `800632847504769055`, `819966871330750494` |
+| `site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md` — Lena | `811307210042638386`, `811307380625244212`, `819661719185129504` |
+| Same candidate — Tamika | `819092697377013790`, `819094043824619540`, `819094231175266315`, `820766022272811008` |
+| Same candidate — Crystalia | `808952044291227658`, `808952593152999434`, `812217820729311255` |
+| `site-candidate-2026-08-26-2110-photoshoot-event-commands.md` — Gabu/Saber | `904887320279396372`, `904887320883396658`, `915994853228281897`, `915994854578864148`, `915994951878340658`, `915994952721395753`, `923268688151445544` |
+| `site-candidate-2026-08-26-2110-schedule-revisions-crosscheck.md` — Stalker / Family | `858794516618149937`, `910920971366588527` |
+| `site-candidate-2026-08-26-2210-nhou-self-poop-reaction.md` | `812921630560092200` |
+| `site-candidates.md` — July tips-lane pointer / January poster invitation | `862299611249770507`, `795646309440815114` |
+| `site-candidates-hourly.md` — unrecovered Discord reply parents | `835940038549569627`, `872535327926009928` |
+
+The receipt IDs above support already-published text or explicitly held context. They do not create a new publication candidate or close the two aggregate handoffs.
