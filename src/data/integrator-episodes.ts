@@ -287,6 +287,15 @@ export const integratedEpisodes: Episode[] = [
   },
 
   {
+    id: "tae-roach-sacrifice-2021",
+    title: "Tae Was Sacrificed to the Roaches. The Report Was One Line.",
+    season: "2021",
+    date: "July 30, 2021",
+    kind: "Wall / roach vocabulary / casualty report",
+    logline: "Anthos posted `tae got sacrificed by roaches` (870839877246275625). The word `sacrificed` makes Tae sound less like a participant who lost than tribute offered to the infestation. The house's roach vocabulary gets a named casualty; the Wall receives a verdict, not a play-by-play.",
+    cast: ["Tae", "Anthos"]
+  },
+  {
     id: "torr-table-kun-2023",
     title: "Torr Moved Into Table-kun. Four People Just Stared.",
     season: "2023",

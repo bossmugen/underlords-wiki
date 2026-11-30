@@ -18,6 +18,13 @@ claims:
       - label: "Backroom Pass 35 · Wall · messages 866784597924904995, 866784631663099914, 866784675677732864"
         href: "/channels/wall"
     note: "Ren explicitly called Tae bestie. The actual pickup lines and any attachment content are not reconstructed; the exchange is a playful publication dare, not a literal romance claim."
+  - text: "On July 30, 2021, Anthos posted `tae got sacrificed by roaches`, naming Tae as a casualty in UL's roach vocabulary."
+    evidence: "archive-confirmed"
+    date: "2021-07-30"
+    sources:
+      - label: "Wall · Anthos · message 870839877246275625"
+        href: "/gags"
+    note: "Backroom Pass 35; attachment 870839877002993684 remains uninspected, so no image content or game mechanics are assigned."
   - text: "On July 12, 2021, Ansun treated Tae saying \u0060fuck\u0060 as a mock dated Wall offense; on May 10, 2022, Rummy included Tae among plausible contenders in a joking Shame ranking alongside Panda. Tae defended Rummy with \u0060LEAVE RUMMY ALONE\u0060 and \u0060she’s trying her hardest you goofs\u0060, then reacted to Ren’s later post with \u0060BEUH\u0060, \u0060I DIDNT MEAN YOUR MOM\u0060, \u0060YOUR MOM COOL\u0060, \u0060yk what\u0060, and \u0060fuck you\u0060."
     evidence: "archive-confirmed"
     date: "2021-07-12 – 2022-05-10"
@@ -109,6 +116,7 @@ antiFanon:
   - "Tae's October 2021 Slice old-photo post is self-presentation evidence, not permission to infer when the photo was taken, who else appears in it, or a broader attitude toward every old photo."
   - "The 2024 Rich scene is voice-channel sidecar text, not a transcript of the spoken call, and does not establish a formal event or hosting role."
   - "Ren's May 10, 2022 IMG_8410.png remains uninspected; Tae's adjacent replies are quoted without describing the image or assigning its subject."
+  - "The July 30, 2021 roach-casualty screenshot remains uninspected. Keep the public scene to Anthos's text; do not assign mechanics, actions, or visual contents."
 relatedPeople:
   - "mugen"
   - "anthos"
@@ -124,6 +132,7 @@ tags:
   - "gabu"
   - "simp-here"
   - "wall"
+  - "roach"
   - "screenshot-court"
   - "slice"
   - "old-photos"
@@ -218,3 +227,10 @@ Ren called Tae her bestie while introducing a Wall exhibit of Tae's pickup lines
 On July 12, 2021, Ansun took Tae saying `fuck` and gave it the treatment of a dated Wall offense. The mock paperwork is the joke: one ordinary swear, apparently serious enough for a ceremonial record. A week later Ren was crediting `ma bestie tae` for pickup lines, and Tae dared her to post more. By May 2022 Rummy was floating Tae or Panda as contenders in a pretend Shame ranking. Tae was nominated and still defended Rummy: `LEAVE RUMMY ALONE`; `she’s trying her hardest you goofs`. Later in the same session, Ren's `IMG_8410.png` produced a rapid Tae response—`BEUH`, `I DIDNT MEAN YOUR MOM`, `YOUR MOM COOL`, `yk what`, `fuck you`. The screenshot stays uninspected; the verbal damage control is enough. Tae could be in the running and still be the person defending someone else from the Wall's attention.
 
 Source: Main HQ miner `site-candidates-2026-08-25-1945.md`, messages `864373650631294987`, `864373757971660840`, `973669323992346624`, `973669463058681896`. The ranking is participant hyperbole, not a count or a disciplinary system.
+
+
+## Episode — The Roaches Got Tae
+
+On July 30, 2021, Anthos filed the whole thing in one line: **`tae got sacrificed by roaches`**. The word *sacrificed* makes Tae sound less like a participant who lost than tribute offered to the infestation. The house's roach vocabulary had a named casualty; the Wall got its verdict without a play-by-play.
+
+The [Roach Casualty Report](/episodes/tae-roach-sacrifice-2021) keeps the incident in the searchable episode index.
