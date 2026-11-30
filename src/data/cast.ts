@@ -60,6 +60,7 @@ import { applyRun1623BackroomFuskameme } from "./cast-run1623-backroom-fuskameme
 import { applyRun1624BackroomReiinnaa } from "./cast-run1624-backroom-reiinnaa";
 import { applyRun1625BackroomCen } from "./cast-run1625-backroom-cen";
 import { applyRun1626BackroomBobaReii } from "./cast-run1626-backroom-bobareii";
+import { applyRun1627BackroomMarsy } from "./cast-run1627-backroom-marsy";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
@@ -123,6 +124,7 @@ applyRun1623BackroomFuskameme(allCharacters, previousGroups);
 applyRun1624BackroomReiinnaa(allCharacters, previousGroups);
 applyRun1625BackroomCen(allCharacters, previousGroups);
 applyRun1626BackroomBobaReii(allCharacters, previousGroups);
+applyRun1627BackroomMarsy(allCharacters, previousGroups);
 
 export const castGroups = previousGroups;
 export const characterById = new Map(allCharacters.map((character) => [character.id, character]));
