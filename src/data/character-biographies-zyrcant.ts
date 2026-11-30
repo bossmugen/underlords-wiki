@@ -3,7 +3,7 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const zyrcantNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   zyrcant: {
     intro: [
-      "Zyrcant is a woman, a UL VIP, and Rich's former deputy in Amaurot. That old title belongs to the club she came from; it is not an Underlords Officer badge. Mugs confirms she adores UL, and the people who know her there get a much warmer version than the severe first impression she thinks she gives.",
+      "Zyrcant is a woman, a UL VIP, and Rich's former deputy in Amaurot. Mugs confirms she adores UL; the first impression can be formidable, but the people who know her get the bright, protective version once she's comfortable.",
       "Her own shortest explanation is better than a tidy personality label: she is **quiet at first, then a crackhead once comfortable**. The room also gets the protective side she thinks people miss. Both are part of the same person."
     ],
     sections: [
@@ -23,8 +23,9 @@ export const zyrcantNarrativeCharacterBios: Record<string, CharacterNarrative> =
         ]
       },
       {
-        title: "Old jokes still know her name",
+        title: "Old server routes and old jokes",
         paragraphs: [
+          "Mugen's later Server 1-to-Server 2 explanation names Zyrcant alongside Apollo and Chilly while recounting AOFT becoming UL and later merging with Syndicate. It is a small breadcrumb in the server history, the kind that keeps an old name attached to a familiar room without turning the whole club into an inherited friend group.",
           "On July 15, 2021, Sou names Shinn, Nelphie, and Zyrcant among the top three in UL's second Kahoot. The announcement does not rank the three individually, but Zyrcant is in the winners' group and the room has a reason to send her to Gilli for a prize.",
           "A year later, Mugen complains about an old Server 1 insult surviving the move to Server 2. Zyrcant answers **Aye it’s in the blood**. That is the whole callback. No lecture, no org chart, just somebody who knows the joke well enough to answer in its native dialect."
         ]
@@ -39,7 +40,7 @@ export const zyrcantNarrativeCharacterBios: Record<string, CharacterNarrative> =
       }
     ],
     closing: [
-      "Zyrcant's story is not a title travelling from one club into another. It is the person the room gets to know: formidable at first glance, warm once familiar, protective without making a ceremony of it, and missed loudly enough that people ask where she is before she has even finished saying hello."
+      "She can look severe at the door; the room that knows her gets the bright, protective version and notices when she disappears. Ren's **I miss my zyrcant** is the kind of line that says people have already made space for her."
     ]
   }
 };

@@ -33,6 +33,11 @@ claims:
     date: "2021-07-15"
     sources:
       - label: "Announcements · 865313236172537866"
+
+  - text: "Mugen later explains the Server 1-to-Server 2 transition by saying AOFT became UL and later merged with Syndicate, naming Zyrcant alongside Apollo and Chilly."
+    evidence: "archive-confirmed"
+    sources:
+      - label: "Mugen · Server 1 / Server 2 migration explanation"
   - text: "In September 2022, Zyrcant answers Mugen's complaint about an old Server 1 insult surviving the move with Aye it's in the blood."
     evidence: "archive-confirmed"
     date: "2022-09"
@@ -62,6 +67,7 @@ tags:
   - "qotd"
   - "protectiveness"
   - "kahoot"
+  - "server-history"
   - "petty-crimes"
 ---
 
