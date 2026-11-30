@@ -3562,5 +3562,37 @@
     "readerVerifiedAt": "2026-11-30T21:00:52Z",
     "verifiedAt": "2026-11-30T21:00:52Z",
     "note": "WIKI-only Cast narrative-completeness repair. MAIN src/content/people/lexi.md already carried the three dated submissions, and WIKI dossier-snapshots/lexi.md already had the structured claim and LOVE→Lonely→Flowers Episodes entry; the visible Cast narrative module did not. Added one person-first paragraph to the existing MUGEN OPENS THE DOOR section. No new Episode, no duplicate dossier prose, and no copied MAIN wording. All three image attachments remain uninspected; no visual description or MADE BY / CAPTURED BY / FEATURING credit is inferred. Pass44 Nhou New Year and FUSKAmeme items are already reader-covered; the three Moments labels remain a convention with unresolved mechanism. BACKROOM remains open: 57/60 file-level handoffs dispositioned, three exact-media holds remain, accepted A/B remainder unknown/not certified/not zero, and last_consumed_sha remains null."
+  },
+  {
+    "id": "backroom-pass20-27-ghoulie-eos-wall-witness-quote-run300",
+    "status": "integrated_verified",
+    "clearance": "public",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-20.md + site-candidates-pass-27.md",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-20.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-20.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-20.md"
+    ],
+    "receipt_ids": [
+      "862419333966987274"
+    ],
+    "finding": "Baby Lyssa says she has Wall-worthy material but Eos is “too vanilla to shame me”; this is her one-scene teasing description of Eos as the missing witness in that Wall exchange.",
+    "publicRoutes": [
+      "/characters/baby-lyssa/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/baby-lyssa.md",
+      "src/data/character-biographies-baby-lyssa.ts"
+    ],
+    "reader_commit": "45c76c2c53ae83679bb2a170fcc9febeae174f05",
+    "build_run_id": 46520945129,
+    "pages_deploy_run_id": 46520944961,
+    "pages_deploy_job_id": 142209539968,
+    "pages_artifact_id": 15426816868,
+    "built_output_verification": "The deployed Pages artifact contains “too vanilla to shame me” and “Wall-worthy material” in characters/baby-lyssa/index.html.",
+    "deployment_url": "https://bossmugen.github.io/underlords-wiki/characters/baby-lyssa/",
+    "notes": "Pass20 and Pass27 are derivative handoffs for one receipt and were counted once. The dossier adds the structured Eos relationship; the Cast biography folds the witness-capture joke into Ghoulie's person-first story. No new Episode, no image description, no global personality verdict."
   }
 ]
