@@ -99,6 +99,7 @@ import * as run470Module from "./character-biographies-run470";
 import * as run515Module from "./character-biographies-run515";
 import * as run525Module from "./character-biographies-run525";
 import * as run530Module from "./character-biographies-run530";
+import * as run254BackroomVisitorsModule from "./character-biographies-run254-backroom-visitors";
 
 // Existing deep archive-backed bios remain valuable. If a finished long-form narrative
 // has not been written yet, turn the best current deep bio into narrative form rather
@@ -166,6 +167,7 @@ const finishedNarrativeModules = [
   run515Module,
   run525Module,
   run530Module,
+  run254BackroomVisitorsModule,
 ] as const;
 
 const richBioSources: Array<Record<string, CharacterBio>> = [
