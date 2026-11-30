@@ -14,12 +14,12 @@
 - Dean's three blank-caption Photoshoot entries are folded into the existing Beansprout story. The stable `supporttech900` account is Dean; the public copy does not assign MADE BY, CAPTURED BY, or FEATURING credit.
 - Acoryuie's quiet return pattern, Cinders/Juniper name sequence, and relationship warmth stay person-first without an invented rename/alt mechanism or archive housekeeping. Lilly's Aether introduction is not promoted into an in-game UL membership claim; her participatory social style and ordinary eggplant-recipe care scene remain the story. Ten's legacy joke and return pattern remain character texture, not a résumé.
 - WIKI reader files did not need a duplicate rewrite. The structured Cast dossiers for Dean, Acoryuie, Lilly, and Ten already carry their reference treatment; `dean-beansprout-supporttech-photoshoot-2021` already carries the Dean identity bridge and three-round sequence as a WIKI Episode.
-- WIKI ledger entries added: `photo-dean-supporttech-bridge-main-bio-repair-run244` and `photo-quiet-profile-spines-main-copy-repair-run244`; exact current ledger commit `29b31f08e6741a21ee018c6230864a74b4c519f2` records the final MAIN live descendant.
+- WIKI ledger entries added: `photo-dean-supporttech-bridge-main-bio-repair-run244` and `photo-quiet-profile-spines-main-copy-repair-run244`; exact current ledger commit `8488a912e446f730f77b6b2036d7b8043aa86a97` records the final MAIN and WIKI live descendants.
 
 ## Verification
 
 - MAIN reader commit: `05431240d37474a488656ec27ce4e0fd04da9558`. Production workflow [46326979532](https://github.com/bossmugen/underlords/actions/runs/46326979532), job `141547937423`, SUCCESS. The build verified 132 public person Markdown bodies as substantive, non-meta biographies; Cloudflare's live production marker matched the exact commit. Live: https://underlords.pages.dev/.
-- WIKI reader content was already live at `98b47317f7ed90e408bdef213ff4d5070fc1398d`: Build [46326052836](https://github.com/bossmugen/underlords-wiki/actions/runs/46326052836), Pages [46326052824](https://github.com/bossmugen/underlords-wiki/actions/runs/46326052824), `preview=false`, exact `pages_build_version` `98b47317f7ed90e408bdef213ff4d5070fc1398d`. The Run244 ledger/state metadata commits are being verified by the final Pages workflow for this state update.
+- WIKI's Photo Cast/Episode coverage was already live at base reader commit `98b47317f7ed90e408bdef213ff4d5070fc1398d` (Build [46326052836](https://github.com/bossmugen/underlords-wiki/actions/runs/46326052836), Pages [46326052824](https://github.com/bossmugen/underlords-wiki/actions/runs/46326052824), `preview=false`). Concurrent WIKI descendants then added Anthos to Dean's `relatedPeople` in `src/data/dossier-snapshots/dean.md` (`014836b207be39d81c5694753e39737a11911f95`) and tightened the structured Dean dream Episode logline in `src/data/wiki.ts` (`c7172dc15e21c44c0b487624b9f2ead3237dd34a`). Both were preserved. Build [46327937200](https://github.com/bossmugen/underlords-wiki/actions/runs/46327937200), job `141550931973`, and Pages [46327937139](https://github.com/bossmugen/underlords-wiki/actions/runs/46327937139), deploy job `141551131453`, report job `141551210151`, succeeded with `preview=false` and exact `pages_build_version` `c7172dc15e21c44c0b487624b9f2ead3237dd34a`. Run244 ledger commit `8488a912e446f730f77b6b2036d7b8043aa86a97` and this state update are being verified by the final Pages workflow.
 - Local repository cloning was unavailable because the shell could not resolve `github.com`; the exact GitHub Actions build/deploy path was used instead.
 
 
@@ -29,6 +29,14 @@
 - MAIN's Photo copy-repair commit `05431240d37474a488656ec27ce4e0fd04da9558` was followed by concurrent descendant `d027c140fa250e49abd6726bdb6c710782cfd347`. The only changed path in that descendant was `src/content/people/dean.md`: it expands the January/February 2021 UL dream scenes while preserving the Run244 Photoshoot paragraph. No conflict or overwrite occurred.
 - MAIN production workflow [46327239277](https://github.com/bossmugen/underlords/actions/runs/46327239277), job `141548763730`, SUCCESS; Cloudflare's live production marker matched exact commit `d027c140fa250e49abd6726bdb6c710782cfd347`. The build again verified 132 substantive, non-meta public person bodies.
 - WIKI Run244 state commit `f92726577414ac7cfe86953d461e0699be1efa04` passed Build [46327678131](https://github.com/bossmugen/underlords-wiki/actions/runs/46327678131), job `141550126995`, and Pages [46327678121](https://github.com/bossmugen/underlords-wiki/actions/runs/46327678121), deploy job `141550301282`, report job `141550391097`; `preview=false`, exact `pages_build_version` `f92726577414ac7cfe86953d461e0699be1efa04`. The subsequent ledger commit `29b31f08e6741a21ee018c6230864a74b4c519f2` and this state update are being verified by the final Pages workflow.
+
+
+
+### Run244 WIKI concurrent-reader post-check
+
+- The Photo-specific Dean Cast dossier and `dean-beansprout-supporttech-photoshoot-2021` Episode were already present at the 98b reader base; Run244 did not duplicate that prose.
+- The later WIKI descendant `014836b207be39d81c5694753e39737a11911f95` adds Anthos to Dean's structured `relatedPeople`; `c7172dc15e21c44c0b487624b9f2ead3237dd34a` tightens the separate Dean dream Episode in `src/data/wiki.ts`. These concurrent changes were preserved, not authored or overwritten by Run244.
+- Exact Pages production verification for `c7172dc15e21c44c0b487624b9f2ead3237dd34a`: Build run `46327937200` / job `141550931973`; Pages run `46327937139` / deploy job `141551131453`; `preview=false`; deployment log reports exact `pages_build_version`; success.
 
 ## Remaining Photo Submissions debt
 
