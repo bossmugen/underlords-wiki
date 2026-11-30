@@ -1950,3 +1950,15 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - The Photo family's pending-publication / waiting-for-source / waiting-for-reconciliation items are held in MAIN's `archive-intake/INTEGRATOR_BRANCH_STATE.json#publication_inventory`, not in the reader integration ledgers. Those family-level holds remain open; no candidate was silently marked complete.
 
 - Run251 detailed report with the exact source-candidate → receipt-ID crosswalk: `integration-state/run-251-2026-11-29-photo-submissions-reconciliation.md` (report commit `cdf07885ab42f30b43be906824daeab9cc2118fd`).
+
+
+## Run253 — 2026-11-30 — Photo Submissions / Valantina Cast repair
+
+- Source: `archive-miner-photo-submissions-2021`, `site-candidates.md#Valantina: deadline unclear, submit anyway`; receipts `879227238904647712`, `879366584458698843`, `879411671125352568`, `888631944601038908`.
+- The POPSTAR/FESTIVAL chronology was already integrated through Backroom Pass46 / Photo Run222. This is a copy/structure repair, not a new A/B finding or duplicate Episode.
+- WIKI reader path changed: `src/data/dossier-snapshots/valantina.md`. Added structured Relationships and Quotes; removed the public archive-report conclusion; retained the existing Episodes table, Gallery/media notes, and canonical `popstar-deadline-moved-2021` Episode. No MAIN prose was copied.
+- WIKI reader commit: `ae29296b9d1916b5175057451d903482f6143c1b`. Astro build [46346992321](https://github.com/bossmugen/underlords-wiki/actions/runs/46346992321), job `141611492444`, SUCCESS. GitHub Pages workflow [46346992398](https://github.com/bossmugen/underlords-wiki/actions/runs/46346992398), deploy job `141611637145` and report job `141611714688`, SUCCESS. The workflow head SHA matched the reader commit.
+- Complementary MAIN repair: `src/content/people/valantina.md`, commit `f3e10dec602b5f09f1fba805b791ce019c297701`; exact Cloudflare production workflow [46346987286](https://github.com/bossmugen/underlords/actions/runs/46346987286), job `141611476609`, SUCCESS.
+- Family remains `pending_publication / review_overdue`: 28/28 named files classified; 34/34 headings dispositioned (14 reader-covered / 16 workflow-verified / 3 source/provenance-blocked / 1 superseded); 0 unrepresented file-level text-safe A/B; 2 cumulative handoffs open; accepted A/B remainder unknown / not certified / not zero. No consumed-SHA advance.
+- Detailed record: `integration-state/run-253-2026-11-30-photo-valantina-copy-repair.md` (commit `db6c565b2b62c428e54e269cf5f69aae23594bf9`).
+
