@@ -2474,3 +2474,36 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - **Additional anti-starvation review:** `archive-miner/louvre-ai-art-athenaeum-other-games-hourly` checkpoint and `saturation-audit-2026-09-22-0907.md` were re-read after the prior partial review. The newer checkpoint/audit says exhausted at the current access boundary; raw Louvre/AI Art/Athenaeum ZIP materialization failed and the apparent Other Games ZIP is Matryoshka draft fiction, not UL source. Its older `rabbit-holes.md` still says “ACTIVE — NOT EXHAUSTED”; preserve this stale-state contradiction, follow the newer checkpoint/audit, and do not reopen without a listed new-source trigger. This remains a partial baseline review: `last_consumed_sha` stays null and status is review_overdue.
 - **Recovery continuation:** Club-Only 2021–2026 and Club-Only 2020 checkpoints were re-read directly on their miner branches. Both remain at consumed HEADs `e45fb11c9239e236231bb65645dfd0285bc0078b` and `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; no new intake delta, no raw archive re-mining, and no cursor change. Target-room source-locality and Feli↔Mugs / unavailable .z02–.z07 blockers remain with their assigned integrator.
 - **Consumed SHA updates:** none. Photo remains consumed through `d45d441feca0110e9495f49b13df9666982bb45c`; Louvre remains null because its historical intake-only baseline is not fully reviewed; Club-Only 2021–2026 and 2020 remain consumed through their current heads.
+
+
+---
+
+# Run276 — 2026-11-30 — BACKROOM FUSKAmeme Cast voice repair
+
+## Source review
+- Primary source branch: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. The Backroom baseline remains partial and unconsumed; `last_consumed_sha` stays `null`.
+- Candidate: `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-44.md`, supported by `findings-pass-44.md` / `receipts-pass-44.md`, receipt `842575530704371773`.
+- The FUSKAmeme Cast dossier already existed, but its visible paragraph told readers that the image had not been inspected and explained why the person was retained. Rewrote the narrative as a person-first Photoshoot entrance: one May 13, 2021 upload, no caption, two custom reaction groups reaching eleven each. The image-inspection/provenance boundary remains in the Gallery/media note and frontmatter; no visual contents, maker, photographer, capturer, featured subject, or placement are inferred.
+- This is a voice/completeness repair to an already-integrated candidate, not a new A/B finding or Episode.
+
+## WIKI publication
+- Reader path: `src/data/dossier-snapshots/fuskameme.md`.
+- Reader commit: `db67e37da9aeac8ba6dad3a090b9501a1ca20766`.
+- Astro build: [46462623460](https://github.com/bossmugen/underlords-wiki/actions/runs/46462623460), job `142002670038` — SUCCESS.
+- GitHub Pages deploy: [46462623540](https://github.com/bossmugen/underlords-wiki/actions/runs/46462623540), deploy job `142002984462` — SUCCESS; `preview=false`; Pages build version `db67e37da9aeac8ba6dad3a090b9501a1ca20766`; artifact `15398812931`.
+- Live route: https://bossmugen.github.io/underlords-wiki/characters/fuskameme/.
+
+## MAIN companion change
+- MAIN reader path: `src/content/people/fuskameme.md`.
+- MAIN reader commit: `99a98ba4581a3a13b28eac2766c16e450bfd0a13`.
+- Cloudflare production run [46462616400](https://github.com/bossmugen/underlords/actions/runs/46462616400), job `142002646054` — SUCCESS; exact live production marker matched the commit. Built 305 pages, verified 132 public person bodies and 10,501 internal hrefs across 306 generated HTML files.
+
+## Branch review / scope
+- Full miner census: 30 active refs (26 slash / 4 hyphen); no new or advanced heads. Post-review: 8 overdue, 8 delegated publication, 5 pending review, 8 recovery-current, 1 source-blocked-reviewed-current.
+- Additional branch `archive-miner/chat-pr-slice-character-e18c-hourly` was reviewed from merge-base `8a1cf77...` through HEAD `dc4b48188d3e772f9da06b6eae2cbd020c02ae62`, using only changed intake handoffs. The 2026-08-28 checkpoint says no new A/B evidence; the derivative PR / Slice / Character quarry is source-exhausted at its current boundary.
+- The weekly-planner practice is already present on MAIN. WIKI's WolfPhenix dossier has the planner chronology but not the full user-confirmed distributed-practice detail; that remaining WIKI completeness item is delegated to the other integrator. The branch's April 2 Poster Maker Callout labels account `783389804079349800` as Mia, but the current resolved identity correction assigns that account/callout to Mimi / Opalite Honey, not Mia. No stale attribution was published. The branch's consumed SHA advances through HEAD with a durable delegated/no-public-change reason.
+- Club-Only 2021–2026 and Club-Only 2020 checkpoints were re-read. Both heads still equal their consumed SHAs; no new intake delta. The 2021–2026 source-locality retrieval blocker and the 2020 Feli↔Mugs pinned-artifact / unavailable `.z02`–`.z07` dependencies remain.
+
+## Backlog status
+- BACKROOM remains 57/60 file-level handoffs dispositioned; three exact-media holds remain. Separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, and Officers Only material remain blocked/withheld.
+- Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not mark BACKROOM consumed or exhausted from this repair.
