@@ -2840,5 +2840,57 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/fuskameme/",
     "verifiedAt": "2026-11-30T16:31:00Z",
     "notes": "Copy repair only. The public story no longer narrates source housekeeping; the image remains uninspected in Gallery metadata. No visual description, author/capture/featured-person attribution, formal role, or contest placement. MAIN carries the richer character beat; WIKI keeps the concise Cast dossier and structured Episodes/Gallery sections. BACKROOM remains open and unconsumed."
+  },
+  {
+    "id": "photo-ren-relax-emote-caption-wiki-cast-fold-run277",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Fold Ren's RELAX custom-emote-only caption into the existing WIKI Cast narrative. MAIN already carries the person-first beat; WIKI's dossier and combined Ren/Ghostt Episode already carry the receipts, but the visible Cast narrative module omitted Ren's own use of the server's visual vocabulary.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1945-ren-relax-custom-emotes.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipts.md"
+    ],
+    "receipt_ids": [
+      "842600913633148938",
+      "842600913410457600",
+      "900159114997530644"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ren/",
+      "/episodes/ren-ghostt-custom-emote-photo-captions-2021"
+    ],
+    "main_reader_status": "already_person_first_and_live_no_reader_change",
+    "main_reader_path": "src/content/people/ren.md",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/ren.md",
+      "src/data/integrator-episodes.ts#ren-ghostt-custom-emote-photo-captions-2021"
+    ],
+    "wiki_reader_commit": "479eff215f8caaf3ed2a75f6f4665c0cc66d04e0",
+    "wiki_build_run": 46468576154,
+    "wiki_build_job": 142023906524,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46468576215,
+    "wiki_pages_deploy_job": 142024303911,
+    "wiki_pages_report_job": 142024454125,
+    "wiki_pages_build_version": "479eff215f8caaf3ed2a75f6f4665c0cc66d04e0",
+    "wiki_pages_artifact_id": 15401543340,
+    "wiki_pages_preview": false,
+    "wiki_preview_status": "success",
+    "wiki_build_pages": 660,
+    "wiki_internal_references_audited": 26743,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/ren/",
+    "verifiedAt": "2026-11-30T17:02:24Z",
+    "note": "WIKI-only narrative-completeness repair. The MAIN biography already described Ren's RELAX emote caption and the seven-date Example Photos work; the WIKI structured dossier already held the claim and provenance, and the existing Ren/Ghostt Episode already owned the cross-person custom-emote pattern. Added one person-first sentence inside Ren's existing quote/language section rather than adding a receipt paragraph or duplicate Episode. The caption remains SAID BY Ren; the attachment remains POSTED BY Ren; the two people in the image are not identified and no MADE BY/CAPTURED BY credit is assigned. The ~12.7-second edit remains backstage because the final export does not preserve the pre-edit text. Exact Pages deployment used preview=false and pages_build_version equals the reader commit."
   }
 ]
