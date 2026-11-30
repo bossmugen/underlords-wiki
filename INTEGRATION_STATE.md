@@ -2724,3 +2724,8 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - MAIN `src/content/people/rummy.md` already had the person-first multi-year relationship read. WIKI dossier `src/data/dossier-snapshots/rummy.md` and Cast biography `src/data/character-biographies-rummy.ts` now carry a structured claim plus a distinct WIKI narrative section. The wording keeps “Tummy” as Gilli's recurring nickname for Rummy, not a canonical alias or relationship rank.
 - WIKI reader commit `4616e523b81c48468cc8d429134dba0399054b7c`; build `46494570569` / job `142115863955` SUCCESS; Pages `46494571070`, deploy job `142116182772`, report job `142116349130` SUCCESS; `preview=false`; exact `pages_build_version` matched; artifact `15413771449`. Build produced 119 dossiers / 82,027 narrative words / 1,178 receipt claims; 662 pages; built audit passed 662 HTML files / 26,833 internal references.
 - This is a WIKI-only publication because MAIN already owns the full story. SC-010 is integrated; the other ten Club-Only candidate slots still require candidate-by-candidate cross-surface reconciliation and are not assumed unpublished or complete. No consumed SHA changed.
+
+
+### Run290 Club-Only 2020 sibling recheck
+
+- Re-read the root checkpoint on `archive-miner-clubonly-2020-hourly`, HEAD / consumed SHA `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; no new branch delta. Danny/Carlene/B-chan chronology and the Feli↔Mugs Tumbleweed hold remain with the separate 2020 integration owner. Feli↔Mugs still requires item-level/pinned-artifact evidence; `.z02–.z07` remain unavailable. No WIKI reader edit, raw archive re-mining, or consumed-SHA change. The 2020 sibling remains separate from the complete 2021–2026 corpus.

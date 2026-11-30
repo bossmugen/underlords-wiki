@@ -49,3 +49,8 @@
 - MAIN `src/content/people/rummy.md` already tells the multi-year nickname story. WIKI-only reader repair: `src/data/dossier-snapshots/rummy.md` now has a structured relationship claim and anti-fanon boundary; `src/data/character-biographies-rummy.ts` now folds the three-year callback into one relationship section. “Tummy” remains Gilli's recurring nickname, not a canonical alias.
 - Reader commit `4616e523b81c48468cc8d429134dba0399054b7c`; build `46494570569` / job `142115863955` SUCCESS; Pages `46494571070`, deploy `142116182772`, report `142116349130` SUCCESS; `preview=false`; exact pages build version matched; artifact `15413771449`.
 - SC-010 integrated; remaining ten candidate slots still need cross-surface disposition. No miner branch merge or consumed-SHA advance.
+
+
+## Club-Only 2020 sibling recheck
+
+- Re-read `archive-miner-clubonly-2020-hourly` root checkpoint at HEAD / consumed `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`. No new delta; Danny/Carlene/B-chan and Feli↔Mugs remain with the separate 2020 integrator. Feli↔Mugs still needs item-level/pinned-artifact evidence; `.z02–.z07` remain unavailable. No WIKI reader edit, no raw archive re-mining, no cursor change. The 2020 sibling remains separate from the complete 2021–2026 corpus.
