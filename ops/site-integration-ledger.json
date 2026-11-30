@@ -3863,6 +3863,21 @@
     "wikiPagesTarget": "https://bossmugen.github.io/underlords-wiki/",
     "wikiLiveVerification": "success_commit_attached_wiki_preview_status; direct route fetch unavailable in this runtime; no build artifact exposed",
     "verifiedAt": "2026-11-30T22:30:37Z",
-    "notes": "MAIN already had the person-first Photoshoot chronology and no reader edit was needed. WIKI already had the structured dossier and Episode `grimlee-four-rounds-no-caption-2021`, but the actual Cast route lacked a narrative module and did not require one. Added a distinct person-first Cast story and Petty Crimes caption detail; kept the existing Episode. No pronouns inferred. POSTED BY remains separate from MADE BY / CAPTURED BY / FEATURING; blank captions are a small recurring detail, not a personality diagnosis. This is a reader-completeness repair to an accepted candidate, not a new A/B discovery or family closure."
+    "notes": "MAIN already had the person-first Photoshoot chronology and no reader edit was needed. WIKI already had the structured dossier and Episode `grimlee-four-rounds-no-caption-2021`, but the actual Cast route lacked a narrative module and did not require one. Added a distinct person-first Cast story and Petty Crimes caption detail; kept the existing Episode. No pronouns inferred. POSTED BY remains separate from MADE BY / CAPTURED BY / FEATURING; blank captions are a small recurring detail, not a personality diagnosis. This is a reader-completeness repair to an accepted candidate, not a new A/B discovery or family closure. MAIN verification detail: current MAIN master still has the same `src/content/people/grimlee.md` bytes as the previously verified reader commit f216f71aef362f39ad1bb63d2986bcdaa4fb5189 (compare shows no Grimlee biography change after that commit); production run 46234836101/job 141258467679 passed the exact live-marker check. WIKI metadata ledger commit a41bd48eb143a440d7107689643e05e015def5c7 passed build 46529771728; its preview run 46529771704 was cancelled at npm install when the following metadata-only state commit dc7ae71c519476fc8ae2239206624b18b1b8f33a arrived. State commit build 46529800130 succeeded; reader deployment remains the successful commit-attached wiki-preview check on 6fb6afd86bc5138cdfb4d47a0aefd134117ed80f.",
+    "main_reader_commit": "f216f71aef362f39ad1bb63d2986bcdaa4fb5189",
+    "main_production_run": 46234836101,
+    "main_production_job": 141258467679,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "f216f71aef362f39ad1bb63d2986bcdaa4fb5189",
+    "main_reader_file_unchanged_since_verified_commit": true,
+    "wiki_metadata_commit": "a41bd48eb143a440d7107689643e05e015def5c7",
+    "wiki_metadata_build_run": 46529771728,
+    "wiki_metadata_build_status": "success",
+    "wiki_metadata_preview_run": 46529771704,
+    "wiki_metadata_preview_status": "cancelled_by_followup_state_commit_at_npm_install",
+    "wiki_state_commit": "dc7ae71c519476fc8ae2239206624b18b1b8f33a",
+    "wiki_state_build_run": 46529800130,
+    "wiki_state_build_status": "success",
+    "wiki_state_preview_status": "not_triggered_metadata_only"
   }
 ]
