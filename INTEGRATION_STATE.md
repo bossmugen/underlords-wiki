@@ -2430,3 +2430,13 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - Mugs explicitly confirmed Nhou uses **he/him**. The 2026-08-26 Photo Submissions candidate's she/her wording is retained as source text only and does not override the correction.
 - MAIN hard lock: bossmugen/underlords/CANON_LOCKS.md, commit bb1ddefa5fbf312d566580ffbd6f6219996681b8.
 - WIKI backstage note: src/data/dossier-snapshots/nhou.md antiFanon. Public Cast and Episode copy use he/him; no identity is inferred from the candidate's pronouns.
+
+
+## 2026-11-30 — Run273 — BACKROOM Moments Side Door voice repair
+
+- The already-integrated `Moments Side Door` scene received a voice repair, not a new A/B finding. WIKI's existing `moments-submission-side-door-2021` Episode now tells the Ethereal/Forsaken visitor pattern without public source-housekeeping caveats.
+- Reader commit `ab63a3929d02943eafbae4a982bb1afde7bcfdb4` changed `src/data/integrator-episodes.ts`. Astro build `46453132678` succeeded. The initial Pages run was superseded by a concurrent state commit; descendant `67560996f140b67eb754e7985a615985ce240270` contains the reader commit and was deployed by Pages run `46453228762` with `preview=false`, exact `pages_build_version=67560996f140b67eb754e7985a615985ce240270`, artifact `15393789687`; build run `46453228958` and `wiki-preview` status both succeeded.
+- MAIN companion edits: `src/content/records-events.json`, `src/content/people/ephxs.md`, `src/content/people/reiinnaa.md`, commit `f68c967af11a3ed31a6f41eb7053176953a591ea`; Cloudflare run `46453123008` / job `141968721943` succeeded and the live marker matched the exact commit. MAIN retains richer story; WIKI retains the structured Episode.
+- Full census: 30 miner refs (26 slash / 4 hyphen), 138 repository refs, 0 new/missing/advanced. One additional derivative branch was reviewed and consumed through `d039802fd101b147a421ebef0cc6c50c634e2b1c` with delegated no-public-change reason. The Barrels Gabu / `whoamii_9` attribution conflict is held for its separate owner.
+- Club-Only 2021–2026 and 2020 checkpoints and accumulated handoffs were re-read; both remain at consumed HEADs (`e45fb11c9239e236231bb65645dfd0285bc0078b`, `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`). No new intake delta or raw archive re-mining.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned, 3 exact-media holds; Pass36 image and unavailable `6 war room.zip` remain blocked; Pass53/55/56 Officers Only material remains withheld; distinct accepted A/B remainder is unknown / not certified / not zero. Its `last_consumed_sha` remains null.
