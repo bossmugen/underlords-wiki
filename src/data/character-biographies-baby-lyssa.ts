@@ -55,8 +55,8 @@ export const babyLyssaNarrativeCharacterBios: Record<string, CharacterNarrative>
       {
         title: "This is my wall now",
         paragraphs: [
-          "Eventually Ghoulie writes `this is my wall now`, then `it’s official, this is my wall`. A month later Ghostt says she lives there, Mugen asks where the rent is, and Ghoulie answers that she does not have it and is broke. Repeated embarrassment has been domesticated into tenancy language because apparently the natural next stage of public humiliation is landlord comedy.",
-          "The later version is even cleaner: `i step away from discord for ONE SECOND` and she comes back to find herself on the Wall twice. Even absence apparently fails to suspend the lease."
+          "By April 22 Ghoulie is asking `why am i always here`; Tae answers `Girl its like you live here😟`. Four days later Ghoulie starts making the claim herself: `this is my wall now`, then `it’s official, this is my wall`. A month later Ghostt says she lives there, Mugen asks where the rent is, and Ghoulie answers that she does not have it and is broke. On June 2 she leaves three `:pocky_4_MAD:` marks; Anthos asks `wha u leaving your mark uwu`, Ghoulie agrees `you know what you damn right`, then upgrades the claim to `this ma house`. Anthos answers `yes`. The Wall has gone from a place she keeps finding herself to a place she claims, with somebody else casually agreeing that the address fits.",
+          "The Wall does not keep giving her the same prosecutor. On July 7 Lyssa asks for at least five minutes; Ren answers `the shame doesn’t wait my dear`. Later that day Tofu posts another image and Ghoulie snaps `GOD DAMNIT YOU TOO??`. In August she steps away for `ONE SECOND` and comes back to find herself on the Wall twice. By September she is telling Tofu `you like splattering my ass on the wall huh`; Tofu admits the post went up too quickly to crop properly. The repeated names matter: Ghoulie knows who keeps bringing the exhibits, and she can yell at them without leaving the game. Even absence apparently fails to suspend the lease."
         ]
       },
       {

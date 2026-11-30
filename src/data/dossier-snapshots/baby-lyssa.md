@@ -129,6 +129,7 @@ That is the recurring character move. Ghoulie does not need formal ownership to 
 | Person | What the connection looks like |
 | --- | --- |
 | Tofu | Two Wall uploads in 2021 draw Ghoulie's familiar protests: `GOD DAMNIT YOU TOO??` in July, then `you like splattering my ass on the wall huh` in September. Tofu's rushed-crop admission keeps the exchange in the house's usual receipt-and-complaint rhythm. |
+| Anthos | On June 2, after Ghoulie calls the Wall `this ma house`, Anthos answers `yes`. That tiny ratification keeps the joke moving and makes the claim feel like shared room language. |
 | Panda | Ghoulie recognizes his return with `Welcome home, panda`, then argues with him over the kitchen; he shifts the blame from dishes to food to the person who cooked it. The September self-filing joke makes the Wall part of their shared bit. |
 
 ## Episode — The Wall becomes a house, then a love language
