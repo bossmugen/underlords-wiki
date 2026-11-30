@@ -1852,5 +1852,70 @@
       "src/data/cast-run1626-backroom-bobareii.ts",
       "src/data/cast.ts"
     ]
+  },
+  {
+    "id": "photo-marsy-new-year-rich-cast-bio-run255",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Marsy's New Year Photoshoot scene now opens from a rich, person-first WIKI Cast biography instead of the generic character-page fallback.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1545-marsy-new-year-worries.md"
+    ],
+    "receipt_ids": [
+      "797940012574179338"
+    ],
+    "attachment_ids": [
+      "797940011956699143"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/marsy"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-bios-run255-photo-marsy.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/marsy.md",
+      "src/data/cast-run1627-backroom-marsy.ts",
+      "src/data/cast.ts"
+    ],
+    "wiki_cast_index_commit": "0c1b7d905528172edc3eb71cf9316a2f85afaf8a",
+    "wiki_reader_commit": "3f87afbfc407a89f48e3a9bce2f0dbbf0d2246ae",
+    "wiki_build_run": 46364993551,
+    "wiki_build_job": 141668529028,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46364993605,
+    "wiki_pages_jobs": [
+      141668572717,
+      141668722556,
+      141668840181
+    ],
+    "wiki_pages_status": "success",
+    "wiki_verification": "success_exact_head_build_and_pages_deploy; wiki-preview commit status success; pages_build_version not exposed",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "main_reader_paths_checked": [
+      "src/content/people/marsy.md"
+    ],
+    "main_reader_status": "already_person_first_and_live_no_new_main_edit",
+    "main_reader_commit": "1f100209db556301ceff77b9c97b0af7063273eb",
+    "main_production_run": 46358294509,
+    "main_production_job": 141647433536,
+    "main_live_verification": "success_exact_live_marker",
+    "main_current_head": "54479dd54019a551757441381d130c9e7bab5229",
+    "canonLocks": [
+      "Marsy POSTED the caption; originality is unresolved.",
+      "The underlying image was not visually inspected; no MADE BY, CAPTURED BY, or FEATURING credit is claimed.",
+      "Ten Milk_Love reactions are social response, not judging or winner evidence.",
+      "The November 2020 Wall tag is an invitation to an older story, not proof Marsy participated in the original incident or joined the game on that date."
+    ],
+    "remainingAggregateHandoffs": 2,
+    "remainingSourceBlockedHeadings": 3,
+    "supersededHeadings": 1,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "notes": "WIKI-only rich-biography repair. The existing dossier and searchable Cast entry already carried Marsy's scene, but no character-bios module existed and marsy was absent from richRequired, so the route would use generic fallback copy. Added a compact WIKI-specific person-first biography and required the rich module. MAIN's src/content/people/marsy.md already carries the richer story and its Run254 copy repair is live. No duplicate Episode or MAIN prose was added. The candidate is one reader-quality subtask, not exhaustion of the Photo family."
   }
 ]
