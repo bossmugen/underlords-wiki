@@ -1878,3 +1878,14 @@ The Run243 WIKI metadata/report commit 38cfca9b705d20d677cbffbc6eac2538578ccb49 
 #### Run245 final WIKI post-check — 2026-11-30
 
 The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b6` passed Build Underlords Wiki run `46330512575`, job `141559004829`. The job emitted `/characters/laila/index.html`, built 657 pages, and passed the built-site audit (657 HTML files / 26,600 internal references). Both commit statuses `wiki-build` and `wiki-preview` succeeded; the latter points to the public Pages root. Exact `pages_build_version` remains unavailable from the exposed Actions interface. The WIKI operations ledger was updated at `24b1ed720a8f10bc3852019b723837d1c082e872` to retain the final build/preview verification. No additional reader path changed.
+
+
+## Run246 — 2026-11-29 — BACKROOM / Candy Cast identity copy repair
+
+- WIKI Cast reader path: `src/data/dossier-snapshots/candy.md`; reader commit `18f0f3a055822ac7d733a51d2069d32a6223eca1`. The canonical `— Luna` alias remains Candy's and distinct from HyaLuna; the exporter-snapshot timing limitation is backstage. No duplicated MAIN prose or Episode.
+- Current WIKI production Pages version at review: `b6c2ef4c61f0184e6f7d9d03e086ea233907bacd`, an ancestor-descendant check confirms the reader commit is included. Build `46331094585` / job `141560834723`: 657 pages and 26,600 internal references, success. Pages deploy `46331094581`, deploy job `141561013234`, report job `141561082626`: success, `preview=false`, exact Pages version `b6c2ef4c61f0184e6f7d9d03e086ea233907bacd`.
+- MAIN companion: `src/content/people/candy.md`, reader commit `ad08a4eea2c8d08232a186f42a642aa03399da39`, included in exact live commit `51fa9f70621ed4bb00af9d7eb8194b0433701513`; workflow `46331543565` / job `141562275632`, success, exact live marker. The Dean ledger enum was corrected from `PUBLIC TEXT ONLY` to `PUBLIC` before this final successful run.
+- Source: BACKROOM Pass61 Candy front-door/WINTER candidate; receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`. Panda/Eos WALTZ `864701966230880266` and Candy WINTER were already covered; no duplicate scene.
+- Full census and anti-starvation: 30 active miner branches (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs absent, 138 remote branches total; 0 new/advanced/stale; 5 overdue. QOTD/Officers and both Club-Only recovery branches were checkpoint-reviewed. No consumed SHA advanced; no branch merged.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned, 3 exact-media holds, separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, Officers Only material withheld, accepted A/B remainder unknown/not certified/not zero.
+- Detailed WIKI run record: `integration-state/run-246-2026-11-29-backroom-candy-copy-repair.md`. MAIN run record: `archive-intake/INTEGRATION_FINAL_2026-11-29_RUN246_BACKROOM_CANDY_COPY_REPAIR.md`.
