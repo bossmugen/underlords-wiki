@@ -3724,5 +3724,51 @@
       "public_url": "https://bossmugen.github.io/underlords-wiki/",
       "verified_at": "2026-11-30T22:15:48Z"
     }
+  },
+  {
+    "id": "backroom-pass40-tumbleweed-family-tree-episode-run301",
+    "family": "BACKROOM",
+    "finding": "The Tumbleweed remained a practical fake-family reference in May 2022: a Wall participant realized they had a sibling; another member called it one crazy family tree and directed them to Gilli or Mugen for the map.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-40.md"
+    ],
+    "source_receipt_ids": [
+      "981410104425472000",
+      "981416137327783936",
+      "981416227266236439"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/tumbleweed-family-tree-returns-2026/"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/anthos.md"
+    ],
+    "mainReaderStatus": "pending_verification",
+    "mainReaderCommit": "6f9e12c98e2c498f4e0431154fc348cbe5d0eb23",
+    "mainLiveVerification": "pending_cloudflare_live_commit_confirmation",
+    "wikiExistingReaderPaths": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "wikiReaderPathsChanged": [],
+    "wikiReaderCommit": "45c76c2c53ae83679bb2a170fcc9febeae174f05",
+    "wikiBuildRun": 46520945129,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46520944961,
+    "wikiPagesArtifactId": 15426816868,
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/episodes/tumbleweed-family-tree-returns-2026/",
+    "readerVerifiedAt": "2026-11-30T22:00:07Z",
+    "verifiedAt": "2026-11-30T22:00:07Z",
+    "notes": "This entry marks only the WIKI side: the structured Episode already existed and its file blob is unchanged from verified reader commit 45c76c2c53ae83679bb2a170fcc9febeae174f05 (Build 46520945129; Pages 46520944961; preview=false; artifact 15426816868). The current WIKI main still contains the same Episode. The concurrent WIKI reader commit ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb was separately verified by Run301 Build 46525086648 and Pages 46525086813, artifact 15429600769. No WIKI reader edit or duplicate prose by this integration run. MAIN has a new person-first paragraph in Anthos's biography, but remains pending verification until exact Cloudflare production commit/build is confirmed. The speaker label Rich/Ricochet remains unresolved; no identity is assigned."
   }
 ]
