@@ -1847,6 +1847,10 @@
     "verified_at": "2026-11-30T01:22:46.827Z",
     "remaining_family_media_holds": 3,
     "distinct_accepted_ab_remainder": "unknown_not_certified_not_zero",
-    "note": "Pass60's MAIN person page, WIKI dossier snapshot, and structured Moments Side Door Episode already existed. The missing piece was BobaReii's allCharacters/archive-cast entry, so the dossier did not generate a character route or become a searchable Cast entry. Added the replacement-account identity only (stable ID 896820613996482662); original account ID remains unknown, historical age omitted, Passerby Pro/Recruiter not promoted to a role, and the uninspected Moments image received no creator/capturer/featured attribution. WIKI-only repair because MAIN already owns the person-first story. The 3 remaining BACKROOM media holds and unknown accepted A/B remainder remain open."
+    "note": "Pass60's MAIN person page, WIKI dossier snapshot, and structured Moments Side Door Episode already existed. The missing piece was BobaReii's allCharacters/archive-cast entry, so the dossier did not generate a character route or become a searchable Cast entry. Added the replacement-account identity only (stable ID 896820613996482662); original account ID remains unknown, historical age omitted, Passerby Pro/Recruiter not promoted to a role, and the uninspected Moments image received no creator/capturer/featured attribution. WIKI-only repair because MAIN already owns the person-first story. The 3 remaining BACKROOM media holds and unknown accepted A/B remainder remain open.",
+    "files": [
+      "src/data/cast-run1626-backroom-bobareii.ts",
+      "src/data/cast.ts"
+    ]
   }
 ]
