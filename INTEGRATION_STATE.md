@@ -3008,3 +3008,16 @@ Final census: 138 repository refs; 30 active miner refs (26 slash / 4 hyphen); 3
 The correct overdue Photo branch name is archive-miner-photo-submissions-2021 (hyphen style); the correct Wall branch name is archive-miner-wall-hourly-20260824 (hyphen style).
 
 MAIN has since received final census/report metadata commit 02c69ee335eb010c691bd17063445821d3023e2f; its exact-master production workflow is being verified separately. No reader-facing files changed.
+
+
+### Run299 — Main HQ July 2025 disband announcement repair
+
+Verified: 2026-11-30T21:36:42Z (MAIN reader/deployment); WIKI reader audit completed against main 81ffda3a4b177913f03891f04290e01171f95b8f.
+
+The assigned Main HQ candidate `site-candidates-2026-08-26-1910.md` is now fully dispositioned. MAIN's `src/content/records-2025-2026.json` replaces the generic July 1–3 paraphrase with Sye/Life's exact 11:16:28.879 PDT announcement, final edited wording, end-of-July amends window, and the separate Discord/in-game-club clarification. Receipts: `1389671015268880404`, `1389671013374820455`, `1390122898029613148`, `1390132618357215262`, `1390547681876148227`. MAIN commit `a9e61a79a7ca1e9704bfbc80f9f843e5ef4d865d`; production workflow `46518396332`, job `142200160562`, succeeded: 305 pages built, 10,506 internal hrefs across 306 generated HTML pages verified, Cloudflare deployment completed, and the live production marker matched the exact commit.
+
+WIKI reader files were intentionally unchanged. `src/data/integrator-episodes.ts` already contains the complete July 1–3 public-disband Episode with the exact line, amends window, companion Discord clarification, and aftermath; `src/data/character-biographies-sye.ts` and `src/data/dossier-snapshots/sye.md` already carry Sye's person-first angle and the announcement/shutdown-date boundary. No duplicate prose was added. The current WIKI main commit `81ffda3a4b177913f03891f04290e01171f95b8f` had already passed Build run `46515893316` and Pages preview deploy run `46515893207` before this state-only update.
+
+Run299 also checked selected August Reunion Run17–28 candidate handoffs against both reader surfaces; the sampled Alkey, Moon, Cele, Momo, #FreeSnow, Persephone, SaraBunny, and Seth material was already represented or integrated. No duplicate publication. Preserve the central August count 25/27 versus branch checkpoint 26/27 discrepancy; accepted A/B remainder is still unknown/not certified/not zero. Main HQ now has 17/47 file-level handoffs remaining; exact accepted A/B remainder remains unknown/not certified/not zero. Gabu Health Mafia's exact speaker/message chain, Mugen/Sye Plutonian exact message ID, raw HQ ZIP, and Aesh nickname origin remain held.
+
+Anti-starvation continuation: Daycare checkpoint-first review confirms the quarry is exhausted at its accessible boundary; Gilli's paid voice-effect/tool tinkering remains a probable B-level Petty Crimes candidate with the Daycare publication owner. Club-Only 2021–2026 retains eleven locked A/B findings and RH-001–010; Club-Only 2020 retains Danny/Carlene/B-chan chronology and the Feli↔Mugs item-level/pinned-artifact hold. Those branches remain at their consumed HEADs; no raw archives were re-mined and no consumed SHA was advanced.
