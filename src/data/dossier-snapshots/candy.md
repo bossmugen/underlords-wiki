@@ -21,7 +21,7 @@ claims:
     sources:
       - label: "🆔 Lobby · 2021-04-21"
         href: "/channels/lobby"
-  - text: "Project canon identifies the later display `— Luna` as Candy on the same account and explicitly keeps her separate from HyaLuna, the original 2020 Luna."
+  - text: "The canonical alias `— Luna` belongs to Candy and is distinct from HyaLuna, the original 2020 Luna."
     evidence: "user-confirmed"
     sources:
       - label: "Mugs-confirmed identity lock"
@@ -59,6 +59,7 @@ claims:
     note: "Candy is POSTED BY; the attachment remains uninspected, so maker, capturer, and featured subjects are not assigned."
 antiFanon:
   - "Candy / — Luna is not HyaLuna. The shared Luna display is an identity trap, not continuity."
+  - "The alias is user-confirmed; do not infer a dated transition to `— Luna` from exporter nickname snapshots."
   - "Do not publish the historical age field from Candy's Lobby intake; Platelet status is sufficient public role context."
   - "`Maybe I'm too younger` is one arrival-context line. It supports a moment of fit uncertainty, not a diagnosis that Candy was generally insecure, shy, or uncomfortable in UL."
   - "Anthos's `no you're not XD` is direct reassurance in that scene, not a closeness ranking or proof that Anthos handled Candy's entire onboarding."
