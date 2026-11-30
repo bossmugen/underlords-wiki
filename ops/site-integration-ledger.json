@@ -1662,5 +1662,57 @@
     "wiki_current_live_pages_preview": false,
     "wiki_current_live_verification": "success_exact_pages_build_version_preview_false",
     "wiki_current_live_verified_at": "2026-11-30T00:19:42Z"
+  },
+  {
+    "id": "club-only-dean-involuntary-fanfic-2026-11-29",
+    "finding": "Dean's two 2021 UL dreams, presented as a structured Episode and a lived Dean–Anthos relationship beat: a whole-club wedding, then an animated Council/bacon-dragon dream that Anthos turns into a fanfic pitch.",
+    "source": "archive-miner/club-only-2021-2026-hourly · archive-intake/club-only-2021-2026-longitudinal-20260819-1857/site-candidates.md#SC-005",
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-29",
+    "clearance": "PUBLIC TEXT ONLY",
+    "publicRoutes": [
+      "/characters/dean",
+      "/episodes/dean-involuntary-fanfic"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/dean.md",
+      "src/data/wiki.ts"
+    ],
+    "sourceFiles": [
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/site-candidates.md#SC-005",
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/deep-mining-findings.md",
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/deep-mining-receipts.md",
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoint.md"
+    ],
+    "sourceReceiptIds": [
+      "796041775176876082",
+      "796047928376426547",
+      "809828559052341289",
+      "809829159412695120",
+      "809829431660249109",
+      "809829588615561218",
+      "809829716914864140",
+      "809830531688693860"
+    ],
+    "mainReaderPath": "src/content/people/dean.md",
+    "mainReaderCommit": "3ca4e2332383ad3f29408cef457a5df274d342e6",
+    "mainWorkflowRun": 46327934077,
+    "mainWorkflowJob": 141551009131,
+    "mainLiveVerification": "success_exact_live_marker",
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/dean.md",
+      "src/data/wiki.ts#dean-involuntary-fanfic"
+    ],
+    "wikiReaderCommit": "c7172dc15e21c44c0b487624b9f2ead3237dd34a",
+    "wikiBuildRun": 46327937200,
+    "wikiBuildJob": 141551001130,
+    "wikiPagesRun": 46327937139,
+    "wikiPagesDeployJob": 141551131453,
+    "wikiPagesReportJob": 141551210151,
+    "wikiPagesBuildVersion": "c7172dc15e21c44c0b487624b9f2ead3237dd34a",
+    "wikiPagesPreview": false,
+    "verification": "success_exact_pages_build_version_preview_false",
+    "verifiedAt": "2026-11-30T00:17:43Z",
+    "note": "WIKI Cast dossier now records Anthos in Dean's relationships and explains the dream-to-fanfic exchange; the existing Episode carries the structured dream sequence. Period-sensitive sexualized outfit/pole-dancing detail is omitted because Dean's 2020 onboarding establishes the underage category and no safe later age chronology is established. Dream/baby-Underlords language remains nonliteral. MAIN carries the fuller person-first narrative."
   }
 ]

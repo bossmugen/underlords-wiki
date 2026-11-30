@@ -1844,3 +1844,16 @@ The 2026-08-25 10:45 Main HQ handoff contains Mugen's October 5, 2021 Wall capti
 ### Run243 WIKI post-check — 2026-11-29
 
 The Run243 WIKI metadata/report commit 38cfca9b705d20d677cbffbc6eac2538578ccb49 passed Build Underlords Wiki run 46325904418 and Pages deployment run 46325904439, deploy job 141544606311, report job 141544679573. The deployment log reports preview=false and exact pages_build_version 38cfca9b705d20d677cbffbc6eac2538578ccb49. The metadata update is live; no reader paths changed. The Hami and Ren/Tae ledger entries now reference this exact Pages version. The current MAIN live marker at this check was c26270d948e6bbe7eda88e5756577ac19880f7b0 (run 46325530868/job 141543309701).
+
+
+### Run244 — 2026-11-29 — Dean dream arc / WIKI safety correction
+
+- Source: `archive-miner/club-only-2021-2026-hourly`, `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/site-candidates.md#SC-005` (“Dean's Underlords dreams / proto-fanfic”), supported by `deep-mining-findings.md` and `deep-mining-receipts.md`.
+- Safe receipt IDs: `796041775176876082`, `796047928376426547`, `809828559052341289`, `809829159412695120`, `809829431660249109`, `809829588615561218`, `809829716914864140`, `809830531688693860`.
+- WIKI reader paths changed: `src/data/dossier-snapshots/dean.md` (structured Anthos relationship note, claim, related-person link, and backstage age/safety lock) and `src/data/wiki.ts#dean-involuntary-fanfic` (expanded existing Episode; removed sexualized outfit/pole-dancing details). MAIN's fuller person-first biography is `src/content/people/dean.md`.
+- Dean's 2020 onboarding establishes an underage category and no safe later age chronology is established, so sexualized dream details remain excluded. The dream is not a literal event; “baby Underlords” remains dream/joke language, not biological-family canon.
+- MAIN reader commit `3ca4e2332383ad3f29408cef457a5df274d342e6`: production workflow [46327934077](https://github.com/bossmugen/underlords/actions/runs/46327934077), job `141551009131`, success; exact live marker matched.
+- WIKI reader commit `c7172dc15e21c44c0b487624b9f2ead3237dd34a`: build [46327937200](https://github.com/bossmugen/underlords-wiki/actions/runs/46327937200), job `141551001130`, success; Pages deployment [46327937139](https://github.com/bossmugen/underlords-wiki/actions/runs/46327937139), deploy job `141551131453`, report job `141551210151`, success, `preview=false`, exact `pages_build_version=c7172dc15e21c44c0b487624b9f2ead3237dd34a`.
+- BACKROOM was checked first and remains open: 57/60 file-level handoffs dispositioned; 3 exact-media holds (Cen, Celeana, Tae), separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, and accepted A/B remainder unknown/not certified/not zero. No new BACKROOM text candidate was safe to publish.
+- Full branch census: 30 active miner refs (26 slash / 4 hyphen), 51 tracked identities, 21 historical refs missing remotely, 0 new/advanced/stale; 4 pending-publication branches, 1 pending-reconciliation BACKROOM, 0 pending verification, 5 review-overdue.
+- Club-Only 2020 recovery also reviewed; Danny/Carlene/B-chan remain with their existing publication owner; Feli↔Mugs remains unresolved. No miner `last_consumed_sha` advanced.
