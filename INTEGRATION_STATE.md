@@ -2333,3 +2333,10 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - Additional branch review: `archive-miner/chat-2026-08-19-1857-a634` was reviewed from merge-base to HEAD; the eyelash banana, Mia's low-barrier bad-art mechanism, and weekly planners remain a separate PR/Character Bible/Slice integrator's work. No public change here; consumed SHA advanced to `f27c3a994a38eb9c3ff21630f7300e66ac32f75d`.
 - Club-only recovery continued checkpoint-first for 2021–2026 and 2020. No new branch delta; their A/B/media/identity backlogs remain with the separate integrator and their consumed SHAs were not changed.
 - Held: HamitteY pronouns, Flowers authorship/capture/featured-person identity, two aggregate photo handoffs, source-blocked media, and unresolved PR/Character Bible/Slice details. No material was published to only one surface.
+
+
+### WIKI ledger validation follow-up — 2026-11-30
+
+The first metadata commit `07c2cdbf2c66c1371c8cfe161e31c418a183fe72` failed the WIKI `audit:site` check. Exact failure: `Ledger photo-hamittey-pronoun-neutrality-copy-repair-run796 points to missing file: src/content/people/hamittey.md`. The MAIN reader path had been placed in the WIKI ledger's repository-local `files` array.
+
+Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now contains only WIKI paths; the MAIN path is stored separately in `mainReaderPaths`. The corrected commit passed Astro build run `46437928663` and GitHub Pages deploy run `46437927973`. Pages reported `preview=false`, `pages_build_version=19b702cdbd793e12450532393ef3f588bd91a098`, and deployment success at `https://bossmugen.github.io/underlords-wiki/`. The reader content itself had already passed and deployed on `c18adb43708e468c0fa213179fb23f41d0ae6c20`; the failure was limited to the WIKI ledger metadata and was corrected before finalizing this run.

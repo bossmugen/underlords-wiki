@@ -44,3 +44,10 @@ No local repository checkout was available, so GitHub Actions supplied build/dep
 - Accepted A/B remainder is not certified zero.
 
 This run repaired a real reader-copy defect; it did not exhaust the Photo Submissions family or close source-blocked media.
+
+
+### WIKI ledger validation follow-up — 2026-11-30
+
+The first metadata commit `07c2cdbf2c66c1371c8cfe161e31c418a183fe72` failed the WIKI `audit:site` check. Exact failure: `Ledger photo-hamittey-pronoun-neutrality-copy-repair-run796 points to missing file: src/content/people/hamittey.md`. The MAIN reader path had been placed in the WIKI ledger's repository-local `files` array.
+
+Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now contains only WIKI paths; the MAIN path is stored separately in `mainReaderPaths`. The corrected commit passed Astro build run `46437928663` and GitHub Pages deploy run `46437927973`. Pages reported `preview=false`, `pages_build_version=19b702cdbd793e12450532393ef3f588bd91a098`, and deployment success at `https://bossmugen.github.io/underlords-wiki/`. The reader content itself had already passed and deployed on `c18adb43708e468c0fa213179fb23f41d0ae6c20`; the failure was limited to the WIKI ledger metadata and was corrected before finalizing this run.
