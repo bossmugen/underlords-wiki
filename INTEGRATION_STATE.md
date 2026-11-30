@@ -2381,3 +2381,15 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - MAIN remains the richer public Anayss biography and already carried the battle-briefing scene.
 - WIKI now carries the scene inside its structured Cast narrative, alongside the existing searchable Episode. No identical prose was mirrored.
 - MAIN reader files/build/deploy were unchanged this run; WIKI reader content is verified at the exact deployed Pages version above.
+
+## 2026-11-30 — Run270 — Oyasumi's unsellable-items confession folded into the Cast story (WIKI-only)
+
+- **Source branch:** archive-miner/aug-2026-living-ensemble-hourly, HEAD / last_seen / last_consumed fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b (no branch delta; this is publication-debt repair).
+- **Exact handoffs:** archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md, hourly-2026-08-26-run05-site-candidates.md, hourly-2026-08-26-run05-findings.md, and hourly-2026-08-26-run05-receipts.md.
+- **Receipt:** Oyasumi, 2023-03-25 07:38 PDT, 1089196588016074903: Lol remember doing that to ansun with unsellable items; five Nusna_Yippee reactions. No true Reply edge in the retrieved snippet; original items, game mechanic, other participants, and original date/channel remain unstated.
+- **MAIN cross-check:** already present in src/content/people/oyasumi.md; no MAIN reader edit.
+- **WIKI reader repair:** the structured Cast dossier already carried the claim in src/data/dossier-snapshots/oyasumi.md, but the visible narrative omitted it. Folded the callback into the existing Evidence cop keeps reopening his own case paragraph in src/data/character-biographies-oyasumi.ts; no duplicate Episode and no archive-report paragraph.
+- **Reader commit:** 64d271b0a994977ee08fc35056defca6b9daabb1.
+- **Verification:** Astro build 46443696407, job 141935267682, SUCCESS; generated /characters/oyasumi/index.html; built-site audit passed 660 HTML files / 26,743 internal references. Pages 46443696383, deploy job 141935619191, report job 141935785490, SUCCESS; preview=false; exact pages_build_version=64d271b0a994977ee08fc35056defca6b9daabb1; artifact 15391850335; wiki-preview status SUCCESS.
+- **Surface split:** WIKI-only because MAIN already had the person-first scene and WIKI already had the structured claim; the missing layer was the visible WIKI Cast narrative. No identical prose was mirrored.
+- **Backlog remains open:** August Reunion 26/27 file-level handoffs; Main HQ 22/47; distinct accepted A/B remainder remains unknown / not certified / not zero. This is one subcandidate, not family completion.

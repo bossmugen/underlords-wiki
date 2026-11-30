@@ -2471,5 +2471,52 @@
     ],
     "mainStatus": "already_reader_covered",
     "notes": "WIKI already had the structured Episode anayss-battle-briefing-dress-code-2021 and its Cast dossier link. The missing layer was the visible Anayss character narrative. The new paragraph joins real class/tower instructions, the rotating outfit themes, the N A K E Y/PJs/swimsuits call, and Gabu's reply into one person-shaped read. MAIN already carries the same scene in its own biography; no prose was mirrored and no duplicate Episode was created. Visible archive-report caveats were removed from this biography's overview/history; hard boundaries remain backstage in canonNotes."
+  },
+  {
+    "id": "august-reunion-oyasumi-unsellable-items-cast-bio-fold-run270",
+    "family": "AUGUST_REUNION",
+    "finding": "Fold Oyasumi's March 2023 callback to an older unsellable-items prank against Ansun into the existing person-first Cast narrative.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run05-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run05-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run05-receipts.md"
+    ],
+    "receipt_ids": [
+      "1089196588016074903"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/oyasumi/"
+    ],
+    "files": [
+      "src/data/character-biographies-oyasumi.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/oyasumi.md"
+    ],
+    "mainStatus": "already_reader_covered",
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/oyasumi.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-oyasumi.ts"
+    ],
+    "readerCommit": "64d271b0a994977ee08fc35056defca6b9daabb1",
+    "buildRunId": 46443696407,
+    "buildJobId": 141935267682,
+    "buildConclusion": "success",
+    "pagesRunId": 46443696383,
+    "deployJobId": 141935619191,
+    "reportJobId": 141935785490,
+    "pagesBuildVersion": "64d271b0a994977ee08fc35056defca6b9daabb1",
+    "pagesArtifactId": 15391850335,
+    "pagesPreview": false,
+    "verifiedAt": "2026-11-30T14:52:49Z",
+    "notes": "WIKI-only narrative-completeness repair. MAIN already carries the person-first scene in src/content/people/oyasumi.md; WIKI's structured Cast dossier already carried the claim in src/data/dossier-snapshots/oyasumi.md, but the visible narrative biography did not. Folded into the existing Evidence cop keeps reopening his own case section rather than adding an event-ledger paragraph. The quote is SAID BY Oyasumi; five Nusna_Yippee reactions. No original item, game mechanic, other participant, reply parent, or media content was inferred. Astro built /characters/oyasumi/index.html; 660 HTML files and 26,743 internal references passed audit. Pages deployed with preview=false and exact pages_build_version. August Reunion remains 26/27 file-level handoffs; distinct accepted A/B remainder remains unknown / not certified / not zero."
   }
 ]
