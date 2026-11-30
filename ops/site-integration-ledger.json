@@ -3082,15 +3082,18 @@
     "wiki_reader_status": "integrated_verified",
     "wiki_reader_path": "src/data/character-biographies-qin-mu.ts",
     "wiki_reader_commit": "5ee32ef1bc00b3e14b614cd4186ec5a135c0d672",
-    "wiki_build_run": 46481587890,
-    "wiki_build_job": 142070061058,
-    "wiki_pages_run": 46481587754,
-    "wiki_pages_build_job": 142070059855,
-    "wiki_pages_deploy_job": 142070408472,
-    "wiki_pages_report_job": 142070599907,
-    "wiki_pages_build_version": "5ee32ef1bc00b3e14b614cd4186ec5a135c0d672",
+    "wiki_build_run": 46483018922,
+    "wiki_build_job": 142075103905,
+    "wiki_pages_run": 46483018673,
+    "wiki_pages_build_job": 142075103492,
+    "wiki_pages_deploy_job": 142076236929,
+    "wiki_pages_report_job": 142076474129,
+    "wiki_pages_build_version": "9a7cc809ef00d711ba55df35f334ae1ad0ea9e63",
     "live_url": "https://bossmugen.github.io/underlords-wiki/characters/qin-mu/",
-    "verifiedAt": "2026-11-30T18:12:38Z",
-    "note": "MAIN reader commit b12596977f3d912c2544e43d3f287b9a3b90ceb6 passed run 46481163002/job 142068539321; the subsequent MAIN state/ledger commit a6461aa655c8f0a79f98de013c74f98292f9262d passed run 46482392216/job 142072892275 and Cloudflare's live production marker matched that exact commit. WIKI reader commit 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672 passed build run 46481587890/job 142070061058 and Pages run 46481587754; preview=false, exact pages_build_version 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672, artifact 15408140931. The prior MAIN alias conflation was removed. The prior WIKI dossier snapshot was keyed as yoza while the active Cast id was qin-mu, and an imported Cast helper still combined Akariel / Zyrcant; both defects are corrected. The STALKER/WALTZ attachments remain uninspected; no image-content or maker/capturer/featured-person attribution. BACKROOM remains open: 3 exact-media holds; accepted A/B remainder unknown_not_certified_not_zero; no miner consumed SHA advance. First Run285 metadata commit aa0c64987891bfff1b8121efff7ad89c1ef784b8 failed build run 46482787621 and Pages run 46482787229 because the files array listed the deleted dossier path as if it still existed. The reader commit 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672 had already passed its build and Pages deployment. The stale path is removed from this active files list; its deletion remains documented in the integration state."
+    "verifiedAt": "2026-11-30T18:21:39Z",
+    "note": "MAIN reader commit b12596977f3d912c2544e43d3f287b9a3b90ceb6 passed run 46481163002/job 142068539321; the subsequent MAIN state/ledger commit a6461aa655c8f0a79f98de013c74f98292f9262d passed run 46482392216/job 142072892275 and Cloudflare's live production marker matched that exact commit. WIKI reader commit 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672 passed build run 46481587890/job 142070061058 and Pages run 46481587754; preview=false, exact pages_build_version 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672, artifact 15408140931. The prior MAIN alias conflation was removed. The prior WIKI dossier snapshot was keyed as yoza while the active Cast id was qin-mu, and an imported Cast helper still combined Akariel / Zyrcant; both defects are corrected. The STALKER/WALTZ attachments remain uninspected; no image-content or maker/capturer/featured-person attribution. BACKROOM remains open: 3 exact-media holds; accepted A/B remainder unknown_not_certified_not_zero; no miner consumed SHA advance. First Run285 metadata commit aa0c64987891bfff1b8121efff7ad89c1ef784b8 failed build run 46482787621 and Pages run 46482787229 because the files array listed the deleted dossier path as if it still existed. The reader commit 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672 had already passed its build and Pages deployment. The stale path is removed from this active files list; its deletion remains documented in the integration state. Follow-up metadata correction commit 9a7cc809ef00d711ba55df35f334ae1ad0ea9e63 passed Build Underlords Wiki run 46483018922/job 142075103905 and Pages run 46483018673 (build job 142075103492, deploy job 142076236929, report job 142076474129); preview=false, exact pages_build_version 9a7cc809ef00d711ba55df35f334ae1ad0ea9e63, artifact 15408308275. The active files list now contains only extant reader files; the removed yoza.md snapshot is documented in the note.",
+    "wiki_pages_artifact_id": 15408308275,
+    "wiki_pages_preview": false,
+    "wiki_metadata_fix_commit": "9a7cc809ef00d711ba55df35f334ae1ad0ea9e63"
   }
 ]
