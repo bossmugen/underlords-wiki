@@ -2244,3 +2244,10 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - MAIN keeps the richer person-first biography; WIKI keeps its structured Cast narrative / dossier. The same chronology is used differently, not copied verbatim.
 - No new A/B fact or new Episode was added in Run264; this was a reader-completeness repair to an existing accepted candidate.
 
+### Run264 post-publication ledger validation and final WIKI deployment
+- The first operational-ledger commit `645be460243428f38494babddd865a4fe9aa5ba0` omitted the required `files` array on its new row. The WIKI build validator correctly rejected that row with `Integration ledger entry is missing id, status, or files.`; the subsequent state / unrelated concurrent commits also failed while the same malformed ledger row remained.
+- The required `files` array is now present on `photo-miihi-early-repeat-rich-cast-bio-repair-run264` (the three WIKI reader paths). The correction is in `ed4961426226c766b04cd99cb478cc79112504b0` (`Restore required files field in integration ledger`). The current ledger scan finds no rows missing `id`, `status`, or `files`.
+- Final exact-head Astro build: [run 46425648011](https://github.com/bossmugen/underlords-wiki/actions/runs/46425648011), job `141871781083` — SUCCESS. Built-site audit passed: 658 HTML files, 26,659 internal references; `/characters/miihi/index.html` generated.
+- Final exact-head GitHub Pages deployment: [run 46425647985](https://github.com/bossmugen/underlords-wiki/actions/runs/46425647985) — SUCCESS; build job `141871781422`, deploy job `141872024447`, report job `141872168760`; `preview=false`; exact `pages_build_version` `ed4961426226c766b04cd99cb478cc79112504b0`; artifact `15380961732`.
+- Earlier failed build runs `46425255783`, `46425327737`, `46425344831`, `46425359574`, and `46425397263` all failed at the same ledger-schema validation, not in the Miihi narrative source. The reader commit `de9c60e0c33b79bc1ac81dfa79c34932a14f21d1` had already passed its own build and Pages deploy; the corrected final deployment now includes the reader, ledger, and integration-state commits. No reader rollback was needed.
+
