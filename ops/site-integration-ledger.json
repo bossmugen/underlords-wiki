@@ -1548,7 +1548,8 @@
     ],
     "files": [
       "src/data/dossier-snapshots/dean.md",
-      "src/data/integrator-episodes.ts"
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-dean.ts"
     ],
     "main_reader_status": "updated_verified_copy_repair",
     "main_reader_path": "src/content/people/dean.md",
@@ -1598,7 +1599,35 @@
       "src/data/dossier-snapshots/dean.md",
       "src/data/wiki.ts"
     ],
-    "wiki_concurrent_reader_note": "Concurrent updates preserved: Dean's relatedPeople now includes Anthos, and the structured Dean dream Episode logline was tightened. These are separate WIKI changes; Run244 did not duplicate the Photoshoot Episode or Cast prose."
+    "wiki_concurrent_reader_note": "Concurrent updates preserved: Dean's relatedPeople now includes Anthos, and the structured Dean dream Episode logline was tightened. These are separate WIKI changes; Run244 did not duplicate the Photoshoot Episode or Cast prose.",
+    "readerPaths": [
+      "/characters/dean"
+    ],
+    "source_candidate_file": "site-candidate-2026-08-26-2310-dean-support-tech-bridge.md",
+    "receipt_ids": [
+      "826306036632649749",
+      "826306043750907914",
+      "826306057352642591",
+      "828856418080653342",
+      "835356396219269200",
+      "849485682870583316"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/dean.md"
+    ],
+    "run301": {
+      "reader_commit": "ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb",
+      "build_run": 46525086648,
+      "pages_run": 46525086813,
+      "pages_artifact_id": 15429600769,
+      "build_status": "success",
+      "pages_status": "success",
+      "built_output_verified": true,
+      "public_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-11-30T22:15:48Z"
+    },
+    "notes": "\nRun301: The actual Cast narrative module had omitted the three captionless Colors / Mafia / Beach entries even though the structured dossier and Episode were present. Folded the recurring participation into the person-first Dean narrative; no new Episode or image attribution."
   },
   {
     "id": "photo-quiet-profile-spines-main-copy-repair-run244",
@@ -2068,7 +2097,7 @@
     "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
     "publicRoutes": [],
     "files": [],
-    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. Run260 cross-surface verification: MAIN src/lib/photo-submissions-overrides.ts already contains the April 2 COLORS mood-board scene and February LOVE section; WIKI existing Episodes colors-moodboard-before-opening-2021 and photoshoot-love-theme-announcement-2021 plus Ansun/Anayss dossiers and ShiyaX narrative/Cast claims already cover the corresponding candidate material. No new reader path or duplicate prose was created. Verified against WIKI reader head 88efb26a67eb323bbb46a5b6dec8accaac82ea65 (build 46411286081 success; Pages deploy 46411286084 success) and MAIN live commit 76da09c4bbcb4edb5f9ea0cf0a59c50275495ce1 (production run 46411089061 success). Aggregate remains pending_publication; do not infer exhaustion.\nRun262: Anthos's existing Photoshoot launch candidate received a cross-surface voice repair, not a new A/B discovery. MAIN src/content/people/anthos.md is live at 1a701ec965ca858f2177b65d10c45a3a449384fb (production run 46420601802); WIKI src/data/dossier-snapshots/anthos.md is built/deployed at 1b9627a9ed09b7176f9bf764be7e0d1b14cbec88 (build 46420609010; Pages 46420608982; exact pages_build_version). The aggregate row remains pending_publication; two cumulative handoffs and source/provenance dependencies remain open. Run262 MAIN final wording correction 4c522322e36ef3582d2ee50841b0d67fabbdf652 passed exact production run 46422334790; current WIKI Pages version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf is verified by build 46421869977 / deploy 46421869612.\nRun288 2026-11-30: reviewed the two 2026-08-27 00:10 candidate files directly on archive-miner-photo-submissions-2021. HamitteY Wichita→Flowers, LEXI's dated LoliParadise/S8 boundary, Laila's Lobby welcome and three-round return, and Miihi's Oct.2020 Lobby entry are already represented in WIKI structured Cast dossiers and relevant visible/rich biography modules. No WIKI reader path changed; no duplicate Episode. MAIN already has the richer person pages. Candidate accounting remains 28/28 files, 34/34 headings, 0 unrepresented file-level text-safe A/B, 2 aggregate handoffs open, 3 source/provenance holds, 1 superseded; accepted A/B remainder unknown/not certified/not zero. Exact holds: 795646309440815114 winner→poster; 835940038549569627 and 872535327926009928 missing parents; 835598011547516950 and 850373606083919892 inaccessible originals; 897041554089332737 Type-X context; 907472763281887304 Mërcy identity/context; event-channel visibility; unsupported media credits. No safe unrepresented WIKI reader item to publish; do not mark the family exhausted or advance the miner cursor. WIKI current head at review was 47e65864f42b912ac8b3f46942824cf2be83c6ad (build 46490719356 / Pages 46490719395 SUCCESS); the Run288 state/ledger metadata commits require exact-head workflow verification.\nRun298 2026-11-30T21:16:56.093Z: cross-surface audit confirms no unrepresented file-level text-safe A/B. The LEXI/Laila/Miihi/HamitteY entry chronology and Lena/Tamika/Crystalia newcomer spine are already represented in WIKI dossiers/Cast narrative modules and MAIN person pages. 28/28 named files, 34/34 headings; 2 aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero. Dependencies: 795646309440815114 (winner→poster bridge), 835940038549569627 and 872535327926009928 (missing reply parents), 835598011547516950 and 850373606083919892 (uninspected media), 897041554089332737 (Type-X context), 907472763281887304 (Mërcy identity/context), event-channel visibility, and unsupported media credits. Keep pending_publication; no WIKI reader paths changed and no Photo consumed-SHA advance.\nRun298 verification 2026-11-30T21:19:11.152Z: MAIN metadata commit 9021375219bc670b300dc29e9d8c39347feb36a2 passed exact-master production run 46514967999/job 142187970551 with live-marker confirmation; WIKI metadata commit cf0ac7f1702194551926f5f700701ff25d0cd745 passed build 46515097823 and Pages deploy 46515098029 (wiki-build/wiki-preview statuses success). No reader-facing files changed. MAIN follow-up metadata commit ba71924217afef3d34726615b3725688f39a0869 is under its own production verification.\nRun298 final follow-up 2026-11-30T21:21:22.483Z: MAIN follow-up commit ba71924217afef3d34726615b3725688f39a0869 passed run 46515431349/job 142189625371; WIKI follow-up commit a7e91ab8f6b47d8f274a80fc4e69d25d07b6a65a passed build 46515495305 and Pages deploy 46515495381. Census branch names corrected: archive-miner-photo-submissions-2021 and archive-miner-wall-hourly-20260824 are hyphen-style refs. No reader content changed.",
+    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. Run260 cross-surface verification: MAIN src/lib/photo-submissions-overrides.ts already contains the April 2 COLORS mood-board scene and February LOVE section; WIKI existing Episodes colors-moodboard-before-opening-2021 and photoshoot-love-theme-announcement-2021 plus Ansun/Anayss dossiers and ShiyaX narrative/Cast claims already cover the corresponding candidate material. No new reader path or duplicate prose was created. Verified against WIKI reader head 88efb26a67eb323bbb46a5b6dec8accaac82ea65 (build 46411286081 success; Pages deploy 46411286084 success) and MAIN live commit 76da09c4bbcb4edb5f9ea0cf0a59c50275495ce1 (production run 46411089061 success). Aggregate remains pending_publication; do not infer exhaustion.\nRun262: Anthos's existing Photoshoot launch candidate received a cross-surface voice repair, not a new A/B discovery. MAIN src/content/people/anthos.md is live at 1a701ec965ca858f2177b65d10c45a3a449384fb (production run 46420601802); WIKI src/data/dossier-snapshots/anthos.md is built/deployed at 1b9627a9ed09b7176f9bf764be7e0d1b14cbec88 (build 46420609010; Pages 46420608982; exact pages_build_version). The aggregate row remains pending_publication; two cumulative handoffs and source/provenance dependencies remain open. Run262 MAIN final wording correction 4c522322e36ef3582d2ee50841b0d67fabbdf652 passed exact production run 46422334790; current WIKI Pages version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf is verified by build 46421869977 / deploy 46421869612.\nRun288 2026-11-30: reviewed the two 2026-08-27 00:10 candidate files directly on archive-miner-photo-submissions-2021. HamitteY Wichita→Flowers, LEXI's dated LoliParadise/S8 boundary, Laila's Lobby welcome and three-round return, and Miihi's Oct.2020 Lobby entry are already represented in WIKI structured Cast dossiers and relevant visible/rich biography modules. No WIKI reader path changed; no duplicate Episode. MAIN already has the richer person pages. Candidate accounting remains 28/28 files, 34/34 headings, 0 unrepresented file-level text-safe A/B, 2 aggregate handoffs open, 3 source/provenance holds, 1 superseded; accepted A/B remainder unknown/not certified/not zero. Exact holds: 795646309440815114 winner→poster; 835940038549569627 and 872535327926009928 missing parents; 835598011547516950 and 850373606083919892 inaccessible originals; 897041554089332737 Type-X context; 907472763281887304 Mërcy identity/context; event-channel visibility; unsupported media credits. No safe unrepresented WIKI reader item to publish; do not mark the family exhausted or advance the miner cursor. WIKI current head at review was 47e65864f42b912ac8b3f46942824cf2be83c6ad (build 46490719356 / Pages 46490719395 SUCCESS); the Run288 state/ledger metadata commits require exact-head workflow verification.\nRun298 2026-11-30T21:16:56.093Z: cross-surface audit confirms no unrepresented file-level text-safe A/B. The LEXI/Laila/Miihi/HamitteY entry chronology and Lena/Tamika/Crystalia newcomer spine are already represented in WIKI dossiers/Cast narrative modules and MAIN person pages. 28/28 named files, 34/34 headings; 2 aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero. Dependencies: 795646309440815114 (winner→poster bridge), 835940038549569627 and 872535327926009928 (missing reply parents), 835598011547516950 and 850373606083919892 (uninspected media), 897041554089332737 (Type-X context), 907472763281887304 (Mërcy identity/context), event-channel visibility, and unsupported media credits. Keep pending_publication; no WIKI reader paths changed and no Photo consumed-SHA advance.\nRun298 verification 2026-11-30T21:19:11.152Z: MAIN metadata commit 9021375219bc670b300dc29e9d8c39347feb36a2 passed exact-master production run 46514967999/job 142187970551 with live-marker confirmation; WIKI metadata commit cf0ac7f1702194551926f5f700701ff25d0cd745 passed build 46515097823 and Pages deploy 46515098029 (wiki-build/wiki-preview statuses success). No reader-facing files changed. MAIN follow-up metadata commit ba71924217afef3d34726615b3725688f39a0869 is under its own production verification.\nRun298 final follow-up 2026-11-30T21:21:22.483Z: MAIN follow-up commit ba71924217afef3d34726615b3725688f39a0869 passed run 46515431349/job 142189625371; WIKI follow-up commit a7e91ab8f6b47d8f274a80fc4e69d25d07b6a65a passed build 46515495305 and Pages deploy 46515495381. Census branch names corrected: archive-miner-photo-submissions-2021 and archive-miner-wall-hourly-20260824 are hyphen-style refs. No reader content changed.\nRun301: The four Cast narrative repairs are now in the actual generated HTML; structured Episodes and dossiers were already present. This does not close the family: 2 aggregate handoffs remain open, 3 source/provenance-blocked headings and 1 superseded heading remain, and accepted A/B remainder is still unknown/not certified. Keep pending_publication and do not advance the Photo miner cursor.",
     "last_verified_at": "2026-11-30T11:41:33.083Z",
     "last_verified_head_sha": "88efb26a67eb323bbb46a5b6dec8accaac82ea65",
     "build_run_id": 46411286081,
@@ -2099,7 +2128,23 @@
     "lastMainFollowupRun": 46515431349,
     "lastWikiFollowupCommit": "a7e91ab8f6b47d8f274a80fc4e69d25d07b6a65a",
     "lastWikiFollowupBuildRun": 46515495305,
-    "lastWikiFollowupPagesRun": 46515495381
+    "lastWikiFollowupPagesRun": 46515495381,
+    "run301_audit": {
+      "reader_commit": "ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb",
+      "build_run": 46525086648,
+      "pages_run": 46525086813,
+      "pages_artifact_id": 15429600769,
+      "build_status": "success",
+      "pages_status": "success",
+      "built_output_verified": true,
+      "public_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-11-30T22:15:48Z",
+      "aggregate_handoffs_remaining": 2,
+      "source_provenance_blocked_headings": 3,
+      "superseded_headings": 1,
+      "unrepresented_file_level_text_safe_ab": 0,
+      "accepted_ab_remainder": "unknown_not_certified"
+    }
   },
   {
     "id": "main-hq-wall-origin-ren-person-first-run259",
@@ -2161,18 +2206,13 @@
       "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md"
     ],
     "receipt_ids": [
-      "747259861523365980",
-      "747261485528383638",
       "786703100148056065",
-      "793566824985264139",
       "793921733169905694",
+      "793566824985264139",
       "795646309440815114",
       "796494831949185034",
       "797596292485742612",
-      "756610211254370456",
-      "756610241038123068",
-      "756610260562870303",
-      "756610261959442525"
+      "747261485528383638"
     ],
     "status": "integrated_verified",
     "integratedDate": "2026-11-30",
@@ -2181,7 +2221,8 @@
       "/characters/anthos"
     ],
     "files": [
-      "src/data/dossier-snapshots/anthos.md"
+      "src/data/dossier-snapshots/anthos.md",
+      "src/data/character-biographies-anthos.ts"
     ],
     "wiki_reader_paths_changed": [
       "src/data/dossier-snapshots/anthos.md"
@@ -2214,7 +2255,7 @@
     "remainingSourceBlockedHeadings": 3,
     "supersededHeadings": 1,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
-    "notes": "Copy-quality repair only; no new A/B fact or duplicate Episode. The WIKI dossier uses its own structured Cast treatment rather than copying MAIN prose. The Photo family remains pending_publication / review_overdue. MAIN follow-up: clarified the poster invitation to say entrants knew how to enter, not that any entry became the poster. Final MAIN reader commit 4c522322e36ef3582d2ee50841b0d67fabbdf652 passed production run 46422334790/job 141860407195 with exact live marker. WIKI current Pages version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf passed build 46421869977 and Pages deploy 46421869612 (preview=false).",
+    "notes": "Copy-quality repair only; no new A/B fact or duplicate Episode. The WIKI dossier uses its own structured Cast treatment rather than copying MAIN prose. The Photo family remains pending_publication / review_overdue. MAIN follow-up: clarified the poster invitation to say entrants knew how to enter, not that any entry became the poster. Final MAIN reader commit 4c522322e36ef3582d2ee50841b0d67fabbdf652 passed production run 46422334790/job 141860407195 with exact live marker. WIKI current Pages version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf passed build 46421869977 and Pages deploy 46421869612 (preview=false).\nRun301: The Cast narrative had only a generic January-call reference while the structured dossier and Photoshoot Contest Launch Episode held the prehistory. Folded Mugen's December planning and Anthos's Jan 4 poster invitation / Jan 6 rules-and-prizes / Jan 9 first-contest call into Anthos's lived contest-operator story; no poster outcome inferred.",
     "main_reader_prior_commit": "1a701ec965ca858f2177b65d10c45a3a449384fb",
     "main_deployment_url": "https://81bc3278.underlords.pages.dev",
     "wiki_current_live_head": "321ece9c8ff8a3e5131c1b6384af6f3e103b77bf",
@@ -2225,7 +2266,26 @@
     "wiki_current_live_pages_report_job": 141859183947,
     "wiki_current_live_pages_build_version": "321ece9c8ff8a3e5131c1b6384af6f3e103b77bf",
     "wiki_current_live_preview": false,
-    "verifiedAt": "2026-11-30T12:52:51.230Z"
+    "verifiedAt": "2026-11-30T12:52:51.230Z",
+    "readerPaths": [
+      "/characters/anthos"
+    ],
+    "source_candidate_file": "site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md",
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/anthos.md"
+    ],
+    "run301": {
+      "reader_commit": "ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb",
+      "build_run": 46525086648,
+      "pages_run": 46525086813,
+      "pages_artifact_id": 15429600769,
+      "build_status": "success",
+      "pages_status": "success",
+      "built_output_verified": true,
+      "public_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-11-30T22:15:48Z"
+    }
   },
   {
     "id": "photo-miihi-early-repeat-rich-cast-bio-repair-run264",
@@ -2430,7 +2490,7 @@
   },
   {
     "id": "photo-hamittey-pronoun-neutrality-copy-repair-run796",
-    "status": "integrated",
+    "status": "integrated_verified",
     "source": "archive-miner-photo-submissions-2021:archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
     "source_receipt_ids": [
       "800632681950871552",
@@ -2440,7 +2500,8 @@
     "files": [
       "src/data/character-biographies-hamittey.ts",
       "src/data/dossier-snapshots/hamittey.md",
-      "src/data/character-bios-run256-photo-hamittey.ts"
+      "src/data/character-bios-run256-photo-hamittey.ts",
+      "src/data/character-biographies-run39.ts"
     ],
     "publicRoutes": [
       "/people/hamittey",
@@ -2469,7 +2530,30 @@
       "src/data/character-biographies-hamittey.ts",
       "src/data/dossier-snapshots/hamittey.md",
       "src/data/character-bios-run256-photo-hamittey.ts"
-    ]
+    ],
+    "readerPaths": [
+      "/characters/hamittey"
+    ],
+    "source_candidate_file": "site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+    "receipt_ids": [
+      "800632487029112863",
+      "800632681950871552",
+      "800632847504769055",
+      "819966871330750494"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "run301": {
+      "reader_commit": "ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb",
+      "build_run": 46525086648,
+      "pages_run": 46525086813,
+      "pages_artifact_id": 15429600769,
+      "build_status": "success",
+      "pages_status": "success",
+      "built_output_verified": true,
+      "public_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-11-30T22:15:48Z"
+    },
+    "notes": "\nRun301: The rendered Cast route resolves HamitteY to character-biographies-run39.ts, not the rich character-bios-run256-photo-hamittey.ts helper; [id].astro suppresses rich overview/history when a narrative exists. Folded the exact Jan 17 Lobby self-ID and Mar 12 Flowers post into the rendered narrative and removed archive-report caveats."
   },
   {
     "id": "backroom-anayss-battle-briefing-bio-fold-run269",
@@ -2786,7 +2870,8 @@
       "/characters/gabu/"
     ],
     "files": [
-      "src/data/dossier-snapshots/gabu.md"
+      "src/data/dossier-snapshots/gabu.md",
+      "src/data/character-biographies-narrative.ts"
     ],
     "mainReaderPathsChanged": [
       "src/content/people/gabu.md"
@@ -2811,7 +2896,26 @@
     "wikiPagesPreview": false,
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/gabu/",
     "verifiedAt": "2026-11-30T16:11:25Z",
-    "notes": "MAIN already had the person-first Photoshoot/Saber runbook scene; this pass removed meta wording around the Mia welcome handoff, the sea-animal interest, and the scheduled/public FESTIVAL close. WIKI already had the same scene and the structured Episode gabu-photoshoot-saber-runbook-2021, but its visible Cast dossier repeatedly narrated source/canon caveats. Rewrote the dossier body as a person-first story, retaining the shy-to-dumdum progression, Bulbasaur/hydration shorthand, the human-maintained Saber reminders, the FAMILY deadline handoff with Anthos, Sye's design suggestion and Gabu's immediate uptake, the Barrels→Broken Contests rename, the sea-animal detour, the 2026 'who knows all the answers' callback, and the Lobby welcome. WIKI frontmatter claims/antiFanon/source metadata remain intact; visible receipt lists and anti-fanon paragraphs were removed. No claim that Gabu programmed Saber, no appointment chronology, no formal handover, and no new Episode. The Sep.20 scheduled FESTIVAL close / Sep.24 public close dates remain visible without an invented explanation. This is a voice repair to an already-integrated candidate, not a new A/B finding and not Photo-family closure. Candidate inventory remains 28 named files / 34 headings: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs remain open and distinct accepted A/B remainder is unknown / not certified / not zero."
+    "notes": "MAIN already had the person-first Photoshoot/Saber runbook scene; this pass removed meta wording around the Mia welcome handoff, the sea-animal interest, and the scheduled/public FESTIVAL close. WIKI already had the same scene and the structured Episode gabu-photoshoot-saber-runbook-2021, but its visible Cast dossier repeatedly narrated source/canon caveats. Rewrote the dossier body as a person-first story, retaining the shy-to-dumdum progression, Bulbasaur/hydration shorthand, the human-maintained Saber reminders, the FAMILY deadline handoff with Anthos, Sye's design suggestion and Gabu's immediate uptake, the Barrels→Broken Contests rename, the sea-animal detour, the 2026 'who knows all the answers' callback, and the Lobby welcome. WIKI frontmatter claims/antiFanon/source metadata remain intact; visible receipt lists and anti-fanon paragraphs were removed. No claim that Gabu programmed Saber, no appointment chronology, no formal handover, and no new Episode. The Sep.20 scheduled FESTIVAL close / Sep.24 public close dates remain visible without an invented explanation. This is a voice repair to an already-integrated candidate, not a new A/B finding and not Photo-family closure. Candidate inventory remains 28 named files / 34 headings: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs remain open and distinct accepted A/B remainder is unknown / not certified / not zero.\nRun301: The structured dossier and Episode already held the runbook, but the rendered Cast narrative only mentioned a generic Photoshoot reminder. Folded the pinned command templates and 23.520-second date correction into Gabu's existing calendar-maintenance paragraph; no new Episode.",
+    "readerPaths": [
+      "/characters/gabu"
+    ],
+    "source_candidate_file": "site-candidate-2026-08-26-2110-photoshoot-event-commands.md",
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/gabu.md"
+    ],
+    "run301": {
+      "reader_commit": "ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb",
+      "build_run": 46525086648,
+      "pages_run": 46525086813,
+      "pages_artifact_id": 15429600769,
+      "build_status": "success",
+      "pages_status": "success",
+      "built_output_verified": true,
+      "public_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-11-30T22:15:48Z"
+    }
   },
   {
     "id": "backroom-fuskameme-voice-repair-run276",
@@ -3594,5 +3698,31 @@
     "built_output_verification": "The deployed Pages artifact contains “too vanilla to shame me” and “Wall-worthy material” in characters/baby-lyssa/index.html.",
     "deployment_url": "https://bossmugen.github.io/underlords-wiki/characters/baby-lyssa/",
     "notes": "Pass20 and Pass27 are derivative handoffs for one receipt and were counted once. The dossier adds the structured Eos relationship; the Cast biography folds the witness-capture joke into Ghoulie's person-first story. No new Episode, no image description, no global personality verdict."
+  },
+  {
+    "id": "photo-cast-narrative-route-guard-run301",
+    "status": "integrated_verified",
+    "source": "archive-miner-photo-submissions-2021 · cross-surface rendered-route audit Run301",
+    "files": [
+      "src/data/character-page-data.ts"
+    ],
+    "readerPaths": [
+      "/characters/dean",
+      "/characters/gabu",
+      "/characters/hamittey",
+      "/characters/anthos"
+    ],
+    "notes": "Added Dean, Gabu, and HamitteY to narrativeRequired (Anthos was already required). The character route prefers a resolved narrative and does not render the rich bio overview/history when one exists, so hidden helper/dossier content cannot be counted as visible Cast prose. Guard is covered by the successful Run301 Astro build and GitHub Pages deployment.",
+    "run301": {
+      "reader_commit": "ec0d8a76eedb07a16408ad0f1b05be2d7ac7d1cb",
+      "build_run": 46525086648,
+      "pages_run": 46525086813,
+      "pages_artifact_id": 15429600769,
+      "build_status": "success",
+      "pages_status": "success",
+      "built_output_verified": true,
+      "public_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-11-30T22:15:48Z"
+    }
   }
 ]
