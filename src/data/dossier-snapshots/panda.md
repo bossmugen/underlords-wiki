@@ -119,10 +119,12 @@ antiFanon:
   - "Repeated MEE6 welcome cards do not establish that Panda left, rejoined, lost membership, or was newly recruited each time."
   - "`rabid daddy panda` is Panda's own joke self-label in one intake scene. It is not a medical claim, parenthood claim, or formal title."
   - "The 2023 body-swap answer is one response to a hypothetical, not proof that Panda never changes his mind or a diagnosis of laziness/confidence."
+  - "The Ghoulie kitchen/dishes exchange is domestic-comedy banter, not evidence of a shared residence, literal household, romance, or biological family."
 relatedPeople:
   - "gilli"
   - "eos"
   - "anayss"
+  - "baby-lyssa"
 tags:
   - "historical-staff"
   - "marian-kage"

@@ -40,12 +40,20 @@ claims:
       - label: "Backroom Pass 20 · Wall self-filing · 885359004728049695 / 885359019974340638 / 885359256193364009 / 885359294772555817 / 885363732761423932"
         href: "/channels/wall"
     note: "The suggestive exchange is not evidence of romance or sexual history."
+  - text: "Tofu's July 7 and September 16, 2021 Wall posts kept Ghoulie's familiar defendant role in circulation; the attached images remain uninspected, so no image content is inferred."
     evidence: "archive-confirmed"
     date: "2021-07-07 / 2021-09-16"
     sources:
       - label: "Wall · 2021-07-07 / 2021-09-16 · 862430435141615616 / 862430483709952011 / 887988427956584448 / 887988529420992512 / 887988852466253855 / 887989266926419968 / 887989346014212127 / 887989404109533214"
         href: "/archive/wall"
     note: "Tofu is POSTED BY only; both attachments remain uninspected. Do not infer image content, maker, capturer, or featured subject. The exchange is repeated Wall interaction, not a closeness ranking or bullying finding."
+  - text: "On June 4, 2021, Ghoulie welcomed Panda back with `Welcome home, panda`; on July 7, they traded a Wall kitchen/dishes argument ending with Panda's `you cooked it`."
+    evidence: "archive-confirmed"
+    date: "2021-06-04 / 2021-07-07"
+    sources:
+      - label: "Backroom Pass 27 · Ghoulie + Panda · 850529949764419614 / 850530007591026738 / 862431231978766367 / 862431406012629042 / 862431450477494282 / 862431535348449300 / 862431599744385064"
+        href: "/archive/wall"
+    note: "The greeting and kitchen argument are shared domestic-comedy language, not proof of cohabitation, a household, romance, or biological family."
   - text: "On August 9, 2021, Ghoulie wrote `i step away from discord for ONE SECOND`, then thirteen seconds later `and then i find me on de wall twice`, followed by `:Cozy_Cry:`."
     evidence: "archive-confirmed"
     date: "2021-08-09"
@@ -65,6 +73,7 @@ antiFanon:
   - "The March 13 joining question remains socially unsettled in the surviving scene and is not converted into a precise in-game admission date."
   - "The March 13 image remains visually uninspected. Rooks is POSTED BY for that surviving Discord attachment; maker, capturer, and subjects remain unresolved."
   - "Tofu's July 7 and September 16 Wall attachments remain uninspected; Tofu is POSTED BY only. Do not infer image contents, maker, capturer, or featured subject from Ghoulie's reactions."
+  - "Ghoulie and Panda's welcome-home / kitchen exchange is domestic-comedy banter, not evidence of a shared residence, literal household, romance, or biological family."
   - "The strip-club language is scene-local humor, not literal employment or sexual-history evidence."
   - "Ghoulie's Wall comparison-point status does not establish a measured speed record. Aeshleen is the person explicitly called `a record` in the surviving speed-language receipts."
 relatedPeople:
@@ -76,6 +85,7 @@ relatedPeople:
   - "tae"
   - "ephxs"
   - "tofu"
+  - "panda"
 tags:
   - "archive-cast"
   - "daycare"
@@ -119,6 +129,7 @@ That is the recurring character move. Ghoulie does not need formal ownership to 
 | Person | What the connection looks like |
 | --- | --- |
 | Tofu | Two Wall uploads in 2021 draw Ghoulie's familiar protests: `GOD DAMNIT YOU TOO??` in July, then `you like splattering my ass on the wall huh` in September. Tofu's rushed-crop admission keeps the exchange in the house's usual receipt-and-complaint rhythm. |
+| Panda | Ghoulie recognizes his return with `Welcome home, panda`, then argues with him over the kitchen; he shifts the blame from dishes to food to the person who cooked it. The September self-filing joke makes the Wall part of their shared bit. |
 
 ## Episode — The Wall becomes a house, then a love language
 
