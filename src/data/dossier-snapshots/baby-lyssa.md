@@ -67,6 +67,13 @@ claims:
     sources:
       - label: "Backroom Pass 60 · Lobby · 871220461395124304 / 871220484782567425"
         href: "/channels/lobby"
+  - text: "On July 7, 2021, Ghoulie wrote `actually, i've said a lot that is wall worthy, but eos is too vanilla to shame me`."
+    evidence: "archive-confirmed"
+    date: "2021-07-07"
+    sources:
+      - label: "Backroom Pass 20/27 · Wall · 862419333966987274"
+        href: "/channels/wall"
+    note: "Ghoulie’s teasing description of Eos in one exchange; not a measured count of unposted material or a global personality verdict."
 antiFanon:
   - "Ghoulie's joking claims to own Daycare or the Wall are social-territory language, not technical ownership, moderation permission, channel administration, or a formal role."
   - "The June 2 Daycare tag proves Baby Lyssa tried to redirect/summon xanthos there; it does not prove he complied or entered the room."
@@ -86,6 +93,7 @@ relatedPeople:
   - "ephxs"
   - "tofu"
   - "panda"
+  - "eos"
 tags:
   - "archive-cast"
   - "daycare"
@@ -131,6 +139,7 @@ That is the recurring character move. Ghoulie does not need formal ownership to 
 | Tofu | Two Wall uploads in 2021 draw Ghoulie's familiar protests: `GOD DAMNIT YOU TOO??` in July, then `you like splattering my ass on the wall huh` in September. Tofu's rushed-crop admission keeps the exchange in the house's usual receipt-and-complaint rhythm. |
 | Anthos | On June 2, after Ghoulie calls the Wall `this ma house`, Anthos answers `yes`. That tiny ratification keeps the joke moving and makes the claim feel like shared room language. |
 | Panda | Ghoulie recognizes his return with `Welcome home, panda`, then argues with him over the kitchen; he shifts the blame from dishes to food to the person who cooked it. The September self-filing joke makes the Wall part of their shared bit. |
+| Eos | On July 7, Ghoulie says she has Wall-worthy material but Eos is `too vanilla to shame me`; she makes Eos the missing witness in that one exchange. |
 
 ## Episode — The Wall becomes a house, then a love language
 
