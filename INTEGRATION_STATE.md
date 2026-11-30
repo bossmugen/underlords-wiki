@@ -2251,3 +2251,39 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - Final exact-head GitHub Pages deployment: [run 46425647985](https://github.com/bossmugen/underlords-wiki/actions/runs/46425647985) — SUCCESS; build job `141871781422`, deploy job `141872024447`, report job `141872168760`; `preview=false`; exact `pages_build_version` `ed4961426226c766b04cd99cb478cc79112504b0`; artifact `15380961732`.
 - Earlier failed build runs `46425255783`, `46425327737`, `46425344831`, `46425359574`, and `46425397263` all failed at the same ledger-schema validation, not in the Miihi narrative source. The reader commit `de9c60e0c33b79bc1ac81dfa79c34932a14f21d1` had already passed its own build and Pages deploy; the corrected final deployment now includes the reader, ledger, and integration-state commits. No reader rollback was needed.
 
+
+
+## Run264 follow-up — BACKROOM / Rich–Ricochet Fight Club attribution correction
+
+### Full census and anti-starvation
+
+- MAIN census persisted in `archive-intake/INTEGRATOR_BRANCH_STATE.json` commit `5c0e68f5aab80c9dc6ad4e34483ca3d47c46598d`: 138 remote refs; 30 miner refs (26 slash-style, 4 hyphen-style); 0 missing entries, new branches, stale `last_seen_sha`, or advanced heads.
+- Post-review status counts: **8 review-overdue / 15 pending-review / 3 delegated / 3 recovery-current / 1 source-blocked-reviewed-current**.
+- Review-overdue: `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/core-rooms-events-a91f-20260824`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`, `archive-miner-photo-submissions-2021`.
+- Pending one-time baselines: `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325-temp-check`, `archive-miner/chat-2026-08-19-1857-a634`, `archive-miner/chat-2026-08-19-2312-b7d4`, `archive-miner/chat-2026-08-24-2252-pr-slice-character`, `archive-miner/chat-pr-handoffs-2026-08-24-2300`, `archive-miner/chat-pr-slice-character-e18c-hourly`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly-0745-temp`, `archive-miner/main-hq-hourly-0745`, `archive-miner/main-hq-hourly-20260824`, `archive-miner/mugen-person-first-20260828-tmp`, `archive-miner/mugen-person-first-20260828`, `archive-miner/slice-2020-2021-20260824-2325`, `archive-miner-wall-hourly-20260824`.
+- BACKROOM remains the assigned publication family. No miner branch was merged.
+
+### BACKROOM Pass03–12 review
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, HEAD / last_seen `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Checkpoint-first review read `checkpoint.md`, `manifest.md`, `rabbit-holes.md`, `findings-pass-03.md`, `receipts-pass-03.md`, `site-candidates-pass-03.md`, and `site-candidates-pass-04.md`–`pass-12.md`.
+- Pass03 Fight Club lifecycle is already represented by MAIN's Gilli/Anthos reader material and WIKI Episode `fight-club-to-ricochet-couch-2020-2022`. Pass03 STALKER deadline/entry/closure is already represented by MAIN event records/Anthos biography and WIKI Episode `stalker-photoshoot-round-open-extension-close-2021`. Anthos-vs-Anthos is already in MAIN Anthos biography and WIKI Anthos dossier. Pass04–12 Gabu, Gilli, Snow, Bishop/Tofu, Han/Nai, Sye/Shiya and Ren/Anthos text candidates were already covered or media-only; no duplicate Episode or report paragraph was added.
+- **Identity correction:** receipt `1059017270162108416` is Ricochet / `dragonrichard`, not Rich / DragonRich. WIKI had a stale static `fight-club-upholstered` episode and a stale Rich biography passage assigning Ricochet's couch memory to Rich. The correct Ricochet episode remains; the stale duplicate was removed.
+- MAIN reader paths changed: `src/content/people/rich.md`, `src/content/people/gilli.md`. Rich's biography now states the identity split naturally and keeps his own couch-potato / broom / ASMR bit separate; Gilli's WALTZ relationship beat no longer contains a defensive photo-privacy caveat.
+- WIKI reader paths changed: `src/data/character-biographies-rich.ts`, `src/data/wiki.ts`. Rich's Cast narrative is now person-first around his own couch-potato behavior; the Cast logline no longer misattributes Fight Club's afterlife to him; stale static episode removed.
+- WIKI operational ledger entry `backroom-fight-club-ricochet-attribution-correction-run264` added to `ops/site-integration-ledger.json`, with required `id`, `status`, and `files` fields.
+
+### Verification
+
+- MAIN Rich commit `6e64a7e2806bf009968a76ecd40c5def035bfd62`; Gilli commit / exact live production commit `2d59725543b623232ed701a6a8438e7e5859acb8`. Production run [46425478669](https://github.com/bossmugen/underlords/actions/runs/46425478669), job `141871234438`: **SUCCESS**; Cloudflare live marker matched exact commit. Current master descendants are intake/state only.
+- WIKI reader commits `e2765d92de07bb195310a34bcb45307979e8c734`, `c19d036460cb0af8df4c59633b9275b6d0a336fd`, `95fce2bf397c47cd4628a2fa930318595c316117`. Build [46425648011](https://github.com/bossmugen/underlords-wiki/actions/runs/46425648011), job `141871781083`: **SUCCESS**, 658 HTML files / 26,659 internal references. Pages deployment [46425647985](https://github.com/bossmugen/underlords-wiki/actions/runs/46425647985), deploy job `141872024447`, report job `141872168760`: **SUCCESS**, `preview=false`, exact Pages version `ed4961426226c766b04cd99cb478cc79112504b0`.
+- A concurrent Run264 Photo ledger row initially lacked `files`, causing the validator error `Integration ledger entry is missing id, status, or files.` The missing array was restored in `ed4961426226c766b04cd99cb478cc79112504b0`; this was an operational-ledger schema issue, not a reader-source failure. The subsequent exact-head build [46425884533](https://github.com/bossmugen/underlords-wiki/actions/runs/46425884533), job `141872584509`, and Pages deployment [46425884545](https://github.com/bossmugen/underlords-wiki/actions/runs/46425884545), deploy job `141872868171`, report job `141873031284`, succeeded with exact Pages version `02feae286e8fad5848c3cfadb81b52d9b6c3d74e` (artifact `15381755840`).
+
+### Additional branch reviewed
+
+- `archive-miner/core-rooms-events-a91f-20260824`, HEAD `0bb6c7961416f2e9511e39335fb0583087d310a1`: checkpoint-first review of checkpoint, checkpoint-delta, findings, manifest, incident-index, people-index and integration-state. No `site-candidates.md` or `rabbit-holes.md` exists at the intake root. Checkpoint says the accessible quarry is exhausted; findings do not contain a verified Mugen casino/Hwy robbery scene sequence. Keep that user-flagged story gap open for new source bytes/materially new evidence. No reader edit.
+
+### Remaining publication debt and consumption
+
+- BACKROOM remains **57/60** file-level handoffs dispositioned; 3 exact-media holds remain: Cen NightLife/SCARY (`896927530597097533`, `900473087999496212`), Celeana trigger image (`850499110141558814`, `850498788299636747`), Tae roach screenshot (`870839877246275625`, `870839877002993684`). Separate Pass36 `IMG_8410.png` (`973675315169738804`), unavailable `6 war room.zip` bytes, and Officers Only Pass53/55/56 material remain blocked/withheld. Distinct accepted A/B remainder remains **unknown / not certified / not zero**.
+- BACKROOM `last_consumed_sha` remains **null**; Core Rooms/Events `last_consumed_sha` remains **null**. No miner branch was merged. Club-Only 2021–2026 and Club-Only 2020 remain consumed through their current heads per MAIN's latest state.
+- Surface split: MAIN keeps the richer person-first Rich/Gilli biographies; WIKI keeps the structured Cast/index correction and the existing Ricochet Episode. No identical prose was mirrored.
