@@ -20,13 +20,15 @@ claims:
       - label: "August Reunion miner · Run 13 · Tumbleweed resurfacing · Whiskey message 1537210081467441232"
         href: "/channels/whiskey-room"
     note: "Rummy posted the 2026 image; no claim that she created the 2020 Tumbleweed or continuously edited it. The 2026 image is identified as the family map in the inspected reunion handoff, but binary/revision identity with 2020 Underlords_Tumbleweed.png remains unproven."
-  - text: "By February–March 2023, Rummy's spelling had acquired the name `rumfection`: Rich called it a spreading spelling infection, Mia repeated the term, Mugen included `another year of rumfection` in the anniversary message, and Moon later demanded vaccination for `RUMFECTION AND GILLFECTION` while Torr proposed a Plague Inc. virus based on Rummy."
+  - text: "By February–March 2023, Rummy's spelling had acquired the name `rumfection`: Rich called it a spreading spelling infection, Mia repeated the term, Snow added `Rummification strikes even the debate team` on March 1, Mugen included `another year of rumfection` in the anniversary message, and Moon later demanded vaccination for `RUMFECTION AND GILLFECTION` while Torr proposed a Plague Inc. virus based on Rummy."
     evidence: "archive-confirmed"
     date: "2023-02-15 – 2023-03-19"
     sources:
       - label: "Main HQ · site-candidates-2026-08-25-1745.md · Wall and anniversary conversation"
         href: "/channels/wall"
-    note: "Earliest surfaced exact term is February 15, not proven coinage; that author is a pooled Deleted User. Torr's comment is nearby rather than a stored direct reply. GILLFECTION is a scene joke, not a diagnosed condition or a fixed Gilli epithet."
+      - label: "Main HQ · site-candidates-2026-08-25-1852-addendum.md · Snow 1080615874957946950"
+        href: "/channels/wall"
+    note: "Earliest surfaced exact term is February 15, not proven coinage; that author is a pooled Deleted User. Torr's comment is nearby rather than a stored direct reply. GILLFECTION is a scene joke, not a diagnosed condition or a fixed Gilli epithet. Snow's March 1 attachment 1080615874760822825 remains uninspected; this claim uses the text only and makes no visual claim."
   - text: "On January 8, 2021, Rummy submitted a Photoshoot entry as phenomenal_lamb_14960 with the caption `♡︎It better to look upward than to look downward ♡︎`; thirteen heart-eyes reactions followed."
     evidence: "archive-confirmed"
     date: "2021-01-08"
@@ -211,6 +213,7 @@ antiFanon:
   - "Rummy's recurring `need the context` / `not the full convo` lines are a Wall-response pattern, not a lawyer/fact-checker title and not proof that any unseen screenshot was misleading."
   - "The 2023 `bl clan` / `bl pfp` wording and 2024 `bling certification` callback are participant joke-language about self-presentation and group identity; do not turn them into a formal clan membership, office, sexuality inference, or claim that `BLING` was the exact 2023 label/origin."
   - "The 2026 account replacement is still Rummy; do not split the hacked and replacement accounts into separate people."
+  - "`Rumfection`, `Rummification`, and `Gillfection` are house jokes around writing quirks, not claims about Rummy's literacy or competence. Snow's March 1 Rummification post has an uninspected attachment; do not describe it or infer what the word's `strike` refers to beyond the text."
   - "Do not describe the unseen screenshots attached to Wall allegations unless the image itself has been inspected and attribution resolved."
 relatedPeople:
   - "nobu"
@@ -218,6 +221,7 @@ relatedPeople:
   - "moon"
   - "oyasumi"
   - "rich"
+  - "snow"
   - "mia"
   - "gilli"
   - "darkasrai"
@@ -232,6 +236,8 @@ tags:
   - "lobby"
   - "birthdays"
   - "wall"
+  - "rumfection"
+  - "rummification"
   - "context-defense"
   - "dark-mode-probation"
   - "bling-certification"
@@ -255,7 +261,7 @@ There is nothing grand about the scene, which is useful. It gives her a real sta
 
 ## Rumfection becomes a public-health emergency
 
-By February 2023 the Wall had named Rummy's typing problem **rumfection**. Rich called it a spreading spelling infection; Mia repeated the diagnosis, and Mugen worked **`another year of rumfection`** into UL's anniversary retrospective. By March the imaginary pathogen had evolved. Mia introduced **gillifection**, Moon demanded vaccination for **RUMFECTION AND GILLFECTION**, and Torr floated turning Rummy into a *Plague Inc.* virus. One person's spelling had acquired a name, a mutation, and a public-health response. Nobody was actually ill. The February 15 use is the earliest surfaced exact wording, not a proven origin.
+By February 2023 the Wall had named Rummy's typing problem **rumfection**. Rich called it a spreading spelling infection; Mia repeated the diagnosis, and Mugen worked **`another year of rumfection`** into UL's anniversary retrospective. By March the imaginary pathogen had evolved. On March 1, Snow added **`Rummification strikes even the debate team`**, giving the outbreak another name before the March 19 vaccine drive. Mia introduced **gillifection**, Moon demanded vaccination for **RUMFECTION AND GILLFECTION**, and Torr floated turning Rummy into a *Plague Inc.* virus. One person's spelling had acquired a name, a mutation, and a public-health response. Nobody was actually ill. The February 15 use is the earliest surfaced exact wording, not a proven origin.
 
 ## The Pancake Defense
 
