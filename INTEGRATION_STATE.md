@@ -2174,3 +2174,11 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - MAIN and WIKI reader commits above passed their respective builds and deployments. The operational ledger/state commit appended to this log is validated by the resulting current-branch workflows; no reader copy is considered published solely because a GitHub commit was accepted.
 - Surface split: MAIN keeps the richer person-first Anthos story; WIKI keeps the structured Cast dossier. No verbatim prose mirror.
 - No Photo consumed-SHA advance. Backroom remains partially reviewed with null consumed SHA; Club-Only 2021–2026 and 2020 remain consumed through their current heads.
+
+
+### Run262 follow-up verification
+
+- MAIN's poster-invitation wording was tightened from ambiguous 'get on it' to 'enter', so the sentence cannot imply that a particular entry became the poster. Final MAIN reader commit 4c522322e36ef3582d2ee50841b0d67fabbdf652 passed production run 46422334790 / job 141860407195 with exact Cloudflare live-marker confirmation.
+- WIKI operational state/ledger commit 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf passed build 46421869977 / job 141858799659 and Pages deployment 46421869612 / deploy job 141859052441 / report job 141859183947. Deployment used preview=false and exact pages_build_version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf.
+- The WIKI build emitted /characters/anthos/index.html and passed the built-site audit (658 HTML files, 26,658 internal references). Existing route-conflict/orphan warnings for Key, DyingFox, Noether, Anayss, TonyTonychopper, and Torr are unrelated to Anthos and remain outside this Photo-family repair.
+- The Photo family remains pending_publication / review_overdue; no consumed SHA advanced.
