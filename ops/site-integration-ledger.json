@@ -3833,7 +3833,7 @@
       "878410496716443678",
       "917748209730875403"
     ],
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "integratedDate": "2026-11-30",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -3861,9 +3861,9 @@
     "wikiPreviewStatus": "pending_fresh_artifact",
     "wikiPagesPreview": false,
     "wikiPagesTarget": "https://bossmugen.github.io/underlords-wiki/",
-    "wikiLiveVerification": "pending_fresh_artifact_and_deploy",
-    "verifiedAt": null,
-    "notes": "MAIN already had the person-first Photoshoot chronology and no reader edit was needed. WIKI already had the structured dossier and Episode `grimlee-four-rounds-no-caption-2021`, but the actual Cast route lacked a narrative module and did not require one. Added a distinct person-first Cast story and Petty Crimes caption detail; kept the existing Episode. No pronouns inferred. POSTED BY remains separate from MADE BY / CAPTURED BY / FEATURING; blank captions are a small recurring detail, not a personality diagnosis. This is a reader-completeness repair to an accepted candidate, not a new A/B discovery or family closure. MAIN verification detail: current MAIN master still has the same `src/content/people/grimlee.md` bytes as the previously verified reader commit f216f71aef362f39ad1bb63d2986bcdaa4fb5189 (compare shows no Grimlee biography change after that commit); production run 46234836101/job 141258467679 passed the exact live-marker check. WIKI metadata ledger commit a41bd48eb143a440d7107689643e05e015def5c7 passed build 46529771728; its preview run 46529771704 was cancelled at npm install when the following metadata-only state commit dc7ae71c519476fc8ae2239206624b18b1b8f33a arrived. State commit build 46529800130 succeeded; reader deployment remains the successful commit-attached wiki-preview check on 6fb6afd86bc5138cdfb4d47a0aefd134117ed80f. Correction after built-output audit: the artifact from run 46530256321 contains the Grimlee Cast page but not the new narrative; it renders the dossier fallback. The initial `wiki-preview` success was therefore insufficient. Status downgraded to `pending_verification`. Explicit import/override added in `src/data/character-page-data.ts` (8988dc8b42e630dbe24e8aeaa3cdba6220628a3c); narrative module refreshed in 7a9a529fc17de175998606a2e36b8be1c780acea. Latest source commit passed `wiki-build` run 46531349819. Waiting for a fresh Pages artifact and successful deployment; do not advance Photo consumed SHA or call this candidate integrated yet.",
+    "wikiLiveVerification": "success_pages_deploy_preview_false_exact_pages_build_version",
+    "verifiedAt": "2026-11-30T22:55:16Z",
+    "notes": "MAIN already had the person-first Photoshoot chronology and no reader edit was needed. WIKI already had the structured dossier and Episode `grimlee-four-rounds-no-caption-2021`, but the actual Cast route lacked a narrative module and did not require one. Added a distinct person-first Cast story and Petty Crimes caption detail; kept the existing Episode. No pronouns inferred. POSTED BY remains separate from MADE BY / CAPTURED BY / FEATURING; blank captions are a small recurring detail, not a personality diagnosis. This is a reader-completeness repair to an accepted candidate, not a new A/B discovery or family closure. MAIN verification detail: current MAIN master still has the same `src/content/people/grimlee.md` bytes as the previously verified reader commit f216f71aef362f39ad1bb63d2986bcdaa4fb5189 (compare shows no Grimlee biography change after that commit); production run 46234836101/job 141258467679 passed the exact live-marker check. WIKI metadata ledger commit a41bd48eb143a440d7107689643e05e015def5c7 passed build 46529771728; its preview run 46529771704 was cancelled at npm install when the following metadata-only state commit dc7ae71c519476fc8ae2239206624b18b1b8f33a arrived. State commit build 46529800130 succeeded; reader deployment remains the successful commit-attached wiki-preview check on 6fb6afd86bc5138cdfb4d47a0aefd134117ed80f. Correction after built-output audit: the artifact from run 46530256321 contains the Grimlee Cast page but not the new narrative; it renders the dossier fallback. The initial `wiki-preview` success was therefore insufficient. Status downgraded to `pending_verification`. Explicit import/override added in `src/data/character-page-data.ts` (8988dc8b42e630dbe24e8aeaa3cdba6220628a3c); narrative module refreshed in 7a9a529fc17de175998606a2e36b8be1c780acea. Latest source commit passed `wiki-build` run 46531349819. Waiting for a fresh Pages artifact and successful deployment; do not advance Photo consumed SHA or call this candidate integrated yet.\nRun304 verification closeout (2026-11-30): Build Underlords Wiki run 46531587920/job 142246621146 succeeded on 0b7d1edbba342ed0a9fb0454a7cb6de40fdbb412. Pages run 46531587950 succeeded; deploy job 142247094890 and report job 142247214584 succeeded, preview=false. Deploy log confirms Pages `pages_build_version` 0b7d1edbba342ed0a9fb0454a7cb6de40fdbb412 and artifact 15432401929. Downloaded artifact SHA-256 78dcab3a7d2e2e77c5cb5c19e0f8ab17cca0d141135e49f6373326bab2b07866; inspected nested `./characters/grimlee/index.html` (13,056 bytes): `THE RETURNING NAME IN THE QUEUE`, `Petty Crimes`, `Caption budget: zero`, and all four WALTZ / DUSK TIL DAWN / POPSTAR / WINTER references are present. The prior artifact from run 46530256321 genuinely lacked the Cast narrative; this new artifact closes that exact output defect. Candidate is now integrated_verified. MAIN already had the person-first story and remains unchanged; WIKI-only because its Cast route was missing the narrative layer. Existing Episode retained; no new Episode, no image credit, no pronouns inferred, no maker/captor/featured-person attribution. This is a reader-completeness repair to an accepted candidate, not new A/B and not Photo-family closure.",
     "main_reader_commit": "f216f71aef362f39ad1bb63d2986bcdaa4fb5189",
     "main_production_run": 46234836101,
     "main_production_job": 141258467679,
@@ -3890,6 +3890,30 @@
     "wikiFixCommits": [
       "8988dc8b42e630dbe24e8aeaa3cdba6220628a3c",
       "7a9a529fc17de175998606a2e36b8be1c780acea"
-    ]
+    ],
+    "wikiBuildRunId": 46531587920,
+    "wikiBuildJobId": 142246621146,
+    "wikiBuildConclusion": "success",
+    "wikiPagesRunId": 46531587950,
+    "wikiDeployJobId": 142247094890,
+    "wikiReportJobId": 142247214584,
+    "wikiPagesConclusion": "success",
+    "wikiPagesBuildVersion": "0b7d1edbba342ed0a9fb0454a7cb6de40fdbb412",
+    "wikiArtifactId": 15432401929,
+    "wikiArtifactSha256": "78dcab3a7d2e2e77c5cb5c19e0f8ab17cca0d141135e49f6373326bab2b07866",
+    "wikiArtifactAudit": {
+      "path": "characters/grimlee/index.html",
+      "bytes": 13056,
+      "contains": [
+        "THE RETURNING NAME IN THE QUEUE",
+        "Petty Crimes",
+        "Caption budget: zero",
+        "WALTZ",
+        "DUSK TIL DAWN",
+        "POPSTAR",
+        "WINTER"
+      ],
+      "result": "pass"
+    }
   }
 ]
