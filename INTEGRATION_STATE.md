@@ -1941,3 +1941,10 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - **WIKI verification:** exact Pages version `0fb0ee92e5b1fedbe959950f9c9a74597a730bdb`; build `46336974453` / job `141579442729` success; Pages `46336974427`, deploy job `141579591875`, report job `141579670860` success with `preview=false`. WIKI main's later commits are integration-state/report metadata only; no reader bytes changed after the exact Pages version.
 - No new findings integrated; no consumed SHA advanced; no material was intentionally published to only one surface.
 - Detailed record: `integration-state/run-251-2026-11-29-photo-submissions-reconciliation.md`.
+
+
+### Run251 repository-ledger audit
+
+- MAIN `src/data/site-integration-ledger.json`: 48 entries, all `INTEGRATED`; no pending-publication, pending-verification, or withheld row.
+- WIKI `ops/site-integration-ledger.json`: 38 entries — 17 `integrated`, 20 `integrated_verified`, and 1 `source_blocked_uninspected` (Cen original media, owned by BACKROOM); no pending-publication or pending-verification row.
+- The Photo family's pending-publication / waiting-for-source / waiting-for-reconciliation items are held in MAIN's `archive-intake/INTEGRATOR_BRANCH_STATE.json#publication_inventory`, not in the reader integration ledgers. Those family-level holds remain open; no candidate was silently marked complete.
