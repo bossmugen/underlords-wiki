@@ -27,7 +27,7 @@ tags:
 
 # FUSKAmeme
 
-FUSKAmeme did not leave a sprawling public monologue. On May 13, 2021, the name appears in Photo Submissions with an image, and people reacted: at least two custom reaction groups reached eleven each. A little crowd gathered around a post whose picture has not yet been inspected. That is enough to keep the person in the cast instead of letting the loudest members swallow everybody else.
+FUSKAmeme's Photoshoot entrance was all action and no announcement: one May 13, 2021 upload, no caption, two custom reaction groups reaching eleven each. The room noticed anyway. Some people make an entrance by talking; FUSKAmeme let the reactions do it.
 
 ## Episodes
 
