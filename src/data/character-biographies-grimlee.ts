@@ -3,13 +3,13 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const grimleeNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   grimlee: {
     intro: [
-      "Grimlee's 2021 Photo Submissions run was a steady return, not a one-off. Under the father.grim handle, the entries go from WALTZ in July to DUSK TIL DAWN and POPSTAR in August, then WINTER in December. Four prompts across five months, with the same name back in the queue each time."
+      "Grimlee is one of the repeat entrants who gave Photo Submissions a little continuity. Four official posts under the father.grim handle span WALTZ, DUSK TIL DAWN, POPSTAR and WINTER, from July to December 2021."
     ],
     sections: [
       {
-        title: "THE NEXT THEME FOUND THE SAME NAME",
+        title: "THE RETURNING NAME IN THE QUEUE",
         paragraphs: [
-          "Four rounds across five months made Grimlee a recurring name on the submission side. The brief changed; the account returned. It is a small arc, but it has a shape: summer entries that kept going until WINTER."
+          "One upload could have been a passing appearance; four rounds put Grimlee in the rotation. The same account kept reappearing as the room changed themes, turning the contest into a place Grimlee returned to rather than a single prompt answered once."
         ]
       },
       {
