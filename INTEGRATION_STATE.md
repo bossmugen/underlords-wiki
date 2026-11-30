@@ -3033,3 +3033,13 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 - Build run `46520945129`: success. Main-branch Pages deployment run `46520944961`, deploy job `142209539968`: success; artifact `15426816868`. Built artifact inspection confirmed the new text in `characters/baby-lyssa/index.html`. Target: `https://bossmugen.github.io/underlords-wiki/characters/baby-lyssa/`.
 - MAIN companion: `src/content/people/baby-lyssa.md`, commit `f84f03aaa7dbf56a11b0d7bd4c7b3b266422e929`; Cloudflare production run `46520873742`, job `142208976160`: exact master commit deployed and live marker matched.
 - Backroom `last_consumed_sha` remains null. This is a reader-gap repair, not completion of the miner's one-time baseline.
+
+
+## Run301 — BACKROOM Pass40 Tumbleweed afterlife (2026-11-30)
+
+- Branch reviewed on MAIN's miner workspace: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Full repository census: 138 refs; 30 miner refs (26 slash / 4 hyphen); 0 new, missing, stale, or advanced.
+- WIKI cross-surface comparison: the May 31, 2022 Tumbleweed family-tree lookup is already represented in the structured Episode `tumbleweed-family-tree-returns-2026` in `src/data/integrator-episodes.ts`. It records the sibling discovery, the `one crazy family tree` response, and the direction to ask Gilli or Mugen for the map. No WIKI reader edit or duplicate prose was necessary.
+- MAIN's person-first Anthos biography had the 2020 maintenance story but omitted the 2022 practical-use callback. MAIN reader commit `6f9e12c98e2c498f4e0431154fc348cbe5d0eb23`, path `src/content/people/anthos.md`, adds that afterlife in the biography. The displayed `Rich/Ricochet` speaker label remains unresolved; no identity was assigned.
+- MAIN production verification remains pending: the runtime could not resolve GitHub for a local checkout/build; GitHub combined status returned no checks and the commit workflow wrapper returned no push runs; the live `underlords.pages.dev` route was inaccessible to the available verifier. The candidate is pending_verification, not integrated, until the exact live production commit/build is confirmed.
+- BACKROOM remains open and unconsumed: 57/60 file handoffs dispositioned, 3 exact-media holds, distinct accepted A/B remainder unknown/not certified/not zero, `last_consumed_sha=null`. No WIKI reader path changed.
+- Recovery/anti-starvation: Club-Only 2021–2026 and 2020 checkpoints were re-read at their already-consumed HEADs with no delta; Daycare's root checkpoint and final 2026-09-22 10:02 handoffs were re-read, quarry exhausted at accessible boundary, Gilli voice-effect/tool candidate delegated, null baseline not consumed.
