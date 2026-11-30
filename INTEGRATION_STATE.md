@@ -2019,3 +2019,12 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - Additional branch review: archive-miner/raja-photobooth-z01-z22-2026-09-04, HEAD a85421a70c71b071f6ad152f838f05aabcb99af5. All 13 changed archive-intake paths were reviewed from merge-base 12d92d67998e247380bcb61c01b93d2277a22d45. No new A/B; quarry remains source-blocked pending z23+, final ZIP/central directory, transcript, or readable selected-media bytes. MAIN branch state advances last_consumed_sha to the current Raja HEAD; no miner branch was merged.
 - MAIN exact live marker remains 1f100209db556301ceff77b9c97b0af7063273eb (workflow 46358294509 / job 141647433536, success); current MAIN changes are archive-intake metadata only.
 - No new reader copy was safe this run. Full details and receipt IDs: integration-state/run-257-2026-11-29-backroom-cross-surface-verification.md.
+
+
+### Run257 final Pages production post-check
+
+- Current WIKI main before this state-only post-check: c2f60578a7c19f24417cc4a10b0372814dd07ec6.
+- Build Underlords Wiki run 46377196160 / job 141707392475 succeeded. Astro built 658 pages; built-site audit passed with 658 HTML files and 26,649 internal references. The built output contains /characters/ephxs/, /characters/reiinnaa/, and /characters/hamittey/.
+- Production GitHub Pages deployment run 46377196125 / deploy job 141707616915 / report job 141707706552 succeeded. The deploy log explicitly records preview=false, pages_build_version c2f60578a7c19f24417cc4a10b0372814dd07ec6, and artifact 15357445164.
+- This final check supersedes the earlier Run257 7fea547 Pages marker in the operations ledger. The Pass60 Ephxs/Reiinnaa WIKI narratives, concurrent HamitteY narrative, and all current reader routes were present in the c2f605 build.
+- The current state/report append is metadata-only; no WIKI reader file changed after the verified c2f605 reader build. Any resulting descendant Pages deployment must be checked before treating it as the latest production marker.
