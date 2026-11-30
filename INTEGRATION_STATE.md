@@ -2543,3 +2543,13 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - After the additional Slice review, branch-state counts are 8 review_overdue, 4 pending_review, 9 pending_publication_delegated, 8 recovery_reviewed_current, and 1 source_blocked_reviewed_current.
 - Overdue branches remain: All Characters, August Reunion, BACKROOM, Birthdays/PR/VC, Louvre/AI Art, Main HQ, Whiskey, and Photo Submissions.
 - Consumed SHA updates: archive-miner/slice-2020-2021-20260824-2325 advanced from null to d779b82a7b242fb26d0a6afb360933b6dadb1a40 after complete changed-intake review and a durable delegated/no-public-change reason. Photo and both Club-Only cursors unchanged.
+
+
+## Run279 — WIKI ledger schema repair and final verification
+
+- The Run279 reader commit 479eff215f8caaf3ed2a75f6f4665c0cc66d04e0 and its Pages deployment had already succeeded. The subsequent operational-ledger row for Ren's RELAX Cast narrative fold initially omitted the required top-level files array.
+- GitHub Actions build validation failed on metadata commits f4541936c1c87d420f5782bd37f862338850e110, c61fb08e6d07738cd4cc4154d45616b11079534a, and 49bdd44c8326749d208db64b5c75c40500474c9a with the exact error: Integration ledger entry is missing id, status, or files.
+- Re-read current WIKI main and the current ledger, confirmed this was the only malformed entry, and repaired it with files = [src/data/character-biographies-ren.ts] in commit 952af703c4a9a004494e2673310bf61950889141. The ledger now has 60 entries and zero entries missing id/status/files.
+- Final build 46469586491 / job 142027510986: SUCCESS; 661 pages built; built-site audit passed for 661 HTML files and 26,786 internal references.
+- Final Pages deployment 46469586657 / deploy job 142028015261 / report job 142028171219: SUCCESS; preview=false; artifact 15400984693; exact pages_build_version 952af703c4a9a004494e2673310bf61950889141; wiki-build and wiki-preview statuses both success.
+- The metadata repair did not change the Ren biography copy. It redeployed the same reader content with a valid operational ledger. No reader rollback was needed.
