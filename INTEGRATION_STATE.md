@@ -1,3 +1,37 @@
+# Run255 — 2026-11-29 — Photo Submissions: Marsy Cast biography repair
+
+## Branch census and source review
+- Full main-repository census: 138 remote branches; 30 active miner refs (26 archive-miner/ and 4 archive-miner-); no missing or advanced refs against the previous census.
+- Primary source: archive-miner-photo-submissions-2021 at d45d441feca0110e9495f49b13df9666982bb45c. Its checkpoint, both cumulative candidate handoffs, the 28 named candidate files, and the existing publication inventory were rechecked. No new miner delta.
+- Candidate: site-candidate-2026-08-25-1545-marsy-new-year-worries.md; posted message 797940012574179338; attachment 797940011956699143.
+- Main-site cross-check: src/content/people/marsy.md already contains the person-first Lobby/Wall welcome and the January caption. Run254's copy repair at 1f100209db556301ceff77b9c97b0af7063273eb removed public archive-caveat prose and tightened Petty Crimes; exact Cloudflare live-marker workflow 46358294509 / job 141647433536 succeeded. Current master 54479dd54019a551757441381d130c9e7bab5229 is later only by intake-state commits.
+
+## WIKI reader repair
+- The searchable Cast entry was already added by 0c1b7d905528172edc3eb71cf9316a2f85afaf8a, and the structured dossier already existed at src/data/dossier-snapshots/marsy.md. The actual gap was that no rich character-bios module existed and marsy was not in richRequired; the route would fall back to generic copy.
+- Added src/data/character-bios-run255-photo-marsy.ts and added marsy to the richRequired set in src/data/character-page-data.ts. The new WIKI copy is distinct from MAIN: a short Lobby-to-Wall orientation beat, then the caption's pivot from NEW YEAR, NEW YOU to new memories and a release of worries. No new Episode was needed.
+- Reader commit: 3f87afbfc407a89f48e3a9bce2f0dbbf0d2246ae.
+- Astro build run 46364993551 / job 141668529028: success.
+- GitHub Pages workflow 46364993605: build job 141668572717, deploy job 141668722556, report job 141668840181; all succeeded. Commit status wiki-build and wiki-preview both success; preview target https://bossmugen.github.io/underlords-wiki/. Exact pages_build_version was not exposed by the available connector.
+- No local repository checkout was present, so repository Actions supplied the build/deploy verification. Direct page fetch was unavailable; no claim of separately inspected live HTML is made.
+
+## Publication-debt status — still open
+- 28/28 named candidate files classified; 34/34 cumulative headings dispositioned: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded.
+- 0 unrepresented file-level text-safe A/B headings remain; 2 cumulative aggregate handoffs remain open. Distinct accepted A/B remainder is unknown / not certified / not zero.
+- Three source/provenance-blocked headings remain; exact image binaries, missing reply parents, and unsupported maker/captor/featured attribution stay blocked. The January winner-to-poster bridge remains unresolved. Do not publish uninspected media or private material.
+- Marsy's WIKI rich Cast route is now integrated and verified. This closes one reader-quality gap only; it does not close the two aggregate handoffs or the Photo family.
+- Photo branch last_consumed_sha remains d45d441feca0110e9495f49b13df9666982bb45c; no cursor advance. Keep status review_overdue / pending_publication.
+
+## Additional branch review and recovery
+- archive-miner/all-characters-hr-20260828 at c3286ce44de49c8bfc9c779da4f09ee353c5d5c3: checkpoint-first partial recovery review; manifest, Run109 findings, receipts, rabbit holes, site candidates, and exhaustion ledger checked. All 100/100 non-Mugen HR quarries are exhausted at the current archive boundary; Run109 explicitly makes no new public biography mutation. MAIN pages for Eos, Ansun, HamitteY, Jas and WIKI dossiers/biography modules already carry the relevant synthesis. Older Run1–108 candidate handoffs are not fully reconciled here; last_consumed_sha remains null and the branch is review_overdue.
+- archive-miner/club-only-2021-2026-hourly at e45fb11c9239e236231bb65645dfd0285bc0078b and archive-miner-clubonly-2020-hourly at ed66714f8d2c18f23bbb2b951bf305f0fa913f21: checkpoint/candidate/open-question/integration-state rechecks; both heads equal their existing consumed SHAs. No new branch delta. The 2021–2026 target-room retrieval remains source-locality blocked; the 2020 Feli↔Mugs edge and missing split pieces remain unresolved. No new public changes were made on these other publication families.
+
+## Surface split
+- MAIN: no new reader path this run; existing Marsy page is already person-first and live.
+- WIKI: rich Cast biography repair only, because the searchable Cast route previously lacked an archive-backed rich page.
+- No identity, role, romance, image-maker, photographer, or depicted-subject claims were added.
+
+---
+
 # Run244 — 2026-11-29 — PHOTO SUBMISSIONS: Dean + quiet-profile copy repair
 
 ## Source and reconciliation
