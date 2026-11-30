@@ -2278,6 +2278,11 @@
     "supersededHeadings": 1,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
     "notes": "WIKI-only reader-completeness repair, not a new A/B discovery or new Episode. The main site already has the entry-to-Photoshoot chronology in Miihi's person-first biography; WIKI's dossier snapshot and Cast index already carried the facts, but the visible narrative page omitted the early creative-round lane. The repair folds the Lobby welcome and three returns into Miihi's existing character story rather than appending a receipt report. No uninspected image contents or media credits were published. The Photo family remains open; do not mark it exhausted or advance its consumed SHA from this copy repair.",
-    "verifiedAt": "2026-11-30T13:06:46Z"
+    "verifiedAt": "2026-11-30T13:06:46Z",
+    "files": [
+      "src/data/character-biographies-miihi.ts",
+      "src/data/character-bios-run1364-miihi.ts",
+      "src/data/character-page-data.ts"
+    ]
   }
 ]
