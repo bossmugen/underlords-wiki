@@ -1158,6 +1158,16 @@ export const integratedEpisodes: Episode[] = [
   },
 
   {
+    id: "ghoulie-strip-club-threshold-2021",
+    title: "Saturday Morning at the UL Strip Club",
+    season: "2021",
+    date: "March 13, 2021",
+    kind: "Wall / threshold incident",
+    logline: "Rooks posts an image-only Wall attachment at 08:13 (820328769863942214). Ghoulie answers `OH MY GOD`; Mugen names the scene `Saturday morning at the UL strip club feat. @Baby Lyssa` (820328892085829661). Ghoulie corrects the procedure: `y’all supposed to be bullying the customers not the stripper` (820328998470680626). Five hours later ShiyaX is still asking whether she is joining (820408504392089680); Ghoulie answers `I-` / `MAYBE?` (820409830212108308 / 820409843197411388). That night she tries `you saw nothing`; Rooks replies `I SAW IT` (820508486822920213 / 820508501516091432). The joining question is still open, but the house joke is already fluent.",
+    cast: ["Ghoulie", "Rooks", "Mugen", "ShiyaX"]
+  },
+
+  {
     id: "ghoulie-wall-record-to-tenancy-2021",
     title: "The Wall Starts Keeping Score",
     season: "2021",
