@@ -2340,3 +2340,44 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 The first metadata commit `07c2cdbf2c66c1371c8cfe161e31c418a183fe72` failed the WIKI `audit:site` check. Exact failure: `Ledger photo-hamittey-pronoun-neutrality-copy-repair-run796 points to missing file: src/content/people/hamittey.md`. The MAIN reader path had been placed in the WIKI ledger's repository-local `files` array.
 
 Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now contains only WIKI paths; the MAIN path is stored separately in `mainReaderPaths`. The corrected commit passed Astro build run `46437928663` and GitHub Pages deploy run `46437927973`. Pages reported `preview=false`, `pages_build_version=19b702cdbd793e12450532393ef3f588bd91a098`, and deployment success at `https://bossmugen.github.io/underlords-wiki/`. The reader content itself had already passed and deployed on `c18adb43708e468c0fa213179fb23f41d0ae6c20`; the failure was limited to the WIKI ledger metadata and was corrected before finalizing this run.
+
+
+## 2026-11-30 — Run269 BACKROOM / Anayss battle-briefing biography fold (WIKI-only; integrated and verified)
+
+### Full branch census and review rotation
+
+- MAIN census: **138 remote refs; 30 active miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 missing tracked refs, 0 newly discovered refs, 0 advanced heads** at the census. The census is persisted in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+- Assigned publication family: BACKROOM, source branch `archive-miner/backroom-deals-2026-08-24`, HEAD / last_seen `9c143a7c146af4fc90de4b258bee1c848a2818a0`. No miner delta advanced; `last_consumed_sha` remains null. The family is not exhausted.
+- Read the BACKROOM checkpoint first, then the candidate/receipt handoffs and the already-published MAIN/WIKI reader owners. The root checkpoint is an older Pass12 snapshot; the current pass-specific checkpoint and integration history record the later review through Pass61. No raw archive was re-mined.
+
+### Concrete reader repair
+
+- Exact source candidate: `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Battle Dress Code`; supporting `receipts.md#Contest fashion/stripper language`.
+- Receipt IDs: `890022112847355905`, `890757214166483025`, `892559436030300170`, `893281612089921566`, `895110804741980160`, `895827982428553308`, `910320565007552542`, `910329276786692116`.
+- MAIN already contains the full person-first scene in `src/content/people/anayss.md`; no MAIN prose was duplicated.
+- WIKI already contained Episode `anayss-battle-briefing-dress-code-2021` and its Anayss dossier link, but the visible Cast biography omitted the scene. The repair folds it into the existing Anayss story rather than adding another event-ledger paragraph.
+- WIKI reader path changed: `src/data/character-bios-officers-anayss-deep.ts`. The new narrative connects practical class/tower assignments with Anayss's `lovely strippers` greetings, spanking jokes, school/red/pink/kimono themes, the November `N A K E Y` call, and Gabu's immediate `LESGOO NAKEYYY`. The contrast is the character point: she can coordinate the actual fight and keep the briefing ridiculous at the same time.
+- The same edit removed visible archive-report / anti-fanon caveats from the Anayss overview and history fields. Canon/provenance boundaries remain in backstage `canonNotes` and claims.
+- Reader commit: `47c18c06ce02d0f47ef78758fb28b9a7c00358ff`.
+- Astro build: [run 46440097384](https://github.com/bossmugen/underlords-wiki/actions/runs/46440097384), job `141922482440`: **SUCCESS**.
+- GitHub Pages: [run 46440096998](https://github.com/bossmugen/underlords-wiki/actions/runs/46440096998), build job `141922482320`, deploy job `141922876246`, report job `141923045640`: all **SUCCESS**; `preview=false`; exact `pages_build_version` `47c18c06ce02d0f47ef78758fb28b9a7c00358ff`; artifact `15389187520`; `wiki-preview` status SUCCESS; live URL https://bossmugen.github.io/underlords-wiki/.
+- WIKI operational ledger row: `backroom-anayss-battle-briefing-bio-fold-run269`, status `integrated_verified`. This is a WIKI biography-completeness repair, not a new Episode or a new A/B discovery.
+
+### Remaining BACKROOM debt
+
+- Still **57/60 file-level handoffs dispositioned**; three exact-media holds remain: Cen NightLife/SCARY original media (receipts `896927530597097533`, `900473087999496212`), Celeana trigger image (`850499110141558814`, `850498788299636747`), and Tae roach-casualty screenshot (`870839877002993684`; text-only scene is already published).
+- Separate Pass36 `IMG_8410.png` visual hold (`973675315169738804`), six unavailable `war room.zip` backing bytes, and Pass53/55/56 Officers Only material remain blocked/withheld.
+- Distinct accepted A/B candidate remainder remains **unknown / not certified / not zero**. Do not mark BACKROOM consumed or exhausted from this one biography fold.
+
+### Additional anti-starvation review
+
+- Reviewed `archive-miner/chat-2026-08-19-2312-b7d4`, HEAD `28c6d9f04338150c78342a19531d6bbf15c102b6`, from merge-base `e9d739eeca2bff747c95e3caed707aff40dc25fd`. Changed intake paths were exactly `checkpoint.md`, `open-questions.md`, and `site-candidates.md` under `archive-intake/chat-2026-08-19-2312-character-pr-slice-three-secondary-handoffs-b7d4/`; referenced findings, people, motifs, receipt index, manifest, and integration state were also read.
+- The three assigned inputs are derivative Character Bible / PR / Slice handoffs. No new A/B finding emerged; the PR communal-object, Em identity, Ansun `for posterity` artifact, old-banner nostalgia, and 2026 history-film claims still need the missing primary PR/Character Bible/Slice payloads. This is delegated to the PR/Character Bible/Slice integrator; no reader edit or raw archive mining was warranted.
+- MAIN branch state advances that branch's `last_consumed_sha` to `28c6d9f04338150c78342a19531d6bbf15c102b6` with the no-public-change reason recorded; status becomes `pending_publication_delegated`. This does not close the missing-source questions.
+- Continued Club-Only recovery by rereading the 2021–2026 and 2020 checkpoints plus their current site-candidate handoffs. Both branches remain at their consumed HEADs; existing person/episode backlogs and retrieval/source-locality limits remain with their assigned integrator. No duplicate reader prose was added.
+
+### Surface split
+
+- MAIN remains the richer public Anayss biography and already carried the battle-briefing scene.
+- WIKI now carries the scene inside its structured Cast narrative, alongside the existing searchable Episode. No identical prose was mirrored.
+- MAIN reader files/build/deploy were unchanged this run; WIKI reader content is verified at the exact deployed Pages version above.

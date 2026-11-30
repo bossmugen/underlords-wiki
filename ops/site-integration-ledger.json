@@ -2452,5 +2452,24 @@
       "src/data/dossier-snapshots/hamittey.md",
       "src/data/character-bios-run256-photo-hamittey.ts"
     ]
+  },
+  {
+    "id": "backroom-anayss-battle-briefing-bio-fold-run269",
+    "finding": "Fold Anayss's autumn 2021 conquest-briefing dress-code bit into the existing person-first Cast biography.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Battle Dress Code; receipts.md#Contest fashion/stripper language; receipts 890022112847355905, 890757214166483025, 892559436030300170, 893281612089921566, 895110804741980160, 895827982428553308, 910320565007552542, 910329276786692116",
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/anayss/"
+    ],
+    "files": [
+      "src/data/character-bios-officers-anayss-deep.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/anayss.md"
+    ],
+    "mainStatus": "already_reader_covered",
+    "notes": "WIKI already had the structured Episode anayss-battle-briefing-dress-code-2021 and its Cast dossier link. The missing layer was the visible Anayss character narrative. The new paragraph joins real class/tower instructions, the rotating outfit themes, the N A K E Y/PJs/swimsuits call, and Gabu's reply into one person-shaped read. MAIN already carries the same scene in its own biography; no prose was mirrored and no duplicate Episode was created. Visible archive-report caveats were removed from this biography's overview/history; hard boundaries remain backstage in canonNotes."
   }
 ]
