@@ -2409,5 +2409,41 @@
     "verified_at": "2026-11-30T13:47:36Z",
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
     "notes": "WIKI-only repair. MAIN already carries the March 2021 Woohyuk line and February 2022 Key self-audit in src/pages/archive/wall.astro / src/lib/wall-archive-exhibits.ts. WIKI's existing wall-shame-worthfull-history Episode lacked this early retrospective genealogy, so the existing Episode was extended and Woohyuk + Key were added to cast; no duplicate Episode or copied MAIN prose. No media was inspected or inferred. Family remains open; this is one subcandidate, not closure of the August Reunion intake."
+  },
+  {
+    "id": "photo-hamittey-pronoun-neutrality-copy-repair-run796",
+    "status": "integrated",
+    "source": "archive-miner-photo-submissions-2021:archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+    "source_receipt_ids": [
+      "800632681950871552",
+      "819966871330750494"
+    ],
+    "finding": "The Wichita → Flowers chronology was already represented on both reader surfaces. This repair removes unsupported, contradictory gendered pronouns from HamitteY's MAIN biography and WIKI dossier/rich narrative; no pronoun is inferred.",
+    "files": [
+      "src/content/people/hamittey.md",
+      "src/data/character-biographies-hamittey.ts",
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/character-bios-run256-photo-hamittey.ts"
+    ],
+    "publicRoutes": [
+      "/people/hamittey",
+      "/characters/hamittey"
+    ],
+    "mainReaderCommit": "a8bddef7cd9fc33261434490d3861e4779fbbea9",
+    "mainBuildRun": 46435323743,
+    "mainBuildConclusion": "success",
+    "mainLiveCommit": "a8bddef7cd9fc33261434490d3861e4779fbbea9",
+    "wikiReaderCommit": "c18adb43708e468c0fa213179fb23f41d0ae6c20",
+    "wikiBuildRun": 46435900224,
+    "wikiBuildConclusion": "success",
+    "wikiPagesDeployRun": 46435900597,
+    "wikiPagesDeployConclusion": "success",
+    "wikiPagesBuildVersion": "c18adb43708e468c0fa213179fb23f41d0ae6c20",
+    "verification": {
+      "verifiedAt": "2026-11-30T14:00:53Z",
+      "main": "Cloudflare build/deploy and exact live-marker step succeeded on the reader commit.",
+      "wiki": "Astro build and GitHub Pages deploy succeeded; wiki-build and wiki-preview status contexts are success on the exact reader commit."
+    },
+    "note": "This is a copy-quality repair, not a new source claim. The source candidate's blank Flowers attachment remains POSTED BY HamitteY; MADE BY / CAPTURED BY / FEATURING are unresolved. The Photo Submissions family remains open: 28 named candidate files / 34 headings, 2 aggregate handoffs open, 3 source/provenance-blocked, accepted A/B remainder not certified zero."
   }
 ]
