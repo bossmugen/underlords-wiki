@@ -2207,3 +2207,40 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`: checkpoint-first partial review, followed by `manifest.md`, consolidated `site-candidates.md`, `deep-findings-2026-08-27-definitive-pass.md`, and `rabbit-holes.md`, directly on the miner branch. The current checkpoint/manifest classify the quarry as qualitatively saturated at the archive boundary; remaining scheduler-execution and provenance questions are source-blocked. This is another integrator's publication family; no reader edits or consumed-SHA advance. Status moved to `review_overdue` because it has remained pending across multiple cycles.
 - `archive-miner/club-only-2021-2026-hourly` and `archive-miner-clubonly-2020-hourly` remain consumed through their current HEADs; no new delta was found. Their existing source-locality / unavailable-ZIP blockers remain open.
 - No raw archives were re-mined. MAIN and WIKI used complementary treatments rather than mirrored prose. BACKROOM `last_consumed_sha` remains null; the family is not exhausted.
+
+## Run264 — 2026-11-30 — PHOTO SUBMISSIONS / Miihi Cast narrative repair
+
+### Full census and branch rotation
+- MAIN remote refs: 138; active miner refs: 30 (26 `archive-miner/*`, 4 `archive-miner-*`). Missing tracked entries: 0; stale `last_seen_sha`: 0; new branches: 0; heads advanced since the prior census: 0.
+- MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json` census/rotation commit: `e7a7b0081ccec9edda34852e895a7d3f9fe698c1`.
+- After the additional branch review: 7 `review_overdue`, 16 `pending_review`, 3 `recovery_reviewed_current`, 3 `pending_publication_delegated`, 1 `source_blocked_reviewed_current`.
+- No miner branch was merged into MAIN or WIKI.
+
+### Assigned PHOTO SUBMISSIONS repair
+- Source branch: `archive-miner-photo-submissions-2021`, HEAD / last_seen SHA `d45d441feca0110e9495f49b13df9666982bb45c`; no branch delta advanced. Its consumed SHA was not advanced by this copy repair.
+- Source candidate: `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`; supporting `people-index-addendum-2026-08-27-0010.md`, `receipts-2026-08-27-0010.md`, `checkpoint.md`.
+- Person: Miihi, stable account `253897195290361856`. Receipts: Lobby `769955396320231434`, `769955774154801173`, `769955847752777728`; Photoshoot LOVE `805842449753833482`, Lonely `812025598058561578`, Flowers `819449931655807026`.
+- MAIN `src/content/people/miihi.md` already carried the entry-to-Photoshoot chronology in person-first copy and is live at `45fe0ac8b0c5c4eaf65fd97d25e0f43fe253df0c` (production run `46422632067`, success); no duplicate MAIN prose was added.
+- WIKI's `src/data/dossier-snapshots/miihi.md` and Cast index already carried the Lobby / three-round facts, but the actual narrative module omitted them. WIKI reader paths changed:
+  - `src/data/character-biographies-miihi.ts`
+  - `src/data/character-bios-run1364-miihi.ts`
+  - `src/data/character-page-data.ts`
+- The new WIKI section folds the Lobby welcome and LOVE → Lonely → Flowers returns into Miihi's existing character story, before the later Wall `evidence` summons. It does not create a duplicate Episode or mirror MAIN's prose. The rich Cast biography and narrative are now required so this route cannot silently fall back to generic copy.
+- WIKI reader commit: `de9c60e0c33b79bc1ac81dfa79c34932a14f21d1`.
+- Astro build: [run 46424909717](https://github.com/bossmugen/underlords-wiki/actions/runs/46424909717), job `141869268107` — SUCCESS. The build generated `/characters/miihi/index.html`; built-site audit passed: 659 HTML files, 26,697 internal references.
+- GitHub Pages deployment: [run 46424909644](https://github.com/bossmugen/underlords-wiki/actions/runs/46424909644), deploy job `141869692748`, report job `141869845795` — SUCCESS; `preview=false`; exact `pages_build_version` `de9c60e0c33b79bc1ac81dfa79c34932a14f21d1`; artifact `15379294864`.
+- WIKI operational ledger entry `photo-miihi-early-repeat-rich-cast-bio-repair-run264` was added in commit `645be460243428f38494babddd865a4fe9aa5ba0`.
+
+### Additional anti-starvation branch review
+- `archive-miner/chat-2026-08-19-2252-pr-slice-character-7f31`: one-time merge-base recovery review from `8a1cf77d5bca924d5dc8a75acaa2ebf648119f2f` through HEAD `3796ccd458b083fc0d24cec50dd7356c5a5d8bf8`. Read checkpoint first, all three changed intake paths, and referenced findings / people / open questions. The derivative handoff suggests a broader Mia-led doodle → banners / Raja posters pipeline, weekly planner artifacts, and overlap between Poster Dump and Club Media Gallery. Current MAIN/WIKI Mia pages already cover the poster-maker / communal-doodle lane; the wider claims remain delegated to the PR integrator pending raw PR split volumes and media. No public change. `last_consumed_sha` advanced to `3796ccd458b083fc0d24cec50dd7356c5a5d8bf8` with the no-publication reason recorded; status `pending_publication_delegated`.
+
+### Photo family remains open
+- Candidate accounting is unchanged: 28/28 named candidate files classified; 34/34 cumulative headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open.
+- Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not mark this family exhausted.
+- Waiting / blocked: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Miihi's October 2020 IGN / club / age reply did not surface; no historical role or game-club status was inferred from current exporter arrays. The three Photoshoot entries establish POSTED BY only. Miihi remains distinct from Korea/Milk. No uninspected image contents or private/officers-only material were published.
+
+### Surface split
+- MAIN keeps the richer person-first biography; WIKI keeps its structured Cast narrative / dossier. The same chronology is used differently, not copied verbatim.
+- No new A/B fact or new Episode was added in Run264; this was a reader-completeness repair to an existing accepted candidate.
+
