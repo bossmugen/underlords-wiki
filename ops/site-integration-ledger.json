@@ -3915,5 +3915,67 @@
       ],
       "result": "pass"
     }
+  },
+  {
+    "id": "backroom-pass08-bishop-tofu-waltz-cast-fold-run305",
+    "family": "BACKROOM",
+    "finding": "Tofu's Wall-of-Shame verdict on Bishop turns into a July WALTZ partner scene. MAIN and the WIKI dossiers/Episode already carried it; the visible WIKI Cast narrative did not.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-08.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-08.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-08.md"
+    ],
+    "source_receipt_ids": [
+      "858524623900246037",
+      "858524758470295562",
+      "858526388516421642",
+      "858529556301217833",
+      "858904763193360384",
+      "858904854184460290",
+      "858904891875524608",
+      "862299611249770507",
+      "864916822716186664",
+      "866931278216298516"
+    ],
+    "source_attachment_ids": [
+      "866931277654917140"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/tofu/"
+    ],
+    "files": [
+      "src/data/character-biographies-tofu.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/tofu.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/tofu.md",
+      "src/data/dossier-snapshots/bishopthaguru.md",
+      "src/data/integrator-episodes.ts#teaching-tofu-to-waltz"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-tofu.ts"
+    ],
+    "wikiReaderCommit": "cd3b565f1261a8c888b381a65f5cd262b4b4b9f4",
+    "wikiBuildRun": 46538655085,
+    "wikiBuildJob": 142271250886,
+    "wikiPagesRun": 46538655065,
+    "wikiPagesDeployJob": 142271609604,
+    "wikiPagesReportJob": 142271739233,
+    "wikiPagesBuildVersion": "cd3b565f1261a8c888b381a65f5cd262b4b4b9f4",
+    "wikiPagesArtifactId": 15434218424,
+    "wikiPagesArtifactDigest": "sha256:ba83d1de1fa0e741bec7cae147979cf7a65c9cfd87d21a8770716529c0b71744",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/tofu/",
+    "readerVerifiedAt": "2026-11-30T23:41:20Z",
+    "verifiedAt": "2026-11-30T23:42:00Z",
+    "note": "WIKI-only Cast narrative-completeness repair. MAIN already had the person-first Bishop/Tofu section; WIKI's Tofu and Bishop dossier snapshots and structured teaching-tofu-to-waltz Episode already carried the scene, but Tofu's visible Cast narrative omitted it. Folded the scene into Tofu's existing person-first biography; no new Episode or duplicate dossier. Pass08 Shiya `Relax Refresh Renew` is already on MAIN and WIKI through the earlier Photoshoot-captions integration; no duplicate. `Broken Contests` etymology remains a negative result and was not published. Attachment 866931277654917140 remains uninspected; no visual description, creator/capturer/featured-person inference, or romance label."
   }
 ]
