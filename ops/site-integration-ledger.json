@@ -2741,5 +2741,58 @@
     "wiki_state_pages_build_version": "e5cedd518a0e0b1cdda82e4f3abfc177a32a1702",
     "wiki_state_pages_preview": false,
     "wiki_state_verified_at": "2026-11-30T15:52:06Z"
+  },
+  {
+    "id": "photo-gabu-runbook-cast-voice-repair-run275",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Person-first copy repair: preserve Gabu's existing Photoshoot/Saber runbook scene while removing visible archive/canon caveats from the Cast biography; lightly tighten the matching MAIN biography. No new A/B fact or Episode.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2110-photoshoot-event-commands.md"
+    ],
+    "receipt_ids": [
+      "904887320279396372",
+      "904887320883396658",
+      "915994853228281897",
+      "915994854578864148",
+      "915994951878340658",
+      "915994952721395753",
+      "923268688151445544"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gabu/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/gabu.md"
+    ],
+    "mainReaderPathsChanged": [
+      "src/content/people/gabu.md"
+    ],
+    "mainReaderCommit": "99f757d86b77fb4d436b693fbc8927846603f5ba",
+    "mainProductionRun": 46458699795,
+    "mainProductionJob": 141988666218,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainLiveCommit": "99f757d86b77fb4d436b693fbc8927846603f5ba",
+    "wikiReaderPathsChanged": [
+      "src/data/dossier-snapshots/gabu.md"
+    ],
+    "wikiReaderCommit": "04f26d4a7c08e25b811abf3cec6b1ef1a4d2deac",
+    "wikiBuildRun": 46458783346,
+    "wikiBuildJob": 141988955929,
+    "wikiBuildConclusion": "success",
+    "wikiPagesRun": 46458783345,
+    "wikiPagesDeployJob": 141989344504,
+    "wikiPagesReportJob": 141989510738,
+    "wikiPagesBuildVersion": "04f26d4a7c08e25b811abf3cec6b1ef1a4d2deac",
+    "wikiPagesArtifactId": 15396563660,
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/gabu/",
+    "verifiedAt": "2026-11-30T16:11:25Z",
+    "notes": "MAIN already had the person-first Photoshoot/Saber runbook scene; this pass removed meta wording around the Mia welcome handoff, the sea-animal interest, and the scheduled/public FESTIVAL close. WIKI already had the same scene and the structured Episode gabu-photoshoot-saber-runbook-2021, but its visible Cast dossier repeatedly narrated source/canon caveats. Rewrote the dossier body as a person-first story, retaining the shy-to-dumdum progression, Bulbasaur/hydration shorthand, the human-maintained Saber reminders, the FAMILY deadline handoff with Anthos, Sye's design suggestion and Gabu's immediate uptake, the Barrels→Broken Contests rename, the sea-animal detour, the 2026 'who knows all the answers' callback, and the Lobby welcome. WIKI frontmatter claims/antiFanon/source metadata remain intact; visible receipt lists and anti-fanon paragraphs were removed. No claim that Gabu programmed Saber, no appointment chronology, no formal handover, and no new Episode. The Sep.20 scheduled FESTIVAL close / Sep.24 public close dates remain visible without an invented explanation. This is a voice repair to an already-integrated candidate, not a new A/B finding and not Photo-family closure. Candidate inventory remains 28 named files / 34 headings: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs remain open and distinct accepted A/B remainder is unknown / not certified / not zero."
   }
 ]
