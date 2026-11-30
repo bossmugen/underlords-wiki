@@ -2919,3 +2919,33 @@ No consumed SHA advanced. No new WIKI Episode was warranted; MAIN narrative and 
 - GitHub Pages run `46509744764` passed build job `142169532166`, deploy job `142169864552`, and report job `142170090528`; `preview=false`; exact `pages_build_version=11c522a613e5e0978d32e61b12c6686caf80b2a2`; artifact `15423205873`; live URL `https://bossmugen.github.io/underlords-wiki/`.
 - The Rummy ledger row now separates the Rummy-specific source candidates from other 03:45 receipt/open-question deltas that were read but concern Snow/shared-braincell/Mean Tree/Nelph. `IMG_1535.png` is separately source-blocked; the text-safe Cast repair remains published.
 
+
+
+# Run296 — 2026-11-30 — BACKROOM Pass44 LEXI Cast narrative fold
+
+## Census and branch review
+
+- MAIN census persisted at commit `ab5ff5d14a155161aa3602740fe2fa8c0c36dfd4`: 138 repository refs; 30 active miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 30/30 tracked, 0 newly discovered, 0 missing, 0 advanced.
+- Assigned BACKROOM branch read directly at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Root `checkpoint.md` read first, followed by Pass61 checkpoint/findings/receipts/rabbit-holes/site-candidates, Pass44 checkpoint/findings/receipts/site-candidates, `manifest.md`, `people-index.md`, `incident-index.md`, miner definitive instructions, and canon confirmations. No miner branch was merged.
+- Pass44 text-safe LEXI candidate: `site-candidates-pass-44.md` / `findings-pass-44.md` / `receipts-pass-44.md`; supporting `checkpoint-pass-44.md`. Direct POSTED BY LEXI receipts: `805668415489835008`, `811621070733049886`, `818519188774977577`; attachment IDs `805668415121522749`, `811621069680017408`, `818519188368785418` remain visually uninspected.
+- Pass61 Panda/Eos WALTZ and Candy WINTER were already reader-covered; no duplicate. Pass44 Nhou New Year and FUSKAmeme were already covered. The three public Moments labels remain a confirmed convention with unresolved mechanism; no proxy/import procedure was invented.
+
+## Reader repair
+
+- MAIN `src/content/people/lexi.md` already carried the repeat-submission chronology; no MAIN reader edit.
+- WIKI `src/data/dossier-snapshots/lexi.md` already had the structured claim and LOVE→Lonely→Flowers Episodes list. The visible Cast narrative module omitted the repeated creative-participation beat.
+- Added one person-first paragraph to the existing `MUGEN OPENS THE DOOR; LEXI MAKES HERSELF AT HOME` section in `src/data/character-biographies-lexi.ts`. No new Episode, no copied MAIN prose, no visual description, and no MADE BY / CAPTURED BY / FEATURING inference.
+- WIKI reader commit `be70807bb1842662eb48c0a098d693cf29bb9ed0`: Astro build run `46512000976`, job `142177530823`, success; Pages run `46512000778`, build job `142177529945`, deploy job `142177846681`, report job `142178018171`, success; exact Pages build version `be70807bb1842662eb48c0a098d693cf29bb9ed0`, artifact `15421754624`, `preview=false`.
+- WIKI ledger commit `919b2edde26f08851e54dff248151c740568db95` passed Astro build `46512405685` / job `142178922994` and Pages run `46512405774` (build job `142178922530`, deploy job `142179253938`, report job `142179442027`), all success; exact Pages build version `919b2edde26f08851e54dff248151c740568db95`, artifact `15423717322`, `preview=false`. Ledger row: `backroom-pass44-lexi-photoshoot-cast-fold-run296`.
+- MAIN production remains live on exact commit `044940ddd2c69af85bf774a8314042e829e1af50`, run `46510734653`, job `142173025765`, success. No MAIN public reader source changed in this run.
+
+## Anti-starvation and recovery checkpoints
+
+- `archive-miner/daycare-2020-2026-hourly` reviewed checkpoint-first at HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`: root checkpoint plus final 2026-09-22 10:02 checkpoint/findings/receipts/people/rabbit-holes/site-candidates. Quarry is exhausted at its current source boundary; Gilli's probable paid voice-effect-tool tinkering remains delegated to the Daycare publication owner. One-time null-cursor baseline is incomplete; keep `last_consumed_sha=null`, `review_overdue`.
+- Club-Only 2021–2026 and Club-Only 2020 root checkpoints were re-read directly at their existing consumed heads `e45fb11c9239e236231bb65645dfd0285bc0078b` and `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; no new branch delta and no cursor change. The 2021–2026 lane retains its 11 locked A/B findings; no raw archive was re-mined.
+
+## BACKROOM remainder and consumption
+
+- BACKROOM remains `review_overdue` with `last_consumed_sha=null`; this targeted Cast repair does not complete the one-time baseline or close the family.
+- File-level accounting remains **57/60 dispositioned**; three exact-media holds remain: Cen NightLife/SCARY (`896927530597097533`, `900473087999496212`), Celeana trigger (`850499110141558814`, `850498788299636747`), and Tae roach-casualty (`870839877246275625`, `870839877002993684`). Separate Pass36 `IMG_8410.png` (`973675315169738804`), unavailable `6 war room.zip` backing bytes, and Pass53/55/56 Officers Only material remain blocked/withheld.
+- Distinct accepted A/B candidate remainder remains **unknown / not certified / not zero**. No family-exhaustion claim. No raw archive re-mining and no miner-branch merge.
