@@ -42,3 +42,14 @@ WIKI metadata/report commit cf0ac7f1702194551926f5f700701ff25d0cd745 passed Buil
 Neither surface changed reader-facing files. These commits updated integration state, ledgers, and reports only. Photo remains pending_publication with two aggregate handoffs open and no consumed-SHA advance.
 
 MAIN has since received a second state/report-only verification record commit ba71924217afef3d34726615b3725688f39a0869; its exact-master production workflow is being verified separately.
+
+
+## Final follow-up verification and branch census
+
+- MAIN follow-up metadata commit ba71924217afef3d34726615b3725688f39a0869 passed production run 46515431349/job 142189625371 (SUCCESS; exact live marker confirmed).
+- WIKI follow-up metadata commit a7e91ab8f6b47d8f274a80fc4e69d25d07b6a65a passed Build run 46515495305 and Pages deploy run 46515495381 (SUCCESS; wiki-build and wiki-preview statuses success).
+- Final census: 138 repository refs; 30 active miner refs (26 slash / 4 hyphen); 30/30 tracked; 0 new/missing/advanced.
+- Overdue: archive-miner/all-characters-hr-20260828; archive-miner/aug-2026-living-ensemble-hourly; archive-miner/backroom-deals-2026-08-24; archive-miner/birthdays-pr-vc-deep-2026-08-24-2325; archive-miner/daycare-2020-2026-hourly; archive-miner/louvre-ai-art-athenaeum-other-games-hourly; archive-miner/main-hq-hourly; archive-miner/whiskey-longitudinal-hourly; archive-miner-photo-submissions-2021; archive-miner-wall-hourly-20260824.
+- Delegated: archive-miner/chat-2026-08-19-1857-a634; archive-miner/chat-2026-08-19-2252-pr-slice-character-7f31; archive-miner/chat-2026-08-19-2312-b7d4; archive-miner/chat-2026-08-24-2252-pr-slice-character; archive-miner/chat-pr-handoffs-2026-08-24-2300; archive-miner/chat-pr-slice-character-e18c-hourly; archive-miner/meems-2020-2025; archive-miner/mugen-person-first-20260828-tmp; archive-miner/slice-2020-2021-20260824-2325; archive-miner/slice-z90-final-2026-08-24-2325.
+- Correct overdue names include archive-miner-photo-submissions-2021 and archive-miner-wall-hourly-20260824 (both hyphen-style refs).
+- MAIN final census/report metadata commit 02c69ee335eb010c691bd17063445821d3023e2f is undergoing its own production verification. No reader-facing files changed.
