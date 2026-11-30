@@ -2841,3 +2841,44 @@ No consumed SHA advanced. No new WIKI Episode was warranted; MAIN narrative and 
 - State/ledger follow-through: WIKI state commit `1e66c72d4bc6b76d15ca6b13f3c2993c09dc64d4` built successfully (run `46508717597`) but its Pages run `46508717890` was cancelled by a concurrent WIKI push. The concurrent Rummy Cast commit `aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0` then built (run `46508734296`) and deployed (Pages run `46508734220`) successfully, carrying the Run294 state text. This correction is metadata-only; final state verification is the exact current-head build/Pages run after this correction.
 - Final Run294 WIKI state verification: state commit `20af3027d1d3f80ef33906d0b7bb58792fc501e9` passed Astro build **46509055302** / job **142167117697** and GitHub Pages deployment **46509055534** (deploy job **142167428241**, report job **142167575863**). Both exact-commit status contexts `wiki-build` and `wiki-preview` are **success**; `preview=false`. The current WIKI main/live Pages commit at this verification is `20af3027d1d3f80ef33906d0b7bb58792fc501e9`.
 - Club-Only recovery checkpoints were also re-read at current consumed heads: `archive-miner/club-only-2021-2026-hourly` HEAD/consumed `e45fb11c9239e236231bb65645dfd0285bc0078b`; `archive-miner-clubonly-2020-hourly` HEAD/consumed `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`. Neither branch advanced; no raw archive was re-mined and no consumed SHA changed. The 2021–2026 lane retains its existing 11 locked A/B findings; Danny, Carlene, B-chan remain with their separate publication owner; Feli↔Mugs remains unresolved.
+
+# Run295 — Main HQ / Rummy Cast biography repair (2026-11-30)
+
+## Branch census and assigned family
+
+- Main-site census: 138 repository branches across REST pages 1–2; 30 active miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 new refs and 0 advanced HEADs. Full `last_seen_sha` refresh persisted on `bossmugen/underlords@master` before this review.
+- Assigned branches read directly: `archive-miner/aug-2026-living-ensemble-hourly` and `archive-miner/main-hq-hourly`. Neither branch was merged.
+- August checkpoint-first comparison: Run27 Persephone / SaraBunny / Seth, Run26 Tae / Nelph, and Run25 New/Newmal are already reader-covered on the appropriate surfaces. No duplicate prose was added.
+
+## Main HQ — Rummy person-story repair
+
+**Source intake:** `archive-intake/main-hq-2022-2026-tail-20260819/` on `archive-miner/main-hq-hourly`.
+
+**Files read:** `checkpoint.md` first; `manifest.md`; `integration-state.md`; `site-candidates-2026-08-25-0345.md`; `hourly-findings-2026-08-25-0345.md`; `receipt-delta-2026-08-26-0345.md`; `open-questions-2026-08-25-0345.md`; `open-questions-2026-08-26-0345-delta.md`.
+
+**Receipts integrated into the WIKI narrative:** `973671748769812510` (homethey_ defends Rummy with `LEAVE RUMMY ALONE`); `1261939531209248831` (homethey_ announces the BL-series error); `1273451792826372187` (`rummy U STINK`); `927328382033727519` (Syv quotes Rummy's context defense); `1046359093734023209`, `1046359386278338640`, `1046359448253382747` (Cookie's `:dyinginside:` → `Rummy moments xD` → tag). `1262144146639163513` (Moon's exact BLING expansion) was already present and was not duplicated.
+
+**MAIN:** `src/content/people/rummy.md` already contains the richer person-first treatment; no MAIN prose change.
+
+**WIKI:** changed `src/data/character-biographies-rummy.ts`. The existing homethey_ relationship beat now includes the August 2024 `rummy U STINK` reversal; the existing `PETTY CRIMES` paragraph now carries Syv's context callback and Cookie's one-off `Rummy moments xD` wording. No new Episode or Running Gag was manufactured.
+
+**WIKI reader verification:** commit `aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0`; Astro build run `46508734296`, job `142165970670`, success. Built output: 662 pages; `audit:built` passed with 26,833 internal references. GitHub Pages run `46508734220`: build job `142166083363`, deploy job `142166511194`, report job `142166661396`, all success; `preview=false`; artifact `15422585253`; exact `pages_build_version=aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0`; live URL `https://bossmugen.github.io/underlords-wiki/`. Live HTML fetch was unavailable from this runtime, but the Pages deployment itself reported success for the exact commit.
+
+## Held material and remaining publication debt
+
+- The Plague Inc. line (`1087234156745986128`) remains a strong possible mutation of Rummy's contagion/spelling joke, but the March 19 parent context is still missing. It was not promoted as a proven spelling callback.
+- The 2022 Rich parent (`973671664267165696`) behind `LEAVE RUMMY ALONE` remains unresolved; the visible defense→prosecution pattern is still safe to describe without intimacy labels.
+- August family: 25 file-level handoffs remain; accepted A/B candidate remainder is still **unknown / not certified / not zero**. Main HQ: 18/47 file-level handoffs remain; accepted A/B candidate remainder is still **unknown / not certified / not zero**. The 03:45 Main HQ handoff remains open for its unresolved Plague Inc. context; its other Rummy items are now dispositioned as already-present or integrated.
+- Existing exact-media / source-blocked items remain blocked; no private officers-only material or uninspected binary was published.
+
+## Anti-starvation review
+
+- `archive-miner/daycare-2020-2026-hourly`: root `checkpoint.md` read first, then the final 2026-09-22 10:02 checkpoint/findings/receipts/people/rabbit-holes/site-candidates, manifest, and integration-state. Quarry is exhausted at the current boundary. Gilli's probable paid voice-effect-tool tinkering remains a Petty Crimes candidate delegated to the Daycare owner. No reader change; full one-time null-cursor baseline remains incomplete, so `last_consumed_sha` stays null and the branch remains `review_overdue`.
+- Club-Only 2021–2026 and Club-Only 2020 remain at their already-consumed current HEADs; no new branch delta.
+
+## Consumption
+
+- August and Main HQ: `last_consumed_sha` already equals each current branch HEAD; review timestamps/notes will be refreshed on MAIN after this deployment.
+- Daycare: no cursor advance; `last_consumed_sha=null` because the historical one-time baseline remains incomplete.
+- No miner branch was merged. No new MAIN reader page was required; this was intentionally WIKI-only because the MAIN biography already carried the story while the WIKI Cast narrative was missing the two callbacks.
+

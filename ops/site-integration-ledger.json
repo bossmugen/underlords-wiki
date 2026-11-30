@@ -3347,5 +3347,52 @@
     "wikiPreviewStatus": "success",
     "verifiedAt": "2026-11-30",
     "notes": "WIKI-only Cast narrative-completeness repair. MAIN src/content/people/suzimasu.md already carried the title-card beat; WIKI dossier-snapshots/suzimasu.md already had the dated claim, Episodes row, and Gallery note, but the visible Cast narrative omitted it. Folded into the existing RUNNING GAG section; no new Episode and no duplicate dossier prose. The accessible handoff gives the image-upload message ID 888475643845685258; the title-card message ID is not separately surfaced. No image content or maker/captor/featured credit inferred."
+  },
+  {
+    "id": "main-hq-rummy-courtroom-petty-crimes-cast-fold-run295",
+    "finding": "Rummy's homethey_ Wall defense→prosecution reversal and Cookie's one-off `Rummy moments xD` wording folded into the existing WIKI Cast biography; MAIN already carries the fuller person-first story.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0345.md, hourly-findings-2026-08-25-0345.md, receipt-delta-2026-08-26-0345.md, open-questions-2026-08-25-0345.md, open-questions-2026-08-26-0345-delta.md",
+    "source_candidate_files": [
+      "site-candidates-2026-08-25-0345.md",
+      "hourly-findings-2026-08-25-0345.md",
+      "receipt-delta-2026-08-26-0345.md",
+      "open-questions-2026-08-25-0345.md",
+      "open-questions-2026-08-26-0345-delta.md"
+    ],
+    "source_receipt_ids": [
+      "973671748769812510",
+      "1261939531209248831",
+      "1273451792826372187",
+      "927328382033727519",
+      "1046359093734023209",
+      "1046359386278338640",
+      "1046359448253382747",
+      "1262144146639163513"
+    ],
+    "status": "integrated",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/rummy"
+    ],
+    "files": [
+      "src/data/character-biographies-rummy.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_path": "src/content/people/rummy.md",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_commit": "aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0",
+    "wiki_build_run": 46508734296,
+    "wiki_build_job": 142165970670,
+    "wiki_pages_run": 46508734220,
+    "wiki_pages_build_job": 142166083363,
+    "wiki_pages_deploy_job": 142166511194,
+    "wiki_pages_report_job": 142166661396,
+    "wiki_pages_build_version": "aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0",
+    "wiki_pages_artifact_id": 15422585253,
+    "wiki_pages_preview": false,
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-11-30T20:42:23Z",
+    "note": "WIKI-only narrative repair. Existing BLING expansion was already present. The Plague Inc. callback remains a probable connection pending its parent context; it was not rewritten as a confirmed spelling callback. The 2022 Rich parent behind `LEAVE RUMMY ALONE` also remains unresolved, so no intimacy label was added."
   }
 ]
