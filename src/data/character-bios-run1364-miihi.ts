@@ -2,7 +2,7 @@ import type { CharacterBio } from "./character-bios";
 
 export const characterBiosRun1364Miihi: Record<string, CharacterBio> = {
   miihi: {
-    dek: "Low-prose receipt filer, instant gallery reactor, and proof that an entire Wall personality can fit inside three attachments and one extremely offended `WHYYYYYY`.",
+    dek: "Low-caption exhibit dropper, repeat Photoshoot entrant, and the person Anayss could summon with one word: `evidence`.",
     overview: [
       "Miihi does not need much prose to leave a very specific impression. Her surviving Wall footprint is small—nine authored messages and three direct attachment posts across the reviewed 2020–2021 span—but she keeps appearing at exactly the point where a receipt needs to be dropped, somebody needs to be tagged into it, or another person's filing has become too funny to meet with dignity.",
       "That gives her a nice contradiction: minimal narrator, active participant. She can let the artifact do almost all of the talking when she is the one carrying it, then answer somebody else's receipt with `LMFAOOOO`, `WHYYYYYY`, or a cursed emote like the gallery itself has become the event.",
