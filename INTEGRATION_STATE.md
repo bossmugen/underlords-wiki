@@ -2423,3 +2423,10 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 
 - WIKI integration ledger/state commit `f0396272e7f2d9e656597f5471329f8149581206` passed Build Underlords Wiki run [46451624691](https://github.com/bossmugen/underlords-wiki/actions/runs/46451624691), job `141963398931`, and Pages run [46451625512](https://github.com/bossmugen/underlords-wiki/actions/runs/46451625512): build, deploy, and report jobs SUCCESS. The deploy job used `preview=false`; exact `pages_build_version=f0396272e7f2d9e656597f5471329f8149581206`; artifact `15395095412`; live URL https://bossmugen.github.io/underlords-wiki/.
 - The WIKI operational ledger now includes the final-state verification fields for this candidate. The final state follow-up commit is separately verified by its own exact-head workflow before this run is closed.
+
+
+### Nhou pronoun lock — 2026-09-20 user correction
+
+- Mugs explicitly confirmed Nhou uses **he/him**. The 2026-08-26 Photo Submissions candidate's she/her wording is retained as source text only and does not override the correction.
+- MAIN hard lock: bossmugen/underlords/CANON_LOCKS.md, commit bb1ddefa5fbf312d566580ffbd6f6219996681b8.
+- WIKI backstage note: src/data/dossier-snapshots/nhou.md antiFanon. Public Cast and Episode copy use he/him; no identity is inferred from the candidate's pronouns.

@@ -96,6 +96,7 @@ claims:
 antiFanon:
   - "The July 27, 2021 Wall attachment 869759472963301386 remains uninspected; do not describe its contents or assign MADE BY / CAPTURED BY / FEATURING."
   - "Nhou remains Staff in the corrected living roster; export-time role arrays are not appointment chronology."
+  - "The 2026-08-26 Photo Submissions candidate uses she/her for Nhou, but Mugs' 2026-09-20 correction confirms he/him. Preserve the candidate wording in source intake only; public copy uses he/him."
   - "The Zofran line supports a clinical-language / work-register leak. It does not identify what Nhou was writing, any patient, workplace, shift, chart, diagnosis, treatment decision, or real-world case."
   - "The coffee-enema exchange is a house joke. It does not establish a formal UL medical office, healthcare appointment, or moderation authority."
   - "The `z` burst is one dated sleepy-chat scene. It is not converted into a diagnosis, permanent sleep-habit claim, or invented night-shift biography."
