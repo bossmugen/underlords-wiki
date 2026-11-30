@@ -60,7 +60,7 @@ Remaining BACKROOM inventory:
 
 ## Anti-starvation branch review — Raja Photobooth
 
-Branch: archive-miner/raja-photobooth-z01-z22-2026-09-04, HEAD a85421a70c71b071f6ad152f838f05aabcb99af5. Compared with master at merge-base 12d92d67998e247380bcb61c01b93d2277a22d45. All 13 changed archive-intake handoff files were reviewed: checkpoint first, then do-not-rediscover, findings, receipts, people/motif indexes, rabbit holes, site candidates, and integration state.
+Branch: archive-miner/raja-photobooth-z01-z22-2026-09-04, HEAD a85421a70c71b071f6ad152f838f05aabcb99af5. Compared with master at merge-base 4bf6cbfeee8c47286778f100a8fdcc387988971e. All 13 changed archive-intake handoff files were reviewed: checkpoint first, then do-not-rediscover, findings, receipts, people/motif indexes, rabbit holes, site candidates, and integration state.
 
 No new A/B material or site candidate was promoted. The September 4 findings remain settled: Mere is the player carrying “Syenitha's troublemaker”; Rummy/Mochii's FASHION RAJA cover includes the Cele-kidnapping/adoption joke and kitchen/BL character seeds; the cover prints www.Underlords.com/stafflist. These are not rediscovered as new.
 
