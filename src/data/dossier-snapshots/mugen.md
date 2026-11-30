@@ -272,6 +272,14 @@ claims:
         href: "/channels/club-only"
       - label: "Club Only · Gilli driving / Mugen reply · 761202459917680661 / 761202543971532820"
         href: "/channels/club-only"
+  - text: "During the August 14, 2026 reunion, Mugen recalled Sye and Nelph becoming Officers at the same time in 2021; Sye immediately challenged the memory with the exact line `I was t here in 2021`. Rooks separately corrected an Officer assumption with `I wasnt an officer just a regular`. The exchange preserves a live memory correction, not appointment chronology."
+    evidence: "archive-confirmed"
+    date: "2026-08-14"
+    sources:
+      - label: "August Reunion · Whiskey · 1537909439351488553 / 1537909488290504824 / 1537911494476562573"
+        href: "/channels/whiskey-room"
+    note: "The exact Sye wording is preserved, including its typo. The true appointment chronology remains unresolved in this exchange; use dated primary role evidence and user-confirmed canon."
+
 relatedPeople:
   - "dean"
   - "key"
@@ -460,7 +468,7 @@ Up close, the archive keeps catching her asking for help.
 
 `accurate or no, thoughts?`
 
-Officer rooms and event work preserve the same habit: missing information, corrections, opinions, verification, people with specialties being asked to use them. During the 2026 reunion, Mugen can remember enough people to operate as a retrieval engine and still need Snow and Sye to remind her how to assign Discord roles.
+Officer rooms and event work preserve the same habit: missing information, corrections, opinions, verification, people with specialties being asked to use them. During the 2026 reunion, Mugen can remember enough people to operate as a retrieval engine and still need Snow and Sye to remind her how to assign Discord roles. She also remembers a shared 2021 Officer promotion for Sye and Nelph, then lets Sye challenge it in the room with `I was t here in 2021`; Rooks separately says she was never an Officer. The memory exercise stays open to correction instead of turning nostalgia into a personnel ledger.
 
 That is not a flaw in the biography. It is the good part.
 
