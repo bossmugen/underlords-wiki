@@ -168,6 +168,14 @@ claims:
         href: "/channels/qotd"
     note: "Aggregate people-index characterization; no individual message IDs supplied. Do not convert QOTD participation into a formal role."
 
+  - text: "At the August 14, 2026 reunion, Mugen remembered Sye and Nelph as becoming Officers together in 2021; Sye replied `I was t here in 2021`."
+    evidence: "archive-confirmed"
+    date: "2026-08-14"
+    sources:
+      - label: "Whiskey Room · 1537909439351488553 / 1537909488290504824"
+        href: "/episodes/nobu-mugen-family-reunion-named-2026"
+    note: "Keep Sye's exact typo. The exchange records an immediate objection, not a settled appointment date."
+
 antiFanon:
   - "Do not split Life, Syenitha, Sadako, sycessences, and ƐℲı˥ into separate people."
   - "Do not merge Sye with Syv. The corrected September 2020 Saber config and November 2022 maintenance relay are authored by Sye's 488099199938986004 / sycessences account; Syv's stable account is the separate 197521779177029632 / syveon."
@@ -191,6 +199,7 @@ relatedPeople:
   - "rummy"
   - "rich"
   - "oyasumi"
+  - "nelph"
   - "ansun"
 tags:
   - "caporegime"
