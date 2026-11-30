@@ -1,52 +1,31 @@
-# UNDERLORDS WIKI — Integration State Run 298
+# WIKI Integration Run298 — Photo Submissions
 
-Date: 2026-09-03
+Reviewed: 2026-11-30T21:16:56.093Z
+Publishing base: 2f401fb99003e4f80014b99a6cbdf87a0a1adc4b
+Main metadata commit: 9021375219bc670b300dc29e9d8c39347feb36a2 (exact-master production run 46514967999 was in progress at this write).
 
-## Census / intake boundary
+## Census
 
-MAIN's controlling census tracked **49 miner identities = 28 active refs + 21 historical/missing refs**, with **0 newly discovered**. Five active refs advanced beyond the prior consumed boundary and were reviewed checkpoint-first: Core Rooms, Daycare, Louvre / AI Art / Athenaeum / Other Games, Whiskey, and Wall recovery. Both Club-Only recovery priorities were already current.
+138 repository refs; 30 active miner refs (26 slash / 4 hyphen); 30/30 tracked; 0 new, missing, or advanced. Statuses: 10 overdue, 10 delegated, 9 recovery-current, 1 source-blocked-current. This current MAIN-controlled census supersedes the older Run297 28-active count.
 
-Reviewed boundaries:
+## Photo Submissions
 
-- Core Rooms → `3d9c9cfd3f76e77f7d111caa3910fd6fa9d1fc3d`
-- Daycare → `8f9f6f7dde2765be051329152c16b834e235fcae`
-- Louvre / AI Art / Athenaeum / Other Games → `8c21c7f9e7b1149effe94518d8b183850a7aa2a4`
-- Whiskey → `44af6f314c0e239e42fd7a2665f12ed996ec7711`
-- Wall → `161d27a6fd18de82b6aa09ff0f16a4e3c4256cf1`
+Reviewed directly on archive-miner-photo-submissions-2021 at d45d441feca0110e9495f49b13df9666982bb45c, equal to last_consumed_sha. Checkpoint first; then cumulative site candidates, open questions, media index, rabbit holes, latest integrator handoff and exhaustion audit.
 
-## WIKI reconciliation
+Candidate files cross-checked: site-candidate-2026-08-27-0010-early-repeat-entry-context.md; site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md; site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md. MAIN and WIKI already carry the LEXI/Laila/Miihi/HamitteY and Lena/Tamika/Crystalia entry/participation chronology. No missing Cast dossier, biography module, or Episode was found in this slice.
 
-Reader-facing WIKI changes: **0**.
+28/28 named candidate files classified; 34/34 headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B. Two aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero.
 
-This is deliberate. The strongest advanced families are already owned by current WIKI structure:
+Blocked receipts: 795646309440815114 (winner→poster result bridge); 835940038549569627 and 872535327926009928 (missing reply parents); 835598011547516950 and 850373606083919892 (uninspected original media); 897041554089332737 (Type-X context); 907472763281887304 (Mërcy identity/context). Event-channel visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits remain withheld.
 
-- **Noether / Anayss:** current Noether narrative already owns Anayss picking Noether up in the game-social sense, mutual warmth, `amiga` friendship affection, the warm/bright/good-friendship description, and the cake continuation. New `we chose you too, we chose you first` wording strengthens mutuality but does not require another Episode or dossier paragraph.
-- **Mugen anniversary:** WIKI already owns Mugen's hands-on front-door / attribution / house-building leadership and the distinct Bot Breakings Episode. The anniversary's `hypercompetent Officers` + safety/comfort + corpse-kidnapping/panic-karaoke/wholesome-dumbassery juxtaposition is strong corroboration, not a missing structured owner.
-- **Woosung:** WIKI VIP data already owns the Anthos bot-play burst, hair aside / ordinary Lobby texture, and Hall self-awareness. No duplicate.
-- **Woohyuk:** WIKI VIP data already owns the June 2021 birthday as **the roast is mutual**, including the pancake / flat-ass pile-on and Woohyuk's own `Love yall sincerely (from the person with the fattest ass) UwU`. No duplicate Running Gag needed.
-- **Spicy Hotpot / Josh:** already indexed as `Spicy Hotpot: What Did I Do?` from Run 270.
-- **Illien / Euros:** current narrative already owns the cat operation / callback-building social fluency. The Wall suffix corroborates rather than changes it.
+## Additional branch reviews
 
-### Held: RotiniLM
+All Characters HR Run109: no new public mutation; null-cursor baseline incomplete.
+Louvre: current source-access boundary exhausted; no materially different source route; null cursor remains unconsumed.
+Club-Only 2021–2026 and 2020: current consumed HEADs rechecked; no new delta; source/ownership blockers unchanged.
 
-RotiniLM supplies a useful low-word participation read: `Just lurking the WC:R_stare:` coexists with repeated Wall attachment filing and a later `One more-`; `Rip` lands when ocean says `I've been exposed`. The person is not socially blank just because the prose count is tiny.
+## WIKI reader paths / verification
 
-WIKI does **not** publish a Rotini Cast dossier this run because the current character index has no Rotini owner and the surviving Wall packet does not safely establish a roster/status shelf. Inventing a role or membership category merely to make the page routable would be worse than banking the person read. The eleven attachments remain visually uninspected; POSTED BY does not become MADE BY / CAPTURED BY / FEATURING.
+Reader paths changed: none. The current pre-write WIKI main build 46512831210/job 142180435715 and Pages deploy 46512831394 (deploy job 142180808810, report job 142180986177) succeeded. This commit updates only INTEGRATION_STATE.md and ops/site-integration-ledger.json plus this report.
 
-## Hard rails / held rabbits
-
-- Noether's `picked up` / `nowhere to go` language remains game-social belonging, not housing, medical crisis, rescue, or literal family.
-- Noether completed-Officer-action rabbit remains open.
-- Mugen's anniversary `music bot breaking` is not silently equated with the later 234h→279h endurance campaign without an explicit bridge.
-- WhitePhoenyx discovering other rooms is not origin, and `w/help` / `u!help` is not broad incompetence.
-- Woohyuk pancake origin / first coiner remains unresolved.
-- Illien / Ren cat joking remains social-play shorthand, not romance or literal cat identity.
-- No unseen attachment acquires visual content or creator/capturer/subject attribution.
-
-## Surface split
-
-Nothing was intentionally published to only one reader surface because this run produced no surviving reader-facing mutation on either repository. MAIN and WIKI already owned the strongest mechanisms at their appropriate abstraction levels; Rotini remains banked on both because the public routing/status question is not yet safe.
-
-## Verification
-
-This run is state-only on WIKI. The exact closing WIKI `main` head is required to pass the repository's existing Build and Pages workflows. Exact workflow results are checked after durable state writes and before completion is reported.
+Consumed SHA updates: none. Photo remains d45d441feca0110e9495f49b13df9666982bb45c. No WIKI-only publication this run.

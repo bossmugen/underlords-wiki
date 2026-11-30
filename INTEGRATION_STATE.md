@@ -2949,3 +2949,38 @@ No consumed SHA advanced. No new WIKI Episode was warranted; MAIN narrative and 
 - BACKROOM remains `review_overdue` with `last_consumed_sha=null`; this targeted Cast repair does not complete the one-time baseline or close the family.
 - File-level accounting remains **57/60 dispositioned**; three exact-media holds remain: Cen NightLife/SCARY (`896927530597097533`, `900473087999496212`), Celeana trigger (`850499110141558814`, `850498788299636747`), and Tae roach-casualty (`870839877246275625`, `870839877002993684`). Separate Pass36 `IMG_8410.png` (`973675315169738804`), unavailable `6 war room.zip` backing bytes, and Pass53/55/56 Officers Only material remain blocked/withheld.
 - Distinct accepted A/B candidate remainder remains **unknown / not certified / not zero**. No family-exhaustion claim. No raw archive re-mining and no miner-branch merge.
+## Run298 — Photo Submissions cross-surface publication-debt review
+
+Reviewed: 2026-11-30T21:16:56.093Z
+
+### Branch census (authoritative MAIN control state)
+
+138 repository refs; 30 active miner refs (26 archive-miner/* and 4 archive-miner-*); 30/30 tracked; 0 newly discovered, missing, or advanced heads. Statuses: 10 review_overdue, 10 pending_publication_delegated, 9 recovery_reviewed_current, 1 source_blocked_reviewed_current, 0 pending_review. The Run297 summary's 28-active count is superseded by this full current census.
+
+### Photo Submissions
+
+Miner branch archive-miner-photo-submissions-2021 was read directly at HEAD d45d441feca0110e9495f49b13df9666982bb45c, equal to last_consumed_sha. Checkpoint was read first, followed by site-candidates.md, site-candidates-hourly.md, open-questions.md, media-index.md, rabbit-holes-2026-08-27-0010.md, integrator-handoff-2026-10-30-exhausted.md, mining-pass-2026-10-30-2230-exhaustion-audit.md, and the latest candidate files.
+
+Exact candidates cross-checked: site-candidate-2026-08-27-0010-early-repeat-entry-context.md; site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md; site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md. The LEXI/Laila/Miihi/HamitteY chronology and Lena/Tamika/Crystalia newcomer spine are already on MAIN and in WIKI structured Cast dossiers / visible narrative modules. Existing Episodes and dossier claims remain canonical; no duplicate Episode or mirrored MAIN prose was added.
+
+Candidate accounting remains 28/28 named files classified and 34/34 headings dispositioned: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B. Two aggregate handoffs remain open. Distinct accepted A/B remainder is unknown / not certified / not zero. Do not mark the family exhausted.
+
+Exact open dependencies: winner→poster receipt 795646309440815114 (no result/artifact bridge); missing reply parents 835940038549569627 and 872535327926009928; original media 835598011547516950 and 850373606083919892 not visually inspected; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits remain blocked. The waiting ledger row remains pending_publication.
+
+### Anti-starvation / recovery reviews
+
+All Characters HR branch archive-miner/all-characters-hr-20260828: checkpoint, Run109 candidate handoff, and open questions reviewed; Eos/Ansun stability pass only; null-cursor baseline remains incomplete.
+
+Louvre branch archive-miner/louvre-ai-art-athenaeum-other-games-hourly: checkpoint, saturation audit, integration state, site candidates, and rabbit holes reviewed. Current source-access boundary is exhausted; no materially different source route. Preserve the stale ACTIVE rabbit-holes wording as a historical contradiction, not as a reason to reopen. Null cursor remains unconsumed.
+
+Club-Only 2021–2026 and Club-Only 2020 checkpoints and accumulated handoffs were re-read at their current consumed HEADs; no new delta. Club-Only retains 11 locked A/B findings with their publication owners. Club-Only 2020 retains Danny/Carlene/B-chan handoffs and unresolved Feli↔Mugs item-level/pinned-artifact dependency; .z02–.z07 remain unavailable.
+
+### Reader surfaces / verification
+
+MAIN reader paths changed: none. Main metadata commit 9021375219bc670b300dc29e9d8c39347feb36a2 is awaiting its exact-master production workflow at the time of this WIKI state write (run 46514967999). The previously verified live reader commit 044940ddd2c69af85bf774a8314042e829e1af50 passed production run 46510734653/job 142173025765.
+
+WIKI reader paths changed: none. Current WIKI main before this state write was 2f401fb99003e4f80014b99a6cbdf87a0a1adc4b; its preceding Build run 46512831210/job 142180435715 and GitHub Pages deploy run 46512831394 (deploy job 142180808810, report job 142180986177) succeeded.
+
+Consumed SHA updates: none. Photo remains d45d441feca0110e9495f49b13df9666982bb45c. All Characters HR and Louvre remain null-cursor. Club-Only 2021–2026 and 2020 remain at their consumed HEADs.
+
+One-surface-only publication: none. This is a no-reader-change publication-debt review, not a family-exhaustion declaration.
