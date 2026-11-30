@@ -158,6 +158,13 @@ claims:
       - label: "Club Only · Ana nickname bridge · 754138916931502080 / 754138929997021226 / 754138974221631518"
         href: "/channels/club-only"
     note: "The local nickname bridge supports Ana → Anayss in this context. The original incident and referenced picture remain unresolved; this claim preserves the retelling, not missing scene mechanics or image provenance."
+  - text: "On September 6, 2020, Anayss said she had watched `so many otter's vids lol`."
+    evidence: "archive-confirmed"
+    date: "2020-09-06"
+    sources:
+      - label: "Club Only · Anayss · 752227579771224124 / 752227616878100551"
+        href: "/channels/club-only"
+
 antiFanon:
   - "The September 2020 Gabu / Anayss mutual-confusion scene does not date either person's current Underboss appointment. Their two Deputy seats are present-day user-confirmed canon; the old scene is ensemble history, not a promotion record."
   - "The September 28, 2020 `I lag when using the map >.>` scene is about Dragon Raja's in-game map. The later Lobby `server map` is UL's Discord Tour. The joke is the character contrast; they are not the same map, feature, or system."
@@ -243,3 +250,5 @@ She helped post example images for the COLORS Photoshoot before submissions open
 Ana's dawn beverage campaign was already running by August 29, 2020: `Need coffee`, then `Need cogfee`, plus the same Snow White `all the coffee` GIF returning across mornings. On September 22 the request arrives in four separate messages: `i` → `nneed` → `coffee u.` → `u`. The typing keeps arriving in pieces; the room still understands what she wants. She has also filled Whiskey with dance reactions, called Gilli her wonderful `waifu` on her birthday, and used battle announcements to propose outfits that no sane military would approve. She is perfectly capable of sending people to the correct Discord room while remaining personally at war with the Dragon Raja map.
 
 The joke is that Ana became a reliable source of directions without ever becoming boring. People could trust her to remember the schedule, remember them, and occasionally remember to drink water—usually after Gabu reminded her.
+
+Otter videos belong in the small-personal-details drawer: Anayss admitted she had watched `so many otter's vids lol`. The coffee routine got a recurring GIF; the otters got one delighted confession.
