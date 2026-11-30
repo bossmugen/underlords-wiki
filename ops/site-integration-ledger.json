@@ -2420,7 +2420,6 @@
     ],
     "finding": "The Wichita → Flowers chronology was already represented on both reader surfaces. This repair removes unsupported, contradictory gendered pronouns from HamitteY's MAIN biography and WIKI dossier/rich narrative; no pronoun is inferred.",
     "files": [
-      "src/content/people/hamittey.md",
       "src/data/character-biographies-hamittey.ts",
       "src/data/dossier-snapshots/hamittey.md",
       "src/data/character-bios-run256-photo-hamittey.ts"
@@ -2444,6 +2443,14 @@
       "main": "Cloudflare build/deploy and exact live-marker step succeeded on the reader commit.",
       "wiki": "Astro build and GitHub Pages deploy succeeded; wiki-build and wiki-preview status contexts are success on the exact reader commit."
     },
-    "note": "This is a copy-quality repair, not a new source claim. The source candidate's blank Flowers attachment remains POSTED BY HamitteY; MADE BY / CAPTURED BY / FEATURING are unresolved. The Photo Submissions family remains open: 28 named candidate files / 34 headings, 2 aggregate handoffs open, 3 source/provenance-blocked, accepted A/B remainder not certified zero."
+    "note": "This is a copy-quality repair, not a new source claim. The source candidate's blank Flowers attachment remains POSTED BY HamitteY; MADE BY / CAPTURED BY / FEATURING are unresolved. The Photo Submissions family remains open: 28 named candidate files / 34 headings, 2 aggregate handoffs open, 3 source/provenance-blocked, accepted A/B remainder not certified zero.",
+    "mainReaderPaths": [
+      "src/content/people/hamittey.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/character-biographies-hamittey.ts",
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/character-bios-run256-photo-hamittey.ts"
+    ]
   }
 ]
