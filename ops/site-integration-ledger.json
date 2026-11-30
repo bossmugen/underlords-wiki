@@ -3039,5 +3039,59 @@
     "main_built_pages": 306,
     "main_built_internal_hrefs": 10503,
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/zyrcant/"
+  },
+  {
+    "id": "backroom-pass57-yoza-person-first-canon-repair-run285",
+    "finding": "Yoza's 2021 Lobby → STALKER → WALTZ entry and 2025 Where Winds Meet return are now integrated as a person-first Cast story, lived relationships, quotes, Petty Crimes, and a searchable Episode. Akariel remains separate from Zyrcant.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-57.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-57.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-57.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-57.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/people-index-pass-57.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-57.md"
+    ],
+    "source_receipt_ids": [
+      "858213570532737044",
+      "858213623759765514",
+      "858213646202044447",
+      "858214084313612319",
+      "858218763420827658",
+      "862475078327336980",
+      "862475248473210940"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/qin-mu",
+      "/episodes/yoza-lobby-to-stalker-2021"
+    ],
+    "files": [
+      "src/data/integrator-cast-run1071-louvre-qin-mu.ts",
+      "src/data/cast-through-run1514.ts",
+      "src/data/character-biographies-all.ts",
+      "src/data/character-page-data.ts",
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-qin-mu.ts",
+      "src/data/dossier-snapshots/qin-mu.md",
+      "src/data/dossier-snapshots/yoza.md (deleted)"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_path": "src/content/people/yoza.md",
+    "main_reader_sha": "ce137c93b9b7bab42031b4c7dbfd3d3859608034",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_path": "src/data/character-biographies-qin-mu.ts",
+    "wiki_reader_commit": "5ee32ef1bc00b3e14b614cd4186ec5a135c0d672",
+    "wiki_build_run": 46481587890,
+    "wiki_build_job": 142070061058,
+    "wiki_pages_run": 46481587754,
+    "wiki_pages_build_job": 142070059855,
+    "wiki_pages_deploy_job": 142070408472,
+    "wiki_pages_report_job": 142070599907,
+    "wiki_pages_build_version": "5ee32ef1bc00b3e14b614cd4186ec5a135c0d672",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/characters/qin-mu/",
+    "verifiedAt": "2026-11-30T18:12:38Z",
+    "note": "MAIN reader commit b12596977f3d912c2544e43d3f287b9a3b90ceb6 passed run 46481163002/job 142068539321; the subsequent MAIN state/ledger commit a6461aa655c8f0a79f98de013c74f98292f9262d passed run 46482392216/job 142072892275 and Cloudflare's live production marker matched that exact commit. WIKI reader commit 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672 passed build run 46481587890/job 142070061058 and Pages run 46481587754; preview=false, exact pages_build_version 5ee32ef1bc00b3e14b614cd4186ec5a135c0d672, artifact 15408140931. The prior MAIN alias conflation was removed. The prior WIKI dossier snapshot was keyed as yoza while the active Cast id was qin-mu, and an imported Cast helper still combined Akariel / Zyrcant; both defects are corrected. The STALKER/WALTZ attachments remain uninspected; no image-content or maker/capturer/featured-person attribution. BACKROOM remains open: 3 exact-media holds; accepted A/B remainder unknown_not_certified_not_zero; no miner consumed SHA advance."
   }
 ]
