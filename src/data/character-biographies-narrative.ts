@@ -86,8 +86,9 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
         period: "2021",
         title: "Becoming part of the machinery",
         paragraphs: [
-          "The strongest evidence for Gabu's developing place in UL is not a promotion announcement. It is maintenance. Throughout 2021, Saber Control catches her editing recurring events, changing dates and titles, checking lists and fixing schedules. Some of the commands are boring in exactly the right way: Demolition needs a date, Broken Contests needs a title, a photoshoot reminder needs to exist before anybody can remember to open submissions.",
-          "This work is shared with people such as Snow and Sye; the bot is not Gabu's private kingdom. But repeated hands-on maintenance makes her relationship to the system unmistakable. She is becoming one of the people who knows how the house works behind the visible rooms. The later reputation for being the person with the answer is already being rehearsed here in a less glamorous form: somebody has to remember the event ID."
+          "The work that made Gabu easy to rely on is mostly unglamorous. Throughout 2021, she keeps the Saber calendar alive: editing recurring events, changing dates and titles, checking lists, fixing schedules. Demolition needs a date, Broken Contests needs a title, a photoshoot reminder needs to exist before anybody remembers to open submissions.",
+          "Snow and Sye are in the machinery too; Gabu is not the bot's sole owner. But the repeated hands-on work makes her one of the people who knows how the house works behind the visible rooms. The later reputation for being the person with the answer is already being rehearsed here in a less glamorous form: somebody has to remember the event ID.",
+          "She applies the same no-drama care to people, not just schedules. On January 6, 2021, ToniTan tells Staff that school will make her appear less often; Gabu replies, `No worries bb, real life first! Good luck at school!!!`. No attendance bargaining, no guilt trip. She wishes ToniTan luck and lets the rest of life take its turn."
         ]
       },
       {

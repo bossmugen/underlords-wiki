@@ -123,8 +123,8 @@ export const locations = [
 ];
 
 export const gags = [
-  { id:"snow-is-old", name:"Snow Is Old", logline:"The long-running allegation that Snow is ancient. Evidence quality: emotionally conclusive, chronologically rude." },
-  { id:"alabama", name:"Alabama / Tumbleweed", logline:"Family math becomes a diagram, then a recurring object; Gabu’s 2020 `look at me anthos and ansun` reply is one of its callbacks, and the map returns as reunion archaeology." },
+  { id:"snow-is-old", name:"Snow Is Old", logline:"The long-running allegation that Snow is ancient: Gabu calls him `super mega old`, Mugen supplies soft-bones/corpse math, and by July 2021 Ansun has him at five billion years old while Gabu puts him at the Big Bang. Snow eventually joins the prosecution himself with `get off my lawn`, `Whipper snapper origin 1700`, and Methuselah." },
+  { id:"alabama", name:"Alabama / Tumbleweed", logline:"Family math becomes a diagram, then a recurring object: Gabu’s 2020 `look at me anthos and ansun` callback, Ansun’s February 2021 `circle of alabama` after pulling up the updated tree, and the map’s reunion-era return as archaeology." },
   { id:"fat-wheeze", name:"FAT_WHEEZE", logline:"Cross-room reaction grammar. Sometimes punctuation is an image." },
   { id:"hydration", name:"Hydration Department", logline:"Gabu tells people to drink water until the behavior becomes infrastructure." },
   { id:"platelets", name:"Platelets", logline:"Under-18 safety role that becomes permanent once assigned. The name comes from Cells at Work! Rich carved Platelets out of the 2021 baby/kid slander; Gilli's countdown later supplied the category's own beverage line: `Warm milk for the Platelets`." },
