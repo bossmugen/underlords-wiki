@@ -2208,5 +2208,76 @@
     "wiki_current_live_pages_build_version": "321ece9c8ff8a3e5131c1b6384af6f3e103b77bf",
     "wiki_current_live_preview": false,
     "verifiedAt": "2026-11-30T12:52:51.230Z"
+  },
+  {
+    "id": "photo-miihi-early-repeat-rich-cast-bio-repair-run264",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Miihi's WIKI Cast story now includes her October 2020 Lobby welcome and her return for LOVE, Lonely, and Flowers before the Wall's later one-word evidence summons. The MAIN biography already carried this chronology; the WIKI dossier had the structured note, but the visible narrative module omitted it.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-early-repeat-entry-context.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index-addendum-2026-08-27-0010.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipts-2026-08-27-0010.md"
+    ],
+    "receipt_ids": [
+      "769955396320231434",
+      "769955774154801173",
+      "769955847752777728",
+      "805842449753833482",
+      "812025598058561578",
+      "819449931655807026"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/miihi/"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-miihi.ts",
+      "src/data/character-bios-run1364-miihi.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/miihi.md",
+      "src/data/cast-run1614-photo-submissions-early-entrants.ts",
+      "src/data/cast.ts"
+    ],
+    "wiki_reader_commit": "de9c60e0c33b79bc1ac81dfa79c34932a14f21d1",
+    "wiki_build_run": 46424909717,
+    "wiki_build_job": 141869268107,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46424909644,
+    "wiki_pages_jobs": [
+      141869329968,
+      141869692748,
+      141869845795
+    ],
+    "wiki_pages_status": "success",
+    "wiki_pages_build_version": "de9c60e0c33b79bc1ac81dfa79c34932a14f21d1",
+    "wiki_pages_artifact_id": 15379294864,
+    "wiki_verification": "success_exact_head_build_and_pages_deploy; preview=false; built route /characters/miihi/index.html; built-site audit passed",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "main_reader_paths_checked": [
+      "src/content/people/miihi.md"
+    ],
+    "main_reader_status": "already_person_first_and_live_no_new_main_edit",
+    "main_reader_commit": "45fe0ac8b0c5c4eaf65fd97d25e0f43fe253df0c",
+    "main_production_run": 46422632067,
+    "main_production_job": 141861579835,
+    "main_live_verification": "success_exact_live_marker; no public MAIN file changed in Run264",
+    "canonLocks": [
+      "The 2020-10-25 Lobby exchange does not preserve Miihi's own IGN / club / age answer; do not infer her October 2020 game-club status or role from current exporter arrays.",
+      "The stable Miihi account is distinct from Korea/Milk; shared display suffix is not an identity bridge.",
+      "The three Photo Submissions entries establish POSTED BY Miihi only; MADE BY, CAPTURED BY, and FEATURING remain unresolved."
+    ],
+    "remainingAggregateHandoffs": 2,
+    "remainingSourceBlockedHeadings": 3,
+    "supersededHeadings": 1,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "notes": "WIKI-only reader-completeness repair, not a new A/B discovery or new Episode. The main site already has the entry-to-Photoshoot chronology in Miihi's person-first biography; WIKI's dossier snapshot and Cast index already carried the facts, but the visible narrative page omitted the early creative-round lane. The repair folds the Lobby welcome and three returns into Miihi's existing character story rather than appending a receipt report. No uninspected image contents or media credits were published. The Photo family remains open; do not mark it exhausted or advance its consumed SHA from this copy repair.",
+    "verifiedAt": "2026-11-30T13:06:46Z"
   }
 ]
