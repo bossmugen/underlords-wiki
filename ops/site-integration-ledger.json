@@ -2054,5 +2054,15 @@
     "receipt_ids": [],
     "files": [],
     "notes": "The original 6 war room.zip is named in metadata, but its raw backing bytes are unavailable in this runtime. Reopen only if the ZIP or an equivalent recoverable transcript is supplied; do not substitute public announcements."
+  },
+  {
+    "id": "photo-submissions-aggregate-handoffs-open-run258",
+    "finding": "Photo Submissions remains an open publication family: the two cumulative handoffs still need subclaim-level reconciliation; 28 named candidate files and 34 cumulative headings have dispositions, but the distinct accepted A/B remainder is not certified.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md + site-candidates-hourly.md",
+    "status": "pending_publication",
+    "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
+    "publicRoutes": [],
+    "files": [],
+    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits."
   }
 ]
