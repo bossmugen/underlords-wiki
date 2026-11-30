@@ -2287,3 +2287,13 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - BACKROOM remains **57/60** file-level handoffs dispositioned; 3 exact-media holds remain: Cen NightLife/SCARY (`896927530597097533`, `900473087999496212`), Celeana trigger image (`850499110141558814`, `850498788299636747`), Tae roach screenshot (`870839877246275625`, `870839877002993684`). Separate Pass36 `IMG_8410.png` (`973675315169738804`), unavailable `6 war room.zip` bytes, and Officers Only Pass53/55/56 material remain blocked/withheld. Distinct accepted A/B remainder remains **unknown / not certified / not zero**.
 - BACKROOM `last_consumed_sha` remains **null**; Core Rooms/Events `last_consumed_sha` remains **null**. No miner branch was merged. Club-Only 2021–2026 and Club-Only 2020 remain consumed through their current heads per MAIN's latest state.
 - Surface split: MAIN keeps the richer person-first Rich/Gilli biographies; WIKI keeps the structured Cast/index correction and the existing Ricochet Episode. No identical prose was mirrored.
+
+## 2026-11-30 — Main HQ / Wall scene repair (WIKI-only; verification pending)
+
+- Source branch: archive-miner/main-hq-hourly.
+- Intake: archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1445.md, hourly-findings-2026-08-26-1445.md, and receipt-delta-2026-08-26-1445.md.
+- Cross-surface check: MAIN already carries the Gabu/Stripclub exchange in src/content/people/gabu.md and Rich/Ren's shirtless-VC exchange in src/content/people/rich.md. WIKI had neither receipt family in its cast dossiers or episode index.
+- WIKI reader changes: src/data/dossier-snapshots/gabu.md, src/data/dossier-snapshots/rich.md, and src/data/integrator-episodes.ts. Two distinct incidents were added; they were not merged into one scene.
+- Receipts: Gabu/Rich 884570250576789564, 884572371103653939, 884573446904889354; Rich/Ren 884558665024151603, 884559468929646592.
+- Boundaries: Gabu's line is not treated as proof of physical conduct. The earlier Gilli attachment 884557954601349120 remains uninspected and is not described. The separate Momo 2fer1 referent remains unresolved.
+- Verification: pending GitHub Actions build and live WIKI deployment; keep publication status pending until both are confirmed.

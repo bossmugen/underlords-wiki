@@ -139,6 +139,14 @@ claims:
       - label: "Backroom Pass 04 · Saber Control / Wall · 801989422614315059 / 802000221223518269 / 802000222199742504 / 861309700079616050 / 861309851070365706"
     note: "The stable object ID carries the lineage. Nobody preserved the reason for the `Broken` rename; the nearby January 8 bug notice is not treated as its cause."
 
+  - text: "On September 6, 2021, Gabu wrote 'This is why I'm not naked anymoreeee but everyone wants my nipples cold lol so imma strip'. Rich true-replied 'Go for this is strip club'; Gabu posted ':bunpoledance:' a few minutes later."
+    evidence: "archive-confirmed"
+    date: "2021-09-06"
+    sources:
+      - label: "Wall · 884570250576789564 / 884572371103653939 / 884573446904889354"
+        href: "/channels/wall"
+    note: "The first line is SAID BY Gabu, not evidence of physical conduct. Rich's message is a true Reply to it; the later emote is chronological and has no stored Reply edge."
+
 antiFanon:
   - "Gabu is a woman. Use she/her consistently. Earlier assistant he/him wording is non-canon."
   - "Brazilian, ethnically Japanese, taiko, and coding-professional background are user-confirmed; do not infer additional nationality/citizenship, employer, exact technical specialty, or Japanese language fluency without receipts."

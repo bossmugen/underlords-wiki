@@ -79,6 +79,14 @@ claims:
       - label: "👅 Wall · Rich / Ren / Zyrcant · 888891722321510431 / 888892742242021396 / 888892751893106718 / 888894817621389322"
         href: "/locations#the-wall"
     note: "The `Funcle` / `100+ nephews` language is a house-family joke, not literal kinship or a formal guardianship/moderation role. Rich is the self-filtering speaker; Sye echoes the phrase, Ren supplies the nickname, and Zyrcant the follow-up."
+  - text: "On September 6, 2021, Rich wrote 'That me when I’m shirtless in vc'; Ren directly replied 'I’m still wondering how you’re alive'."
+    evidence: "archive-confirmed"
+    date: "2021-09-06"
+    sources:
+      - label: "Wall · 884558665024151603 / 884559468929646592"
+        href: "/channels/wall"
+    note: "Rich's line is SAID BY Rich; Ren's message is a true Reply to it. No claim is made about any neighboring image or the reason for Ren's question."
+
 antiFanon:
   - "Rich = DragonRich. Ricochet / `dragonrichard` is a separate person by user-confirmed canon. The May 2020 'dw he legal' / 'Rich privileges' and December 2022 Fight Club couch messages are attributed to Ricochet, not Rich."
   - "The May 31, 2022 Tumbleweed reply is displayed as `Rich/Ricochet`; the stable account bridge is unresolved. Do not assign that speaker to either Rich / DragonRich or Ricochet / `dragonrichard`."

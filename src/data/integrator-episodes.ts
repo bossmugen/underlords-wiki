@@ -1257,4 +1257,22 @@ export const integratedEpisodes: Episode[] = [
     logline: "On April 24, Aeshleen introduced herself in Lobby as Council/S9 and a friend of Mugen and HamitteY (835473435022983239). Thirty-two seconds later Mugen welcomed `aesh van gogb!!`, assigned roles, and pointed her to the server map (835473570783428638). Ninety-three seconds after the introduction, Mugen had already posted `Welcome to the Underlords wall of shame, GOGB` with an attachment (835473825474805770). Aeshleen's answer was `im leaving bye`; Mugen's `LMFOOOAA` followed 6.7 seconds later (835473960783183872, 835473989060263936). The next day Aeshleen explained, `that's why mugen calls me aesh van gogb` (835799818898112512). A perfectly ordinary welcome desk, if the welcome desk also kept a Wall file and a nickname ready.",
     cast: ["Aeshleen", "Mugen"]
   },
+  {
+    id: "gabu-stripclub-policy-reversal-2021",
+    title: "Gabu Reversed the Dress Code Mid-Sentence",
+    season: "2021",
+    date: "September 6, 2021",
+    kind: "Wall / Stripclub scene / direct reply",
+    logline: "Gabu starts with 'This is why I'm not naked anymoreeee', then cancels the policy in the same breath: 'everyone wants my nipples cold lol so imma strip' (884570250576789564). Rich replies directly, 'Go for this is strip club' (884572371103653939); a few minutes later Gabu adds ':bunpoledance:' (884573446904889354). Gabu changes the terms, Rich supplies the ruling, and the emote gets the final word.",
+    cast: ["Gabu","Rich"]
+  },
+  {
+    id: "rich-shirtless-vc-ren-existential-audit-2021",
+    title: "Rich Said 'That Me.' Ren Asked How He Was Alive.",
+    season: "2021",
+    date: "September 6, 2021",
+    kind: "Wall / self-caption / direct reply",
+    logline: "Rich writes 'That me when I’m shirtless in vc' (884558665024151603). Ren replies directly: 'I’m still wondering how you’re alive' (884559468929646592). Rich volunteers the comparison; Ren turns one line into an existential audit.",
+    cast: ["Rich","Ren"]
+  },
 ];
