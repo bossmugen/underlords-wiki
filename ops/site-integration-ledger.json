@@ -2607,6 +2607,15 @@
     "wiki_live_verification": "success_exact_pages_build_version",
     "live_url": "https://bossmugen.github.io/underlords-wiki/characters/nhou/",
     "verifiedAt": "2026-11-30T15:32:56.654Z",
-    "note": "MAIN src/content/people/nhou.md already had the scene in Petty Crimes, and the WIKI dossier already carried the structured claim. The missing layer was the visible WIKI Cast narrative; the beat is now folded into the existing Petty Crimes section. The already-existing Episode nhou-lonely-self-poop-reaction-2021 was retained, corrected from she/her to he/him to match the current MAIN and WIKI person pages, and tightened so it no longer displays a maker/captor caveat. No new Episode, role, relationship, creator, photographer, or featured-person claim was added. Reaction timing and intent remain unresolved."
+    "note": "MAIN src/content/people/nhou.md already had the scene in Petty Crimes, and the WIKI dossier already carried the structured claim. The missing layer was the visible WIKI Cast narrative; the beat is now folded into the existing Petty Crimes section. The already-existing Episode nhou-lonely-self-poop-reaction-2021 was retained, corrected from she/her to he/him to match the current MAIN and WIKI person pages, and tightened so it no longer displays a maker/captor caveat. No new Episode, role, relationship, creator, photographer, or featured-person claim was added. Reaction timing and intent remain unresolved.",
+    "wiki_state_commit": "f0396272e7f2d9e656597f5471329f8149581206",
+    "wiki_state_build_run": 46451624691,
+    "wiki_state_build_job": 141963398931,
+    "wiki_state_pages_run": 46451625512,
+    "wiki_state_pages_build_job": 141963869456,
+    "wiki_state_pages_report_job": 141964467498,
+    "wiki_state_pages_build_version": "f0396272e7f2d9e656597f5471329f8149581206",
+    "wiki_state_verification": "success_exact_pages_build_version",
+    "wiki_state_verified_at": "2026-11-30T15:34:50Z"
   }
 ]

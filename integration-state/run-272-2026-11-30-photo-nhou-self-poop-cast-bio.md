@@ -32,3 +32,9 @@
 - Photo branch consumed SHA remains unchanged at HEAD; no miner delta.
 - The 28 named candidate files / 34 aggregate headings remain dispositioned; two cumulative aggregate handoffs remain open. Three source/provenance holds and one superseded item remain. Distinct accepted A/B remainder is still unknown / not certified / not zero. Do not mark the Photo family exhausted.
 - This is one WIKI biography-completeness repair. It does not close the family or consume any source-media hold.
+
+
+## Final WIKI state deployment
+
+- Ledger/state commit `f0396272e7f2d9e656597f5471329f8149581206` passed build run `46451624691` / job `141963398931` and Pages run `46451625512` (build `141963398931`, deploy `141963869456`, report `141964467498`). Deploy used `preview=false`; exact `pages_build_version=f0396272e7f2d9e656597f5471329f8149581206`; artifact `15395095412`. Live URL https://bossmugen.github.io/underlords-wiki/.
+- Operational ledger row now carries the exact final-state verification run IDs and build version.
