@@ -3,10 +3,18 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const miihiNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   miihi: {
     intro: [
-      "Miihi / stephany_. is an UL VIP whose public file gets much more interesting once `quiet` stops meaning `barely there`. Her messages can be tiny — a laugh, a scream, an emote, two tags and absolutely no explanatory paperwork — but people around her behave like she already understands the room. On the Wall, that makes her less a speech-giver than a fast little evidence-sidekick: she can bring the exhibit, summon the audience, get summoned herself, and react before anybody has finished deciding whether there was supposed to be a procedure.",
+      "Miihi / stephany_. is an UL VIP whose `quiet` never meant `barely there`. Her messages can be tiny — a laugh, a scream, an emote, two tags and no explanatory paperwork — but people around her behave like she already understands the room. She had already come through the Lobby and returned for LOVE, Lonely, and Flowers before the Wall started paging her with `evidence`. On the Wall, she is less a speech-giver than a fast little evidence-sidekick: she can bring the exhibit, summon the audience, get summoned herself, and react before anybody has finished deciding whether there was supposed to be a procedure.",
       "That Wall speed sits beside a softer ordinary-life file rather than replacing it. Miihi has described herself as a procrastinator elsewhere, can drop `hi I adopted a cat` into conversation with almost absurd casualness, and already had enough reaction-GIF / game-nonsense texture to feel like a person before the receipt court got involved. The contradiction is therefore excellent: tasks may wait; **the stupid thing happening in front of her apparently does not.**"
     ],
     sections: [
+      {
+        period: "October 2020–March 2021",
+        title: "LOVE → LONELY → FLOWERS",
+        paragraphs: [
+          "Miihi's first surviving Lobby welcome is October 25, 2020. MEE6 does the mechanical hello; Gilli follows with `Welcome!` and asks for IGN, club, and age. The exchange ends before Miihi's own answer arrives. Gilli has already moved from bot prompt to actual person at the door.",
+          "By February–March 2021, Miihi is back for three Photo Submissions rounds: LOVE (Feb. 1), Lonely (Feb. 18), and Flowers (Mar. 10). Three themes, three returns. Before the Wall starts paging her with `evidence`, she is already putting something into the creative side of the house."
+        ]
+      },
       {
         title: "EVIDENCE IS APPARENTLY A DOORBELL",
         paragraphs: [
