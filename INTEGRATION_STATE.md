@@ -2182,3 +2182,28 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - WIKI operational state/ledger commit 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf passed build 46421869977 / job 141858799659 and Pages deployment 46421869612 / deploy job 141859052441 / report job 141859183947. Deployment used preview=false and exact pages_build_version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf.
 - The WIKI build emitted /characters/anthos/index.html and passed the built-site audit (658 HTML files, 26,658 internal references). Existing route-conflict/orphan warnings for Key, DyingFox, Noether, Anayss, TonyTonychopper, and Torr are unrelated to Anthos and remain outside this Photo-family repair.
 - The Photo family remains pending_publication / review_overdue; no consumed SHA advanced.
+
+
+
+## Run263 — 2026-11-30 — BACKROOM / Tae roach-casualty episode
+
+### Full branch census and rotation
+- MAIN remote refs: 138; active miner refs: 30 (26 `archive-miner/*`, 4 `archive-miner-*`). Missing tracked branches: 0; stale `last_seen_sha`: 0; new branches: 0; advanced heads: 0.
+- After this review: 7 `review_overdue`, 17 `pending_review`, 3 `recovery_reviewed_current`, 2 `pending_publication_delegated`, 1 `source_blocked_reviewed_current`.
+- Overdue branches: `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`, `archive-miner-photo-submissions-2021`.
+- No miner branch was merged into either publishing repository.
+
+### Assigned BACKROOM recovery
+- Source branch: `archive-miner/backroom-deals-2026-08-24`, HEAD / `last_seen_sha` `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `last_consumed_sha` remains **null**.
+- Checkpoint-first targeted review covered `site-candidates-pass-13.md` through `pass-21.md`, `pass-35.md` through `pass-47.md`, plus Pass35 checkpoint/findings/receipts. The selected text-safe candidates were compared with both reader surfaces; duplicate coverage included the Moments-submission relay, Rummy's upward-look caption, Gilli/Anayss WALTZ pairing, Akane/Dreamless WALTZ entry, Dean's Wall mini-arc, Panda's lychee defense, Daya's Wall crime bit, and Syv's beach-caption sequence.
+- The next still-missing reader item was Tae's July 30, 2021 roach-casualty line. MAIN already carried the text but exposed a source/media caveat in the public biography; WIKI lacked the structured episode.
+- WIKI reader paths changed: `src/data/dossier-snapshots/tae.md` and `src/data/integrator-episodes.ts`. Added the structured Cast-dossier scene and searchable Episode `tae-roach-sacrifice-2021`; WIKI commit `dc4aa8ad76f8bb38ecc64109c307b86b048072ff`.
+- WIKI Astro build: run [46422328832](https://github.com/bossmugen/underlords-wiki/actions/runs/46422328832), job `141860386110` — **SUCCESS**. GitHub Pages deployment: run [46422328727](https://github.com/bossmugen/underlords-wiki/actions/runs/46422328727), deploy job `141860698408`, report job `141860839299` — **SUCCESS**. Artifact `15379342671`; exact commit statuses `wiki-build=success` and `wiki-preview=success`. Live route: https://bossmugen.github.io/underlords-wiki/episodes/tae-roach-sacrifice-2021/.
+- MAIN reader path changed: `src/content/people/tae.md`. Commit `7fb052a6ddea9c5a31098f87f876121492b5dce0` refined the person-first beat and added backstage receipt attribution. Its first workflow run `46422549057` was cancelled by a concurrent master push; the subsequent exact-master commit `45fe0ac8b0c5c4eaf65fd97d25e0f43fe253df0c` includes the reader change and passed Cloudflare production run [46422632067](https://github.com/bossmugen/underlords/actions/runs/46422632067), job `141861579835` — **SUCCESS**, including live-commit confirmation.
+- The Tae screenshot attachment `870839877002993684` remains uninspected. No image content or exact game mechanics were described. The text-only scene is integrated; the media subcandidate remains source-blocked.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned; three exact-media holds remain (Cen NightLife/SCARY, Celeana trigger image, Tae roach screenshot). Separate Pass36 `IMG_8410.png` remains a visual hold; `6 war room.zip` backing bytes are unavailable; Pass53/55/56 Officers Only material remains withheld. Distinct accepted A/B remainder remains **unknown / not certified / not zero**. Do not advance the branch consumed SHA or close the family.
+
+### Additional anti-starvation review
+- `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`: checkpoint-first partial review, followed by `manifest.md`, consolidated `site-candidates.md`, `deep-findings-2026-08-27-definitive-pass.md`, and `rabbit-holes.md`, directly on the miner branch. The current checkpoint/manifest classify the quarry as qualitatively saturated at the archive boundary; remaining scheduler-execution and provenance questions are source-blocked. This is another integrator's publication family; no reader edits or consumed-SHA advance. Status moved to `review_overdue` because it has remained pending across multiple cycles.
+- `archive-miner/club-only-2021-2026-hourly` and `archive-miner-clubonly-2020-hourly` remain consumed through their current HEADs; no new delta was found. Their existing source-locality / unavailable-ZIP blockers remain open.
+- No raw archives were re-mined. MAIN and WIKI used complementary treatments rather than mirrored prose. BACKROOM `last_consumed_sha` remains null; the family is not exhausted.
