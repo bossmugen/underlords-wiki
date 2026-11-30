@@ -41,3 +41,11 @@
 ## Anti-starvation review — Daycare
 
 - Branch `archive-miner/daycare-2020-2026-hourly`, HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; root checkpoint plus final 2026-09-22 10:02 handoff files were read. The probable paid voice-effect / VC tinkering candidate remains delegated to the Daycare owner; no WIKI page change. The historical null-cursor baseline remains incomplete; do not advance `last_consumed_sha` from this partial review.
+
+
+## Club-Only recovery — SC-010 Gilli → Rummy “Tummy”
+
+- Source: `archive-miner/club-only-2021-2026-hourly` → `site-candidates.md` SC-010 and `deep-mining-receipts.md`; receipts `837428937562914868`, `1079094153176154202`, `1217489651124797560`.
+- MAIN `src/content/people/rummy.md` already tells the multi-year nickname story. WIKI-only reader repair: `src/data/dossier-snapshots/rummy.md` now has a structured relationship claim and anti-fanon boundary; `src/data/character-biographies-rummy.ts` now folds the three-year callback into one relationship section. “Tummy” remains Gilli's recurring nickname, not a canonical alias.
+- Reader commit `4616e523b81c48468cc8d429134dba0399054b7c`; build `46494570569` / job `142115863955` SUCCESS; Pages `46494571070`, deploy `142116182772`, report `142116349130` SUCCESS; `preview=false`; exact pages build version matched; artifact `15413771449`.
+- SC-010 integrated; remaining ten candidate slots still need cross-surface disposition. No miner branch merge or consumed-SHA advance.
