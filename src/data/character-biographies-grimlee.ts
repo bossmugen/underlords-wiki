@@ -9,7 +9,7 @@ export const grimleeNarrativeCharacterBios: Record<string, CharacterNarrative> =
       {
         title: "THE RETURNING NAME IN THE QUEUE",
         paragraphs: [
-          "One upload could have been a passing appearance; four rounds put Grimlee in the rotation. The same account kept reappearing as the room changed themes, turning the contest into a place Grimlee returned to rather than a single prompt answered once."
+          "One upload could have been a passing appearance; four rounds gave the room a familiar entrant to look for. The same account kept reappearing as the room changed themes, turning the contest into a place Grimlee returned to rather than a single prompt answered once."
         ]
       },
       {
