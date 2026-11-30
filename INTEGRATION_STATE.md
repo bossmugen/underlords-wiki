@@ -2708,3 +2708,10 @@ Corrected in commit `19b702cdbd793e12450532393ef3f588bd91a098`: `files` now cont
 - Main HQ file-level handoffs: **20/47 remain** after classifying the 05:45 handoff; distinct accepted A/B remainder remains unknown / not certified / not zero. August remains 25/27 central vs 26/27 branch-note discrepancy. Neither family is closed.
 - Full census: 138 refs, 30 active miner branches (26 slash / 4 hyphen), 0 new / missing / advanced; all `last_seen_sha` refreshed. Main HQ, August, and Club-Only 2021–2026 were reviewed at already-consumed HEADs; no `last_consumed_sha` advanced.
 - Full per-run record: `INTEGRATION_STATE_RUN_290_AUGUST_MAIN_HQ_GILLI_SPICY.md`.
+
+
+### Run290 anti-starvation follow-up — Daycare
+
+- Re-read the root checkpoint first, then the final 2026-09-22 10:02 Daycare checkpoint/findings/receipts/people/rabbit-holes/site-candidates/integration-state handoffs directly on `archive-miner/daycare-2020-2026-hourly`, HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`.
+- The Daycare quarry is exhausted at its current accessible boundary. The Gilli older-account identity is already resolved; the probable paid voice-effect / VC tinkering candidate remains delegated to the Daycare publication owner. No WIKI reader change was made by this pass. The full null-cursor baseline remains incomplete, so `last_consumed_sha` stays null and the branch remains `review_overdue`.
+- Run290 therefore reviewed four branches: Main HQ, August Reunion, Club-Only 2021–2026, and Daycare. The first three were already at consumed HEADs; Daycare remains a partial baseline review with no cursor advance. The full MAIN branch-state ledger lists 10 `review_overdue` and 10 `pending_publication_delegated` branches; the detailed list is in the MAIN Run289 report.

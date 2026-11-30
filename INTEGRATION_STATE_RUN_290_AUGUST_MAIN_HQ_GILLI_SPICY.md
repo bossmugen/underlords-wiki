@@ -34,4 +34,10 @@
 - Main HQ: this handoff is now classified (four text-safe items already reader-covered or integrated; Tofu held receipt-pending). **20/47 file-level handoffs remain**. This is a handoff-file count, not a distinct accepted A/B count; the distinct A/B remainder remains unknown / not certified / not zero.
 - August Reunion: central inventory remains 25/27 while the branch note says 26/27; preserve the discrepancy until a candidate-by-candidate reconciliation resolves it. Neither family is closed.
 - Full census: 138 repository refs; 30 active miner branches (26 `archive-miner/*`, 4 `archive-miner-*`); 0 newly discovered, 0 missing, 0 advanced. All 30 `last_seen_sha` values were refreshed before review.
-- No miner branch was merged or cherry-picked. No `last_consumed_sha` advanced: all three reviewed branches were already at their consumed HEADs. Publication debt is tracked separately from branch consumption.
+- Additional anti-starvation review: `archive-miner/daycare-2020-2026-hourly` at HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; read checkpoint first, then the final 2026-09-22 10:02 findings/receipts/people/rabbit-holes/site-candidates/integration-state handoffs. The quarry is exhausted; Gilli's probable paid voice-effect/VC tinkering remains delegated to the Daycare owner. No WIKI reader edit. Its one-time null-cursor baseline remains incomplete, so `last_consumed_sha` stays null and status remains `review_overdue`.
+- No miner branch was merged or cherry-picked. Main HQ, August, and Club-Only were already at consumed HEADs; Daycare remains a partial baseline review with null consumed cursor. Publication debt is tracked separately from branch consumption.
+
+
+## Anti-starvation review — Daycare
+
+- Branch `archive-miner/daycare-2020-2026-hourly`, HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; root checkpoint plus final 2026-09-22 10:02 handoff files were read. The probable paid voice-effect / VC tinkering candidate remains delegated to the Daycare owner; no WIKI page change. The historical null-cursor baseline remains incomplete; do not advance `last_consumed_sha` from this partial review.
