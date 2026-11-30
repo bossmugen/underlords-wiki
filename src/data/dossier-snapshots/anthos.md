@@ -258,13 +258,13 @@ That line works because she is not watching UL culture from outside. She is alre
 
 **Lobby handoff — July 22, 2021:** Anthos greeted the account using `MariaMoon<3` as `maria`, answered `underlords? right? 😅` with `purrfect`, and finished the role-and-tour handoff. The account's `i’m literally half awake o-o` follow-up keeps the exchange delightfully ordinary: Anthos gets the practical work done without making the person feel processed.
 
-September also gives the most concrete version of that role. During a live update to the UL family Tumbleweed, Anthos explains the structure as **`like a mind map`**, keeps adding relationships, checks the pins, and tells the room **`we r updating the UL family tumbleweed`**. The map already existed; she is maintaining it, not founding it. Dean's placement beside Mugen is an older family relationship being represented, not a recruitment event.
+September also gives the most concrete version of that role. During a live update to the UL family Tumbleweed, Anthos explains the structure as **`like a mind map`**, keeps adding relationships, checks the pins, and tells the room **`we r updating the UL family tumbleweed`**. She keeps the map moving: adding names, checking pins, and folding old relationships—like Dean's long-standing place beside Mugen—into the newer diagram.
 
 ## Everybody gets an Anthos, and Anthos gets the work done
 
 Ansun also briefly appoints himself her fake personnel department. On September 22, he announces that Anthos's `town crier` duties have been reduced to crying instead of spreading news. She could keep an entire room oriented and still get demoted by a pun. The job was a joke; the ease with which Ansun could make her the punchline says plenty about how comfortably they played off each other.
 
-Around the same time, the Ansun/Anthos voice-twin joke takes off. September's version multiplies Anthos into `We all anthos`, `Anthos is the solution`, and eventually an entire **Anthos arc**. On November 5, Ansun swings the bit back toward singularity with `we are one being`, then experiments with `anthus` and `anthun anthos ansun anthsous`. Anthos posts a *We Are Groot* Tenor; Snow proposes `ANthos and Ansun = Anus?`, and Ren exits with `:pepe_exit:`. The pair remain two people; the joke simply runs out of shapes.
+Around the same time, the Ansun/Anthos voice-twin joke takes off. September's version multiplies Anthos into `We all anthos`, `Anthos is the solution`, and eventually an entire **Anthos arc**. On November 5, Ansun swings the bit back toward singularity with `we are one being`, then experiments with `anthus` and `anthun anthos ansun anthsous`. Anthos posts a *We Are Groot* Tenor; Snow proposes `ANthos and Ansun = Anus?`, and Ren exits with `:pepe_exit:`. The bit never needed them to become one person; it just kept finding new shapes.
 
 ### Ansun's bomb assignments
 
@@ -276,11 +276,11 @@ That combination is the useful character progression. Anthos becomes more mythol
 
 ## Relationship — Cele’s Daycare sentence
 
-- **2022-01-26:** Cele asks Anthos, **`when r u coming back wit the milk?`** The joke is already alive by this date; this is not its proven origin.
+- **2022-01-26:** Cele asks Anthos, **`when r u coming back wit the milk?`** By January, the milk joke is already in circulation.
 - **2022-02-12:** Cele explains the pretend adoption: Anthos left her in Daycare to buy milk and never came back. Anthos joins the thread with a door-kick GIF and **`and there u shall stay ~`**. Cele answers with a jail emote, then accepts the sentence because **`there lot of snacks so`**.
 - **2023-03-28:** Cele is still thanking Anthos while accusing her of ditching Daycare for the milk.
 
-The useful relationship entry is the exchange itself: Anthos accepts the ridiculous role, and Cele keeps bringing the callback back. It is a durable joke between them, not a literal family or abandonment history.
+Anthos takes the absurd assignment, Cele keeps dragging her back to the scene, and the two of them get another round out of the milk joke whenever it resurfaces.
 
 **Receipts:** `935934802866081802`, `942206834633244733`, `942212157448257588`, `942212816889323590`, `1090413235636805652`.
 
@@ -288,15 +288,15 @@ The useful relationship entry is the exchange itself: Anthos accepts the ridicul
 
 - **September 1, 2020:** Ansun types `_slides into his dms_`. Anthos posts a sliding-person GIF and says the phrase will now always make her think of that image. Mugen adds a Blake Griffin slide GIF.
 - **October 7, 2020:** Rooks uses the server's animated `SlideInDms` emoji. The joke has acquired its own button.
-- **August 2026:** Ren reports retrieving Nobu with `I GOT NOBU THEY SAID SLIDE TO THEIR DMS`. The old phrasing is back; the exact 2026 image is not established as the 2020 asset.
+- **August 2026:** Ren reports retrieving Nobu with `I GOT NOBU THEY SAID SLIDE TO THEIR DMS`. The old phrasing is back; the line is the callback, and it does not need the same GIF to land.
 
 Anthos' contribution is the visual translation: somebody says an ordinary internet phrase, and she makes everyone picture an actual body sliding across the floor. Six years later the wording is still available when the reunion needs to drag another clown home.
 
 ## Bee Movie: six-day delayed consequences
 
-On September 18, 2020, Mugen and Sota started buzzing about *Bee Movie*. Anthos responded by dropping an enormous script transcript into Club Only. Sota was still `im reading` minutes later, followed by `asmr?`—a question, not proof that anybody performed the script aloud. Six days later Sota complained that something would have been fine without the `antenaee`. Anthos immediately remembered the old reading assignment: `who would of thought u reading the bee movie would turn u into one`.
+On September 18, 2020, Mugen and Sota started buzzing about *Bee Movie*. Anthos responded by dropping an enormous script transcript into Club Only. Sota was still `im reading` minutes later, then asked `asmr?`. Six days later Sota complained that something would have been fine without the `antenaee`. Anthos immediately remembered the old reading assignment: `who would of thought u reading the bee movie would turn u into one`.
 
-That is Anthos's callback timing in miniature. She could commit far too hard to a stupid premise, then retrieve it nearly a week later at precisely the moment it would make Sota's complaint worse. The visual trigger for the antenna complaint remains uninspected; the joke works without inventing a bee costume or transformation.
+That is Anthos's callback timing in miniature. She could commit far too hard to a stupid premise, then retrieve it nearly a week later at precisely the moment it would make Sota's complaint worse. 
 
 **Receipts:** Backroom `site-candidates-pass-29.md` / `receipts-pass-29.md`; Club Only `756637649938153505`, `756639925373239378`, `756639945078210611`, `758717478691274804`, `758717489743396904`.
 
@@ -304,9 +304,9 @@ That is Anthos's callback timing in miniature. She could commit far too hard to 
 
 Years later, Anthos turns up in Slice with two rescued kittens, Tai and Emi. The room immediately revives the old joke that she has finally supplied proof she is a real person.
 
-Nobody needs the original 2020 thread explained first. The callback survives because the social file survived. Anthos' late-era presence does not require a dramatic comeback; she can post kittens and the room still knows which ancient nonsense to retrieve.
+Nobody needs the old thread explained first; she can post two kittens and the room knows exactly which old nonsense to retrieve.
 
-Her current Pit Boss status is confirmed separately and should not be reverse-engineered from old role arrays. The biography underneath it is more continuous than the appointment record: Anthos starts as a near-daily early-UL presence, becomes one of the people maintaining the house's routines and relationship map, gets absorbed into the group's mythology, and is still recognizable enough years later for the same mythology to fire on contact.
+Pit Boss is the title; the lived job is more familiar: Anthos keeps routines moving, updates the relationship map, welcomes people through the door, and lets the room turn her into a running joke without dropping the practical work.
 
 ## 2026 reunion — the direct invitation
 
