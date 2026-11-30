@@ -3176,5 +3176,74 @@
     "wikiMetadataPagesBuildVersion": "bfad18a5d7b2b718b06fa7b47437f8a8a98f8f99",
     "wikiMetadataLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "wikiMetadataVerifiedAt": "2026-11-30T18:43:43Z"
+  },
+  {
+    "id": "main-hq-0145-gilli-pond-dyingfox-run287",
+    "family": "MAIN_HQ",
+    "finding": "Connect the Pond entry in Gilli's Emotional Support Collection to DyingFox's rendered nickname at the display-name layer, without dating the nickname or literalizing the joke.",
+    "source": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0145.md",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md"
+    ],
+    "source_receipt_ids": [
+      "763958467207102494",
+      "1005656275528454184"
+    ],
+    "receipt_ids": [
+      "763958467207102494",
+      "1005656275528454184"
+    ],
+    "receiptIds": [
+      "763958467207102494",
+      "1005656275528454184"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/people/gilli/",
+      "/characters/gilli/"
+    ],
+    "files": [
+      "src/content/people/gilli.md",
+      "src/data/dossier-snapshots/gilli.md"
+    ],
+    "mainReaderStatus": "integrated_verified",
+    "mainReaderPaths": [
+      "src/content/people/gilli.md"
+    ],
+    "mainReaderCommit": "cfa4a13a07ee90cb072a3a6898389183d006a9a7",
+    "mainProductionRun": 46488913040,
+    "mainProductionJob": 142095849325,
+    "mainLiveCommit": "cfa4a13a07ee90cb072a3a6898389183d006a9a7",
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainBuiltPages": 306,
+    "mainBuiltInternalHrefs": 10505,
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderPathsChanged": [
+      "src/data/dossier-snapshots/gilli.md"
+    ],
+    "wikiReaderCommit": "dd8039bdb8e1a46575999932eeaed9b60726ba7e",
+    "wikiBuildRun": 46488918893,
+    "wikiBuildJob": 142095869448,
+    "wikiBuildStatus": "success",
+    "wikiBuildPages": 662,
+    "wikiInternalReferencesAudited": 26833,
+    "wikiAuditWarnings": [],
+    "wikiPagesRun": 46488918833,
+    "wikiPagesDeployJob": 142096185132,
+    "wikiPagesReportJob": 142096365714,
+    "wikiPagesBuildVersion": "dd8039bdb8e1a46575999932eeaed9b60726ba7e",
+    "wikiPagesArtifactId": 15411246271,
+    "wikiPagesPreview": false,
+    "wikiPreviewStatus": "success",
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/gilli/",
+    "verifiedAt": "2026-11-30T18:56:27Z",
+    "note": "MAIN folds the Pond→DyingFox link into Gilli's existing profile-collection story; WIKI records it as a structured Cast claim and relatedPeople link. The prose is not mirrored. No new Episode was created because this is a nickname/relationship detail, not a standalone incident. Nickname coinage, assigner, and date remain unresolved; no ownership, kinship, or closeness rank is inferred. The Anthos↔Rooks comfort, Ansun hydration takeover, and Ansun Wall Shame/Fame subcandidates from the same file were already reader-covered and were not duplicated. Main HQ remains pending publication at 21/47 file-level handoffs."
   }
 ]
