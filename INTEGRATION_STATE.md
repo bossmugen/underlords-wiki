@@ -2140,3 +2140,37 @@ The final Run245 report/metadata commit `8df2bc12a616bf20bcf7dc2b6021fdb2b76f86b
 - WIKI reader paths edited by this Photo owner: none. Concurrent WIKI commit `187fc4d83168237384b6d261f87709fa795fa1e4` trimmed archive-report caveats from `src/data/integrator-episodes-wall-20260829.ts#wall-shame-worthfull-history`; that reader edit was built/deployed in the successful `88efb26a67eb323bbb46a5b6dec8accaac82ea65` workflow above. The Run260 Photo change here is operational state/ledger only.
 - Photo `last_consumed_sha` remains `d45d441feca0110e9495f49b13df9666982bb45c`; the family remains `pending_publication` / `review_overdue`, not exhausted.
 
+
+
+## Run262 — 2026-11-30 — Photo Submissions / Anthos biography voice repair
+
+### Full MAIN branch census
+
+- MAIN remote refs: 138; miner branches: 30 (26 slash-style, 4 hyphen-style).
+- Missing tracked miner identities: 0; stale last_seen_sha: 0; newly discovered: 0; advanced miner HEADs: 0.
+- Statuses: 6 review_overdue, 18 pending_review, 3 recovery_reviewed_current, 2 pending_publication_delegated, 1 source_blocked_reviewed_current.
+- Overdue: archive-miner/all-characters-hr-20260828, archive-miner/aug-2026-living-ensemble-hourly, archive-miner/backroom-deals-2026-08-24, archive-miner/main-hq-hourly, archive-miner/whiskey-longitudinal-hourly, archive-miner-photo-submissions-2021.
+- No miner branch was merged into either publishing branch. MAIN census and consumption state was refreshed on master.
+
+### Assigned Photo Submissions family
+
+- Source branch: archive-miner-photo-submissions-2021, HEAD / last_consumed_sha d45d441feca0110e9495f49b13df9666982bb45c. Checkpoint-first re-read of checkpoint.md, site-candidates.md, site-candidates-hourly.md, integration-state.md, manifest.md, integrator-handoff-2026-10-30-exhausted.md, and mining-pass-2026-10-30-2230-exhaustion-audit.md; no branch delta and no consumed-SHA advance.
+- Exact candidate: site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md. Receipts: 747259861523365980, 747261485528383638, 786703100148056065, 793566824985264139, 793921733169905694, 795646309440815114, 796494831949185034, 797596292485742612.
+- MAIN reader path: src/content/people/anthos.md. Copy/voice repair folds the poster invitation into Anthos's practical Photoshoot work and removes body-level archive-report caveats; the winner→poster bridge remains unresolved backstage. MAIN reader commit 1a701ec965ca858f2177b65d10c45a3a449384fb; production run 46420601802 / job 141854463650 succeeded with exact Cloudflare live-marker confirmation.
+- WIKI reader path: src/data/dossier-snapshots/anthos.md. Separate structured Cast-dossier repair; no verbatim MAIN prose and no duplicate Episode. WIKI reader commit 1b9627a9ed09b7176f9bf764be7e0d1b14cbec88; build 46420609010 / job 141854490581 succeeded; Pages deploy 46420608982 / deploy job 141854703745 / report job 141854855443 succeeded, preview=false, exact pages_build_version 1b9627a9ed09b7176f9bf764be7e0d1b14cbec88.
+- This is a reader-quality repair to an already-covered candidate, not a new A/B scene or a 29th file. Candidate accounting remains 28/28 named files classified; 34/34 headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open; distinct accepted A/B remainder unknown / not certified / not zero.
+- Waiting / blocked: winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible media 835598011547516950 / 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits. No private/officers-only material or uninspected image was published.
+- Photo remains pending_publication / review_overdue; do not mark exhausted or advance its consumed SHA from this copy repair.
+
+### Additional anti-starvation branch review
+
+- archive-miner/backroom-deals-2026-08-24 at HEAD 9c143a7c146af4fc90de4b258bee1c848a2818a0: read checkpoint.md first, then checkpoint-pass-61.md, site-candidates-pass-61.md, findings-pass-61.md, receipts-pass-61.md, rabbit-holes.md, and manifest.md. Pass61 candidates: Panda/Eos WALTZ 864701966230880266 (attachment 864701965925220382, uninspected); Candy Lobby self-ID/reassurance 834467359061311498, 834467816999616563, 834467865012076604; Candy WINTER 919512145027301406 (attachment 919512144494608424, uninspected). MAIN and WIKI Panda/Candy pages already carry the scenes; no duplicate publication. War Room 2022–2023 remains source-blocked because the 6 war room.zip backing bytes are unavailable. Keep last_consumed_sha=null; the older baseline remains incompletely reconciled, and three exact-media holds plus Officers Only material remain blocked/withheld.
+- archive-miner/club-only-2021-2026-hourly: checkpoint rechecked; HEAD / consumed SHA e45fb11c9239e236231bb65645dfd0285bc0078b; no delta, eleven locked A/B findings, target-room retrieval still source-locality blocked.
+- archive-miner-clubonly-2020-hourly: all three intake checkpoints rechecked; HEAD / consumed SHA ed66714f8d2c18f23bbb2b951bf305f0fa913f21; no delta. Feli↔Mugs still lacks item-level/pinned-artifact proof; .z02–.z07 remain unavailable.
+- No raw archive was re-mined and no additional consumed SHA advanced.
+
+### Verification and disposition
+
+- MAIN and WIKI reader commits above passed their respective builds and deployments. The operational ledger/state commit appended to this log is validated by the resulting current-branch workflows; no reader copy is considered published solely because a GitHub commit was accepted.
+- Surface split: MAIN keeps the richer person-first Anthos story; WIKI keeps the structured Cast dossier. No verbatim prose mirror.
+- No Photo consumed-SHA advance. Backroom remains partially reviewed with null consumed SHA; Club-Only 2021–2026 and 2020 remain consumed through their current heads.

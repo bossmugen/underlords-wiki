@@ -2063,7 +2063,7 @@
     "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
     "publicRoutes": [],
     "files": [],
-    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. Run260 cross-surface verification: MAIN src/lib/photo-submissions-overrides.ts already contains the April 2 COLORS mood-board scene and February LOVE section; WIKI existing Episodes colors-moodboard-before-opening-2021 and photoshoot-love-theme-announcement-2021 plus Ansun/Anayss dossiers and ShiyaX narrative/Cast claims already cover the corresponding candidate material. No new reader path or duplicate prose was created. Verified against WIKI reader head 88efb26a67eb323bbb46a5b6dec8accaac82ea65 (build 46411286081 success; Pages deploy 46411286084 success) and MAIN live commit 76da09c4bbcb4edb5f9ea0cf0a59c50275495ce1 (production run 46411089061 success). Aggregate remains pending_publication; do not infer exhaustion.",
+    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. Run260 cross-surface verification: MAIN src/lib/photo-submissions-overrides.ts already contains the April 2 COLORS mood-board scene and February LOVE section; WIKI existing Episodes colors-moodboard-before-opening-2021 and photoshoot-love-theme-announcement-2021 plus Ansun/Anayss dossiers and ShiyaX narrative/Cast claims already cover the corresponding candidate material. No new reader path or duplicate prose was created. Verified against WIKI reader head 88efb26a67eb323bbb46a5b6dec8accaac82ea65 (build 46411286081 success; Pages deploy 46411286084 success) and MAIN live commit 76da09c4bbcb4edb5f9ea0cf0a59c50275495ce1 (production run 46411089061 success). Aggregate remains pending_publication; do not infer exhaustion.\nRun262: Anthos's existing Photoshoot launch candidate received a cross-surface voice repair, not a new A/B discovery. MAIN src/content/people/anthos.md is live at 1a701ec965ca858f2177b65d10c45a3a449384fb (production run 46420601802); WIKI src/data/dossier-snapshots/anthos.md is built/deployed at 1b9627a9ed09b7176f9bf764be7e0d1b14cbec88 (build 46420609010; Pages 46420608982; exact pages_build_version). The aggregate row remains pending_publication; two cumulative handoffs and source/provenance dependencies remain open.",
     "last_verified_at": "2026-11-30T11:41:33.083Z",
     "last_verified_head_sha": "88efb26a67eb323bbb46a5b6dec8accaac82ea65",
     "build_run_id": 46411286081,
@@ -2131,5 +2131,71 @@
     "artifact_id": 15372564282,
     "verified_at": "2026-11-30T11:29:05Z",
     "notes": "WIKI-only person-first repair. MAIN already publishes the Wall opening and dual Hall-of-Fame/Wall-of-Shame framing in src/lib/wall-archive-exhibits.ts and src/pages/archive/wall.astro; Ren's MAIN bio already carries the Hall-of-Fame/People's-history read. WIKI Ren dossier had the summary but omitted the opening exchange: Mugen tags Ren, then Rooks thanks her for saving the material. Added that lived handoff and linked the existing Wall arc. Extended the existing wall-shame-worthfull-history Episode with the opening, the 2021 Fame audit, and the additional participants rather than creating a duplicate Episode. Build succeeded: 658 pages, built-site audit 26,658 internal references, including /episodes/wall-shame-worthfull-history/. Pages deployment succeeded with preview=false and pages_build_version exactly equal to reader_commit. No attachment contents were inferred; POSTED BY, MADE BY, CAPTURED BY, and FEATURING remain distinct."
+  },
+  {
+    "id": "photo-anthos-bio-voice-repair-run262",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "Anthos's structured Cast dossier now describes her relationships, recurring jokes, and practical work without visible archive-report caveats; it remains distinct from the richer MAIN biography.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md"
+    ],
+    "receipt_ids": [
+      "747259861523365980",
+      "747261485528383638",
+      "786703100148056065",
+      "793566824985264139",
+      "793921733169905694",
+      "795646309440815114",
+      "796494831949185034",
+      "797596292485742612",
+      "756610211254370456",
+      "756610241038123068",
+      "756610260562870303",
+      "756610261959442525"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/anthos"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/anthos.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/dossier-snapshots/anthos.md"
+    ],
+    "main_reader_paths_changed": [
+      "src/content/people/anthos.md"
+    ],
+    "main_reader_commit": "1a701ec965ca858f2177b65d10c45a3a449384fb",
+    "main_production_run": 46420601802,
+    "main_production_job": 141854463650,
+    "main_live_verification": "success_exact_live_marker",
+    "wiki_reader_commit": "1b9627a9ed09b7176f9bf764be7e0d1b14cbec88",
+    "wiki_build_run": 46420609010,
+    "wiki_build_job": 141854490581,
+    "wiki_pages_run": 46420608982,
+    "wiki_pages_jobs": [
+      141854703745,
+      141854855443
+    ],
+    "wiki_pages_build_version": "1b9627a9ed09b7176f9bf764be7e0d1b14cbec88",
+    "wiki_verification": "success_exact_head_build_and_pages_deploy",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "canonLocks": [
+      "The January contest invitation is promotional intent; no winner-to-poster bridge or resulting poster is claimed.",
+      "No physical embrace or caretaker relationship is inferred from the Rooks voice-chat request.",
+      "Town-crier language remains a joke, not a formal office.",
+      "No MADE BY / CAPTURED BY / FEATURING attribution is inferred."
+    ],
+    "remainingAggregateHandoffs": 2,
+    "remainingSourceBlockedHeadings": 3,
+    "supersededHeadings": 1,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "notes": "Copy-quality repair only; no new A/B fact or duplicate Episode. The WIKI dossier uses its own structured Cast treatment rather than copying MAIN prose. The Photo family remains pending_publication / review_overdue."
   }
 ]
