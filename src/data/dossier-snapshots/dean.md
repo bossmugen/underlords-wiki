@@ -134,6 +134,7 @@ antiFanon:
   - "Do not infer appointment chronology from export-time role arrays."
 relatedPeople:
   - "mugen"
+  - "anthos"
   - "key"
   - "zepp"
   - "gengrey"
