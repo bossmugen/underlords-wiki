@@ -3099,3 +3099,9 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 - **Candidate disposition:** this concrete Cast gap is `integrated_verified`; the pre-existing structured dossier/Episode were retained. This is a reader-completeness repair, not a new A/B discovery.
 - **Photo family remains OPEN / pending_publication:** 28/28 named candidate files and 34/34 cumulative headings remain dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); two aggregate handoffs remain open; accepted A/B remainder remains unknown / not certified / not zero. Keep the aggregate row pending and do not advance the Photo miner consumed SHA.
 
+### Run303 metadata verification addendum
+
+- WIKI ledger commit `5946e647869d3a6a3fad8f632f39b504c7712e7a` passed `wiki-build` run `46530256370` (SUCCESS). This commit only records integration metadata; no Pages preview was triggered.
+- Earlier metadata ledger commit `a41bd48eb143a440d7107689643e05e015def5c7` also passed build `46529771728`; its `wiki-preview` run `46529771704` was cancelled during npm install when the subsequent metadata-only state commit arrived. The report job completed, but no deployment is claimed from that cancelled run.
+- The reader deployment evidence remains the successful commit-attached `wiki-preview` check on reader commit `6fb6afd86bc5138cdfb4d47a0aefd134117ed80f`; metadata-only commits did not change the Cast reader files.
+
