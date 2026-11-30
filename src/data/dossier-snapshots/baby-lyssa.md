@@ -26,7 +26,7 @@ claims:
     sources:
       - label: "Wall · 2021-05-28 / 2021-07-07 · 848078885999869962 / 848078963238764546 / 848079055705997322 / 862382943002951680 / 862383180513280050 / 862383386668433450"
         href: "/archive/wall"
-  - text: "On March 24, 2021, Gilli joked that Ghoulie had been in a fresh Wall predicament for less than an hour; Mugen called for a record. Earlier that day Ghoulie had demanded a channel just for her quotes; later she proposed naming the Wall after herself, Ansun challenged her to outdo him, she answered `wanna bet?`, and Ansun replied `BET its our wall of FAME baby`. By April 22, Tae was telling Ghoulie she practically lived there."
+  - text: "On March 24, 2021, Gilli joked that Ghoulie had been in a fresh Wall predicament for less than an hour; Mugen called for a record. Earlier that day Ghoulie had demanded a channel just for her quotes; later she proposed naming the Wall after herself, Sota told her she could outdo him, she answered `wanna bet?`, and Ansun replied `BET its our wall of FAME baby`. By April 22, Tae was telling Ghoulie she practically lived there."
     evidence: "archive-confirmed"
     date: "2021-03-24 – 2021-04-22"
     sources:
