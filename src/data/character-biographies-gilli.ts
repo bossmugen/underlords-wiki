@@ -63,6 +63,15 @@ export const gilliNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        period: "Spicy Hotpot",
+        title: "SPICY HOTPOT KNOWS WHAT IT MEANS TO BE SUMMONED",
+        paragraphs: [
+          "Gilli had a habit of dragging Spicy Hotpot into the Wall, and Spicy did not always answer like a surprised defendant. In September 2021, Spicy told her, `Nah, you probably put me here ages ago`; a few messages later, Spicy answered the older April screenshot with `I knew it`. The little routine had become familiar enough that the defendant recognized the venue before anybody needed to explain the charge.",
+          "Ten days later Gilli posted a 13.9 MB screen recording. Sixty-six seconds afterward, Spicy sent twenty-eight mentions of Gilli in one message. Nobody tied the two posts together with a reply, so the timing stays suspicious rather than proven revenge. Gilli herself joined the Fat-Wheezing. The person who kept a Wall file on everybody could appreciate a notification avalanche becoming the next exhibit.",
+          "Earlier that year, Gilli had also conscripted Spicy as imaginary hydration enforcement: `DRINK WATER AND EAT OR @Spicy Hotpot WILL GROUND YOU!!!` One mock threat, not a standing job. It fits the way Gilli pulls people into the joke while she is trying to get something done: eat, drink water, and if that fails, apparently Spicy is on the way."
+        ]
+      },
+      {
         period: "Mugen",
         title: "LADYMUGEN SOMEHOW BECOMES `MUG'S HUSBANDO`",
         paragraphs: [
