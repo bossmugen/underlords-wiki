@@ -1080,10 +1080,10 @@
     "wiki_reader_paths": [
       "src/data/dossier-snapshots/han.md"
     ],
-    "wiki_reader_commit": "93c07f32c7b58f9d5452021c6a7653883d71761e",
-    "wiki_build_run": 46299217791,
+    "wiki_reader_commit": "b83ebda1332878e73e9b9aff186a7612f15e6ec0",
+    "wiki_build_run": 46480629279,
     "wiki_build_job": 141460038910,
-    "wiki_pages_run": 46299217809,
+    "wiki_pages_run": 46480629475,
     "wiki_pages_build_job": 141460039934,
     "wiki_pages_deploy_job": 141460169553,
     "wiki_pages_report_job": 141460248503,
@@ -1108,9 +1108,10 @@
       "/episodes/han-photoshoot-one-more-2021/"
     ],
     "verified_at": "2026-11-29T19:11:42Z",
-    "notes": "MAIN folds the August 21 Popstar `Ok lets give it a try` / five-seconds-later `XD` entrance into Han's existing creative-return narrative and removes the duplicate Petty Crimes retelling; the claim date is corrected to 2021-08-21 through 2021-12-07 and carries the known Popstar/Family/Winter receipt IDs. WIKI Cast already carried the scene; its claim date and source label are corrected. Existing Episode `han-photoshoot-one-more-2021` remains canonical; no duplicate Episode or mirrored prose. POSTED BY Han is the only grounded image credit; no MADE BY, CAPTURED BY, or FEATURING credit added.",
+    "notes": "MAIN folds the August 21 Popstar `Ok lets give it a try` / five-seconds-later `XD` entrance into Han's existing creative-return narrative and removes the duplicate Petty Crimes retelling; the claim date is corrected to 2021-08-21 through 2021-12-07 and carries the known Popstar/Family/Winter receipt IDs. WIKI Cast already carried the scene; its claim date and source label are corrected. Existing Episode `han-photoshoot-one-more-2021` remains canonical; no duplicate Episode or mirrored prose. POSTED BY Han is the only grounded image credit; no MADE BY, CAPTURED BY, or FEATURING credit added.\\nRun284 Cast narrative completeness repair: the aggregate source headings `site-candidates.md#Han's one-month retirement remains a clean tiny arc` and `site-candidates-hourly.md#Han enters the contest like okay fine and then accidentally stays` were already represented in MAIN `src/content/people/han.md`, WIKI `src/data/dossier-snapshots/han.md`, and Episode `han-photoshoot-one-more-2021`, but the visible WIKI Cast narrative omitted the arc. Added a person-first section to `src/data/character-biographies-han.ts`; reused the existing Episode, no duplicate MAIN prose, no new creator/capturer/featured-person claim. Reader commit b83ebda1332878e73e9b9aff186a7612f15e6ec0; Astro build 46480629279 SUCCESS; Pages preview/deploy 46480629475 SUCCESS; `wiki-build` and `wiki-preview` statuses succeeded on exact head b83ebda1332878e73e9b9aff186a7612f15e6ec0.",
     "files": [
-      "src/data/dossier-snapshots/han.md"
+      "src/data/dossier-snapshots/han.md",
+      "src/data/character-biographies-han.ts"
     ],
     "schema_repair_note": "Added required files array after the first Run795 ledger-only build failed audit-site validation; reader content was already successfully built and deployed at commit 93c07f3 and the concurrent descendant 0f4d7f4.",
     "wiki_metadata_repair_commit": "749c5e848ef33031d8269857939c1c419aa471a1",
@@ -1122,7 +1123,11 @@
     "wiki_metadata_pages_report_job": 141464169924,
     "wiki_metadata_pages_build_version": "749c5e848ef33031d8269857939c1c419aa471a1",
     "wiki_metadata_verification": "success_exact_pages_build_deploy",
-    "wiki_metadata_verified_at": "2026-11-29T19:22:31Z"
+    "wiki_metadata_verified_at": "2026-11-29T19:22:31Z",
+    "mainReaderPaths": [
+      "src/content/people/han.md"
+    ],
+    "verifiedAt": "2026-11-30T18:07:36Z"
   },
   {
     "id": "photo-syv-scary-caption-main-copy-repair-run228",
