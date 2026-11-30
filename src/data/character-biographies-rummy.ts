@@ -75,6 +75,12 @@ export const rummyNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        title: "GILLI HAS BEEN CALLING HER TUMMY FOR YEARS",
+        paragraphs: [
+          "The nickname does not stay in one conversation. In April 2021 Gilli greets her with `RUMMY TUM TUMMY`; in February 2023 she says `We'll miss you Tummy`; in March 2024 the same name is still there in `It never been blue Tummy`. It keeps coming back without a formal introduction. That is the useful part: not a replacement name for Rummy, just one of Gilli's recurring ways of addressing her."
+        ]
+      },
+      {
         title: "PETTY CRIMES",
         paragraphs: [
           "Rummy has defended a pancake after the room had already sentenced it to charcoal. She did not win in any meaningful sense, but appeals remain part of the judicial process.",

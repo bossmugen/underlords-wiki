@@ -184,7 +184,16 @@ claims:
         href: "/channels/wall"
     note: "One self-reported admission in a shared joke, not evidence of continuous use or a lasting interface preference."
 
+  - text: "Across April 2021, February 2023, and March 2024, Gilli repeatedly addressed Rummy as `Tummy`: `RUMMY TUM TUMMY`, `We'll miss you Tummy`, and `It never been blue Tummy`."
+    evidence: "archive-confirmed"
+    date: "2021-04-29 – 2024-03-13"
+    sources:
+      - label: "Club-Only 2021–2026 · SC-010 · 837428937562914868, 1079094153176154202, 1217489651124797560"
+        href: "/channels/club-only"
+    note: "A recurring nickname from Gilli to Rummy, not an established canonical alias or relationship rank."
+
 antiFanon:
+  - "Gilli's recurring `Tummy` is a relationship-specific nickname for Rummy, not a canonical alias or formal relationship rank."
   - "Rummy's August 18, 2021 `mine white too` line is one self-reported theme admission, not proof of continuous light-mode use or a lasting interface preference."
   - "Rummy’s December 2022 short-person jokes are not a fixed height record and are not automatically part of the Gabu–Gilli height-war genealogy."
   - "Rummy's primary Biodata card belongs under Snipers, not Directors."
