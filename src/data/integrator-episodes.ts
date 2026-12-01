@@ -544,7 +544,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "July 10–12, 2021",
     kind: "Photo Submissions / WALTZ staged-partner choices",
-    logline: "On July 10 dora/Forsaken submits a WALTZ picture captioned with KuroAren. Two days later Lapis posts another WALTZ entry naming dora as the partner. Same dance prompt, same dora, two different people choosing to stage pictures together. It's a tiny but useful snapshot of how casually a paired contest could move between friends. Neither caption appoints a permanent couple, identifies the photographer, or makes the dance anything more than a dated creative collaboration.",
+    logline: "On July 10, Dora/Forsaken posts a WALTZ picture captioned with KuroAren. Two days later Lapis posts another entry naming Dora. Same prompt, two different dance cards, and Dora's name on both.",
     cast: ["dora", "KuroAren", "Lapis"]
   },
   {
