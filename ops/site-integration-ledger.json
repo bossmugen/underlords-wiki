@@ -8929,5 +8929,88 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/nhou/",
     "readerVerifiedAt": "2026-12-01T23:42:34Z",
     "verifiedAt": "2026-12-01T23:42:34Z"
+  },
+  {
+    "id": "main-hq-shiyax-jesus-chaos-gif-callback-run402",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1345.md#ShiyaX — Jesus / Chaos callback",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1345.md"
+    ],
+    "receipt_ids": [
+      "879948694340911154",
+      "879949022574551070",
+      "879949114291421204",
+      "922880201556365323",
+      "922881609269645402"
+    ],
+    "main_reader_status": "pending_verification",
+    "main_reader_paths": [
+      "src/content/people/shiyax.md"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/character-biographies-shiyax.ts",
+      "src/data/cast-run1531-wall-shiyax.ts"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-shiyax.ts",
+      "src/data/cast-run1531-wall-shiyax.ts"
+    ],
+    "publicRoutes": [
+      "/characters/shiyax/"
+    ],
+    "files": [
+      "src/data/character-biographies-shiyax.ts",
+      "src/data/cast-run1531-wall-shiyax.ts"
+    ],
+    "notes": "The December 21 Tenor true-reply is folded into the existing August Jesus/Chaos Cast beat and structured claim. No new Episode. Tenor is POSTED BY ShiyaX, not credited as creator; Mugen's attached screenshot is not described. Awaiting exact build/Pages verification."
+  },
+  {
+    "id": "aug-run13-rummy-tumbleweed-wiki-cast-fold-run402",
+    "family": "AUGUST_REUNION",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run13-site-candidates.md#Tumbleweed returns as an unusably huge memory tool",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run13-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run13-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run13-receipts.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run13-rabbit-holes.md"
+    ],
+    "receipt_ids": [
+      "1537210081467441232",
+      "760563376576528465",
+      "760574158777221150",
+      "760575692994904096"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/rummy.md"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/rummy.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-rummy.ts"
+    ],
+    "publicRoutes": [
+      "/characters/rummy/"
+    ],
+    "files": [
+      "src/data/character-biographies-rummy.ts"
+    ],
+    "media_status": "source_blocked_uninspected",
+    "media_scope": "Only the IMG_3379 visual/revision identity remains blocked; text-safe Cast copy is integrated without image description or creator credit.",
+    "notes": "Folded the Tumbleweed retrieval into the existing 2026 reunion paragraph. MAIN already has the person-first scene and the WIKI dossier already has the structured claim. No new Episode. Do not claim that Rummy created or continuously edited the 2020 map; binary/revision identity remains unproven. Awaiting exact build/Pages verification."
   }
 ]
