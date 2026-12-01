@@ -119,7 +119,7 @@ const richRequired = new Set([
 const narrativeRequired = new Set([
   "acoryuie", "sye", "syv", "tae", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
   "hyaluna", "ritha", "suzimasu", "shiki", "yumi", "key", "nelph", "kaede", "hishiro", "eos", "crystalia", "miihi", "qin-mu",
-  "dean", "gabu", "hamittey", "laila", "grimlee", "dora", "confident-kitten-50951", "kuroaren", "lena", "tamika", "shimoko", "lilly", "ten", "valantina", "bishopthaguru", "cele",
+  "dean", "gabu", "hamittey", "laila", "grimlee", "dora", "confident-kitten-50951", "kuroaren", "lena", "tamika", "shimoko", "lilly", "ten", "valantina", "bishopthaguru", "mariamoon", "cele",
 ]);
 
 export const resolveCharacterPageData = (character: Character) => {

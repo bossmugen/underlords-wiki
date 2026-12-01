@@ -165,7 +165,16 @@ claims:
       - label: "Club Only · Anayss · 752227579771224124 / 752227616878100551"
         href: "/channels/club-only"
 
+  - text: "On September 1, 2021, Anayss tagged HamitteY and Nhou in the Wall with \`we lost a moo!\`."
+    evidence: "archive-confirmed"
+    date: "2021-09-01"
+    sources:
+      - label: "Wall · 882779258240524288"
+        href: "/channels/wall"
+    note: "The post's text is used; its attached image is not described."
+
 antiFanon:
+  - "Anayss's September 1, 2021 missing-moo post has no stored reply edge to the morning cow-noise chain; keep it as a separate Wall alert, not its origin or conclusion."
   - "The September 2020 Gabu / Anayss mutual-confusion scene does not date either person's current Underboss appointment. Their two Deputy seats are present-day user-confirmed canon; the old scene is ensemble history, not a promotion record."
   - "The September 28, 2020 `I lag when using the map >.>` scene is about Dragon Raja's in-game map. The later Lobby `server map` is UL's Discord Tour. The joke is the character contrast; they are not the same map, feature, or system."
   - "Anthos's September 2020 Tumbleweed/organisation chart labels Anayss as Gabu's boyfriend; treat that as house-joke relationship language unless separately confirmed, not a literal relationship claim."

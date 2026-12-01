@@ -211,19 +211,9 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
     sections: [
       ...anayss.sections,
       {
-        period: "November 2021",
-        title: "Ty for leading us",
+        title: "THE ROOM THANKS HER FOR KEEPING IT MOVING",
         paragraphs: [
-          "After the Club Showcase finishes on November 30, Gabu tells Anayss, `Ty for leading us`. It is peer recognition of operational leadership in a real event scene, not an appointment ledger. The wording matters because it names what Anayss was doing before the current org chart can tempt us into backdating a formal title.",
-          "That distinction suits her file. Anayss's archive keeps showing leadership as a verb before it becomes a noun: orient somebody, redirect a room, get the event through the finish line, tell people what they can change for themselves. The praise is small, but it catches the behavior in motion."
-        ]
-      },
-      {
-        period: "April 2023",
-        title: "Chaos, with an exit hatch",
-        paragraphs: [
-          "During nickname-change chaos, Anayss reminds members that if a server nickname makes them uncomfortable they can change it back themselves instead of waiting for somebody else, then ends the intervention with `:SipTea:`. The sentence is half boundary, half accessibility note, delivered without leaving the joke register.",
-          "That is the useful character beat. Anayss does not need everybody to stop being ridiculous before she can make the ridiculous thing safer to participate in. The preferred version of chaos includes an obvious door out."
+          "After the Club Showcase, Gabu tells Anayss, \`Ty for leading us\`. It is short, but it names the work: she kept the event moving and gave people something to follow. The compliment lands without a job-title ceremony."
         ]
       }
     ]
