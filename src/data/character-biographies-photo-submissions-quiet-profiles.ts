@@ -4,42 +4,42 @@ export const photoQuietProfilesNarrative: Record<string, CharacterNarrative> = {
   lilly: {
     intro: [
       "Lilly is easiest to recognize when somebody else gives the room a premise and Lilly decides to join it. A fake-family chart files Lilly under one joke label; the Wall gets a loud Ren summons; somebody proposes jail; Lilly answers with affection, a reaction, or an offer of company. The modes are not separate. She can police the bit while standing squarely inside it.",
-      "Lilly also notices when the live mess is happening somewhere she cannot see. On December 1, 2020, she asks where the conversation is and why she is missing it, then starts posting screenshot artifacts herself. The pixels stay uninspected; the social move does not. She wants in, catches up, and contributes."
+      "Lilly also notices when the live mess is happening somewhere she cannot see. On December 1, 2020, she asks where the conversation is and why she is missing it, then starts posting screenshot artifacts herself. She wants in, catches up, and contributes."
     ],
     sections: [
       {
         title: "THE DOORWAY WAS BUTTERYBUTTZ",
         paragraphs: [
-          "Lilly's July 2020 Lobby introduction gives the room a name to play with: “Yellow its ButteryButtz (aka lilly), Aether, secretary.” Snow answers with “Welcome Lilly with two L's please enjoy your stay at the strip club. Role assigned.” It is a very UL welcome: a real person gets through the door, and the first thing the house does is turn the spelling into a bit.",
-          "The word secretary belongs to Lilly's self-introduction; Snow never names the role being assigned. It is not a UL Secretary appointment. By February 2021, the same account is back in the Lonely Photo Submissions round with an uncaptioned post. One quiet submission, no invented image description or creator credit: Lilly is there, contributing to the room's creative machinery."
+          "Lilly's July 2020 Lobby introduction gives the room a name to play with: “Yellow its ButteryButtz (aka lilly), Aether, secretary.” Snow answers with “Welcome Lilly with two L's please enjoy your stay at the strip club.” It is a very UL welcome: a real person gets through the door, and the first thing the house does is turn the spelling into a bit.",
+          "By February 2021, Lilly is back in the Lonely Photo Submissions round with an uncaptioned post. Another quiet contribution to the room's creative machinery."
         ]
       },
       {
         title: "SHE POLICES THE BIT WHILE STANDING IN IT",
         paragraphs: [
           "Anthos's September 2020 Tumbleweed map had already filed Lilly under a joke simp label. Nine days later Lilly enters the Wall by telling Danny to stop simping over the girls here. Ansun welcomes Lilly to our humble abode; Ren yells LILLYYYY; Lilly answers Ren with I LOVE YOU. The sequence moves from accusation to welcome to recognition to affection before anybody could write a policy about it.",
-          "That reversal is more revealing than a job title. Lilly can call out a bit without pretending to be outside it. The room can shout for her, and she can shout back. The fake-family chart remains joke-social grammar, and the I LOVE YOU remains scene-local affection; neither needs a romance plot or a formal moderation office grafted onto it."
+          "That reversal is more revealing than a job title. Lilly can call out a bit without stepping outside it. The room can shout for her, and she can shout back. The fake-family chart is the room's ridiculous filing system; the I LOVE YOU arrives at full volume, right on cue."
         ]
       },
       {
         title: "SHE HEARS THE WORRY UNDER THE THEATER",
         paragraphs: [
           "On October 9, Sycee opens with Mine! and a theatrical declaration of love for Lilly. Five minutes later the swagger gives way to a much smaller question: I feel like she's going to get mad by all this? Gilli answers that Sycee is just looking out for her, then names Lilly directly. Anthos offers to stay up worrying together.",
-          "The useful turn is the pause after the big claim. Lilly's actual reaction has become more important than keeping the performance loud. Under the possessive joke is somebody checking whether the person being joked about is okay. It is a specific care beat, not a permanent protector role or a literal relationship label."
+          "The useful turn is the pause after the big claim. Lilly's actual reaction has become more important than keeping the performance loud. Under the possessive joke is somebody checking whether Lilly is okay. That is where the performance softens."
         ]
       },
       {
         title: "WHEN SOMEONE SAYS JAIL, LILLY OFFERS COMPANY",
         paragraphs: [
           "Shiki says he can go to jail chat. Lilly answers, ill join you in jail bb. Shiki closes with jail ok. No hearing is required. Shiki names a destination; Lilly's first contribution is that he will not have to go alone.",
-          "The Wall's reaction tray gives Lilly another compact social language. On one December exhibit, nineteen distinct pout variants have exactly two resolved reactors: Rooks and Lilly. The sequence is funny because it becomes a duet without either person needing to type a sentence. It does not prove exclusivity or private coordination. It does show how much a shared bit can carry when both people know the vocabulary."
+          "The Wall's reaction tray gives Lilly another compact social language. On one December exhibit, nineteen distinct pout variants have exactly two resolved reactors: Rooks and Lilly. The duet works without either person needing to type a sentence; both people know the vocabulary."
         ]
       },
       {
         title: "PETTY CRIMES",
         paragraphs: [
-          "Snow's two-L spelling ruling; the OOP response to an attachment whose pixels remain unseen; a full-volume I LOVE YOU after Ren's shout; volunteering for jail company; and nineteen separate ways to pout at one exhibit.",
-          "Effie later says Lilly asked for a garlic-eggplant recipe. Effie describes scaling a family recipe, tasting it, checking the result with her father, and sending Lilly a Google Doc. That is Effie's account of the work; it does not tell us whether Lilly cooked it. It does, however, leave Lilly with a very ordinary and excellent place in the room's food logistics: somebody worth sending the recipe to."
+          "Snow's two-L spelling ruling; the OOP response to a Wall attachment; a full-volume I LOVE YOU after Ren's shout; volunteering for jail company; and nineteen separate ways to pout at one exhibit.",
+          "Effie later says Lilly asked for a garlic-eggplant recipe. Effie describes scaling a family recipe, tasting it, checking the result with her father, and sending Lilly a Google Doc. The exchange leaves Lilly with a very ordinary and excellent place in the room's food logistics: somebody worth sending the recipe to."
         ]
       }
     ],
