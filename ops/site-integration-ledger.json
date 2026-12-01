@@ -8482,7 +8482,7 @@
     "wiki_current_live_url": "https://bossmugen.github.io/underlords-wiki/",
     "wiki_built_output_verified": true,
     "wiki_built_output_note": "The build run exposed no artifact for direct HTML extraction. Exact-commit wiki-build and wiki-preview statuses both succeeded; source blob at the deployed commit contains the paragraph, and audit:built passed.",
-    "verified_at": "2026-12-01T20:47:56.352Z",
+    "verified_at": "2026-12-01T21:42:43.824Z",
     "id": "backroom-pass30-suzi-healer-chase-cast-repair-run392",
     "finding": "Nothien's early-game plea — `Suzi sir stop running lemme heal uuuu` — gives the founding-era profile one small moving-target scene. The polite `sir` is losing to the stretched-out plea from a healer trying to keep a teammate in range.",
     "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-30.md#Suzi — four things at once / healer chase",
@@ -8507,7 +8507,7 @@
     "wiki_built_output_paths": [
       "characters/suzimasu/index.html"
     ],
-    "notes": "MAIN src/content/people/suzimasu.md already carried the person-first healer-chase scene; its exact blob matches current live MAIN commit e77a6d8. WIKI dossier-snapshots/suzimasu.md already held the structured claim and Episode, but the visible Cast narrative did not mention Nothien's chase. Added one paragraph to the existing PETTY CRIMES section in src/data/character-biographies-suzimasu.ts. WIKI reader commit da708c passed Astro build 46739608588/job 142972817893; exact-commit combined status reports wiki-build SUCCESS and wiki-preview SUCCESS at the public Pages URL. A later exact production Pages artifact (15538225976; sha256:23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf) was downloaded and unpacked; characters/suzimasu/index.html was inspected and contains the exact healer-chase quote in Petty Crimes. Pages run 46740666961 used preview=false and pages_build_version d07c5fa64bfaa0c7dcc41417b3e6c83411207f95. No new Episode or duplicate dossier; no permanent playstyle claim.",
+    "notes": "MAIN src/content/people/suzimasu.md already carried the person-first healer-chase scene; its exact blob matches current live MAIN commit e77a6d8. WIKI dossier-snapshots/suzimasu.md already held the structured claim and Episode, but the visible Cast narrative did not mention Nothien's chase. Added one paragraph to the existing PETTY CRIMES section in src/data/character-biographies-suzimasu.ts. WIKI reader commit da708c passed Astro build 46739608588/job 142972817893; exact-commit combined status reports wiki-build SUCCESS and wiki-preview SUCCESS at the public Pages URL. A later exact production Pages artifact (15538225976; sha256:23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf) was downloaded and unpacked; characters/suzimasu/index.html was inspected and contains the exact healer-chase quote in Petty Crimes. Pages run 46740666961 used preview=false and pages_build_version d07c5fa64bfaa0c7dcc41417b3e6c83411207f95. No new Episode or duplicate dossier; no permanent playstyle claim.\nRun396 2026-12-01T21:42:43.824Z: re-verified current production artifact 15538225976 (sha256 23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf); extracted characters/suzimasu/index.html contains exact quote. Current main ade51e42131e0a5f90b9c35236decee0b3030b36 is metadata-only descendant of deployed reader commit d07c5fa; reader source blob identical. No WIKI reader change.",
     "wiki_current_live_commit": "d07c5fa64bfaa0c7dcc41417b3e6c83411207f95",
     "wiki_current_live_build_run": 46740666944,
     "wiki_current_live_build_job": 142976614536,
@@ -8522,7 +8522,53 @@
     "wiki_built_output_path": "characters/suzimasu/index.html",
     "wiki_built_output_artifact_id": 15538225976,
     "wiki_built_output_artifact_digest": "sha256:23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf",
-    "wiki_built_output_contains": "characters/suzimasu/index.html contains exact text `Suzi sir stop running lemme heal uuuu` in the Petty Crimes section."
+    "wiki_built_output_contains": "characters/suzimasu/index.html contains exact text `Suzi sir stop running lemme heal uuuu` in the Petty Crimes section.",
+    "verification_history": [
+      {
+        "run": "Run396",
+        "verified_at": "2026-12-01T21:42:43.824Z",
+        "kind": "current-production-reverification-no-reader-change",
+        "current_main_head": "ade51e42131e0a5f90b9c35236decee0b3030b36",
+        "deployed_reader_commit": "d07c5fa64bfaa0c7dcc41417b3e6c83411207f95",
+        "current_reader_blob_matches_deployed": true,
+        "pages_build_run": 46740666944,
+        "pages_deployment_run": 46740666961,
+        "pages_deploy_job": 142976970100,
+        "pages_preview": false,
+        "artifact_id": 15538225976,
+        "artifact_sha256": "23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf",
+        "built_output_path": "characters/suzimasu/index.html",
+        "built_output_exact_quote_found": true,
+        "current_main_vs_live_changed_paths": [
+          "INTEGRATION_STATE.md",
+          "integration-state/run-393-2026-12-01-august-sarabunny-welcome.md",
+          "ops/site-integration-ledger.json"
+        ],
+        "note": "Downloaded the production Pages artifact, extracted artifact.tar, and verified the exact healer-chase quote in the built HTML. Current WIKI main and deployed reader commit have identical character-biographies-suzimasu.ts blobs; intervening changes are integration metadata only."
+      }
+    ],
+    "latest_reverification": {
+      "run": "Run396",
+      "verified_at": "2026-12-01T21:42:43.824Z",
+      "kind": "current-production-reverification-no-reader-change",
+      "current_main_head": "ade51e42131e0a5f90b9c35236decee0b3030b36",
+      "deployed_reader_commit": "d07c5fa64bfaa0c7dcc41417b3e6c83411207f95",
+      "current_reader_blob_matches_deployed": true,
+      "pages_build_run": 46740666944,
+      "pages_deployment_run": 46740666961,
+      "pages_deploy_job": 142976970100,
+      "pages_preview": false,
+      "artifact_id": 15538225976,
+      "artifact_sha256": "23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf",
+      "built_output_path": "characters/suzimasu/index.html",
+      "built_output_exact_quote_found": true,
+      "current_main_vs_live_changed_paths": [
+        "INTEGRATION_STATE.md",
+        "integration-state/run-393-2026-12-01-august-sarabunny-welcome.md",
+        "ops/site-integration-ledger.json"
+      ],
+      "note": "Downloaded the production Pages artifact, extracted artifact.tar, and verified the exact healer-chase quote in the built HTML. Current WIKI main and deployed reader commit have identical character-biographies-suzimasu.ts blobs; intervening changes are integration metadata only."
+    }
   },
   {
     "id": "aug-run19-sarabunny-2021-welcome-run393",
