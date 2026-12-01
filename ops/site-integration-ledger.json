@@ -7433,5 +7433,118 @@
     ],
     "verifiedAt": "2026-12-01T17:06:29Z",
     "note": "WIKI-only reader-completeness repair. MAIN already has the person-first Lilly and Ten biographies, so no duplicate MAIN prose was added. Existing WIKI dossier snapshots remain the structured claim/provenance owners; the new narrative module turns their established material into the visible Cast stories. The Photoshoot submission receipts remain POSTED BY only; no image was inspected and no MADE BY / CAPTURED BY / FEATURING credit was added. No new A/B fact or Episode was created. Photo family remains open with two aggregate handoffs and unknown accepted A/B remainder."
+  },
+  {
+    "id": "photo-bishopthaguru-cast-route-recovery-run368",
+    "family": "PHOTO_SUBMISSIONS",
+    "classification": "wiki_cast_route_and_person_first_narrative_recovery",
+    "finding": "The MAIN person-first biography and WIKI structured dossier/Episode already existed, but BishopThaGuru was absent from allCharacters, so getStaticPaths never emitted a WIKI Cast route. Added him to the archive-cast group, created a dedicated person-first Cast narrative, made the route narrative-required, registered the narrative module, and linked him through Tofu and the Clown Car. This is a reader-completeness repair to an accepted candidate, not a new A/B finding or new Episode.",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1045-waltz-partner-production.md",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1045-waltz-partner-production.md"
+    ],
+    "receipt_ids": [
+      "866931278216298516"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/bishopthaguru/"
+    ],
+    "files": [
+      "src/data/cast-run1634-photo-submissions-bishop.ts",
+      "src/data/cast.ts",
+      "src/data/character-biographies-bishopthaguru.ts",
+      "src/data/character-page-data.ts",
+      "src/data/character-biographies-all.ts"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/bishopthaguru.md"
+    ],
+    "mainLiveCommit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "mainProductionRun": 46706010708,
+    "mainProductionJob": 142852214659,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainLiveUrl": "https://0ae6f2b0.underlords.pages.dev",
+    "wikiReaderStatus": "integrated_verified_cast_route_and_person_first_narrative_recovery",
+    "wikiReaderPathsChanged": [
+      "src/data/cast-run1634-photo-submissions-bishop.ts",
+      "src/data/cast.ts",
+      "src/data/character-biographies-bishopthaguru.ts",
+      "src/data/character-page-data.ts",
+      "src/data/character-biographies-all.ts"
+    ],
+    "wikiReaderCommit": "6387065e87e1ea1d072ac20d6664d3ea609bc5dd",
+    "wikiBuildRun": 46706952692,
+    "wikiBuildJob": 142855592634,
+    "wikiBuildConclusion": "success",
+    "wikiPagesRun": 46706952327,
+    "wikiPagesBuildJob": 142855693684,
+    "wikiPagesDeployJob": 142856058092,
+    "wikiPagesReportJob": 142856266067,
+    "wikiPagesDeployStatus": "success",
+    "wikiPagesBuildVersion": "6387065e87e1ea1d072ac20d6664d3ea609bc5dd",
+    "wikiPagesArtifactId": 15518052273,
+    "wikiPagesArtifactSha256": "sha256:2108415887c6e11a6ec30e81ba2d70faac1c368e81db33444ac247d63f58af12",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/bishopthaguru/index.html",
+      "characters/tofu/index.html",
+      "clown-car/index.html",
+      "episodes/teaching-tofu-to-waltz/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "THE MAP BECOMES A PROP",
+      "THE SAME JOKE GETS A WALTZ",
+      "Petty Crimes",
+      "Teaching @Tofu",
+      "BishopThaGuru",
+      "bishopthaguru"
+    ],
+    "wikiCurrentLiveCommit": "fc0915a643b8bca9e0c27cfa2b3f853930b9e13e",
+    "wikiCurrentLiveBuildRun": 46707353771,
+    "wikiCurrentLivePagesRun": 46707353652,
+    "wikiCurrentLivePagesBuildJob": 142857046881,
+    "wikiCurrentLivePagesDeployJob": 142857417242,
+    "wikiCurrentLivePagesReportJob": 142857590912,
+    "wikiCurrentLivePagesBuildVersion": "fc0915a643b8bca9e0c27cfa2b3f853930b9e13e",
+    "wikiCurrentLiveArtifactId": 15520240870,
+    "wikiCurrentLiveArtifactSha256": "sha256:2472bb7b315504f6331ec2ca0ac0273d88d49a57215b616ac286ef2dbf7c10dd",
+    "wikiCurrentLivePreview": false,
+    "wikiCurrentLiveBuiltOutputVerified": true,
+    "wikiCurrentLiveBuiltOutputPaths": [
+      "characters/bishopthaguru/index.html",
+      "characters/tofu/index.html",
+      "clown-car/index.html"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/bishopthaguru/",
+    "verifiedAt": "2026-12-01T17:50:25.305Z",
+    "runNumber": 368,
+    "visibleRouteDelta": true,
+    "namedCandidateFilesTotal": 28,
+    "cumulativeCandidateHeadingsTotal": 34,
+    "readerCovered": 14,
+    "workflowVerified": 16,
+    "sourceProvenanceBlocked": 3,
+    "superseded": 1,
+    "unrepresentedFileLevelTextSafeAB": 0,
+    "aggregateHandoffsRemaining": 2,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "familyRemainsOpen": true,
+    "noNewABFinding": true,
+    "noNewEpisode": true,
+    "imageInspected": false,
+    "makerCreditAdded": false,
+    "capturerCreditAdded": false,
+    "featuredPersonCreditAdded": false,
+    "romanceInferred": false,
+    "formalRoleInferred": false,
+    "note": "WIKI-only Cast route recovery. MAIN src/content/people/bishopthaguru.md was already a person-first biography, so no duplicate MAIN prose was added. WIKI already had dossier-snapshots/bishopthaguru.md and the teaching-tofu-to-waltz Episode, but Bishop was absent from allCharacters and therefore had no generated Cast page. The new route now exposes the existing dossier/Episode and a distinct Bishop-side narrative; Tofu's existing Cast story remains her side of the exchange. The Wall/feds/file bit remains banter, the WALTZ caption is not treated as romance, and the archive-cast label is descriptive rather than a formal UL appointment. The image/attachment remains uninspected: no image description or MADE BY/CAPTURED BY/FEATURING credit. Photo family remains open: two aggregate handoffs, three source/provenance holds, one superseded item, and an uncertified accepted A/B remainder. Current live descendant fc0915 also includes concurrent Ren/Tae Cast corrections, preserved rather than overwritten."
   }
 ]
