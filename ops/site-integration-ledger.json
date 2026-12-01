@@ -5734,5 +5734,76 @@
     "wikiPreviewStatus": "success",
     "verifiedAt": "2026-12-01T11:21:46Z",
     "notes": "WIKI-only Cast repair. MAIN src/content/people/wolfphenix.md already carries the fuller person-first story and Petty Crimes, so no duplicate MAIN prose was added. The rendered WIKI rich biography had a year-by-year history scaffold and visible archive/canon caveats. Reworked it around Wolf's visual work and practical planning, Wolfie shorthand, the nineteen-person anniversary portrait and Kaede's response, her collaboration with Sye, planner upkeep, screenshot retrieval, and Mugen's reunion-era shorthand. Folded the STALKER `Ansun uwu` beat into the person story and kept the Tumbleweed tag under the rendered Petty Crimes section. Existing WIKI dossier and Episode `wolfphenix-ansun-uwu-stalker-entry-2021` retained; no duplicate Episode, image description, maker/capturer/featured-person credit, or new factual claim. Astro build 46635636708/job 142601263363 succeeded: 667 HTML pages and built-site audit 27,031 internal references. The `wiki-preview` status on the exact reader commit succeeded and targets the public Pages root. The available workflow response exposed no downloadable artifact or exact Pages build-version field, so no artifact-level HTML inspection is claimed."
+  },
+  {
+    "id": "photo-mugen-nightlife-live-rule-cast-fold-run348",
+    "family": "PHOTO_SUBMISSIONS",
+    "classification": "person_first_cast_biography_and_source_note_repair",
+    "finding": "Mugen's October 4 NightLife location-rule revision is now a timed person-first scene: the round opened at 09:09, an entry had landed by 16:08, the launch post was edited at 16:51:09, and Mugen publicly announced the any-location revision at 16:58:55. The earlier wording is not reconstructed and the entrant is not blamed.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#NightLife gets hot-patched after the doors are already open",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipt-index.md"
+    ],
+    "source_candidate": "site-candidates-hourly.md#NightLife gets hot-patched after the doors are already open",
+    "source_receipt_ids": [
+      "894735368291778570"
+    ],
+    "source_receipt_ids_note": "894735368291778570 is the public location-rule revision. No launch-post ID is asserted. The 16:08 entrant and launch-post edit are retained by timestamps only.",
+    "source_receipt_conflicts": [
+      "894617321711210547"
+    ],
+    "source_timestamp_notes": [
+      "2021-10-04 09:09 — NightLife opens; launch-post ID not asserted",
+      "2021-10-04 16:08 — an official entry is posted by an unresolved stable Deleted User account; no ID or identity asserted",
+      "2021-10-04 16:51:09 — launch post carries an edit timestamp; message ID not asserted",
+      "2021-10-04 16:58:55 — Mugen publicly announces the location-rule revision; receipt 894735368291778570"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/mugen/"
+    ],
+    "files": [
+      "src/data/character-biographies-mugen.ts",
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "mainReaderPathsChanged": [
+      "src/content/people/mugen.md"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_commit": "4c9615555e0c21a9a5c2574f52b2e563c5b4bec8",
+    "main_live_commit": "95c79967d02edb53934a8936226c8d9faa3b4d20",
+    "main_workflow_run": 46639768103,
+    "main_workflow_job": 142615554202,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://underlords.pages.dev/",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-mugen.ts",
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "wiki_reader_commit": "b46b7ba65a8238835a4f1f1604e13162ae54d2a5",
+    "wiki_build_run": 46639875402,
+    "wiki_build_job": 142615919226,
+    "wiki_pages_run": 46639875454,
+    "wiki_pages_build_job": 142616020124,
+    "wiki_pages_deploy_job": 142616234713,
+    "wiki_pages_report_job": 142616352053,
+    "wiki_pages_build_version": "979165214e6a9f5dc6d7d046e37d2c790bdc026f",
+    "wiki_pages_artifact_id": 15484786012,
+    "wiki_pages_artifact_digest": "sha256:2616090f6e3d3645288d749f158ec164766850e4ded43e8feabf0f82c793b261",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_html_path": "characters/mugen/index.html",
+    "wiki_built_html_count": 667,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "verifiedAt": "2026-12-01T11:48:33Z",
+    "notes": "MAIN's event timeline already carried the operational sequence; MAIN Mugen biography now makes the live correction part of the person story. WIKI's dossier claim already carried the structured timing; WIKI Cast biography now folds the same scene into the person-first narrative. No duplicate Episode was created and no identical prose was mirrored. The pre-edit launch body is not preserved; the 16:08 entrant remains unidentified and is not treated as the cause. Receipt 894617321711210547 remains a source conflict: the Photo receipt index maps it to Mugen's 09:09 opening, while the prior WIKI Photo ledger mapped it to Ansun's 09:05 pre-launch image. That ID was removed from attributed receipts and held in source_receipt_conflicts; only 894735368291778570 is attributed to the public correction. No image contents or MADE BY/CAPTURED BY/FEATURING credit inferred. Candidate-level repair only; Photo family remains open with two aggregate handoffs and accepted A/B remainder unknown_not_certified_not_zero."
   }
 ]
