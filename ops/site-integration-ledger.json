@@ -8235,5 +8235,81 @@
       "src/data/character-page-data.ts"
     ],
     "note": "MAIN already carries the person-first Photoshoot/STALKER treatment in the public Celeana alias page. WIKI dossier already had the structured seven-date participation claim, but the visible Cast narrative omitted the recurring creative behavior. Folded it into Cele's existing Petty Crimes/person story and added `cele` to narrativeRequired so the Cast narrative is build-guarded. The June 18 attachment remains uninspected: no pixel description, target identification, or MADE BY/CAPTURED BY/FEATURING claim. No new Episode or Gallery entry. This is WIKI-only reader-completeness repair; BACKROOM remains open with an incomplete one-time baseline."
+  },
+  {
+    "id": "main-hq-shiki-bot-menu-cast-fold-run390",
+    "status": "integrated_verified",
+    "family": "MAIN_HQ",
+    "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
+    "finding": "Shiki's October 1, 2020 bot-menu dogpile now has a person-first place in the WIKI Cast story: the room makes him the center of an affectionate bit, while his own line stays short and game-focused. Gilli's `Wyf LMAO` remains Gilli's line; Shiki's party-team line is nearby in the same stretch, not a proven reply to the bot commands.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1145.md#Shiki — the bot interaction menu dogpile",
+    "sourceFiles": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1145.md"
+    ],
+    "receiptIds": [
+      "761254092197724201",
+      "761254099164463124",
+      "761254100532199514",
+      "761254100624605186",
+      "761255174231949382",
+      "761255395385671700",
+      "761255526352420874",
+      "761255603980599317",
+      "761255931979497492",
+      "761255932306391051",
+      "761256387476324353",
+      "761256401593958417"
+    ],
+    "sourceBranch": "archive-miner/main-hq-hourly",
+    "sourceHead": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "clearance": "PUBLIC",
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/shiki.md"
+    ],
+    "mainReaderCommit": "304a0d187e3f82785049c05e00705c8b0cbc1b1d",
+    "mainLiveCommit": "304a0d187e3f82785049c05e00705c8b0cbc1b1d",
+    "mainProductionRun": 46723975910,
+    "mainProductionJob": 142916715711,
+    "mainLiveVerification": "success_exact_live_marker",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-shiki.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wikiReaderCommit": "10fadf6bf8300b7f887f1de3a970da3bf599c0a0",
+    "wikiBuildRun": 46729919402,
+    "wikiBuildJob": 142938130784,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46729919430,
+    "wikiPagesBuildJob": 142938130887,
+    "wikiPagesDeployJob": 142938450787,
+    "wikiPagesReportJob": 142938653631,
+    "wikiPagesBuildVersion": "10fadf6bf8300b7f887f1de3a970da3bf599c0a0",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15530924386,
+    "wikiPagesArtifactSha256": "ebe48abb8e25826325b711b6963306f39a50e76ba547b4eed6d2556250b8e27f",
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/shiki/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "The room can also make him the center of a spectacle",
+      "Wyf LMAO",
+      "im just gonna sit with my party team"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/shiki/",
+    "publicRoutes": [
+      "/characters/shiki/"
+    ],
+    "files": [
+      "src/data/character-biographies-shiki.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "verifiedAt": "2026-12-01T19:46:22Z",
+    "familyRemainsOpen": true,
+    "note": "MAIN already carries the scene in Shiki's person-first biography, and its source blob matches the current live production commit. The WIKI dossier already had the structured claim, but the active Cast narrative did not. Folded the scene into Shiki's existing conditional/refusal story and added `shiki` to `narrativeRequired`. No new Episode, Running Gag, Gallery item, media description, or creator credit. The party-team line is kept as chronological proximity rather than a direct reply to the bot dogpile. Main HQ remains open: 14/47 file-level handoffs remain, distinct accepted A/B remainder is unknown_not_certified_not_zero, and source/media holds are not cleared."
   }
 ]

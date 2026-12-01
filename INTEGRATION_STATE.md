@@ -4336,3 +4336,13 @@ State recorded: 2026-12-01T13:49:16.745Z
 - **Dedupe / attribution:** This is a Cast-narrative completeness repair to an already accepted candidate, not a new A/B finding or a second event. Preserve Cele/Celeana as one person; repeated creative participation does not create a formal Media/Photoshoot appointment. Do not infer what the uninspected image depicts or assign MADE BY / CAPTURED BY / FEATURING.
 - **BACKROOM remains open:** 57/60 file-level handoffs remain dispositioned; 3 exact-media holds remain (Cen NightLife/SCARY, Celeana trigger, Tae roach casualty). Distinct accepted A/B remainder remains `unknown_not_certified_not_zero`. The one-time merge-base baseline remains incomplete (396 commits ahead / compare capped at 300 changed paths); `last_consumed_sha` remains null.
 - **Surface ownership:** MAIN was already reader-covered; WIKI received the only reader edit because its dossier was structured but the visible Cast narrative was missing the person-level behavior.
+
+
+## 2026-12-01 — Run390: Shiki Cast completeness
+
+- Source: `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; `site-candidates-2026-08-25-1145.md#Shiki — the bot interaction menu dogpile` and its checkpoint/findings/receipt delta.
+- MAIN: `src/content/people/shiki.md` already contains the scene; the blob matches live production commit `304a0d187e3f82785049c05e00705c8b0cbc1b1d` (run `46723975910`, job `142916715711`). No MAIN prose duplicate.
+- WIKI: updated `src/data/character-biographies-shiki.ts` with a compact person-first fold into the existing refusal/conditional story; added `shiki` to the `narrativeRequired` guard in `src/data/character-page-data.ts`.
+- WIKI reader commit: `10fadf6bf8300b7f887f1de3a970da3bf599c0a0`. Build `46729919402` succeeded. GitHub Pages deployment `46729919430` succeeded with `preview=false`, `pages_build_version=10fadf6bf8300b7f887f1de3a970da3bf599c0a0`, artifact `15530924386`; built `characters/shiki/index.html` contains the added paragraph, Gilli's `Wyf LMAO`, and Shiki's `im just gonna sit with my party team`.
+- Attribution boundary: Gilli's line remains Gilli's; Shiki's party-team line is nearby but not a proven reply to the bot commands. No new Episode or media credit.
+- Family remains open: Main HQ 14/47 file-level handoffs remain; accepted A/B remainder is not certified zero. No miner consumed SHA advanced.
