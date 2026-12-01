@@ -337,7 +337,8 @@
     "episode_route": "/episodes/ansun-nightlife-prelaunch-image-2021/",
     "verifiedAt": "2026-11-29T18:22:25.055Z",
     "note": "Run222 current-reader verification: MAIN ansun.md and photo-submissions-overrides.ts contain the text-only NightLife pre-opening sequence; WIKI ansun dossier and ansun-nightlife-prelaunch-image-2021 Episode contain the same event as Cast/Episode. The 09:05 POSTED BY Ansun image is placed between Mugen's 09:03 sample and 09:09 opening; likely reference-image role is contextual, not an explicit Example Photos label. No message ID for Ansun's upload was recovered. Original binary uninspected; no maker/capture/featured attribution; not an official entry.",
-    "wiki_live_verification": "success_exact_pages_build_version"
+    "wiki_live_verification": "success_exact_pages_build_version",
+    "notes": "\nRun797: this earlier row tracks the structured dossier/Episode for the October 4 NightLife pre-launch image. The visible person-first Cast narrative layer is now folded into src/data/character-biographies-ansun.ts and route resolution is fixed; see photo-ansun-colors-nightlife-cast-narrative-fold-run797. Exact NightLife post receipt 894617321711210547 retained."
   },
   {
     "id": "photo-grimlee-voice-repair-run184",
@@ -2097,7 +2098,7 @@
     "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
     "publicRoutes": [],
     "files": [],
-    "notes": "This is an aggregate waiting item, not a claim that a new discrete reader edit is ready. Run258 found 0 unrepresented file-level text-safe A/B headings; 2 aggregate handoffs remain open; 3 source/provenance-blocked headings and 1 superseded heading remain. Do not mark the Photo family exhausted or advance its consumed SHA because a prior scene shipped. Exact dependencies remain: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; uninspected media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. Run260 cross-surface verification: MAIN src/lib/photo-submissions-overrides.ts already contains the April 2 COLORS mood-board scene and February LOVE section; WIKI existing Episodes colors-moodboard-before-opening-2021 and photoshoot-love-theme-announcement-2021 plus Ansun/Anayss dossiers and ShiyaX narrative/Cast claims already cover the corresponding candidate material. No new reader path or duplicate prose was created. Verified against WIKI reader head 88efb26a67eb323bbb46a5b6dec8accaac82ea65 (build 46411286081 success; Pages deploy 46411286084 success) and MAIN live commit 76da09c4bbcb4edb5f9ea0cf0a59c50275495ce1 (production run 46411089061 success). Aggregate remains pending_publication; do not infer exhaustion.\nRun262: Anthos's existing Photoshoot launch candidate received a cross-surface voice repair, not a new A/B discovery. MAIN src/content/people/anthos.md is live at 1a701ec965ca858f2177b65d10c45a3a449384fb (production run 46420601802); WIKI src/data/dossier-snapshots/anthos.md is built/deployed at 1b9627a9ed09b7176f9bf764be7e0d1b14cbec88 (build 46420609010; Pages 46420608982; exact pages_build_version). The aggregate row remains pending_publication; two cumulative handoffs and source/provenance dependencies remain open. Run262 MAIN final wording correction 4c522322e36ef3582d2ee50841b0d67fabbdf652 passed exact production run 46422334790; current WIKI Pages version 321ece9c8ff8a3e5131c1b6384af6f3e103b77bf is verified by build 46421869977 / deploy 46421869612.\nRun288 2026-11-30: reviewed the two 2026-08-27 00:10 candidate files directly on archive-miner-photo-submissions-2021. HamitteY Wichita→Flowers, LEXI's dated LoliParadise/S8 boundary, Laila's Lobby welcome and three-round return, and Miihi's Oct.2020 Lobby entry are already represented in WIKI structured Cast dossiers and relevant visible/rich biography modules. No WIKI reader path changed; no duplicate Episode. MAIN already has the richer person pages. Candidate accounting remains 28/28 files, 34/34 headings, 0 unrepresented file-level text-safe A/B, 2 aggregate handoffs open, 3 source/provenance holds, 1 superseded; accepted A/B remainder unknown/not certified/not zero. Exact holds: 795646309440815114 winner→poster; 835940038549569627 and 872535327926009928 missing parents; 835598011547516950 and 850373606083919892 inaccessible originals; 897041554089332737 Type-X context; 907472763281887304 Mërcy identity/context; event-channel visibility; unsupported media credits. No safe unrepresented WIKI reader item to publish; do not mark the family exhausted or advance the miner cursor. WIKI current head at review was 47e65864f42b912ac8b3f46942824cf2be83c6ad (build 46490719356 / Pages 46490719395 SUCCESS); the Run288 state/ledger metadata commits require exact-head workflow verification.\nRun298 2026-11-30T21:16:56.093Z: cross-surface audit confirms no unrepresented file-level text-safe A/B. The LEXI/Laila/Miihi/HamitteY entry chronology and Lena/Tamika/Crystalia newcomer spine are already represented in WIKI dossiers/Cast narrative modules and MAIN person pages. 28/28 named files, 34/34 headings; 2 aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero. Dependencies: 795646309440815114 (winner→poster bridge), 835940038549569627 and 872535327926009928 (missing reply parents), 835598011547516950 and 850373606083919892 (uninspected media), 897041554089332737 (Type-X context), 907472763281887304 (Mërcy identity/context), event-channel visibility, and unsupported media credits. Keep pending_publication; no WIKI reader paths changed and no Photo consumed-SHA advance.\nRun298 verification 2026-11-30T21:19:11.152Z: MAIN metadata commit 9021375219bc670b300dc29e9d8c39347feb36a2 passed exact-master production run 46514967999/job 142187970551 with live-marker confirmation; WIKI metadata commit cf0ac7f1702194551926f5f700701ff25d0cd745 passed build 46515097823 and Pages deploy 46515098029 (wiki-build/wiki-preview statuses success). No reader-facing files changed. MAIN follow-up metadata commit ba71924217afef3d34726615b3725688f39a0869 is under its own production verification.\nRun298 final follow-up 2026-11-30T21:21:22.483Z: MAIN follow-up commit ba71924217afef3d34726615b3725688f39a0869 passed run 46515431349/job 142189625371; WIKI follow-up commit a7e91ab8f6b47d8f274a80fc4e69d25d07b6a65a passed build 46515495305 and Pages deploy 46515495381. Census branch names corrected: archive-miner-photo-submissions-2021 and archive-miner-wall-hourly-20260824 are hyphen-style refs. No reader content changed.\nRun301: The four Cast narrative repairs are now in the actual generated HTML; structured Episodes and dossiers were already present. This does not close the family: 2 aggregate handoffs remain open, 3 source/provenance-blocked headings and 1 superseded heading remain, and accepted A/B remainder is still unknown/not certified. Keep pending_publication and do not advance the Photo miner cursor.\nRun303: WIKI Cast-route audit found a reader-layer gap for the existing Grimlee candidate `site-candidates-hourly.md#Grimlee was quietly in this thing for months` (receipts 864030989507624960, 872752786582937600, 878410496716443678, 917748209730875403). MAIN `src/content/people/grimlee.md` and `src/lib/photo-submissions-overrides.ts` already carried the person-first participation pattern; WIKI dossier and existing Episode already carried structured details, but the visible Cast route lacked a narrative module and `grimlee` was absent from `narrativeRequired`. Added `src/data/character-biographies-grimlee.ts` and the route guard in `src/data/character-page-data.ts`; existing Episode retained, no new A/B or duplicate Episode. Reader commit 6fb6afd86bc5138cdfb4d47a0aefd134117ed80f passed `wiki-build` run 46529444357/job 142239145439 and commit-attached `wiki-preview` status success (target https://bossmugen.github.io/underlords-wiki/). No build artifact was exposed; direct live-page fetch is inaccessible in this runtime. Aggregate remains pending_publication: 28/28 named files, 34/34 headings, 14 reader-covered / 16 workflow-verified / 3 source-provenance-blocked / 1 superseded, two aggregate handoffs open, accepted A/B remainder unknown/not certified/not zero. Run303 artifact audit: the first WIKI Cast narrative attempt for Grimlee was not actually present in the built page. The concrete candidate remains pending_verification while the explicit import fix and fresh artifact/deploy are pending; aggregate family remains open.",
+    "notes": "Run797 2026-12-01T00:46:32Z: the Ansun Cast narrative layer is now repaired; MAIN /people/ansun already carried both scenes. WIKI dossier and existing Episodes were already present, but the rendered Cast story omitted the April COLORS setup and October NightLife pre-launch image. Reader commit 4def1f62c9c2c5f96cfae9834e2951594338beb7 passed build 46547464342 and Pages run 46547464039 (deploy/report success; preview=false; exact pages_build_version; artifact 15440300210 contains the rendered Cast paragraph). The older Run303 Grimlee pending-verification note is superseded by the Run304 artifact/deploy verification and must not be treated as still pending. This aggregate family row remains pending_publication because two aggregate handoffs remain open and accepted A/B remainder is unknown/not certified/not zero. Do not infer exhaustion or advance the Photo cursor.",
     "last_verified_at": "2026-11-30T11:41:33.083Z",
     "last_verified_head_sha": "88efb26a67eb323bbb46a5b6dec8accaac82ea65",
     "build_run_id": 46411286081,
@@ -2116,7 +2117,7 @@
       "src/data/character-biographies-shiyax.ts",
       "src/data/cast-run1531-wall-shiyax.ts"
     ],
-    "lastReviewedAt": "2026-11-30T22:30:37Z",
+    "lastReviewedAt": "2026-12-01T00:46:32Z",
     "lastReviewedHead": "d45d441feca0110e9495f49b13df9666982bb45c",
     "lastVerifiedAt": "2026-11-30T21:19:11.152Z",
     "lastMainMetadataCommit": "9021375219bc670b300dc29e9d8c39347feb36a2",
@@ -4435,5 +4436,66 @@
     "wikiArtifactPath": "characters/gilli/index.html",
     "wikiArtifactAudit": "pass: downloaded GitHub Pages artifact 15438922316; built characters/gilli/index.html contains `OG wall of shamer here uwu` and the new Petty Crimes/camera-roll paragraph.",
     "notes": "MAIN already carries the direct Key/Gilli scene in Gilli's person-first biography. WIKI already had Key's self-audit in Key's Cast narrative, Gilli's structured dossier claim, and the existing Wall-history Episode; only Gilli's own Cast narrative was missing her side of the exchange. Folded it into the existing Petty Crimes/camera-roll passage. No duplicate Episode, no founder/first-poster claim, and no media inspection or visual attribution."
+  },
+  {
+    "id": "photo-ansun-colors-nightlife-cast-narrative-fold-run797",
+    "finding": "Ansun's April COLORS reference-board setup and October NightLife pre-launch image now sit inside his person-first WIKI Cast story. MAIN already carried both scenes; the WIKI dossier and Episodes already existed.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md and site-candidates-hourly.md",
+    "source_receipt_ids": [
+      "894617321711210547"
+    ],
+    "source_receipt_ids_note": "Exact receipt 894617321711210547 is the October 4, 2021 09:05 blank-caption NightLife image posted by Ansun. The April 2 COLORS header/reference-image message IDs were not surfaced in the cumulative handoff; no IDs invented.",
+    "source_timestamp_notes": [
+      "2021-04-02 09:03:24 and 09:04:56 — Ansun posted the Example Photos header and two blank-caption reference images; exact message IDs not surfaced",
+      "2021-04-02 to 2021-04-05 — Anayss, Gilli, and Ren added reference uploads before Mugen opened COLORS",
+      "2021-09-12 — Ren posted the Example Photos Credits to Ansun header",
+      "2021-10-04 09:03 — Mugen's known NightLife sample",
+      "2021-10-04 09:05 — Ansun's blank-caption image; receipt 894617321711210547",
+      "2021-10-04 09:09 — Mugen opened NightLife Magazine"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ansun/",
+      "/episodes/colors-moodboard-before-opening-2021/",
+      "/episodes/ansun-nightlife-prelaunch-image-2021/"
+    ],
+    "files": [
+      "src/data/character-biographies-ansun.ts",
+      "src/data/character-biographies-all.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_path": "src/content/people/ansun.md",
+    "main_reader_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_live_commit": "9602333f56090f2436c4ec226fcaa1c422c4bdf9",
+    "main_live_url": "https://underlords.pages.dev/",
+    "main_workflow_run": 46547842065,
+    "main_workflow_job": 142303178810,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-ansun.ts",
+      "src/data/character-biographies-all.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wiki_reader_commit": "4def1f62c9c2c5f96cfae9834e2951594338beb7",
+    "wiki_build_run": 46547464342,
+    "wiki_build_job": 142301881379,
+    "wiki_pages_run": 46547464039,
+    "wiki_pages_deploy_job": 142302087533,
+    "wiki_pages_report_job": 142302211585,
+    "wiki_pages_build_version": "4def1f62c9c2c5f96cfae9834e2951594338beb7",
+    "wiki_pages_artifact_id": 15440300210,
+    "wiki_pages_preview": false,
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "episode_routes": [
+      "/episodes/colors-moodboard-before-opening-2021/",
+      "/episodes/ansun-nightlife-prelaunch-image-2021/"
+    ],
+    "verifiedAt": "2026-12-01T00:46:32Z",
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "notes": "WIKI-only Cast narrative repair. MAIN /people/ansun already carried both scenes. The WIKI dossier and both Episodes were retained; no new Episode, duplicate MAIN prose, image description, or MADE BY/CAPTURED BY/FEATURING credit. Initial artifact audits after the first two attempts showed the older run39/rich biography still winning; the final explicit override in character-page-data.ts made the dedicated person-first biography render. Final artifact 15440300210 contains the April 2 COLORS setup, Ren's September 12 credit, and October 4 NightLife beat. The WIKI reader commit passed Astro build and Pages deployment with preview=false and exact Pages version."
   }
 ]
