@@ -8,10 +8,10 @@ const bishop: Character = {
   name: "BishopThaGuru",
   aliases: [],
   billing: "guest",
-  role: "Archive-era cast · Photo Submissions entrant",
+  role: "Archive-era guest",
   era: "2021",
-  logline: "Bishop gets a server map, says he gets lost anyway, and becomes Tofu's favourite Wall defendant; a few weeks later he is teaching her to waltz and admits the result was unexpectedly cute.",
-  tags: ["Archive cast", "2021", "Wall", "Photo Submissions", "WALTZ", "Petty Crimes"],
+  logline: "Bishop gets a server map, says he gets lost anyway, and becomes Tofu's favorite Wall defendant; a few weeks later he is teaching her to waltz and admits the result was unexpectedly cute.",
+  tags: ["Archive cast", "2021", "Wall", "Photo Submissions", "Photo Submissions entrant", "WALTZ", "Petty Crimes"],
   relationships: [
     {
       name: "Mugen",
@@ -20,7 +20,7 @@ const bishop: Character = {
     },
     {
       name: "Tofu",
-      note: "Tofu calls Bishop inevitable Wall material; he asks whether the verdict is a compliment or warning, and she says both. The same pair later takes the WALTZ floor together. Their shorthand can prosecute him and teach him to dance without needing a label.",
+      note: "Tofu calls Bishop inevitable Wall material; he asks whether the verdict is a compliment or warning, and she says both. The same pair later takes the WALTZ floor together. Their shorthand can prosecute him and teach him to dance.",
       href: "/characters/tofu",
     },
   ],
