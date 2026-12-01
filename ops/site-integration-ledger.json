@@ -5191,5 +5191,22 @@
     "verifiedAt": "2026-12-01T06:23:39.670Z",
     "candidate_hold": "Only the Dec 6 Gabu opening is folded into the biographies. The later last-shoot/popular-demand comparison is not expanded here; do not imply a planned farewell or a shutdown decision from this candidate.",
     "notes": "MAIN's Photo Submissions event timeline and WIKI's existing Episode already carry the chronology. This pass folds the Dec 6 opening into Gabu's person-first biography on MAIN and the WIKI Cast narrative. No new Episode was created. The Pass11 candidate explicitly holds the later last-shoot comparison pending the exact later receipt; this bio fold does not claim a planned farewell, permanent closure, or shutdown decision."
+  },
+  {
+    "id": "backroom-pass16-gillibear-anabun-waltz-cast-fold-run333",
+    "status": "integrated_verified",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-16.md#Gilli + Anayss — Gillibear / Anabun and WALTZ",
+    "files": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "receiptIds": [
+      "747978044685287424",
+      "755761495517954198",
+      "755761625897762908",
+      "760116581643583498",
+      "862749386660511764",
+      "862749433418219520"
+    ],
+    "notes": "WIKI-only Cast narrative fold. MAIN already carries the relationship in src/content/people/gilli.md and src/content/people/anayss.md; WIKI already had the structured Gilli claim, Anayss-side narrative, and shared WALTZ Episode. The missing layer was Gilli's own person-first Cast narrative. Added one paragraph to the Early UL section; no duplicate Episode and no mirrored prose. WIKI build 46592336060 / job 142452973570 succeeded, including sync:dossiers, audit:site, Astro build, and audit:built; /characters/gilli/index.html was generated. wiki-preview status is success for reader commit b165e74ebe71c4bce61a108ef86cf8c7e141ced4 at https://bossmugen.github.io/underlords-wiki/. The submitted image remains uninspected; no image description or maker/capturer/featured-person attribution is added."
   }
 ]
