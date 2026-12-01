@@ -7329,5 +7329,75 @@
       "exact_media_holds": 3
     },
     "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero"
+  },
+  {
+    "id": "photo-quiet-profile-spines-cast-narrative-repair-run366",
+    "finding": "Lilly and Ten already had accepted person-first MAIN biographies and structured WIKI dossiers, but their rendered WIKI Cast pages still fell back to generic overview copy. Added dedicated person-first Cast narratives and made both routes narrative-required.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2310-quiet-profile-spines.md",
+    "source_receipt_ids": [
+      "727964643922018324",
+      "727964930682126368",
+      "811708075354226768",
+      "743806415860400228",
+      "743806495782862849",
+      "760607629973782531",
+      "760607647371624549",
+      "811388130233679872"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/lilly/",
+      "/characters/ten/"
+    ],
+    "files": [
+      "src/data/character-biographies-photo-submissions-quiet-profiles.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "sourceFiles": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2310-quiet-profile-spines.md"
+    ],
+    "main_reader_status": "existing_person_first_bios_verified_no_change",
+    "main_reader_paths": [
+      "src/content/people/lilly.md",
+      "src/content/people/ten.md"
+    ],
+    "wiki_reader_status": "integrated_verified_person_first_cast_narrative_repair",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-photo-submissions-quiet-profiles.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wiki_reader_commit": "62d6604aa43e1093e4d21aa5fc79a2a6ae387d90",
+    "wiki_build_run": 46698936518,
+    "wiki_build_job": 142826687289,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46698936486,
+    "wiki_pages_jobs": [
+      142826782051,
+      142827398641,
+      142827572415
+    ],
+    "wiki_pages_deploy_status": "success",
+    "wiki_live_verification": "success_exact_main_commit_pages_deploy_and_artifact_inspection",
+    "wiki_live_commit": "62d6604aa43e1093e4d21aa5fc79a2a6ae387d90",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_pages_artifact_id": 15513674705,
+    "wiki_pages_artifact_sha256": "a0d0f2bce0ea356e9dcd39edd5c5943c50a599e1be47219db100b654cb7c5595",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/lilly/index.html",
+      "characters/ten/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "THEIR WHOLE DEAL",
+      "THE DOORWAY WAS BUTTERYBUTTZ",
+      "SHE HEARS THE WORRY UNDER THE THEATER",
+      "SCREENSHOT COURT HAS A SUCCESSION PLAN",
+      "PETTY CRIMES"
+    ],
+    "verifiedAt": "2026-12-01T17:06:29Z",
+    "note": "WIKI-only reader-completeness repair. MAIN already has the person-first Lilly and Ten biographies, so no duplicate MAIN prose was added. Existing WIKI dossier snapshots remain the structured claim/provenance owners; the new narrative module turns their established material into the visible Cast stories. The Photoshoot submission receipts remain POSTED BY only; no image was inspected and no MADE BY / CAPTURED BY / FEATURING credit was added. No new A/B fact or Episode was created. Photo family remains open with two aggregate handoffs and unknown accepted A/B remainder."
   }
 ]
