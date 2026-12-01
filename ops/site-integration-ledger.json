@@ -5966,5 +5966,23 @@
     "main_reader_status": "text_already_present_visual_blocked",
     "wiki_reader_status": "text_already_present_visual_blocked",
     "notes": "The miner inspected the screenshot, but the binary is absent from the accessible branch and no stable Discord message ID is visible. The text summons already appears in existing Mugen/WIKI material. The featured person is unidentified; do not infer maker, capturer, or featured identity. Keep only the visual asset blocked."
+  },
+  {
+    "id": "backroom-pass21-ghoulie-watermelon-mustard-cast-fold-run351",
+    "status": "pending_verification",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#July 2, 2021 watermelon + mustard tribunal; findings-pass-21.md; receipts-pass-21.md",
+    "receipts": [
+      "860706777889112075",
+      "860707042544320523",
+      "860707118825603082"
+    ],
+    "reason": "MAIN already carries Ghoulie's person-level reaction in src/content/people/baby-lyssa.md. The missing WIKI layer was the visible Cast narrative: the July 2 reaction, Google search, and eighteen-second jump to 'this is some colonizer shit' are now folded into the existing Petty Crimes section, with a structured dossier claim. No new Episode is warranted; this is a small person-level beat, not a separate multi-scene plot. No consumption, visual, maker, capturer, or featured-person claim is made.",
+    "reader_paths": [
+      "src/data/character-biographies-baby-lyssa.ts",
+      "src/data/dossier-snapshots/baby-lyssa.md"
+    ],
+    "clearance": "PUBLIC",
+    "classification": "reader_completeness_repair",
+    "integratedOn": "2026-12-01"
   }
 ]

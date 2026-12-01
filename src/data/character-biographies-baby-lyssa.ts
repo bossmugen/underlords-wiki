@@ -70,7 +70,8 @@ export const babyLyssaNarrativeCharacterBios: Record<string, CharacterNarrative>
       {
         title: "Petty Crimes",
         paragraphs: [
-          "Has welcomed a newcomer with `Good morning, welcome to hell.` Has apparently been muted often enough to answer a repeat-warning with `But thats my job`. Has attempted to solve recurring Wall prosecution by demanding her own quote channel. Has claimed Wall property rights without paying Mugen's imaginary rent. Has admitted to copying material into notes `for later use`, and when her Wall record briefly looked too clean, answered the concern with `time to make some mistakes`. Can explain Screenshot Court as `bulli with love` and still react like a defendant being served papers at dawn."
+          "Has welcomed a newcomer with `Good morning, welcome to hell.` Has apparently been muted often enough to answer a repeat-warning with `But thats my job`. Has attempted to solve recurring Wall prosecution by demanding her own quote channel. Has claimed Wall property rights without paying Mugen's imaginary rent. Has admitted to copying material into notes `for later use`, and when her Wall record briefly looked too clean, answered the concern with `time to make some mistakes`. Can explain Screenshot Court as `bulli with love` and still react like a defendant being served papers at dawn.",
+          "The July 2 watermelon-mustard argument got a full Ghoulie investigation: `THIS IS SO PAINFUL TO WATCH`, then a Google search for `who tf puts mustard on watermelon`, then—eighteen seconds later—`this is some colonizer shit`. The verdict arrived before any tasting panel could convene."
         ]
       }
     ],

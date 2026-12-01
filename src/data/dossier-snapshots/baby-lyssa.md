@@ -67,6 +67,13 @@ claims:
     sources:
       - label: "Backroom Pass 60 · Lobby · 871220461395124304 / 871220484782567425"
         href: "/channels/lobby"
+  - text: "On July 2, 2021, during the Wall's watermelon-and-mustard argument, Ghoulie called the scene painful to watch, searched for who puts mustard on watermelon, and eighteen seconds later called it `this is some colonizer shit`."
+    evidence: "archive-confirmed"
+    date: "2021-07-02"
+    sources:
+      - label: "Backroom Pass 21 · Wall · 860706777889112075 / 860707042544320523 / 860707118825603082"
+        href: "/archive/wall"
+    note: "This is Ghoulie's reaction to the trend, not evidence that she or another UL member ate the combination. The unidentified `he` in Anthos's setup line remains unresolved."
   - text: "On July 7, 2021, Ghoulie wrote `actually, i've said a lot that is wall worthy, but eos is too vanilla to shame me`."
     evidence: "archive-confirmed"
     date: "2021-07-07"
