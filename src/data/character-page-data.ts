@@ -2,6 +2,7 @@ import type { Character } from "./wiki";
 import { getCharacterBio, type CharacterBio } from "./character-bios";
 import type { CharacterNarrative } from "./character-biographies-narrative";
 import { grimleeNarrativeCharacterBios } from "./character-biographies-grimlee";
+import { doraNarrativeCharacterBios } from "./character-biographies-dora";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -15,6 +16,7 @@ const richModules = import.meta.glob("./character-bios*.ts", { eager: true }) as
 const narrativeModules = import.meta.glob("./character-biographies*.ts", { eager: true }) as Record<string, LooseModule>;
 const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...grimleeNarrativeCharacterBios,
+  ...doraNarrativeCharacterBios,
 };
 
 const richScore = (path: string): number => {
