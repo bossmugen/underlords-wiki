@@ -24,10 +24,8 @@ const hanSections = hanBase.sections.map((section) => {
   if (section.title === "Making room for performance, then becoming the exhibit") {
     return {
       ...section,
-      period: "October–December 2021",
       paragraphs: [
         "By October 17–18 UL has a Media Director role in the room's machinery, and by October 30 Mugen is publicly tagging Han with the title: `From our @Underlords Media Director @.` The conversation never pauses for a coronation scene. What survives is the transition from an expected arrival in August to work that has a name by late October.",
-        "Then Han's own Photoshoot run stages a tiny fake-out. On November 15, after a FAMILY entry, he tucks `probably gonna be the last submission for me` behind spoiler bars. Three weeks later, with WINTER open, he posts again and drops `still have something left hehe` in a code block. The first message leaves the door cracked with `probably`; the second strolls through it without a speech. No grand comeback, just one more entry.",
         ...section.paragraphs
       ]
     };
