@@ -18,21 +18,21 @@ export function applyRun1629PhotoSubmissionsDora(
     relationships: [
       {
         name: "Anayss",
-        note: "Anayss is the first familiar hand at the door: she welcomes Dora in Lobby as a Forsaken visitor, then points her toward Photo Submissions.",
+        note: "Anayss is the first hand at the door: hears `Forsaken`, welcomes Dora in Lobby, and points toward Photo Submissions. The invitation is practical and immediate.",
         href: "/characters/anayss",
       },
       {
         name: "Ren",
-        note: "Ren catches the added sentence on Dora's DUSK TIL DAWN picture, keeps the no-outside-editing rule intact, and gives her a concrete way to continue: use the original picture without the sentence.",
+        note: "Ren keeps the contest door open while enforcing its rule: direct correction, concrete fix, warm greeting. Dora gets a way to continue, not a public shaming.",
         href: "/characters/ren",
       },
       {
         name: "Lapis",
-        note: "Two days after Dora names KuroAren in her own WALTZ entry, Lapis names Dora as her partner in a separate entry. That separate entry draws ten Froggy_Blush reactions.",
+        note: "Lapis adds Dora to a second WALTZ card two days after Dora's own entry. Ten Froggy_Blush reactions make the room's enthusiasm hard to miss.",
       },
       {
         name: "KuroAren",
-        note: "The person Dora names in her own July 10 WALTZ caption.",
+        note: "The name Dora puts on the July 10 WALTZ card.",
       },
     ],
   };
