@@ -126,7 +126,7 @@ export const run59NarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "SIX YEARS LATER, SHE KNOCKS BEFORE THE SEARCH PARTY FINDS HER",
         paragraphs: [
-          "The 2026 reunion eventually becomes a whole retrieval operation — old names, QOTD bait, people yelling when somebody is found — but Xephy gets there under her own power. Her friend request and **`Mugsss it's Xephy from Underlords back in Dragon Raja days`** DM happen before the room starts celebrating **`I GOT XEPHY`**. The search party turns her return into propaganda afterward; it does not manufacture the return.",
+          "On August 14, Xephy is already back before the search party knows it has found her. Mugen accepts her friend request at 8:35 AM; at 9:10 Xephy sends the introduction herself: **`Mugsss it's Xephy from Underlords back in Dragon Raja days`**. Mugen replies at 11:31. Only afterward does QOTD start shouting **`I GOT XEPHY`** and **`XEPHY JUST DMED ME AFTER 6 YEARS`**. The search party did not manufacture the return; it discovered a door already open and started yelling.",
           "That distinction gives Xephy agency in a story that could otherwise become *look who UL dragged back*. She remembered the address first. The room just reacted like the house had won a prize when she used it."
         ]
       },
