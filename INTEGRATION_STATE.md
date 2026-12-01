@@ -1,3 +1,31 @@
+# WIKI integration — 2026-12-01 Run345 — August Reunion + Main HQ Cast completion
+
+### Source and reconciliation
+- Full census was persisted first on MAIN: 138 repository branches, 30 active miner refs (26 `archive-miner/*`, 4 `archive-miner-*`), 0 new, 0 advanced, 0 missing. No miner branch was merged.
+- August Reunion: `archive-miner/aug-2026-living-ensemble-hourly` at HEAD / consumed SHA `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Checkpoint read first; then Run18 site candidates, findings, receipts, rabbit holes, Run19/20/21 candidate cross-check, Run28 checkpoint/candidates, cumulative site candidates, people index, manifest, and integration state. The #freesnow incident was already present in MAIN Oyasumi and the WIKI Snow dossier, but Oyasumi's own Cast story omitted his part.
+- Main HQ: `archive-miner/main-hq-hourly` at HEAD / consumed SHA `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Checkpoint read first; then the 06:45 site candidate, findings, receipt delta, cumulative candidates, people index, manifest, and integration state. The handoff is cross-room Lobby/Wall genealogy, not relabeled raw Main HQ evidence.
+- Additional anti-starvation review: Club-Only 2021–2026 checkpoint, site candidates, and open questions; Club-Only 2020 checkpoint, site candidates, open questions, integration state, and manifest; BACKROOM Pass61 checkpoint, candidates, findings, and receipts. The two Club-Only lanes remain with their separate publication owner; BACKROOM Pass61 Panda/Eos WALTZ and Candy WINTER are already covered. No consumed SHA advanced.
+
+### Reader repairs — WIKI only
+- `src/data/character-biographies-oyasumi.ts`: folded Oya's one-off `#freesnow` defense into his existing evidence-cop section. MAIN Oyasumi and WIKI Snow already carry the custody scene; this makes Oya's role in it visible on his own page. It remains one reunion-morning bit, not a recurring movement.
+- `src/data/character-biographies-gilli.ts`: extended the existing Spicy Hotpot section backward to the 2020 Lobby `HI JOSH!` greeting, then connected it to the 2021 Wall callback. The same stable account self-identifies as Joshx; no origin-of-friendship or closeness claim.
+- `src/data/character-biographies-tofu-1602.ts`: deepened the existing reciprocal Wall paragraph with the 2021 bee-spam charge and 2024 exact-reply screenshot counterattack; the watermelon opinion now includes the immediate double-down. This is person texture / Petty Crimes, not a new Episode or house motif.
+- MAIN already carries all three person-level scenes in `src/content/people/oyasumi.md`, `gilli.md`, `tofu.md`, and `cookie.md`; no duplicate MAIN prose was added. Existing structured dossier/Episode owners were retained.
+
+### Build and production verification
+- WIKI reader commit: `ce6e5c672064eaedc256877a2f54f39b60d99f5e`. Two concurrent Gabu-only descendant commits followed; the final descendant `cf4491ff1776f8704f367217236fcec5bc5ea5bc` contains all three reader changes.
+- Astro build run `46629276641`, job `142579193271`: SUCCESS. 667 pages built; `audit:built` passed with 667 HTML files and 27,031 internal references.
+- GitHub Pages run `46629276624`: build job `142579239075`, deploy job `142579549693`, report job `142579685799`: all SUCCESS. `preview=false`; exact `pages_build_version` `cf4491ff1776f8704f367217236fcec5bc5ea5bc`; artifact `15478976672`, digest `sha256:ec82e1e3d54b0ffb3bddcf47bf4433b0ca97608fa6d0588e4c9daed6e0427899`; production URL `https://bossmugen.github.io/underlords-wiki/`.
+- Downloaded the deployed Pages artifact and inspected `characters/oyasumi/index.html`, `characters/gilli/index.html`, and `characters/tofu/index.html`; all three new paragraphs are present. No image pixels or media attribution were inferred.
+
+### Surface split, remaining debt, and holds
+- MAIN reader paths unchanged because those person-first scenes were already present. WIKI-only changes close the missing visible Cast layer; the same source remains structured differently in dossiers/Episodes.
+- August remains **25/27** file-level handoffs in the central inventory versus **26/27** in the branch checkpoint note; preserve the discrepancy. Main HQ remains **15/47** file-level handoffs. Distinct accepted A/B candidate remainder remains **unknown / not certified / not zero**; the earlier unitemized “six person/episode candidates” count is not silently converted into a fabricated family-wide total.
+- Source-only holds remain: Gilli's April 2021 screenshot; Cookie's 2021 bee-spam screenshot; Cookie/Tofu's 2024 counter-screenshots; Gilli's Chicken screenshot; missing August Mugen-slide originals; Main HQ raw ZIP / unresolved speaker joins. Club-Only target-room retrieval and 2020 `.z02–.z07` / Feli–Mugs pinned-artifact dependencies remain with their owners.
+- No family was marked exhausted. No miner `last_consumed_sha` advanced.
+
+---
+
 # WIKI integration — 2026-12-01 Main HQ / August backlog repair
 
 ### Source and reconciliation
