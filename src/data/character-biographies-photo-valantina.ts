@@ -18,7 +18,7 @@ export const photoValantinaNarrative: Record<string, CharacterNarrative> = {
         title: "COUNCIL, THEN THE PHOTO ROOM",
         paragraphs: [
           "When the Lobby asks which club Valantina is from in August 2021, the answer is Council. Gabu gives the tour and points out Photo Submissions. The route is simple: a clear club answer, a guide who knows where the rooms are, and a visitor who takes the invitation.",
-          "The next step is not a formal UL appointment or a membership ceremony. It is a submission. Valantina has found the room where the server turns screenshots into an event, and she is ready to join that part."
+          "The next step is a submission. Valantina has found the room where the server turns screenshots into an event, and she is ready to join that part."
         ]
       },
       {
