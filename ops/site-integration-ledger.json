@@ -5232,5 +5232,47 @@
       "862749433418219520"
     ],
     "notes": "WIKI-only Cast narrative fold. MAIN already carries the relationship in src/content/people/gilli.md and src/content/people/anayss.md; WIKI already had the structured Gilli claim, Anayss-side narrative, and shared WALTZ Episode. The missing layer was Gilli's own person-first Cast narrative. Added one paragraph to the Early UL section; no duplicate Episode and no mirrored prose. WIKI build 46592336060 / job 142452973570 succeeded, including sync:dossiers, audit:site, Astro build, and audit:built; /characters/gilli/index.html was generated. wiki-preview status is success for reader commit b165e74ebe71c4bce61a108ef86cf8c7e141ced4 at https://bossmugen.github.io/underlords-wiki/. The submitted image remains uninspected; no image description or maker/capturer/featured-person attribution is added."
+  },
+  {
+    "id": "backroom-pass19-ren-gilli-hydration-prehistory-run337",
+    "status": "integrated_verified",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-19.md#Hydration prequel — Ren's self care police",
+    "files": [
+      "src/data/character-biographies-ren.ts",
+      "src/data/character-biographies-gilli.ts",
+      "src/data/dossier-snapshots/gilli.md"
+    ],
+    "receiptIds": [
+      "812180781442531388",
+      "816127767971102730",
+      "830897163533680711",
+      "831258088115535933",
+      "831952041944809532",
+      "834874392847712316",
+      "835669503245418546",
+      "862382300963799060"
+    ],
+    "publicRoutes": [
+      "/characters/ren/",
+      "/characters/gilli/"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/gilli.md"
+    ],
+    "mainReaderCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
+    "mainProductionRun": 46600201465,
+    "mainProductionJob": 142479240517,
+    "mainLiveCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
+    "wikiReaderCommit": "901981daac7504cc22fb9bb3f97452327aed992d",
+    "wikiBuildRun": 46599889096,
+    "wikiBuildJob": 142478163092,
+    "wikiPagesRun": 46599889178,
+    "wikiPagesDeployJob": 142478474931,
+    "wikiPagesReportJob": 142478583811,
+    "wikiPagesBuildVersion": "901981daac7504cc22fb9bb3f97452327aed992d",
+    "wikiPagesArtifactId": 15462339239,
+    "wikiPagesPreview": false,
+    "verifiedAt": "2026-12-01T07:40:44Z",
+    "notes": "WIKI-only Cast narrative fold plus structured Gilli claim. Ren's care style now includes the self-care-police prehistory; Gilli's biography shows her April 22 use of the shared Drink Water / Eat Food Reminder lane and the overlap between their voices. The existing ren-self-care-police-hydration-2021 Episode and Ren dossier claim remain the structured timeline/provenance owners; no duplicate Episode. MAIN Gilli's person-first page carries the complementary relationship read. MAIN commit b58e5d3f361d37935dd084ac043e16d11c87a093 passed production run 46600201465/job 142479240517 and exact live marker. WIKI build 46599889096/job 142478163092 passed sync:dossiers, audit:site, Astro build, and audit:built (666 HTML pages, 26,996 internal references); Pages 46599889178 deployed preview=false with exact pages_build_version 901981daac7504cc22fb9bb3f97452327aed992d and artifact 15462339239. Role creation/appointment chronology remains unresolved; no formal governance or literal-violence claim."
   }
 ]
