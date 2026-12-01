@@ -4714,16 +4714,14 @@
     "id": "photo-ansun-colors-nightlife-cast-narrative-fold-run797",
     "finding": "Ansun's April COLORS reference-board setup and October NightLife pre-launch image now sit inside his person-first WIKI Cast story. MAIN already carried both scenes; the WIKI dossier and Episodes already existed.",
     "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md and site-candidates-hourly.md",
-    "source_receipt_ids": [
-      "894617321711210547"
-    ],
-    "source_receipt_ids_note": "Exact receipt 894617321711210547 is the October 4, 2021 09:05 blank-caption NightLife image posted by Ansun. The April 2 COLORS header/reference-image message IDs were not surfaced in the cumulative handoff; no IDs invented.",
+    "source_receipt_ids": [],
+    "source_receipt_ids_note": "The prior association of 894617321711210547 with Ansun's October 4 09:05 blank-caption image is disputed. The Photo receipt index maps the same ID to Mugen's 09:09 NightLife opening. Keep the ID out of attributed receipts until a source-level correction resolves the conflict. The April 2 COLORS message IDs remain unsurfaced; no IDs are invented.",
     "source_timestamp_notes": [
       "2021-04-02 09:03:24 and 09:04:56 — Ansun posted the Example Photos header and two blank-caption reference images; exact message IDs not surfaced",
       "2021-04-02 to 2021-04-05 — Anayss, Gilli, and Ren added reference uploads before Mugen opened COLORS",
       "2021-09-12 — Ren posted the Example Photos Credits to Ansun header",
       "2021-10-04 09:03 — Mugen's known NightLife sample",
-      "2021-10-04 09:05 — Ansun's blank-caption image; receipt 894617321711210547",
+      "2021-10-04 09:05 — Ansun's blank-caption NightLife image; exact message ID unresolved because 894617321711210547 is also mapped to Mugen's 09:09 opening in the Photo receipt index",
       "2021-10-04 09:09 — Mugen opened NightLife Magazine"
     ],
     "status": "integrated_verified",
@@ -4769,7 +4767,10 @@
     ],
     "verifiedAt": "2026-12-01T00:46:32Z",
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
-    "notes": "WIKI-only Cast narrative repair. MAIN /people/ansun already carried both scenes. The WIKI dossier and both Episodes were retained; no new Episode, duplicate MAIN prose, image description, or MADE BY/CAPTURED BY/FEATURING credit. Initial artifact audits after the first two attempts showed the older run39/rich biography still winning; the final explicit override in character-page-data.ts made the dedicated person-first biography render. Final artifact 15440300210 contains the April 2 COLORS setup, Ren's September 12 credit, and October 4 NightLife beat. The WIKI reader commit passed Astro build and Pages deployment with preview=false and exact Pages version."
+    "notes": "WIKI-only Cast narrative repair. MAIN /people/ansun already carried both scenes. The WIKI dossier and both Episodes were retained; no new Episode, duplicate MAIN prose, image description, or MADE BY/CAPTURED BY/FEATURING credit. Initial artifact audits after the first two attempts showed the older run39/rich biography still winning; the final explicit override in character-page-data.ts made the dedicated person-first biography render. Final artifact 15440300210 contains the April 2 COLORS setup, Ren's September 12 credit, and October 4 NightLife beat. The WIKI reader commit passed Astro build and Pages deployment with preview=false and exact Pages version. Receipt correction: 894617321711210547 is now held as a source_receipt_conflict, not an attributed Ansun receipt, because the Photo receipt index maps the same ID to Mugen's 09:09 opening. The 09:05 timestamp remains in the candidate handoff; the ID does not.",
+    "source_receipt_conflicts": [
+      "894617321711210547"
+    ]
   },
   {
     "id": "photo-confident-kitten-cast-episode-repair-run318",
