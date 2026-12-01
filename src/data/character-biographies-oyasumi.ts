@@ -10,7 +10,7 @@ export const oyasumiNarrativeCharacterBios: Record<string, CharacterNarrative> =
       {
         title: "Complains, then does the thing anyway",
         paragraphs: [
-          "One of Oyasumi's cleanest recurring habits is objection without refusal. When the Bouncer asks for the usual intake information, his first instinct is `Boy what the hell boy`. Then he supplies it. That combination survives long after he is new: Oya can tell the process exactly what he thinks of it while still participating completely.",
+          "Before the Lobby intake, Mugen was already calling `@TankHead94` `Mr. *I don't use discord*` on the Wall. A month later, Oyasumi's stable account answers the Bouncer with `Boy what the hell boy`, then supplies `IGN: TankHead94` and `Club: Underlords`. The old caption and the form meet in the same name. By January 2023, Oya is in HQ as an Officer; by May 21 he is at the other side of the door, greeting Shinigami with `@Shinigami welcome Worldwalker :8070_ZeroYay:`. He has gone from complaining at the Bouncer to doing the welcoming himself.",
           "It is a useful key to the rest of him. His deadpan rarely means he has checked out. Half the time the complaint is proof that he is paying close enough attention to notice how ridiculous the task is. He can insult the machinery and still help operate it."
         ]
       },

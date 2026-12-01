@@ -50,7 +50,7 @@ export const kiroNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "Running Gags / Petty Crimes",
         paragraphs: [
-          "`Who's kiro` remains deliberate identity vandalism after Daya correctly identifies him. `Being petty` is a self-filed Wall caption whose objective apparently failed. `Body = deceased / Wig = still living` lets the caption do the work while the attached image stays visually unresolved. And `elegantly deranged` may be the cleanest self-review in the file: even the derangement arrives moisturized."
+          "`Who's kiro` remains deliberate identity vandalism after Daya correctly identifies him. Ansun takes the joke in a warmer direction two days later: `Hi kiro if you see this i love you youre so unserious`, followed by five Fat_Wheeze reactions. Daya's exasperation and Ansun's affection are two different reactions to the same Kiro habit; neither one needs the joke explained. `Being petty` is a self-filed Wall caption whose objective apparently failed. `Body = deceased / Wig = still living` lets the caption do the work while the attached image stays visually unresolved. And `elegantly deranged` may be the cleanest self-review in the file: even the derangement arrives moisturized."
         ]
       }
     ],
