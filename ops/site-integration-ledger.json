@@ -4568,5 +4568,57 @@
     "verifiedAt": "2026-12-01T00:46:32Z",
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
     "notes": "WIKI-only Cast narrative repair. MAIN /people/ansun already carried both scenes. The WIKI dossier and both Episodes were retained; no new Episode, duplicate MAIN prose, image description, or MADE BY/CAPTURED BY/FEATURING credit. Initial artifact audits after the first two attempts showed the older run39/rich biography still winning; the final explicit override in character-page-data.ts made the dedicated person-first biography render. Final artifact 15440300210 contains the April 2 COLORS setup, Ren's September 12 credit, and October 4 NightLife beat. The WIKI reader commit passed Astro build and Pages deployment with preview=false and exact Pages version."
+  },
+  {
+    "id": "photo-confident-kitten-cast-episode-repair-run317",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "The visible WIKI Cast route for confident_kitten_50951 now has a person-first narrative and its existing dossier's MAFIA→BEACH Episode link now resolves to a real structured Episode.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index.md#confident_kitten_50951",
+    "source_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipt-index.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md"
+    ],
+    "receipt_ids": [
+      "835598011547516950",
+      "850373606083919892"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/confident-kitten-50951/",
+      "/episodes/confident-kitten-mafia-beach-2021/"
+    ],
+    "files": [
+      "src/data/character-biographies-confident-kitten.ts",
+      "src/data/integrator-episodes-run316-photo-confident-kitten.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "main_reader_status": "already_present_no_reader_change",
+    "main_reader_paths": [
+      "src/content/people/confident-kitten-50951.md",
+      "src/lib/photo-submissions-overrides.ts"
+    ],
+    "wiki_reader_status": "integrated_verified_cast_narrative_and_episode",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-confident-kitten.ts",
+      "src/data/integrator-episodes-run316-photo-confident-kitten.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "readerCommit": "a342918dfd60fdc3c00d2da1a41d9c9261532a18",
+    "buildRunId": 46562109815,
+    "buildJobId": 142351933729,
+    "buildConclusion": "success",
+    "pagesRunId": 46562109829,
+    "deployJobId": 142352163543,
+    "reportJobId": 142352257497,
+    "pagesBuildVersion": "a342918dfd60fdc3c00d2da1a41d9c9261532a18",
+    "pagesArtifactId": 15446885134,
+    "pagesArtifactSha256": "b6a5b0f0a0644094f4d23a74df57cb4b07fe5e633fda1affe70c2c61dab50161",
+    "pagesPreview": false,
+    "wikiLiveVerification": "success_exact_pages_build_version_and_built_html_content",
+    "verifiedAt": "2026-12-01T02:35:33Z",
+    "notes": "WIKI-only reader-completeness repair. MAIN already has the person page and Photo Submissions channel treatment; no MAIN reader copy was duplicated. The WIKI Cast record/dossier existed, but the character route had no narrative override and did not require one; the dossier's Episode link had no matching Episode object. Added a dedicated person-first Cast narrative with Petty Crimes, created the structured MAFIA→BEACH Episode, and explicitly wired/required the narrative in character-page-data.ts. Built artifact inspected: characters/confident-kitten-50951/index.html (12,928 bytes) contains the new Cast heading, Petty Crimes, both receipt IDs and the two-round line; episodes/confident-kitten-mafia-beach-2021/index.html (11,978 bytes) exists and contains both receipt IDs and the Episode title. No image content was inferred; no pronouns, stable account-ID merge, MADE BY, CAPTURED BY or FEATURING credit was added. The displayed handle remains the displayed handle. GitHub Pages deploy log confirms preview=false and pages_build_version exactly matches reader commit."
   }
 ]
