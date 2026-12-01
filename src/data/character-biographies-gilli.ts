@@ -45,6 +45,14 @@ export const gilliNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        period: "Photo Submissions",
+        title: "SHE CAN GET THE NEXT ROUND MOVING WITHOUT OWNING THE WHOLE ROOM",
+        paragraphs: [
+          "The Photoshoot rounds gave Gilli another place to do what she does best: make the next step obvious, then let people pile in. On June 1, 2021, she posted the first BEACH Example Photos image at 13:00. Anthos added two examples at 13:04, Anayss added one at 13:05, and Gilli opened submissions at 13:06. Six minutes from first reference to open door. Anayss came back with her own BEACH entry four days later, so the person helping stock the brief was also in the contestant line. Gilli did not have to own the whole production to get it moving; she started it, opened it, and let the others bring the pictures.",
+          "By August, the setup had become a shared preflight with Ren. Gilli posted an Example Photos pack on August 1 and Ren followed twenty-two seconds later; they repeated it on August 15, then Gilli opened POPSTAR the next morning. Ren had been posting the divider across the year, and Gilli kept meeting her there. It is practical work with just enough teamwork to make the contest feel ready before anybody says `go`."
+        ]
+      },
+      {
         period: "Late 2021",
         title: "THE JOB CAN SHRINK WITHOUT THE RELATIONSHIP SHRINKING",
         paragraphs: [
