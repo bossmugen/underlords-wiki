@@ -4032,3 +4032,38 @@ State recorded: 2026-12-01T13:49:16.745Z
 - Inventory remains **28/28 named candidate files** and **34/34 aggregate headings** dispositioned: **14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded**; **0** unrepresented file-level text-safe A/B in the classified set; **2 aggregate handoffs** (`site-candidates.md`, `site-candidates-hourly.md`) remain open; distinct accepted A/B remainder remains **unknown / not certified / not zero**.
 - Remaining dependencies: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` and `872535327926009928`; uninspected original media `835598011547516950` and `850373606083919892`; Type-X context `897041554089332737`; unresolved Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported media-maker/capturer/featured credits. Keep each blocked candidate separate; process any next text-safe candidate independently.
 - No miner consumed cursor advanced. The Photo family is **not exhausted** and is not marked consumed by this single scene repair.
+
+
+## Run 363 — BACKROOM Pass 29–31 Cast completion (2026-12-01)
+
+### Branch and intake review
+- Full MAIN miner census persisted before deep review: 30 matching branches (26 `archive-miner/*`, 4 `archive-miner-*`); 0 newly discovered and 0 advanced heads. Miner branches remain isolated; none were merged.
+- Primary source: `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read root checkpoint/manifest, Pass 29–31 checkpoints, site candidates, findings, receipts, and rabbit-hole guardrails. Cross-checked Pass 32–34 candidates against active Cast/dossier/Episode surfaces.
+- Anti-starvation/recovery checks: Daycare 2020–2026 checkpoint plus final 2026-09-22 10:02 checkpoint/findings/receipts/people/rabbit-holes/site-candidates and manifest; Club-Only 2021–2026 checkpoint; Club-Only 2020 checkpoint plus findings/receipts/people/rabbit-holes/site-candidates/open questions/manifest. No new safe A/B delta on those branches; existing handoffs remain with their assigned owners or source dependencies.
+
+### Reader changes
+- `src/data/character-biographies-anthos.ts`: added the Bee Movie script/callback to Anthos's existing September story; folded the pinned `Underlords Organisation Update` label set into her existing Tumbleweed-maintenance read.
+- `src/data/character-biographies-illien.ts`: folded the June Clash of Swords scheduling contribution and the `addicted players` → `obsessive` correction into existing practical-help/precision sections.
+- `src/data/integrator-episodes.ts`: cleaned the existing Bee Movie Episode logline; removed visible receipt IDs and the uninspected-trigger/audio caveat. The unresolved visual trigger stays in the dossier. No new Episode or duplicate dossier was created.
+- MAIN already carried the same scenes in `src/content/people/anthos.md` and `src/content/people/illien.md`; both current master blobs match live commit `72d6d85972b2f0b6edd0d3781c043da1da0eb4a0`. No MAIN reader edit was needed.
+
+### Exact candidate disposition
+- Pass 29 `site-candidates-pass-29.md#The Bee Movie script became a Sota-specific callback within six days`; receipts `756637602995503224`, `756637608200896617`, `756637634666823771`, `756637649938153505`, `756639925373239378`, `756639945078210611`, `758717478691274804`, `758717489743396904`. MAIN already had the person story; WIKI Cast and existing Episode logline are now complete.
+- Pass 30 `site-candidates-pass-30.md#Illien Clash of Swords schedule` plus Pass 31 `site-candidates-pass-31.md#Illien semantic QA`; receipts `721831213098205224` and `760571781034672170`. Both surfaces already had the claims in MAIN/dossier; WIKI Cast now carries them in Illien's existing character arc.
+- Pass 31 `site-candidates-pass-31.md#The Tumbleweed had a database, and Anthos was updating it`; receipts `760564322182103111`, `760564355162308609`. MAIN and WIKI Episode already had the index; WIKI Cast now explains Anthos's maintenance behavior without literalizing joke labels.
+- Pass 30 Suzi multitasking/healer material, Pass 31 Illien `alcoholic noodle` and Zoshaa `orb`, and Pass 32–34 Panda/Eos, Pride, Crystalia, Noether/Hami, Feli, and Hishiro material were already present on their active reader surfaces; no duplicate prose or Episodes added.
+- Pass 31 `silent but deadly` remains a tag with unknown reason; no personality claim was published. Feli↔Mugs Tumbleweed remains unresolved; the question is not treated as an answered relationship edge.
+
+### Verification
+- WIKI reader commit: `f6a939b3536bedaed41c53f4a250e7f7f1809aea`.
+- Reader commit Astro build run `46682636076`, job `142767922670`: **SUCCESS**, 670 HTML pages, built-site audit passed with 27,151 internal references.
+- Reader commit Pages run `46682636015`: build job `142767922148`, deploy job `142768358953`, report job `142768539864`: **SUCCESS**; `preview=false`; Pages build version exactly `f6a939b3536bedaed41c53f4a250e7f7f1809aea`.
+- Current live descendant `346a88526fb2a3c65a554814205d00ccbc21b4bd` also deployed successfully: build run `46683728804` / job `142771816022`; Pages run `46683728733` with build `142771817106`, deploy `142772231852`, report `142772411824`; `preview=false`; exact Pages version `346a88526fb2a3c65a554814205d00ccbc21b4bd`.
+- Current artifact `15508230367`, SHA-256 `732e400931737fefb85405d287df94e3e47def24a691a793b073bde6fde6e90e`, extracted and inspected. Built `characters/anthos/index.html`, `characters/illien/index.html`, and `episodes/bee-movie-sota-antennae-2020/index.html` contain the new copy; the Episode logline no longer exposes receipt IDs or the uninspected-trigger caveat.
+- MAIN's existing reader/live commit `72d6d85972b2f0b6edd0d3781c043da1da0eb4a0` was verified by Cloudflare production run `46676404286` / job `142745362534`, **SUCCESS** with exact live marker. The Anthos and Illien reader blobs match that live commit.
+
+### Remaining debt and consumption
+- BACKROOM remains `pending_publication`: 57/60 file-level handoffs dispositioned, 3 exact-media handoffs remain, and distinct accepted A/B remainder is `unknown_not_certified_not_zero`. This is not family exhaustion.
+- The stale Run 351 Ren/RV watermelon-curiosity note is already `integrated_verified` in the WIKI ledger and current Pages artifact; its Petty Crimes line is present. Inventory reconciliation is recorded on MAIN.
+- No miner `last_consumed_sha` advanced for BACKROOM or Daycare; both remain incomplete-baseline/recovery cursors. Club-Only 2021–2026 and 2020 HEADs already equal their consumed SHAs; no cursor change.
+- Daycare's Gilli voice-effect item remains delegated; Club-Only 2021–2026 target-room locality remains blocked; Club-Only 2020 still lacks split archive parts `.z02–.z07` and the inspectable Feli↔Mugs Tumbleweed artifact. No raw archives were re-mined.

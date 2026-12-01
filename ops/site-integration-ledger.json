@@ -6710,5 +6710,221 @@
     "runNumber": 362,
     "visible_route_delta": true,
     "note": "The Scary prompt, caption, and reaction count are grounded in the candidate receipts. The image remains uninspected; no composition, lighting, subject, maker, photographer, or featured-person claim was added. Eleven GhostDance reactions are not a result or ranking. MAIN already carried the person-first scene; WIKI uses a structured Episode and quote rather than mirroring MAIN prose. The Photo family remains pending_publication: two aggregate handoffs are open and the accepted A/B remainder is unknown_not_certified_not_zero."
+  },
+  {
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "main_reader_status": "already_reader_covered",
+    "main_live_commit": "72d6d85972b2f0b6edd0d3781c043da1da0eb4a0",
+    "main_production_run": 46676404286,
+    "main_production_job": 142745362534,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_commit": "f6a939b3536bedaed41c53f4a250e7f7f1809aea",
+    "wiki_reader_build_run": 46682636076,
+    "wiki_reader_build_job": 142767922670,
+    "wiki_reader_pages_run": 46682636015,
+    "wiki_reader_pages_build_job": 142767922148,
+    "wiki_reader_pages_deploy_job": 142768358953,
+    "wiki_reader_pages_report_job": 142768539864,
+    "wiki_deployed_commit": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_commit": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_build_run": 46683728804,
+    "wiki_current_live_build_job": 142771816022,
+    "wiki_current_live_pages_run": 46683728733,
+    "wiki_current_live_pages_build_job": 142771817106,
+    "wiki_current_live_deploy_job": 142772231852,
+    "wiki_current_live_report_job": 142772411824,
+    "wiki_current_live_build_version": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_artifact_id": 15508230367,
+    "wiki_current_live_artifact_digest": "sha256:732e400931737fefb85405d287df94e3e47def24a691a793b073bde6fde6e90e",
+    "wiki_current_live_preview": false,
+    "wiki_current_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_built_output_verified": true,
+    "verified_at": "2026-12-01T15:50:25Z",
+    "id": "backroom-pass29-bee-movie-anthos-cast-repair-run363",
+    "finding": "Anthos's Bee Movie script drop and six-day antenna callback are folded into her Cast biography; the existing Episode logline is cleaned of visible source/caveat prose.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-29.md#The Bee Movie script became a Sota-specific callback within six days",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-29.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-29.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-29.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-29.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-29.md"
+    ],
+    "source_receipt_ids": [
+      "756637602995503224",
+      "756637608200896617",
+      "756637634666823771",
+      "756637649938153505",
+      "756639925373239378",
+      "756639945078210611",
+      "758717478691274804",
+      "758717489743396904"
+    ],
+    "public_routes": [
+      "/characters/anthos/",
+      "/episodes/bee-movie-sota-antennae-2020/"
+    ],
+    "files": [
+      "src/data/character-biographies-anthos.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/anthos.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-anthos.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_built_output_paths": [
+      "characters/anthos/index.html",
+      "episodes/bee-movie-sota-antennae-2020/index.html"
+    ],
+    "notes": "MAIN already carried the scene in Anthos's person-first biography. WIKI already had the structured dossier claim and Episode; this closes the visible Cast-narrative gap and removes the Episode's source IDs/uninspected-trigger caveat from the public logline. The unresolved visual trigger remains backstage in the dossier; no claim that Sota read the script aloud. Sota is kept as the source-era name; no identity merge was inferred. Reader commit f6a939 was deployed directly; current live descendant 346a885 also contains the copy."
+  },
+  {
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "main_reader_status": "already_reader_covered",
+    "main_live_commit": "72d6d85972b2f0b6edd0d3781c043da1da0eb4a0",
+    "main_production_run": 46676404286,
+    "main_production_job": 142745362534,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_commit": "f6a939b3536bedaed41c53f4a250e7f7f1809aea",
+    "wiki_reader_build_run": 46682636076,
+    "wiki_reader_build_job": 142767922670,
+    "wiki_reader_pages_run": 46682636015,
+    "wiki_reader_pages_build_job": 142767922148,
+    "wiki_reader_pages_deploy_job": 142768358953,
+    "wiki_reader_pages_report_job": 142768539864,
+    "wiki_deployed_commit": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_commit": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_build_run": 46683728804,
+    "wiki_current_live_build_job": 142771816022,
+    "wiki_current_live_pages_run": 46683728733,
+    "wiki_current_live_pages_build_job": 142771817106,
+    "wiki_current_live_deploy_job": 142772231852,
+    "wiki_current_live_report_job": 142772411824,
+    "wiki_current_live_build_version": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_artifact_id": 15508230367,
+    "wiki_current_live_artifact_digest": "sha256:732e400931737fefb85405d287df94e3e47def24a691a793b073bde6fde6e90e",
+    "wiki_current_live_preview": false,
+    "wiki_current_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_built_output_verified": true,
+    "verified_at": "2026-12-01T15:50:25Z",
+    "id": "backroom-pass30-31-illien-practical-precision-cast-repair-run363",
+    "finding": "Illien's practical event-planning contribution and precise wording correction are folded into his existing Cast arc as one useful/precise behavioral read, not two report paragraphs.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-30.md#Illien Clash of Swords schedule; archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-31.md#Illien semantic QA",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-31.md"
+    ],
+    "source_receipt_ids": [
+      "721831213098205224",
+      "760571781034672170"
+    ],
+    "public_routes": [
+      "/characters/illien/"
+    ],
+    "files": [
+      "src/data/character-biographies-illien.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/illien.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-illien.ts"
+    ],
+    "wiki_built_output_paths": [
+      "characters/illien/index.html"
+    ],
+    "notes": "MAIN already carried the June Clash of Swords schedule credit and the `obsessive` correction. WIKI's structured Illien dossier already contained the supporting claims; this is a Cast-narrative completeness repair. The schedule and wording correction are folded into existing sections; no new Episode or duplicate dossier was created. Pass30 Suzi multitasking/healer material and Pass31 Illien `alcoholic noodle` were already represented and were not duplicated. Reader commit f6a939 was deployed directly; current live descendant 346a885 also contains the copy."
+  },
+  {
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "main_reader_status": "already_reader_covered",
+    "main_live_commit": "72d6d85972b2f0b6edd0d3781c043da1da0eb4a0",
+    "main_production_run": 46676404286,
+    "main_production_job": 142745362534,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_commit": "f6a939b3536bedaed41c53f4a250e7f7f1809aea",
+    "wiki_reader_build_run": 46682636076,
+    "wiki_reader_build_job": 142767922670,
+    "wiki_reader_pages_run": 46682636015,
+    "wiki_reader_pages_build_job": 142767922148,
+    "wiki_reader_pages_deploy_job": 142768358953,
+    "wiki_reader_pages_report_job": 142768539864,
+    "wiki_deployed_commit": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_commit": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_build_run": 46683728804,
+    "wiki_current_live_build_job": 142771816022,
+    "wiki_current_live_pages_run": 46683728733,
+    "wiki_current_live_pages_build_job": 142771817106,
+    "wiki_current_live_deploy_job": 142772231852,
+    "wiki_current_live_report_job": 142772411824,
+    "wiki_current_live_build_version": "346a88526fb2a3c65a554814205d00ccbc21b4bd",
+    "wiki_current_live_artifact_id": 15508230367,
+    "wiki_current_live_artifact_digest": "sha256:732e400931737fefb85405d287df94e3e47def24a691a793b073bde6fde6e90e",
+    "wiki_current_live_preview": false,
+    "wiki_current_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_built_output_verified": true,
+    "verified_at": "2026-12-01T15:50:25Z",
+    "id": "backroom-pass31-anthos-tumbleweed-index-cast-repair-run363",
+    "finding": "Anthos's pinned Underlords Organisation Update is folded into the existing Tumbleweed/maintenance section as a live social-joke index, not literal genealogy or relationship canon.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-31.md#The Tumbleweed had a database, and Anthos was updating it",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-31.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-31.md"
+    ],
+    "source_receipt_ids": [
+      "760564322182103111",
+      "760564355162308609"
+    ],
+    "public_routes": [
+      "/characters/anthos/"
+    ],
+    "files": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/anthos.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "wiki_built_output_paths": [
+      "characters/anthos/index.html"
+    ],
+    "notes": "MAIN already carried the pinned index and label set; WIKI's existing Tumbleweed Episode already represented the object. The Cast biography now folds in the mixed label list and Anthos's maintenance habit. Joke labels such as `wife???` and `boyfriend` are not asserted as literal relationships. `silent but deadly` is preserved only as an index label; its reason remains unresolved and is not treated as a personality trait. Reader commit f6a939 was deployed directly; current live descendant 346a885 also contains the copy."
   }
 ]
