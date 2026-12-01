@@ -8681,6 +8681,14 @@
     "wiki_reader_matches_live": false,
     "wiki_current_reader_blob_sha": "f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4",
     "wiki_live_contains_Daya_peer_read": false,
-    "wiki_current_contains_Daya_peer_read": true
+    "wiki_current_contains_Daya_peer_read": true,
+    "main_ledger_commit": "29f6ad8297a53097e2a49b06ed0830bf3951c4a8",
+    "main_ledger_status": "INTEGRATED",
+    "main_ledger_entries": 119,
+    "main_ledger_status_counts": {
+      "INTEGRATED": 113,
+      "WAITING": 1,
+      "WITHHELD": 5
+    }
   }
 ]
