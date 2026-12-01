@@ -11,7 +11,8 @@ export const pandaNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "HE WILL FILE HIMSELF IF NECESSARY",
         paragraphs: [
           "Panda and Eos turn the Wall into a two-person arms race where both sides understand the joke and Panda is somehow offended whenever Eos shows restraint. Eos posts two exhibits with `You asked for it`; Panda answers `FUCK`. Two days later Panda announces that even if he has to shame himself, he is getting Eos onto the Wall. Eos's answer is `im gonna strangle you`. By June Eos tells him he has been `sort of spared`, which produces `O MY GOD, WHY`, `DELETE THAT`, and a full scream before Eos quietly upgrades the situation to `this is war`.",
-          "The funny thing is that Panda is not claiming innocence. By July he admits he has said plenty that is Wall-worthy and identifies the real failure point: `eos is too vanilla to shame me`. In November he solves the staffing shortage himself — `self shaming, cause eos is too vanilla`. Panda's grievance is not that the court exists. It is that everybody should apparently prosecute with more commitment."
+          "The funny thing is that Panda is not claiming innocence. By July he admits he has said plenty that is Wall-worthy and identifies the real failure point: `eos is too vanilla to shame me`. In November he solves the staffing shortage himself — `self shaming, cause eos is too vanilla`. Panda's grievance is not that the court exists. It is that everybody should apparently prosecute with more commitment.",
+          "Six days later, the same argument has a softer counterpart. Panda's July 13 WALTZ entry is captioned `with my only @Eos`. He is still trying to get Eos onto the Wall, but when the prompt asks for a partner, Eos is the name he puts on the entry. Panda's affection tends to arrive with a running joke attached; the joke does not cancel the choice."
         ]
       },
       {
