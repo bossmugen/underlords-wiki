@@ -52,7 +52,8 @@ export const anthosNarrativeCharacterBios: Record<string, CharacterNarrative> = 
         period: "Petty Crimes",
         title: "Petty Crimes",
         paragraphs: [
-          "Pre-orders Rooks's printmaking output before class has produced anything: `do we get to see some of your amazing creations??`. Can be turned into a multi-person metaphysical incident and still interrupt the ontology meeting because she just discovered Apple playlists work in Discord. Has defended herself on the Wall with `i'm not smart enough to know how to spell it 😎`, which is an astonishing way to lose the case and the dignity appeal simultaneously."
+          "Pre-orders Rooks's printmaking output before class has produced anything: `do we get to see some of your amazing creations??`. Can be turned into a multi-person metaphysical incident and still interrupt the ontology meeting because she just discovered Apple playlists work in Discord. Has defended herself on the Wall with `i'm not smart enough to know how to spell it 😎`, which is an astonishing way to lose the case and the dignity appeal simultaneously.",
+          "Ansun once issued the 2020 performance review: Anthos's supposed `town crier` job had been reduced to `only crying and not spreading news`. The office was imaginary; the roast was not. It fits the room's habit of treating her phrasing as quotable enough to borrow and turn into a category."
         ]
       },
       {

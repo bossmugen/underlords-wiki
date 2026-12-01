@@ -74,7 +74,8 @@ export const ansunNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "The fake-jurisprudence register has range. `Tae said \"fuck\" July 12 2021` becomes a timestamped Wall case because it was allegedly directed at Ansun. Ants become another old file worth asking Ren about. And when the Wall tries to make *him* the exhibit, he simply calls it fame until everyone else has to live inside his version of the story.",
           "Human countdown timer takes art theory personally: Sou can go from `10 minutes till Yakuza! Team Up!` to turning an art lecture into a `human touch` / `masterpiece 👀` line in ordinary chat. Time management and making the room worse are apparently compatible skill sets.",
           "He has also personally described the teasing workflow as `I like seeing you cry` followed, in the very same sentence, by `pat pat ill stop bullying you`. The prosecution keeps quoting the first clause. Sou keeps behaving like the second clause is why he should be released on his own recognizance.",
-          "Runs the daycare. Also runs the bot torture bracket. Apparently the same résumé supports both."
+          "Runs the daycare. Also runs the bot torture bracket. Apparently the same résumé supports both.",
+          "Autumn comes with a menu, apparently. On September 6, 2020, Sou wrote `since its fall now, im craving festival food`; Mugs answered `Bbqqqq` 0.519 seconds later. No one needed a calendar reminder after that. Fall had been announced."
         ]
       }
     ],
