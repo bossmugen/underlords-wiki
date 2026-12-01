@@ -7546,5 +7546,126 @@
     "romanceInferred": false,
     "formalRoleInferred": false,
     "note": "WIKI-only Cast route recovery. MAIN src/content/people/bishopthaguru.md was already a person-first biography, so no duplicate MAIN prose was added. WIKI already had dossier-snapshots/bishopthaguru.md and the teaching-tofu-to-waltz Episode, but Bishop was absent from allCharacters and therefore had no generated Cast page. The new route now exposes the existing dossier/Episode and a distinct Bishop-side narrative; Tofu's existing Cast story remains her side of the exchange. The Wall/feds/file bit remains banter, the WALTZ caption is not treated as romance, and the archive-cast label is descriptive rather than a formal UL appointment. The image/attachment remains uninspected: no image description or MADE BY/CAPTURED BY/FEATURING credit. Photo family remains open: two aggregate handoffs, three source/provenance holds, one superseded item, and an uncertified accepted A/B remainder. Current live descendant fc0915 also includes concurrent Ren/Tae Cast corrections, preserved rather than overwritten."
+  },
+  {
+    "id": "aug-run26-tae-lobby-gabu-cast-fold-run369",
+    "family": "AUGUST_REUNION",
+    "classification": "person_first_cast_narrative_completion_and_episode_copy_repair",
+    "finding": "Tae's 2020 Lobby doorway and 2021 one-afternoon Gabu decree were already visible on MAIN and in the WIKI structured dossier/Episode, but absent from the active WIKI Cast narrative. Folded both into Tae's existing Room use and Running Gags / Wall biography sections; rewrote the existing Episode logline in the site's voice and made Tae's Cast route select the active Run410 narrative. MAIN needed only a visible archive-caveat cleanup.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-27-run26-site-candidates.md",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-27-run26-site-candidates.md",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-27-run26-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-27-run26-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-27-run26-receipts.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-27-run26-rabbit-holes.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/open-questions.md"
+    ],
+    "source_receipt_ids": [
+      "748497639779336292",
+      "748498799932211300",
+      "795297769337782282",
+      "795297793861615646",
+      "795317429869084702",
+      "795317452141494272",
+      "758682111749783592",
+      "758682194830295040",
+      "758682245657001994",
+      "758689044313145364",
+      "758689999310422057",
+      "912585110304460851",
+      "912585981268480091",
+      "912585110061203486"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/tae/",
+      "/episodes/always-vote-out-gabu"
+    ],
+    "files": [
+      "src/data/character-biographies-tae.ts",
+      "src/data/character-biographies-run410.ts",
+      "src/data/character-page-data.ts",
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-tae-run455.ts"
+    ],
+    "main_reader_status": "existing_person_first_bio_verified_copy_cleanup",
+    "main_reader_paths": [
+      "src/content/people/tae.md"
+    ],
+    "main_reader_commit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "main_workflow_run": 46706010708,
+    "main_workflow_job": 142852214659,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_status": "integrated_verified_person_first_cast_narrative_repair",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-tae.ts",
+      "src/data/character-biographies-run410.ts",
+      "src/data/character-page-data.ts",
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-tae-run455.ts"
+    ],
+    "wiki_reader_commits": [
+      "53c228a768a51738430bd8910c787ee975dbb6af",
+      "8cbd37113b72d3cf7097e931e9e476f5af5dae8f",
+      "fc0915a643b8bca9e0c27cfa2b3f853930b9e13e"
+    ],
+    "wiki_reader_commit": "fc0915a643b8bca9e0c27cfa2b3f853930b9e13e",
+    "wiki_build_run": 46707353771,
+    "wiki_build_job": 142857046440,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46707353652,
+    "wiki_pages_jobs": [
+      142857046881,
+      142857417242,
+      142857590912
+    ],
+    "wiki_pages_deploy_status": "success",
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15520240870,
+    "wiki_pages_artifact_sha256": "sha256:2472bb7b315504f6331ec2ca0ac0273d88d49a57215b616ac286ef2dbf7c10dd",
+    "wiki_pages_build_version": "fc0915a643b8bca9e0c27cfa2b3f853930b9e13e",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/tae/index.html",
+      "episodes/index.html",
+      "episodes/always-vote-out-gabu/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Tae's Lobby introduction is almost comically brief",
+      "January 3, 2021 is Tae at her most economical",
+      "Always Vote Out Gabu",
+      "about seventy-eight minutes later returns with `Gabu` → `Go to jail`"
+    ],
+    "wiki_live_commit": "cbc047cd898aed5e40f1a8767950b3e25530bcb2",
+    "wiki_live_build_run": 46707836081,
+    "wiki_live_pages_run": 46707836134,
+    "wiki_live_pages_artifact_id": 15518957005,
+    "wiki_live_pages_artifact_sha256": "sha256:d03315c51fc84a88aecbb480a2b0b068d4f24c69942d1fcfa922abf83a1a98fe",
+    "wiki_live_preview": false,
+    "wiki_live_verification": "success_exact_main_pages_deploy_and_artifact_inspection",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_built_output_current_live_verified": true,
+    "verifiedAt": "2026-12-01T17:51:36Z",
+    "source_blocked": [
+      {
+        "receipt_id": "795317429869084702",
+        "attachment_receipt_id": "795317452141494272",
+        "filename": "Screenshot_2021-01-03_at_15.47.00-77877c83931cbca8.png",
+        "reason": "Exact screenshot binary unavailable/uninspected; no visual description or creator/capturer/featured attribution."
+      },
+      {
+        "receipt_id": "912585110304460851",
+        "attachment_receipt_id": "912585110061203486",
+        "filename": "unknown-32-12-1-205310504c82cc4f.png",
+        "reason": "Nelph scam-warning image uninspected; text-only 2FA guidance is already reader-covered; no visual description or maker/capturer/featured attribution."
+      }
+    ],
+    "notes": "MAIN already carried the Lobby introduction, algebra question, Gabu decree and Nelph 2FA text; only the visible recurrence-search caveat was removed. WIKI dossier and the existing Always Vote Out Gabu Episode already held the structured facts, but the active Cast route lacked the Lobby doorway and Gabu scene. The first build artifact showed the base narrative still rendering, so the active Run410 Tae narrative was explicitly selected; the final live-descendant artifact confirms both scenes. No new Episode, no standing House Law, no promotion date, no first in-game admission, no media description or attribution. The exact image attachments remain separately source-blocked."
   }
 ]
