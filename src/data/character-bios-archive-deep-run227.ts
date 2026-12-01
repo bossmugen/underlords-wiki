@@ -7,8 +7,7 @@ export const run227ArchiveCharacterBios = {
       ...deepArchiveCharacterBios.rose.overview,
       "Rose's Wall fluency has a longer runway than the 2023 filing cluster alone. In August 2021 she reacts and then writes `I had a feeling this would happen`; by April 2023 the wording has become `I knew id get in here`, and two days later she is the one saying `Beat me to it` before posting two screenshot attachments herself. The unresolved exhibits stay unresolved. What changes across the surviving record is Rose's relationship to the machinery: prediction becomes certainty, then competitive participation.",
       "Core Rooms adds a different kind of follow-through. On May 9–10, 2023 Rose volunteers a QOTD list and submits twenty distinct prompts in three batches. Every one later appears in the live bot deck tagged `[QOTD FR ROSE]` between September 2023 and January 2024. When a two-part book question is served out of order, Rose later supplies the missing setup and says `Had to search my word document`. The searchable dossier therefore keeps two separate verbs: Rose supplied the source questions; the bot posted the live cards.",
-      "The same QOTD window gives Moon relationship texture without turning prompt-fiction into a real outing. Rose says her care language includes making somebody's favorite food or giving a personalized wanted gift. On May 22 Moon independently imagines Rose at a botanical garden with Moon bringing tea / treats; Rose independently imagines Moon in a botanical garden with Moon bringing tea / snacks and Rose bringing made-or-bought gifts. The overlap supports comfortable social imagination and a probable personalized-care lane, not romance, marriage, or a friendship ranking.",
-      "Not every social scene around Rose is a debate or a return. In August 2021, her POPSTAR caption gives Aizzy a place in the frame by name: `Posing with @Aizzy on the ferris wheel`. It is a small, specific moment of company; the caption is warm and concrete without asking for a grand relationship label."
+      "The same QOTD window gives Moon relationship texture without turning prompt-fiction into a real outing. Rose says her care language includes making somebody's favorite food or giving a personalized wanted gift. On May 22 Moon independently imagines Rose at a botanical garden with Moon bringing tea / treats; Rose independently imagines Moon in a botanical garden with Moon bringing tea / snacks and Rose bringing made-or-bought gifts. The overlap supports comfortable social imagination and a probable personalized-care lane, not romance, marriage, or a friendship ranking."
     ],
     history: [
       ...deepArchiveCharacterBios.rose.history,
@@ -46,11 +45,6 @@ export const run227ArchiveCharacterBios = {
     claims: [
       ...deepArchiveCharacterBios.rose.claims,
       {
-        text: "On August 17, 2021, Rose / DarkAsrai's POPSTAR caption named Aizzy as the person posing alongside her on the ferris wheel.",
-        evidence: "photo submissions",
-        date: "2021-08-17"
-      },
-      {
         text: "On August 19, 2021, Rose / DarkAsrai posted `:IllyiaShock:` and 15.791 seconds later wrote `I had a feeling this would happen` in the Wall.",
         evidence: "wall",
         date: "2021-08-19"
@@ -71,14 +65,13 @@ export const run227ArchiveCharacterBios = {
         date: "2023-05-04 → 2023-05-22"
       }
     ],
-    relatedPeople: [...new Set([...(deepArchiveCharacterBios.rose.relatedPeople ?? []), "moon", "aizzy"])],
+    relatedPeople: [...new Set([...(deepArchiveCharacterBios.rose.relatedPeople ?? []), "moon"])],
     canonNotes: [
       ...deepArchiveCharacterBios.rose.canonNotes,
       "The August 2021 `I had a feeling this would happen` line is an earliest recovered Wall self-awareness beat, not a proven origin. Its exact trigger / reply parent remains unresolved.",
       "Rose's April 5 screenshot attachments remain POSTED BY Rose only. The progression does not establish MADE BY, CAPTURED BY, FEATURING, the exact target, or the identity of the filer she says beat her to it.",
       "Rose supplied the twenty source questions; the bot posted the later live cards. `[QOTD FR ROSE]` is source attribution, while card footer / deck metadata is not automatically wording authorship. This contribution does not create a formal QOTD, Event Staff, archivist, or moderation title.",
-      "The Rose / Moon botanical-garden material is prompt-fiction. It supports a probable personalized-care lane and comfortable social imagination, not a real outing, actual gift exchange, romance, marriage, sex, or a closeness ranking.",
-      "The August 17, 2021 POPSTAR caption names Aizzy as a shared-pose companion only; it does not establish relationship status, image maker, capturer, or depicted-avatar identity."
+      "The Rose / Moon botanical-garden material is prompt-fiction. It supports a probable personalized-care lane and comfortable social imagination, not a real outing, actual gift exchange, romance, marriage, sex, or a closeness ranking."
     ]
   }
 };
