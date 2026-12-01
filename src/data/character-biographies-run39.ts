@@ -182,7 +182,17 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
   gabu: {
     ...gabu,
     sections: [
-      ...gabu.sections,
+      ...gabu.sections.map((section) =>
+        section.title === "Becoming part of the machinery"
+          ? {
+              ...section,
+              paragraphs: [
+                ...section.paragraphs,
+                "September 9, 2021 gives Gabu's front-door work a human face. When Ceen (then displayed as Cen) arrives, Gabu repeats the IGN/club/age prompt in her own voice: `Heeya @Cen uwu ign/club/age for role assignment plsss tks!`. Ceen supplies the requested fields, with `shy` in the club slot; Gabu then confirms the Discord role assignment and sends the server map. The exact role is never named. What matters is the handoff: the newcomer gets a map, a welcome, and a person on the other end of the form. Ceen returns the next month for NightLife and Scary, two consecutive Photoshoot rounds with no captions.",
+              ],
+            }
+          : section,
+      ),
       {
         period: "December 2024 – July 2025",
         title: "One last login, for the funny moments",
