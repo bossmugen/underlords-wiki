@@ -7069,7 +7069,10 @@
       "file_handoffs_remaining": 3
     },
     "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
-    "note": "WIKI-only Cast-narrative repair. MAIN's Gabu biography already carried the person-first scene and is live; no duplicate MAIN prose. The WIKI already had the structured gabu-sye-saber-photoshoot-closure-2021 Episode; no duplicate Episode or new dossier claim. The Cast bio now explains the collaboration and Gabu's test-before-production habit. September 20 scheduled close versus Sota's September 24 public close remains unexplained; no bot-failure or extension is inferred. BACKROOM remains open: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero, last_consumed_sha null."
+    "note": "WIKI-only Cast-narrative repair. MAIN's Gabu biography already carried the person-first scene and is live; no duplicate MAIN prose. The WIKI already had the structured gabu-sye-saber-photoshoot-closure-2021 Episode; no duplicate Episode or new dossier claim. The Cast bio now explains the collaboration and Gabu's test-before-production habit. September 20 scheduled close versus Sota's September 24 public close remains unexplained; no bot-failure or extension is inferred. BACKROOM remains open: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero, last_consumed_sha null.",
+    "files": [
+      "src/data/character-biographies-narrative.ts"
+    ]
   },
   {
     "id": "aug-run14-15-snow-vc-monch-cast-repair-run365",
