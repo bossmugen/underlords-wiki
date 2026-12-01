@@ -191,10 +191,84 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
     closing: [
       "Anayss's arc is one of orientation without omniscience. The surviving story starts with visible confusion and a person who says the map keeps winning. It develops through years of giving other people directions, recognizing returners, keeping event windows legible, carrying house procedure without sounding swallowed by it, and collaborating on the practical machinery that keeps UL usable. The current Underboss and Battle Leader titles name the institutional position. The biography explains the stranger, messier thing underneath: Anayss became someone the house repeatedly trusts to point at what happens next."
     ]
+  },
+  persephone: {
+    intro: [
+      "Persephone has a very particular order to her courage: the picture goes up, then the apology arrives. The handle has a heart in it; the Photoshoot entries come months apart, and the second one gets a softener after the fact.",
+      "When Mugs calls `persephone home` at the 2026 reunion, Persephone answers with hello, breakfast, and then the news that hunger has returned. No speech, no grand re-entry. Straight back to ordinary conversation."
+    ],
+    sections: [
+      {
+        title: "SHE POSTS FIRST, THEN APOLOGIZES",
+        paragraphs: [
+          "Persephone enters FLOWERS and FESTIVAL in separate Photo Submissions rounds. After the FESTIVAL picture is already posted, `my submission ^^ sorry if it’s not perfect lol` arrives seventeen seconds later. The apology does not prevent the contribution; it follows it. That is a more useful detail than turning one caption into a permanent insecurity label."
+        ]
+      },
+      {
+        title: "THE CALL HOME WORKS",
+        paragraphs: [
+          "At the reunion, Mugs' `persephone home` gets an answer. Persephone says hello, confirms breakfast, and then admits hunger has returned. The gap is years long; the exchange takes about one breath to become familiar again."
+        ]
+      }
+    ],
+    closing: [
+      "A heart in the handle, two submissions months apart, one apology after the upload, and a return that immediately gets to breakfast: Persephone's story is modest, but it has its own shape."
+    ]
+  },
+  sarabunny: {
+    intro: [
+      "SaraBunny arrives in the Lobby already naming Underlords as her club. After that, she uses the place for small, ordinary questions and practical heads-ups: photo limits, a stretch of lower activity, and the sort of everyday uncertainty people bring to a room they expect to answer.",
+      "Five years later, the reunion does not need a formal introduction. Mugs greets her as `BUNNY`; Sara answers the room as `my loves` and says she missed everybody."
+    ],
+    sections: [
+      {
+        title: "SHE ASKS THE SMALL QUESTIONS",
+        paragraphs: [
+          "Sara asks how many photos can go in, gives the room a heads-up before being less active, and later wonders whether saying `brr` when cold is weird. These are tiny exchanges, but they make her feel like a person using UL rather than a profile waiting to be filled in."
+        ]
+      },
+      {
+        title: "BUNNY IS ALREADY A RECOGNITION",
+        paragraphs: [
+          "At the 2026 reunion, Mugs and Rooks greet Sara as `BUNNY`, Gilli answers with `SARAAAAAA`, and Sara calls the room `my loves`. Sara says she missed everybody and had not talked to anyone in almost five years. The welcome and the return happen in the same breath."
+        ]
+      },
+      {
+        title: "PETTY CRIMES",
+        paragraphs: [
+          "The `brr` question belongs here: Sara was genuinely unsure whether saying it when cold was weird, so she asked UL. Tiny question, full room consultation."
+        ]
+      }
+    ],
+    closing: [
+      "Sara's style is low-ceremony and affectionate: ask the small question, tell people when you'll be quiet, then return with `my loves` before anybody needs to write a reunion speech."
+    ]
+  },
+  seth: {
+    intro: [
+      "Seth's first line has a memorable username: `代码_错误`. Seth gives it as the IGN, names Underlords as the club, and lets Mugen walk through the Discord setup. At the 2026 reunion, the animal question gets two answers: lynx and Siberian tiger."
+    ],
+    sections: [
+      {
+        title: "A VERY SPECIFIC INTRODUCTION",
+        paragraphs: [
+          "Seth checks in as `代码_错误` / seraph_000 and names Underlords as the club. Mugen handles the server welcome and orientation; there is no entrance speech beyond that."
+        ]
+      },
+      {
+        title: "PETTY CRIMES",
+        paragraphs: [
+          "Asked for an animal, Seth answers `Linx...Siberian tiger...`. Two excellent animals; no follow-up essay required."
+        ]
+      }
+    ],
+    closing: [
+      "The profile stays compact, but the answers are Seth's: a code-error handle and two large cats."
+    ]
   }
 };
 
-const requiredNarrativeBios = ["mugen", "gabu", "anayss"];
+const requiredNarrativeBios = ["mugen", "gabu", "anayss", "persephone", "sarabunny", "seth"];
 for (const id of requiredNarrativeBios) {
   if (!narrativeCharacterBios[id]) {
     throw new Error(`Priority character ${id} lost its chronological narrative biography.`);
