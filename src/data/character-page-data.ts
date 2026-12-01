@@ -13,6 +13,7 @@ import { lailaNarrativeCharacterBios } from "./character-biographies-laila";
 import { photoQuietProfilesNarrative } from "./character-biographies-photo-submissions-quiet-profiles";
 import { photoValantinaNarrative } from "./character-biographies-photo-valantina";
 import { bishopNarrativeCharacterBios } from "./character-biographies-bishopthaguru";
+import { run410NarrativeCharacterBios } from "./character-biographies-run410";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -37,6 +38,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...photoQuietProfilesNarrative,
   ...photoValantinaNarrative,
   ...bishopNarrativeCharacterBios,
+  tae: run410NarrativeCharacterBios.tae,
 };
 
 const richScore = (path: string): number => {
