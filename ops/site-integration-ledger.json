@@ -7820,5 +7820,88 @@
       "No formal officer appointment chronology is inferred from this scene."
     ],
     "notes": "Folded into the existing “SHE CAN RUN THE EVENT AND STILL BE THE PUNCHLINE” section. The thirty-six-second sequence—“Haii doraaaa, sorry”, exact rule, then “It’s oki if you post the Og pic without the sentence”—shows firm but repair-oriented moderation. Dora's later POPSTAR post is a return-to-participation callback; no image is described. MAIN already carried the fuller scene and the WIKI dossier already held structured claims. No new Episode or duplicate dossier."
+  },
+  {
+    "id": "aug-run04-nobu-restaurant-prequel-cast-fold-run371",
+    "status": "integrated_verified",
+    "classification": "person_first_biography_narrative_repair",
+    "main_production_run": 46706010708,
+    "main_production_job": 142852214659,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_build_run": 46711906578,
+    "wiki_build_job": 142873378750,
+    "wiki_build_status": "success",
+    "wiki_preview_status": "success",
+    "wiki_preview_target_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_pages_preview": false,
+    "wiki_pages_build_version": "fc473615046a14fd0d458cda195e4d2d3babd16a",
+    "wiki_verification": "success_exact_pages_build_version",
+    "verifiedAt": "2026-12-01T18:16:54.178Z",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run04-site-candidates.md#NOBU — THE RESTAURANT RETURN HAS A 2023 PREQUEL",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run04-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run04-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run04-receipts.md"
+    ],
+    "source_receipt_ids": [
+      "1089751560642383982",
+      "1089752458898702377",
+      "1089752468495282196",
+      "1089752471708110888"
+    ],
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "finding": "Nobu's March 26, 2023 Google-results screenshot for `Nobu near Brooklyn`, and WOO's stare / `nobu` / `why` response, are folded into the active WIKI Cast receipt-machine narrative.",
+    "files": [
+      "src/data/character-biographies-nobu.ts"
+    ],
+    "publicRoutes": [
+      "/characters/nobu/"
+    ],
+    "main_reader_path": "src/content/people/nobu.md",
+    "main_reader_commit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "wiki_reader_path": "src/data/character-biographies-nobu.ts",
+    "wiki_reader_commit": "5020ab76498abffba1215c6a77f9ed6195bb6f86",
+    "candidate_hold": "The screenshot is POSTED BY Nobu; CAPTURED BY remains unresolved. Do not connect this exchange as a direct reply to the earlier NOBU/TRAITOR image or claim causal descent to Moon's 2026 restaurant line. Keep the earlier TRAITOR image sealed and undescribed. Run04's Gilli/Pebble subcandidate remains unresolved; this does not close the containing handoff.",
+    "notes": "MAIN src/content/people/nobu.md already contains the person-first restaurant callback; its blob is identical at current master and live production commit e544a7851328cbac0f3a8ce93d51180e7753b054. WIKI dossier-snapshots/nobu.md already held the structured claim, but the active Cast narrative did not. Added the scene to Nobu's existing 'The receipt machine is allowed to be wrong' section; no new Episode or duplicate dossier. WIKI direct Nobu build 46711007315 passed; its Pages status succeeded before the subsequent Mugen commit. Current live descendant fc473615046a14fd0d458cda195e4d2d3babd16a contains this paragraph and Mugen's Cast repair; build 46711906578/job 142873378750 passed (670 pages; built-site audit 670 HTML files / 27,151 internal references), and the exact descendant has wiki-preview SUCCESS at the production Pages URL. The separate Pages workflow run ID is not exposed by the status response."
+  },
+  {
+    "id": "main-hq-mugen-sye-plutonian-peer-language-run85",
+    "status": "integrated_verified",
+    "classification": "person_first_biography_narrative_repair",
+    "main_production_run": 46706010708,
+    "main_production_job": 142852214659,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_build_run": 46711906578,
+    "wiki_build_job": 142873378750,
+    "wiki_build_status": "success",
+    "wiki_preview_status": "success",
+    "wiki_preview_target_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_pages_preview": false,
+    "wiki_pages_build_version": "fc473615046a14fd0d458cda195e4d2d3babd16a",
+    "wiki_verification": "success_exact_pages_build_version",
+    "verifiedAt": "2026-12-01T18:16:54.178Z",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md#Mugen + Sye — peer-carried `Plutonian`",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md"
+    ],
+    "source_receipt_ids": [],
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "finding": "The January 11, 2024 Main HQ birthday line in which Sye calls Mugen `AMAZONG SWEET PLUTONIAN` is folded into Mugen's active WIKI Cast narrative as affectionate peer-use of her own Plutonian self-description.",
+    "files": [
+      "src/data/character-biographies-mugen.ts"
+    ],
+    "publicRoutes": [
+      "/characters/mugen/"
+    ],
+    "main_reader_path": "src/content/people/mugen.md",
+    "main_reader_commit": "49c95ce6293b019946651ae59fc91acb58565171",
+    "wiki_reader_path": "src/data/character-biographies-mugen.ts",
+    "wiki_reader_commit": "1f4847230f197b633c838231544c1caa9a3d3faf",
+    "candidate_hold": "The miner handoff preserves speaker, date, room and exact wording but not the exact message ID; no ID is invented. The quote remains SAID BY Sye, not Mugen self-description. It is not a formal title or romance claim.",
+    "notes": "MAIN src/content/people/mugen.md already contains the person-first scene and its blob matches the current live production commit e544a7851328cbac0f3a8ce93d51180e7753b054. WIKI dossier-snapshots/mugen.md already held the structured claim, but the active Cast narrative did not. Added one sentence to the existing 'She tries one clean emotion and everybody panics' section; no new Episode or duplicate dossier. The source candidate's exact message ID remains unavailable; speaker/date/room/wording are preserved, and the line is published without inventing an ID. Direct WIKI commit 1f4847230f197b633c838231544c1caa9a3d3faf had build 46711816681 success, but its Pages run 46711816686 was cancelled by the concurrent Anthos commit fc473615046a14fd0d458cda195e4d2d3babd16a. The current descendant contains the Cast repair; build 46711906578/job 142873378750 passed (670 pages; built-site audit 670 HTML files / 27,151 internal references), and wiki-preview SUCCESS confirms the production Pages URL."
   }
 ]
