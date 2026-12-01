@@ -8044,7 +8044,7 @@
   },
   {
     "id": "backroom-pass49-mugen-cast-corpse-inc-run374",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
     "finding": "Mugen's WIKI Cast story now connects her intimidating Boss reputation to the room's familiar lost-corpse joke: Gabu remembers the day, Ren names it Corpse.Inc, and Mugen is allowed to be both Boss and missing item. The full episode remains the canonical scene owner.",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-49.md#Corpse.Inc",
@@ -8079,7 +8079,7 @@
       "src/data/character-biographies-run413.ts",
       "src/data/dossier-snapshots/mugen.md"
     ],
-    "wikiBuildStatus": "pending",
+    "wikiBuildStatus": "success",
     "publicRoutes": [
       "/characters/mugen/",
       "/episodes/corpse-inc-mugs-lost-body-2021/"
@@ -8093,6 +8093,43 @@
       "src/data/character-biographies-run413.ts",
       "src/data/dossier-snapshots/mugen.md"
     ],
-    "note": "MAIN already carries the person-first Mugen callback and Corpse.Inc lore owner; WIKI already has the structured Corpse.Inc Episode. This repairs the missing active Cast paragraph and adds a structured dossier pointer to the existing Episode. No new Episode, no second full event retelling, no claim about the original incident date or exact game mechanic. Pride's separately remembered lost-body story remains distinct. BACKROOM stays open: 57/60 file-level handoffs are dispositioned, three exact-media holds remain, and the distinct accepted A/B remainder is not certified as zero."
+    "note": "MAIN already carries the person-first Mugen callback and Corpse.Inc lore owner; WIKI already has the structured Corpse.Inc Episode. This repairs the missing active Cast paragraph and adds a structured dossier pointer to the existing Episode. No new Episode, no second full event retelling, no claim about the original incident date or exact game mechanic. Pride's separately remembered lost-body story remains distinct. BACKROOM stays open: 57/60 file-level handoffs are dispositioned, three exact-media holds remain, and the distinct accepted A/B remainder is not certified as zero. First Build/Pages attempt failed before Astro compilation because npm install returned ETARGET for @astrojs/runtime@^0.1.3; retry attempt 2 succeeded without content changes. Build generated 670 pages and passed the built-site audit (27,151 internal references). Pages build/deploy/report all succeeded for the exact reader commit; status target is the production GitHub Pages URL. No direct live HTML fetch was available, so verification is based on exact-commit Actions build, built-route generation/audit, and successful Pages deployment.",
+    "wikiReaderCommit": "54b5d6b5b839827ff548e199e1b0a9823ff8c437",
+    "wikiBuildRun": 46719729162,
+    "wikiBuildAttempt": 2,
+    "wikiBuildJob": 142901992505,
+    "wikiBuildPages": 670,
+    "wikiBuiltSiteAudit": "passed_670_html_files_27151_internal_references",
+    "wikiPagesRun": 46719729205,
+    "wikiPagesAttempt": 2,
+    "wikiPagesBuildJob": 142902047566,
+    "wikiPagesDeployJob": 142902363205,
+    "wikiPagesReportJob": 142902629342,
+    "wikiPagesBuildVersion": "54b5d6b5b839827ff548e199e1b0a9823ff8c437",
+    "wikiPagesArtifactId": 15524958081,
+    "wikiPagesArtifactSha256": "6d19f11ca90b5aa367400944de7397746db0c7f3dc483475385b2708de688cec",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/mugen/index.html",
+      "episodes/corpse-inc-mugs-lost-body-2021/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "the first day of corpse.Inc",
+      "Amber alert LOSE CORPSE",
+      "Mugen could be the Boss and the missing item"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "wikiLiveStatus": "success_exact_commit_github_pages_deployment",
+    "wikiInitialBuildRun": 46719729162,
+    "wikiInitialBuildAttempt": 1,
+    "wikiInitialBuildConclusion": "failure",
+    "wikiInitialBuildFailure": "npm install failed with ETARGET: No matching version found for @astrojs/runtime@^0.1.3. Retry attempt 2 succeeded without content changes.",
+    "wikiInitialPagesRun": 46719729205,
+    "wikiInitialPagesAttempt": 1,
+    "wikiInitialPagesConclusion": "failure",
+    "wikiInitialPagesFailure": "npm install failed with the same transient ETARGET dependency-resolution error; retry attempt 2 built and deployed successfully.",
+    "verifiedAt": "2026-12-01T18:54:34.978Z",
+    "wikiFinalMetadataPending": true
   }
 ]
