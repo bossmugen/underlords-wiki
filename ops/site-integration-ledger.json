@@ -494,8 +494,8 @@
   },
   {
     "id": "photo-ren-seven-date-example-photos-main-bio-run205",
-    "finding": "Ren's recurring Example Photos contribution is now fully represented in the MAIN person biography across seven 2021 rounds; WIKI already had the full seven-date Cast treatment and August Gilli/Ren Episode.",
-    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Ren quietly becomes one of the people keeping the visual brief alive; cross-checked against current WIKI Cast dossier",
+    "finding": "Ren's recurring 2021 Example Photos contribution is represented in the MAIN biography and the WIKI person-first Cast narrative across seven rounds; WIKI keeps the structured dossier claim and August Gilli/Ren Episode as separate reference surfaces.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Ren quietly becomes one of the people keeping the visual brief alive; cross-checked against current WIKI Cast dossier; corroborated by archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-12.md",
     "source_receipt_ids": [
       "796493388856688670",
       "810917283755982878",
@@ -508,15 +508,18 @@
       "876519248116219915",
       "876863548733679695"
     ],
-    "status": "integrated",
-    "integratedDate": "2026-11-29",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/people/ren/",
       "/characters/ren",
       "/episodes/gilli-ren-august-example-photos-2021"
     ],
-    "files": [],
+    "files": [
+      "src/data/character-biographies-ren.ts",
+      "src/data/dossier-snapshots/ren.md"
+    ],
     "main_reader_status": "integrated_verified",
     "main_reader_path": "src/content/people/ren.md",
     "main_reader_commit": "f71cabcb0e6c197bb1cb5d67d86114c8fd8cf4d8",
@@ -528,18 +531,19 @@
     "main_build_pages": 303,
     "main_internal_links_verified": 10401,
     "main_public_person_bodies_verified": 130,
-    "wiki_reader_status": "existing_seven_date_cast_dossier_and_august_episode_verified_no_reader_change",
+    "wiki_reader_status": "integrated_verified_person_first_cast_narrative",
     "wiki_reader_paths_checked": [
+      "src/data/character-biographies-ren.ts",
       "src/data/dossier-snapshots/ren.md",
       "src/data/integrator-episodes.ts#gilli-ren-august-example-photos-2021"
     ],
-    "wiki_dossier_reader_commit": "3349abd1f307baa9e65bfda704d87f1882e0cc99",
-    "wiki_current_main_head": "f7ceef71332d586097f6b8978d3617fe2a617ef6",
-    "wiki_build_run": 46261223084,
-    "wiki_pages_run": 46261223066,
-    "wiki_pages_build_version": "33b7b5d784dc890f97f88ef99f60d6f06f083741",
+    "wiki_dossier_reader_commit": "4049d6baf7b54ebe64e7cddcf6f16a793cc3bad8",
+    "wiki_current_main_head": "1ce2934e545cb38161d9d2b44a9763f981e53fde",
+    "wiki_build_run": 46585102749,
+    "wiki_pages_run": 46585102794,
+    "wiki_pages_build_version": "4049d6baf7b54ebe64e7cddcf6f16a793cc3bad8",
     "verifiedAt": "2026-11-29T12:18:15Z",
-    "note": "MAIN previously mentioned only the August 1/15 pair. The existing paragraph now includes all seven dates: Jan 6, Feb 15, Apr 18, May 10, Jul 4, Aug 1, and Aug 15. WIKI already carried the seven-date chronology in its person-shaped Cast dossier and the August paired setup as a separate Episode, so no WIKI reader prose was duplicated. Shared event setup remains distributed; no formal office or image maker/capturer/featured-person credit is inferred.",
+    "note": "MAIN src/content/people/ren.md already carries the seven-date story. The prior WIKI dossier claim and Gilli/Ren Episode existed, but the visible person-first Cast narrative omitted the recurring reference work; this repair folds it into character-biographies-ren.ts in distinct WIKI prose and aligns the dossier claim's date span. Backroom Pass12 is a corroborating derivative handoff, not a second evidence family. No new Episode, no formal visual office, and no MADE BY / CAPTURED BY / FEATURING upgrade. Current production Pages version 1ce2934 is a successful descendant build; its artifact contains the updated Ren page.",
     "wiki_ledger_commit": "4a6bf4a4bec48f2465021bcd416d04b3adac45da",
     "wiki_ledger_build_run": 46261914451,
     "wiki_ledger_build_job": 141343287368,
@@ -557,11 +561,11 @@
     ],
     "wiki_state_pages_build_version": "068f992eaf2bd1f98804d72de78888bc6efabbcd",
     "wiki_state_verification": "success_exact_pages_build_version",
-    "wiki_current_build_run": 46262868820,
-    "wiki_current_pages_run": 46262868817,
-    "wiki_current_pages_build_version": "f7ceef71332d586097f6b8978d3617fe2a617ef6",
-    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
-    "wiki_verified_at": "2026-11-29T12:34:16Z",
+    "wiki_current_build_run": 46585485671,
+    "wiki_current_pages_run": 46585485666,
+    "wiki_current_pages_build_version": "1ce2934e545cb38161d9d2b44a9763f981e53fde",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/ren/",
+    "wiki_verified_at": "2026-12-01T05:53:55.496Z",
     "wiki_ledger_pages_jobs": [
       141343381357,
       141343478793
@@ -598,7 +602,30 @@
     "main_reader_followup_internal_links_verified": 10401,
     "main_reader_followup_public_person_bodies_verified": 130,
     "main_reader_followup_live_url": "https://underlords.pages.dev/people/ren/",
-    "wiki_current_main_head_before_ledger_final_update": "46e5ae8f5dfb6899212f3958c78e1a592039b3af"
+    "wiki_current_main_head_before_ledger_final_update": "46e5ae8f5dfb6899212f3958c78e1a592039b3af",
+    "wiki_reader_commit": "4049d6baf7b54ebe64e7cddcf6f16a793cc3bad8",
+    "wiki_build_job": 142428954723,
+    "wiki_build_status": "success",
+    "wiki_pages_deploy_job": 142429218467,
+    "wiki_pages_report_job": 142429316591,
+    "wiki_pages_artifact_id": 15456278499,
+    "wiki_pages_preview": false,
+    "wiki_current_build_job": 142430227947,
+    "wiki_current_pages_deploy_job": 142430392459,
+    "wiki_current_pages_report_job": 142430494247,
+    "wiki_current_pages_artifact_id": 15456019714,
+    "wiki_current_pages_preview": false,
+    "wiki_current_built_output_verified": true,
+    "wiki_current_built_character_pages": 226,
+    "wiki_current_built_episode_pages": 416,
+    "wiki_current_built_output_checks": [
+      "characters/ren/index.html contains seven-date Example Photos narrative",
+      "January/February Anthos divider timing retained",
+      "shared Gilli/Anthos/Anayss reference lane retained",
+      "no formal visual-director role inferred",
+      "existing spelling Kahoot narrative retained",
+      "dossier date span January 6–August 15, 2021 present"
+    ]
   },
   {
     "id": "main-hq-rummy-charcoal-pancake-hearing-run209",
