@@ -29,7 +29,6 @@ export function applyRun1629PhotoSubmissionsDora(
       {
         name: "Lapis",
         note: "Two days after Dora names KuroAren in her own WALTZ entry, Lapis names Dora as her partner in a separate entry. A second contest pairing, not a romance label.",
-        href: "/characters/lapis",
       },
       {
         name: "KuroAren",
