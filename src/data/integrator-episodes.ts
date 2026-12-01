@@ -1161,7 +1161,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2024",
     date: "January 3, 2024",
     kind: "Wall / mock crime-scene caption / screenshot unresolved",
-    logline: "Daya posted a screenshot with `walked into a crime being committed` (1192264322961911849), tagged RotiniLM and Snow 4.385 seconds later (1192264341353922710), then escalated to an `FBI OPEN UP` GIF (1192264651858247832). RotiniLM's only surfaced response was a Raja heart (1192264719986335834). The screenshot remains uninspected: the alleged offense is unknown, and no action or reply is assigned to Snow. The text alone gives Daya the whole bit—witness, suspects, federal response—while Rotini supplies a heart instead of a statement.",
+    logline: "Daya posted a screenshot with `walked into a crime being committed` (1192264322961911849), tagged RotiniLM and Snow 4.385 seconds later (1192264341353922710), then escalated to an `FBI OPEN UP` GIF (1192264651858247832). RotiniLM's only surfaced contribution is a Raja heart reaction (1192264719986335834). The screenshot remains uninspected: the alleged offense is unknown, and no action or reply is assigned to Snow. The text alone gives Daya the whole bit—witness, suspects, federal response—while Rotini supplies a reaction instead of a statement.",
     cast: ["Daya", "RotiniLM", "Snow"]
   },
 
