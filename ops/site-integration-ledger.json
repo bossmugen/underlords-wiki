@@ -6332,5 +6332,77 @@
       "Artifact 15493492474 inspected: Snow/Ren pages contain the self-filing and Fountain-of-Youth story without archive-report caveats.",
       "Artifact 15493492474 inspected: Tofu/Suzi pages contain their person-first watermelon verdict/defense; no video content is described."
     ]
+  },
+  {
+    "id": "photo-rose-festival-return-cross-branch-run356",
+    "family": "PHOTO_SUBMISSIONS",
+    "classification": "person_first_cast_history_fold_and_structured_dossier_claim",
+    "finding": "Rose's September 16, 2021 image-only FESTIVAL entry adds a second Photo Submissions appearance after her August POPSTAR caption named Aizzy on the ferris wheel; the attachment remains undescribed.",
+    "source": "archive-miner/birthdays-pr-vc-deep-2026-08-24-2325 · archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/media-2026-09-13-1008-darkasrai-festival-submission.md; timeline-2026-09-13-1008-darkasrai-rose-return.md",
+    "source_branch": "archive-miner/birthdays-pr-vc-deep-2026-08-24-2325",
+    "source_head": "e626131d172a6beaa297e68416403ae56abd20d8",
+    "source_files": [
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/checkpoint-2026-09-13-1008-darkasrai-rose-return.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/site-candidates-2026-09-04-1301-darkasrai.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/deep-findings-2026-09-04-1301-darkasrai-rose-return.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/deep-receipts-2026-09-04-1301-darkasrai-rose-return.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/media-2026-09-13-1008-darkasrai-festival-submission.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/timeline-2026-09-13-1008-darkasrai-rose-return.md"
+    ],
+    "source_candidate": "media-2026-09-13-1008-darkasrai-festival-submission.md + timeline-2026-09-13-1008-darkasrai-rose-return.md",
+    "source_receipt_ids": [
+      "888233833135226880",
+      "887986397166841906"
+    ],
+    "source_receipt_ids_note": "888233833135226880 is Rose's image-only post; 887986397166841906 is the announcement defining the September 13–20 FESTIVAL window.",
+    "source_receipt_conflicts": [],
+    "source_timestamp_notes": [
+      "2021-09-16 18:24:08 — Rose posts an image-only FESTIVAL entry; no caption.",
+      "The submission window is announced as September 13–20 in receipt 887986397166841906."
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/rose/"
+    ],
+    "files": [
+      "src/data/character-bios-archive.ts",
+      "src/data/dossier-snapshots/rose.md"
+    ],
+    "mainReaderPathsChanged": [
+      "src/content/people/rose.md",
+      "src/lib/rose-archive-receipts.ts"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_commit": "dfd204e2f7150a084190c4254bc1b809494107c0",
+    "main_live_commit": "dfd204e2f7150a084190c4254bc1b809494107c0",
+    "main_workflow_run": 46665112450,
+    "main_workflow_job": 142704819668,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://underlords.pages.dev/people/rose/",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-bios-archive.ts",
+      "src/data/dossier-snapshots/rose.md"
+    ],
+    "wiki_reader_commit": "5bc51c889bc462c202cc821b668e26b0447e0d8d",
+    "wiki_build_run": 46665118609,
+    "wiki_build_job": 142704842255,
+    "wiki_pages_run": 46665119208,
+    "wiki_pages_build_job": 142704845762,
+    "wiki_pages_deploy_job": 142705171394,
+    "wiki_pages_report_job": 142705337565,
+    "wiki_pages_build_version": "5bc51c889bc462c202cc821b668e26b0447e0d8d",
+    "wiki_pages_artifact_id": 15496905234,
+    "wiki_pages_artifact_digest": "sha256:f4114f4df6021a1564d2887e90290ede06024f1e9c9efaec3c04bf106b5b1694",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_html_path": "characters/rose/index.html",
+    "wiki_built_html_count": 668,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/rose/",
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "verifiedAt": "2026-12-01T14:15:24Z",
+    "notes": "MAIN uses a richer person-first story and a source receipt; WIKI uses a Cast-history fold and structured dossier claim. The existing Aizzy ferris-wheel Episode is retained; no standalone Episode was added. The September 16 attachment remains uninspected and is POSTED BY Rose only. This is one cross-branch Photo Submissions publication item, not a Birthday/PR/VC family takeover and not Photo-family closure."
   }
 ]

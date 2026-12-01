@@ -3938,3 +3938,14 @@ State recorded: 2026-12-01T13:16:32.623Z
 - **Consumption:** Main HQ and August miner `last_consumed_sha` values remain unchanged at their current heads; no consumed SHA advanced in Run355.
 
 State recorded: 2026-12-01T13:49:16.745Z
+
+
+## Run356 — 2026-12-01 — Rose / FESTIVAL Photo Submissions return
+
+- **Source branch:** archive-miner/birthdays-pr-vc-deep-2026-08-24-2325 at e626131d172a6beaa297e68416403ae56abd20d8; the integrator used only the Photo Submissions scene from this separate Birthday/PR/VC handoff. Other Birthday/PR/VC findings remain with their owner and its null consumption cursor is preserved.
+- **Receipts:** 888233833135226880 (Rose's image-only FESTIVAL post, September 16, 2021) and 887986397166841906 (September 13–20 submission-window announcement).
+- **WIKI reader paths:** src/data/character-bios-archive.ts folds the return into Rose's Cast history; src/data/dossier-snapshots/rose.md carries the structured dated claim and attribution boundary. Existing Aizzy ferris-wheel Episode retained; no standalone Episode created.
+- **MAIN counterpart:** src/content/people/rose.md + src/lib/rose-archive-receipts.ts, reader commit dfd204e2f7150a084190c4254bc1b809494107c0, Cloudflare run 46665112450 / job 142704819668 SUCCESS with exact live marker.
+- **WIKI reader commit:** 5bc51c889bc462c202cc821b668e26b0447e0d8d; Astro build 46665118609 / job 142704842255 SUCCESS (668 pages; 27,074 internal references). GitHub Pages run 46665119208, deploy job 142705171394, report job 142705337565 SUCCESS; preview=false; exact pages_build_version. Artifact 15496905234 (SHA-256 f4114f4df6021a1564d2887e90290ede06024f1e9c9efaec3c04bf106b5b1694) inspected; characters/rose/index.html contains the new Cast history and claim.
+- The attachment is uninspected; POSTED BY Rose only. No visual description, maker, capturer, editor, or featured-person credit.
+- Photo Submissions remains open: 28/28 named files and 34/34 headings dispositioned; 3 source/provenance holds, 1 superseded; 2 aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero.
