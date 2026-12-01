@@ -4695,5 +4695,163 @@
     "publicRoutes": [],
     "clearance": "PUBLIC",
     "note": "Only the visual-inspection subcandidate for confident_kitten_50951 is source-blocked. The text-only Mafia→Beach Cast/Episode is already integrated and verified in photo-confident-kitten-cast-episode-repair-run318. The exact receipt IDs have no corresponding binary paths in the current photo-miner branch tree (zero path matches), and the aggregate Visual rabbit handoff says transcript references are available but image bytes are not. Do not describe pixels or infer MADE BY / CAPTURED BY / FEATURING. This hold does not block other text-safe Photo candidates or the Photo family as a whole."
+  },
+  {
+    "id": "main-hq-daya-mugen-cycle-cast-fold-run326",
+    "family": "MAIN_HQ",
+    "finding": "Daya's October 26, 2022 three-beat description of Mugen's quick-outburst / nap / SCREM rhythm is folded into Daya's visible Cast biography as familiar peer humor.",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2110.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-2110.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-2110.md"
+    ],
+    "receipt_ids": [
+      "1034897408489947157",
+      "1034897442522546276",
+      "1034897502824050749",
+      "1034897586622058556"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/daya/"
+    ],
+    "files": [
+      "src/data/character-biographies-daya.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths_checked": [
+      "src/content/people/daya.md"
+    ],
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-daya.ts"
+    ],
+    "wiki_reader_commit": "d40b55d7b1b75d4e3ef1c394e02c696efd34c14a",
+    "wiki_build_run": 46574576732,
+    "wiki_build_job": 142393741520,
+    "wiki_pages_run": 46574576700,
+    "wiki_pages_deploy_job": 142393985041,
+    "wiki_pages_report_job": 142394090381,
+    "wiki_pages_build_version": "d40b55d7b1b75d4e3ef1c394e02c696efd34c14a",
+    "wiki_pages_artifact_id": 15450919564,
+    "wiki_pages_artifact_digest": "sha256:cb6346b6c17ab63bcfab531225393a0e769c8cca8ba1985b2550aca0810798ff",
+    "wiki_pages_preview": false,
+    "wiki_latest_live_commit": "3178a1edfba688654f9336faedaf7bcc5a99115a",
+    "wiki_latest_live_build_run": 46575476901,
+    "wiki_latest_live_pages_run": 46575476821,
+    "wiki_latest_live_pages_artifact_id": 15452163989,
+    "wiki_latest_live_pages_artifact_digest": "sha256:7e7fd6f3b6e86aba21bc5a02b4797e33a88c561d3db2ffa1907032a0412aeea5",
+    "verifiedAt": "2026-12-01T04:25:05Z",
+    "note": "WIKI-only Cast narrative repair: MAIN already carried the quote in Daya's person-first biography and WIKI's structured dossier already held the claim. The Wall screenshot remains uninspected; no image description or maker/capturer attribution was added. No Episode was created. A subsequent unrelated WIKI Photo/WALTZ commit 3178a1e also built and deployed preview=false; its artifact still contains this passage."
+  },
+  {
+    "id": "main-hq-oyasumi-tankhead94-front-door-cast-fold-run326",
+    "family": "MAIN_HQ",
+    "finding": "Oyasumi's early TankHead94 recognition, February Lobby self-identification, Officer-era progression, and May 2023 welcome are synthesized in the visible Cast biography as one front-door arc.",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2210.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-2210.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-2210.md"
+    ],
+    "receipt_ids": [
+      "935580241680805988",
+      "947022860793294858",
+      "1109752477378678894"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/oyasumi/"
+    ],
+    "files": [
+      "src/data/character-biographies-oyasumi.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths_checked": [
+      "src/content/people/oyasumi.md"
+    ],
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-oyasumi.ts"
+    ],
+    "wiki_reader_commit": "d40b55d7b1b75d4e3ef1c394e02c696efd34c14a",
+    "wiki_build_run": 46574576732,
+    "wiki_build_job": 142393741520,
+    "wiki_pages_run": 46574576700,
+    "wiki_pages_deploy_job": 142393985041,
+    "wiki_pages_report_job": 142394090381,
+    "wiki_pages_build_version": "d40b55d7b1b75d4e3ef1c394e02c696efd34c14a",
+    "wiki_pages_artifact_id": 15450919564,
+    "wiki_pages_artifact_digest": "sha256:cb6346b6c17ab63bcfab531225393a0e769c8cca8ba1985b2550aca0810798ff",
+    "wiki_pages_preview": false,
+    "wiki_latest_live_commit": "3178a1edfba688654f9336faedaf7bcc5a99115a",
+    "wiki_latest_live_build_run": 46575476901,
+    "wiki_latest_live_pages_run": 46575476821,
+    "wiki_latest_live_pages_artifact_id": 15452163989,
+    "wiki_latest_live_pages_artifact_digest": "sha256:7e7fd6f3b6e86aba21bc5a02b4797e33a88c561d3db2ffa1907032a0412aeea5",
+    "verifiedAt": "2026-12-01T04:25:05Z",
+    "note": "WIKI-only Cast narrative repair: MAIN already carried the pre-Lobby TankHead94 bridge and May 2023 welcome; WIKI's structured dossier already held both claims. The Cast story now joins them. The 2022 age field remains unpublished; no appointment chronology was inferred from export-time role arrays. A subsequent unrelated WIKI Photo/WALTZ commit 3178a1e also built and deployed preview=false; its artifact still contains this passage."
+  },
+  {
+    "id": "main-hq-kiro-ansun-affection-cast-fold-run326",
+    "family": "MAIN_HQ",
+    "finding": "Ansun's April 4, 2023 public `youre so unserious` affection is folded into Kiro's existing identity-play / Wall-defendant narrative rather than left as a detached receipt.",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2310.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-2310.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-2310.md"
+    ],
+    "receipt_ids": [
+      "1092195111401697411",
+      "1092195161611702312",
+      "1092195231094558930",
+      "1092939466261397607"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/kiro/"
+    ],
+    "files": [
+      "src/data/character-biographies-kiro.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths_checked": [
+      "src/content/people/kiro.md"
+    ],
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-kiro.ts"
+    ],
+    "wiki_reader_commit": "d40b55d7b1b75d4e3ef1c394e02c696efd34c14a",
+    "wiki_build_run": 46574576732,
+    "wiki_build_job": 142393741520,
+    "wiki_pages_run": 46574576700,
+    "wiki_pages_deploy_job": 142393985041,
+    "wiki_pages_report_job": 142394090381,
+    "wiki_pages_build_version": "d40b55d7b1b75d4e3ef1c394e02c696efd34c14a",
+    "wiki_pages_artifact_id": 15450919564,
+    "wiki_pages_artifact_digest": "sha256:cb6346b6c17ab63bcfab531225393a0e769c8cca8ba1985b2550aca0810798ff",
+    "wiki_pages_preview": false,
+    "wiki_latest_live_commit": "3178a1edfba688654f9336faedaf7bcc5a99115a",
+    "wiki_latest_live_build_run": 46575476901,
+    "wiki_latest_live_pages_run": 46575476821,
+    "wiki_latest_live_pages_artifact_id": 15452163989,
+    "wiki_latest_live_pages_artifact_digest": "sha256:7e7fd6f3b6e86aba21bc5a02b4797e33a88c561d3db2ffa1907032a0412aeea5",
+    "verifiedAt": "2026-12-01T04:25:05Z",
+    "note": "WIKI-only Cast narrative repair: MAIN already carried Ansun's line and WIKI's structured dossier already contained the public affection. The Cast biography now lets it interact with the `Who's kiro` routine. `I love you` remains ordinary affectionate peer language, not a romance claim; no Episode was created. A subsequent unrelated WIKI Photo/WALTZ commit 3178a1e also built and deployed preview=false; its artifact still contains this passage."
   }
 ]

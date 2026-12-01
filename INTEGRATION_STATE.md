@@ -3396,3 +3396,35 @@ The Run317 WIKI verification line above has been corrected: the exact build/depl
 - The visible HamitteY page's early Wichita/Flowers chronology remains in the existing dossier/receipt/Episode layer; no new Episode or duplicate Cast paragraph was needed.
 - Marked only the Confident Kitten visual-inspection subcandidate `people-index.md#confident_kitten_50951` as `source_blocked_uninspected` (receipts `835598011547516950`, `850373606083919892`). The text-only Mafia→Beach Cast/Episode remains integrated; the exact media binaries have no paths in the current photo-miner branch tree. No image pixels or media credits inferred.
 - Photo Submissions remains open: 28 named candidate files / 34 aggregate headings; 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B in the classified set; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. Exact unresolved dependencies remain in the aggregate row. No Photo consumed-SHA advance.
+
+---
+
+## Run326 — 2026-12-01 — Main HQ Cast narrative completion
+
+### Branch review and reconciliation
+- Full census: 138 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 missing, 0 newly discovered, 0 advanced. No miner branch merged.
+- Main HQ source branch: `archive-miner/main-hq-hourly` at HEAD / last-consumed `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Read its checkpoint first, then the 2026-08-26 21:10, 22:10, and 23:10 candidate/findings/receipt handoffs directly from the miner branch.
+- August Reunion: `archive-miner/aug-2026-living-ensemble-hourly` at HEAD / last-consumed `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Run28 Momo Anansa / Fire Legacy prehistory is already integrated; no duplicate. August Run28 is not a family close.
+- Anti-starvation: Daycare checkpoint read first at HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; final checkpoint says quarry exhausted at current source boundary. Gilli's paid voice-effect/effect-tool tinkering remains a B-level Petty Crimes candidate owned by the separate Daycare integrator; no publication or consumed-SHA advance. Its null-cursor merge-base baseline remains incomplete.
+
+### WIKI reader repairs
+- Daya: folded the Oct. 26, 2022 Mugen rhythm roast into the existing Wall-citizenship section. Receipts `1034897408489947157`, `1034897442522546276`, `1034897502824050749`, `1034897586622058556`. MAIN `src/content/people/daya.md` already carried the person-first scene; WIKI Cast had the structured claim but not the visible narrative.
+- Oyasumi: joined Mugen's Jan. 25 `Mr. *I don't use discord* @TankHead94`, Oyasumi's Feb. 25 self-ID / Bouncer complaint, the Jan. 2023 HQ Officer progression, and the May 21, 2023 Shinigami welcome into one front-door arc. Receipts `935580241680805988`, `947022860793294858`, `1109752477378678894`. MAIN already carried the person-first sequence; WIKI Cast was missing the early bridge and later welcome.
+- Kiro: folded Ansun's Apr. 4 `Hi kiro if you see this i love you youre so unserious` into Kiro's existing identity-play / Wall-defendant story. Receipts `1092195111401697411`, `1092195161611702312`, `1092195231094558930`, `1092939466261397607`. MAIN and the WIKI dossier already carried the line; the Cast narrative did not. No romance label and no new Episode.
+
+### Verification
+- WIKI reader commit: `d40b55d7b1b75d4e3ef1c394e02c696efd34c14a`.
+- Astro build run `46574576732`, job `142393741520`: SUCCESS; 664 pages built; `audit:built` passed for 664 HTML files / 26,917 internal references.
+- Pages run `46574576700`: build job `142393741552`, deploy job `142393985041`, report job `142394090381`; all SUCCESS; `preview=false`; exact `pages_build_version=d40b55d7b1b75d4e3ef1c394e02c696efd34c14a`; artifact `15450919564`, `sha256:cb6346b6c17ab63bcfab531225393a0e769c8cca8ba1985b2550aca0810798ff`.
+- A subsequent unrelated Photo/WALTZ Cast commit `3178a1edfba688654f9336faedaf7bcc5a99115a` also passed Build run `46575476901` and Pages run `46575476821` (deploy job `142396924591`, report `142397028271`); `preview=false`; exact `pages_build_version=3178a1edfba688654f9336faedaf7bcc5a99115a`; artifact `15452163989`, `sha256:7e7fd6f3b6e86aba21bc5a02b4797e33a88c561d3db2ffa1907032a0412aeea5`. The latest artifact also contains all three new Cast passages.
+- Built `characters/daya/index.html`, `characters/oyasumi/index.html`, and `characters/kiro/index.html` were inspected; all three new passages are present. The site graph audit passed with two existing orphan warnings (/characters/key and /characters/torr); existing dynamic/static character-route conflict warnings remain unrelated to these three pages.
+
+### Backlog and holds
+- Main HQ: Run324 had 12/47 file-level handoffs remaining; the consolidated inventory still showed a stale 15/47 from Run320. This run fully dispositioned the 21:10, 22:10, and 23:10 files, so current Main HQ remainder is **9/47 file-level handoffs**. Distinct accepted A/B remainder remains **unknown / not certified / not zero**.
+- August: **25/27 central inventory vs 26/27 branch-note** remains unresolved; Momo Run28 is already integrated. Do not mark the family exhausted.
+- Main HQ exact speaker-chain / message-ID gaps and raw HQ ZIP remain held. No media was described from uninspected attachments.
+- No miner `last_consumed_sha` advanced; Main HQ and August were already consumed through current HEADs. Daycare remains null because its full merge-base baseline is incomplete.
+
+### Surface split
+- MAIN reader prose was already present for all three scenes; no duplicate MAIN biography paragraphs were added.
+- WIKI repaired the visible Cast narratives only. The structured dossier claims already existed; no duplicate Episodes or identical MAIN prose were created.
