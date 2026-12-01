@@ -104,6 +104,8 @@ import * as run525Module from "./character-biographies-run525";
 import * as run530Module from "./character-biographies-run530";
 import * as run254BackroomVisitorsModule from "./character-biographies-run254-backroom-visitors";
 import * as photoCrystaliaModule from "./character-biographies-run257-photo-crystalia";
+import * as photoLenaTamikaModule from "./character-biographies-photo-submissions-lena-tamika";
+import { photoLenaTamikaBios } from "./character-bios-photo-submissions-lena-tamika";
 
 // Existing deep archive-backed bios remain valuable. If a finished long-form narrative
 // has not been written yet, turn the best current deep bio into narrative form rather
@@ -173,6 +175,7 @@ const finishedNarrativeModules = [
   run530Module,
   run254BackroomVisitorsModule,
   photoCrystaliaModule,
+  photoLenaTamikaModule,
 ] as const;
 
 const richBioSources: Array<Record<string, CharacterBio>> = [
@@ -202,6 +205,7 @@ const richBioSources: Array<Record<string, CharacterBio>> = [
   deepArchiveCharacterBios,
   archiveCharacterBios,
   extendedCharacterBios,
+  photoLenaTamikaBios,
 ].map((source) => source as Record<string, CharacterBio>);
 
 function isCharacterNarrative(value: unknown): value is CharacterNarrative {

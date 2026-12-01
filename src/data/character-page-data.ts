@@ -6,6 +6,7 @@ import { doraNarrativeCharacterBios } from "./character-biographies-dora";
 import { ansunNarrativeCharacterBios } from "./character-biographies-ansun";
 import { hishiroNarrativeCharacterBios } from "./character-biographies-hishiro";
 import { confidentKittenNarrativeCharacterBios } from "./character-biographies-confident-kitten";
+import { photoLenaTamikaNarrative } from "./character-biographies-photo-submissions-lena-tamika";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -23,6 +24,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...ansunNarrativeCharacterBios,
   ...hishiroNarrativeCharacterBios,
   ...confidentKittenNarrativeCharacterBios,
+  ...photoLenaTamikaNarrative,
 };
 
 const richScore = (path: string): number => {
@@ -97,13 +99,13 @@ const richRequired = new Set([
   "mugen", "gabu", "anayss", "ansun", "wolfphenix", "ritha",
   "scar", "dyingfox", "ryo", "dean", "tae", "zoshaa", "candy", "cele", "eos",
   "rich", "zyrcant", "woohyuk", "syv", "woosung", "beowulf",
-  "new", "aeshleen", "panda", "rose", "laila", "marsy", "hamittey", "crystalia", "miihi",
+  "new", "aeshleen", "panda", "rose", "laila", "marsy", "hamittey", "crystalia", "miihi", "lena", "tamika",
 ]);
 
 const narrativeRequired = new Set([
   "sye", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
   "hyaluna", "ritha", "suzimasu", "yumi", "key", "nelph", "kaede", "hishiro", "eos", "crystalia", "miihi", "qin-mu",
-  "dean", "gabu", "hamittey", "grimlee", "dora", "confident-kitten-50951", "kuroaren",
+  "dean", "gabu", "hamittey", "grimlee", "dora", "confident-kitten-50951", "kuroaren", "lena", "tamika",
 ]);
 
 export const resolveCharacterPageData = (character: Character) => {
