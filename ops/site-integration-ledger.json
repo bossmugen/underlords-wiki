@@ -8167,5 +8167,73 @@
       }
     ],
     "metadataVerifiedAt": "2026-12-01T18:56:41.316Z"
+  },
+  {
+    "id": "backroom-pass22-celeana-photoshoot-cast-fold-run377",
+    "family": "BACKROOM",
+    "status": "integrated_verified",
+    "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
+    "finding": "Cele's repeated 2021 Photoshoot participation and June 18 STALKER caption now sit in her WIKI Cast biography as a person-level creative habit, not a standalone event report. MAIN already carries the fuller scene; the WIKI dossier already held the structured seven-date claim.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-22.md#Celeana; checkpoint-pass-22.md; findings-pass-22.md; receipts-pass-22.md",
+    "sourceFiles": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-22.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-22.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-22.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-22.md",
+      "src/data/dossier-snapshots/cele.md"
+    ],
+    "sourceBranch": "archive-miner/backroom-deals-2026-08-24",
+    "sourceHead": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_receipt_ids": [
+      "808039373513293834",
+      "820150618211090442",
+      "834574613669347397",
+      "843665389116194866",
+      "851305802828742667",
+      "855555787966906388",
+      "896939140321533962"
+    ],
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/cele/"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/celeana.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/character-biographies-cele.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wikiReaderCommit": "f50580dd6433b16797d8bc25f6f241a57b236453",
+    "wikiBuildRun": 46727867436,
+    "wikiBuildJob": 142930763815,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46727867062,
+    "wikiPagesBuildJob": 142930875907,
+    "wikiPagesDeployJob": 142931241812,
+    "wikiPagesReportJob": 142931437320,
+    "wikiPagesBuildVersion": "f50580dd6433b16797d8bc25f6f241a57b236453",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15532805609,
+    "wikiPagesArtifactSha256": "ef90c58b1f7e66916efd5882ec17dbd9e712d76a144ebf024de17d49feda60ad",
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/cele/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "THE WALL GOT THE SCREAMS; PHOTOSHOOT GOT THE ENTRIES",
+      "just the daily tree climbing to spy on ppl✨👅✨",
+      "Same person, different department."
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/cele/",
+    "verifiedAt": "2026-12-01T19:35:39Z",
+    "familyRemainsOpen": true,
+    "files": [
+      "src/data/character-biographies-cele.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "note": "MAIN already carries the person-first Photoshoot/STALKER treatment in the public Celeana alias page. WIKI dossier already had the structured seven-date participation claim, but the visible Cast narrative omitted the recurring creative behavior. Folded it into Cele's existing Petty Crimes/person story and added `cele` to narrativeRequired so the Cast narrative is build-guarded. The June 18 attachment remains uninspected: no pixel description, target identification, or MADE BY/CAPTURED BY/FEATURING claim. No new Episode or Gallery entry. This is WIKI-only reader-completeness repair; BACKROOM remains open with an incomplete one-time baseline."
   }
 ]
