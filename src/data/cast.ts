@@ -67,6 +67,7 @@ import { applyRun1630PhotoSubmissionsKuroAren } from "./cast-run1630-photo-submi
 import { applyRun1631PhotoSubmissionsTamika } from "./cast-run1631-photo-submissions-tamika";
 import { applyRun1632BackroomShimoko } from "./cast-run1632-backroom-shimoko";
 import { applyRun1633Acoryuie } from "./cast-run1633-acoryuie";
+import { applyRun1634PhotoSubmissionsBishop } from "./cast-run1634-photo-submissions-bishop";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
@@ -137,6 +138,7 @@ applyRun1630PhotoSubmissionsKuroAren(allCharacters, previousGroups);
 applyRun1631PhotoSubmissionsTamika(allCharacters, previousGroups);
 applyRun1632BackroomShimoko(allCharacters, previousGroups);
 applyRun1633Acoryuie(allCharacters);
+applyRun1634PhotoSubmissionsBishop(allCharacters, previousGroups);
 
 export const castGroups = previousGroups;
 export const characterById = new Map(allCharacters.map((character) => [character.id, character]));
