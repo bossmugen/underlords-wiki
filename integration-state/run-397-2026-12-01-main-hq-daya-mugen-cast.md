@@ -30,3 +30,8 @@
 ## Exact reader/live comparison
 - MAIN current Mugen blob `ec3a328f3f2875782114f5e3973cf51e15abb411` matches the last verified production commit `dbd6d961a6820dcde321bb67412c110d06bdee61` (run `46741889003`).
 - WIKI current narrative blob `f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4` differs from last verified Pages commit `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95` / live blob `b31fd2dd93f9e340dfe071a4e31c8d6ad4c6e53f`. The deployed WIKI version does not yet contain the Daya paragraph.
+
+
+### Existing Anayss reader deployment debt — checked Run397
+- MAIN current `src/content/people/anayss.md` blob `1a766804cc5d4a60c788699068501f2ef492b0bc` differs from the last verified MAIN production blob `24542dd3999b82bf95678f8a48bb37bf7bf636bc` at commit `dbd6d961a6820dcde321bb67412c110d06bdee61`. The newer MAIN Anayss source is already integrated, but its exact production deployment is not verified; commit `7b4fd5998f201dea46b6fe20bff7c4b54a57ea6e` returned no combined status checks.
+- WIKI current `src/data/dossier-snapshots/anayss.md` blob `e8c2d6c254663b4455036525cb4a0169798406ba` differs from last verified Pages blob `688bb51b4c89f2529ed943e98e71911e729de952` at commit `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95`. Concurrent WIKI commit `a2e55a416b34f6e0ccb25efbf40b1fae75b302bc` has `wiki-build` / `wiki-preview` SUCCESS, but no exact Pages production artifact/deployment was exposed. This is pre-existing reader/deployment debt; Run397 did not duplicate Anayss prose.
