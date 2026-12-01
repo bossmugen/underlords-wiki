@@ -8877,7 +8877,7 @@
   {
     "id": "backroom-pass44-nhou-new-year-caption-cast-fold-run403",
     "family": "BACKROOM",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "finding": "Nhou's January 8, 2021 New Year Photoshoot caption — Dory's `Just keep swimming!`, `Happy New Year :>`, and seventeen cat10 reactions — is now folded into the existing WIKI Cast Photoshoot story. MAIN already carries the fuller person-first version; WIKI's structured dossier already held the claim, but the visible Cast narrative omitted the caption.",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-44.md#Nhou — before the poop and duck, Just keep swimming",
     "source_branch": "archive-miner/backroom-deals-2026-08-24",
@@ -8917,8 +8917,17 @@
     "wikiReaderPathsChanged": [
       "src/data/character-biographies-nhou.ts"
     ],
-    "wikiReaderCommit": "62040eda4900c12e1a651d4fafaeef223b0fa5a4",
+    "wikiReaderCommit": "e239e05cca58870b8215106e0fc329f1710e1e63",
     "wikiArtifactPath": "characters/nhou/index.html",
-    "notes": "WIKI-only Cast narrative-completeness repair. MAIN src/content/people/nhou.md already tells the New Year caption in Petty Crimes; its blob at current MAIN live commit 8c600c2663f318afaaf69ce09887fd671560a391 matches current master. WIKI src/data/dossier-snapshots/nhou.md already held the structured caption/reaction claim, but the visible Cast biography omitted it. Folded the line and reaction count into the existing January–July 2021 Photoshoot passage; no new Episode or duplicate dossier. Attachment 797101364571668490 remains visually uninspected; no image description or MADE BY/CAPTURED BY/FEATURING upgrade. Awaiting WIKI build and Pages production verification."
+    "notes": "WIKI-only Cast narrative-completeness repair. MAIN src/content/people/nhou.md already tells the Jan. 8 caption in Petty Crimes; its blob at current MAIN live commit 8c600c2663f318afaaf69ce09887fd671560a391 matches current master. WIKI src/data/dossier-snapshots/nhou.md already held the structured caption/reaction claim, but the visible Cast biography omitted it. Folded the exact Dory caption, Happy New Year :>, and seventeen cat10 reactions into the existing January–July 2021 Photoshoot passage; no new Episode or duplicate dossier. Final reader commit e239e05cca58870b8215106e0fc329f1710e1e63 passed wiki-build run 46772329701/job 143088783429 SUCCESS and wiki-preview SUCCESS on that exact commit (production target https://bossmugen.github.io/underlords-wiki/). An earlier preview attempt on reader commit 62040eda4900c12e1a651d4fafaeef223b0fa5a4 was cancelled during concurrent metadata pushes; its artifact 15553246768 was extracted and the built characters/nhou/index.html contained the caption, New Year line, seventeen cat10 reactions. Final preview artifact ID was not exposed. Attachment 797101364571668490 remains visually uninspected; no image description or MADE BY/CAPTURED BY/FEATURING upgrade.",
+    "wikiBuildRun": 46772329701,
+    "wikiBuildJob": 143088783429,
+    "wikiBuildStatus": "success",
+    "wikiPreviewStatus": "success",
+    "wikiPreviewTargetUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/nhou/",
+    "readerVerifiedAt": "2026-12-01T23:42:34Z",
+    "verifiedAt": "2026-12-01T23:42:34Z"
   }
 ]
