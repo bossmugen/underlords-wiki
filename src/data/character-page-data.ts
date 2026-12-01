@@ -100,14 +100,14 @@ const resolveFromModules = <T>(modules: Record<string, LooseModule>, id: string,
 };
 
 const richRequired = new Set([
-  "mugen", "gabu", "anayss", "ansun", "wolfphenix", "ritha",
+  "acoryuie", "mugen", "gabu", "anayss", "ansun", "wolfphenix", "ritha",
   "scar", "dyingfox", "ryo", "dean", "tae", "zoshaa", "candy", "cele", "eos",
   "rich", "zyrcant", "woohyuk", "syv", "woosung", "beowulf",
   "new", "aeshleen", "panda", "rose", "laila", "marsy", "hamittey", "crystalia", "miihi", "lena", "tamika",
 ]);
 
 const narrativeRequired = new Set([
-  "sye", "syv", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
+  "acoryuie", "sye", "syv", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
   "hyaluna", "ritha", "suzimasu", "yumi", "key", "nelph", "kaede", "hishiro", "eos", "crystalia", "miihi", "qin-mu",
   "dean", "gabu", "hamittey", "grimlee", "dora", "confident-kitten-50951", "kuroaren", "lena", "tamika", "shimoko",
 ]);

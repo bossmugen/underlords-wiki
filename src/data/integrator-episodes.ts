@@ -927,6 +927,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Lena", "Anthos"]
   },
   {
+    id: "acoryuie-colors-mafia-photoshoot-entries-2021",
+    title: "Colors, Mafia, and a Quiet Return",
+    season: "2021",
+    date: "April 6 and 24, 2021",
+    kind: "Photo Submissions / early participation / repeat entry",
+    logline: "Acoryuie posted to COLORS on April 6 and MAFIA on April 24. Two small entries, two different moods; the quiet participation belongs to the same account Mugen would greet as a familiar return a couple of months later.",
+    cast: ["Acoryuie"]
+  },
+  {
     id: "cinders-returns-as-juniper",
     title: "Cinders Comes Back as Juniper",
     season: "2021",
