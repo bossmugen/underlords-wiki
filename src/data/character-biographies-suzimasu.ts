@@ -87,7 +87,8 @@ export const suzimasuNarrativeCharacterBios: Record<string, CharacterNarrative> 
           "Has personally announced **`I never check in`** and still accumulated repeated welcome-back language. A deeply inefficient attendance strategy with suspiciously good retention.",
           "Helped start UL and was still remembered for getting freaked out by UL afterhours. The building apparently exceeded one of its own founders' recommended operating conditions.",
           "Has openly tried to **win the Wall of Shame awards** and later supplied `EXPLAINATION` for a self-filed catastrophe. The prosecution and defense share a login.",
-          "Can be lured back years later with **fun arc**. Extremely sophisticated retention strategy: become entertaining again."
+          "Can be lured back years later with **fun arc**. Extremely sophisticated retention strategy: become entertaining again.",
+          "Once had Nothien chasing him with **`Suzi sir stop running lemme heal uuuu`**. The `sir` is courteous; the stretched `uuuu` sounds like a healer trying to catch a moving target before the next hit lands."
         ]
       }
     ],
