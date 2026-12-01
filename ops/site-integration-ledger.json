@@ -8662,11 +8662,25 @@
     "wiki_build_status": "success",
     "wiki_deployment_status": "not_verified",
     "verified_at": null,
-    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. Combined status returned no checks, no workflow run/artifact was available, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected. Exact-commit workflow run 46755948309: build job 143031394731 SUCCESS; combined statuses wiki-build and wiki-preview SUCCESS. No artifact was produced, no Pages deployment job/run was exposed, and production HTML/commit could not be inspected; keep pending_verification.",
+    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. Combined status returned no checks, no workflow run/artifact was available, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected. Exact-commit workflow run 46755948309: build job 143031394731 SUCCESS; combined statuses wiki-build and wiki-preview SUCCESS. No artifact was produced, no Pages deployment job/run was exposed, and production HTML/commit could not be inspected; keep pending_verification. Production parity check: MAIN current Mugen reader blob ec3a328f3f2875782114f5e3973cf51e15abb411 exactly matches last verified MAIN production commit dbd6d961a6820dcde321bb67412c110d06bdee61 (run 46741889003). WIKI current narrative blob f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4 differs from last verified Pages commit d07c5fa64bfaa0c7dcc41417b3e6c83411207f95 / live blob b31fd2dd93f9e340dfe071a4e31c8d6ad4c6e53f; that production version does not contain the Daya paragraph.",
     "wiki_build_run": 46755948309,
     "wiki_build_job": 143031394731,
     "wiki_preview_status": "success",
     "wiki_preview_url": "https://bossmugen.github.io/underlords-wiki/",
-    "wiki_artifacts": []
+    "wiki_artifacts": [],
+    "main_live_commit": "dbd6d961a6820dcde321bb67412c110d06bdee61",
+    "main_production_run": 46741889003,
+    "main_live_verification": "exact_reader_blob_matches_last_verified_live_commit",
+    "main_reader_blob_sha": "ec3a328f3f2875782114f5e3973cf51e15abb411",
+    "main_reader_blob_matches_live": true,
+    "wiki_last_verified_live_commit": "d07c5fa64bfaa0c7dcc41417b3e6c83411207f95",
+    "wiki_last_verified_pages_run": 46740666961,
+    "wiki_last_verified_artifact_id": 15538225976,
+    "wiki_last_verified_artifact_digest": "sha256:23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf",
+    "wiki_live_reader_blob_sha": "b31fd2dd93f9e340dfe071a4e31c8d6ad4c6e53f",
+    "wiki_reader_matches_live": false,
+    "wiki_current_reader_blob_sha": "f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4",
+    "wiki_live_contains_Daya_peer_read": false,
+    "wiki_current_contains_Daya_peer_read": true
   }
 ]
