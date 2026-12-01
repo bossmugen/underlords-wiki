@@ -5147,5 +5147,49 @@
     "verifiedAt": "2026-12-01T06:18:16.334Z",
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
     "notes": "WIKI's Eos dossier references the Panda/Marian crossover by receipt, while the structured WALTZ Episode carries the exact `with my only @Eos` caption and the Ren/Tae cross-round continuation. No WIKI reader-copy change was required. Current main build 46589066496/job 142442081437 succeeded; Pages run 46589066546 deploy job 142442399176 succeeded with preview=false and exact pages_build_version 13cbd7c1134a9e8e0c8be8462cdaa4d1fa4d40c5. Artifact 15459105436 was inspected: rendered characters/eos and episodes/photoshoot-waltz-entrants-become-partners-2021 HTML contain `with my only` and receipt 864701966230880266. MAIN's channel-owner event beat is live in de3af3fbeb5c42b58861acd66b82bb23e81e25d5. The same source is used differently: MAIN room chronology, WIKI structured dossier/Episode."
+  },
+  {
+    "id": "backroom-pass11-gabu-winter-anniversary-cast-fold-run332",
+    "finding": "Gabu's WINTER opening celebrated the Photoshoot's first successful year and invited participants into another year with them.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-11.md#Winter 2021 — anniversary copy was still looking forward",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-11.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-11.md"
+    ],
+    "source_receipt_ids": [
+      "917558535850692649"
+    ],
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gabu",
+      "/episodes/photoshoot-first-anniversary-last-shoot-2021"
+    ],
+    "files": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "episode_id": "photoshoot-first-anniversary-last-shoot-2021",
+    "main_reader_path": "src/content/people/gabu.md",
+    "main_reader_commit": "43a1cf4252d9df4bfd2094cbcde877f290410420",
+    "main_workflow_run": 46589774326,
+    "main_workflow_job": 142444476329,
+    "main_live_verification": "success_exact_live_marker",
+    "wiki_reader_path": "src/data/character-biographies-narrative.ts",
+    "wiki_reader_commit": "50fafbb984c8003ce6d6a89a3260557a5f15fb3e",
+    "wiki_build_run": 46589778940,
+    "wiki_build_job": 142444477600,
+    "wiki_pages_run": 46589778944,
+    "wiki_pages_deploy_job": 142444701869,
+    "wiki_pages_report_job": 142444818558,
+    "wiki_pages_build_version": "50fafbb984c8003ce6d6a89a3260557a5f15fb3e",
+    "wiki_pages_artifact_id": 15458274436,
+    "wiki_pages_preview": false,
+    "wiki_verification": "success_exact_pages_build_version_preview_false",
+    "verifiedAt": "2026-12-01T06:23:39.670Z",
+    "candidate_hold": "Only the Dec 6 Gabu opening is folded into the biographies. The later last-shoot/popular-demand comparison is not expanded here; do not imply a planned farewell or a shutdown decision from this candidate.",
+    "notes": "MAIN's Photo Submissions event timeline and WIKI's existing Episode already carry the chronology. This pass folds the Dec 6 opening into Gabu's person-first biography on MAIN and the WIKI Cast narrative. No new Episode was created. The Pass11 candidate explicitly holds the later last-shoot comparison pending the exact later receipt; this bio fold does not claim a planned farewell, permanent closure, or shutdown decision."
   }
 ]
