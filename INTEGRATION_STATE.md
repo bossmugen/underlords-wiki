@@ -3479,3 +3479,30 @@ The Baby Lyssa Wall-competition material was already present on both surfaces an
 - WIKI publication ledger still has one unrelated `pending_publication` row (Photo Submissions) and seven source-blocked rows; these remain with their separate owners. No `pending_verification` row was left by this run.
 - Club-Only 2021–2026 remains at 11 locked A/B findings with RH-001–010 unchanged; target-room source-locality is still blocked. Club-Only 2020's Feli↔Mugs pinned-artifact and `.z02–.z07` dependencies remain unresolved. Daycare's Gilli voice-effect-tool candidate remains delegated.
 - No miner `last_consumed_sha` advanced: reviewed branches were already at consumed HEADs; Daycare's baseline remains null. No branch was merged or wholesale copied.
+
+
+## Run327 — BACKROOM cross-surface audit addendum (2026-12-01T04:56:00Z)
+
+### Census and review
+
+- Full miner census: **30/30** matching refs — 26 `archive-miner/*`, 4 `archive-miner-*`; 0 newly discovered, 0 advanced HEADs, 0 missing state identities. No miner branch was merged.
+- **9 review-overdue branches:** `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`, and `archive-miner-photo-submissions-2021`.
+- Substantive owner this run remained BACKROOM: `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read root checkpoint/manifest, Pass61 checkpoint/findings/receipts/site-candidates, Pass09 findings/receipts/site-candidates, and rabbit holes directly from that branch.
+- Anti-starvation reviews: Photo Submissions `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`; Club-Only 2021–2026 `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`. Both were already consumed through current HEAD; no cursor changes.
+
+### BACKROOM disposition
+
+- MAIN ledger: 74 entries total; 31 BACKROOM entries (28 integrated, 3 withheld, 0 pending).
+- WIKI ledger: 91 entries total; 37 BACKROOM entries (31 integrated, 6 source-blocked, 0 pending). The WIKI ledger still has one unrelated Photo Submissions `pending_publication` row and seven source-blocked rows owned by that separate family.
+- Pass09 `Nai/Han — Family→Winter` is already reader-covered: MAIN `src/content/people/han.md`; WIKI Cast `src/data/character-biographies-han.ts` already contains **“The Photoshoot retirement lasted three weeks”**, and `src/data/dossier-snapshots/han.md` carries the structured claim. This was previously integrated by Photo Submissions Run284. No second paragraph or Episode.
+- Pass09 `Mugen + Gilli — two-word maintenance` is already reader-covered: MAIN `src/content/people/mugen.md` and `gilli.md`; WIKI Mugen/Gilli Cast and dossier paths. Mugen's active Cast resolver inherits the care paragraph through runs 409→410→413. No duplicate relationship paragraph.
+- Pass09 Han visual pair remains **visual-only/source-blocked**: `1634054194572-97e7c272ddb83328.png` / attachment `910066339224383518`, and `1631057451368-c77b06cbdaf03a6e.png` / attachment `917785205757055016`. Exact binaries were not found in the accessible Library search; no image description or MADE BY / CAPTURED BY / FEATURING credit.
+- Pass61 Panda/Eos WALTZ and Candy WINTER remain in the existing no-duplicate inventory. No new text-safe A/B candidate remained in the reviewed BACKROOM slice.
+- RH-003 Nitro Sniper genealogy: the 2022 Gilli manual-typing race is already in MAIN Gilli and WIKI Episode `nitro-gift-drop-manual-typing-2022`. The March 2023 Mugen bounty is only summarized in the rabbit-hole handoff; this intake has no exact 2023 receipt set, and direct reuse of Gilli's card format remains unresolved. No new event or unsupported origin claim was created.
+- Club-Only SC-007 Alabama/Tumbleweed is already a WIKI Episode; MAIN Ansun's callback is absent. That is a separate family's publication item and was left to its owner rather than imported into BACKROOM.
+
+### Reader/build/deploy result
+
+- **MAIN:** no reader path changed. The existing Han, Mugen, and Gilli pages already contain the reviewed text. The current reader baseline remains the previously verified production commit; this run changed only the private integration inventory.
+- **WIKI:** no net reader path changed. A temporary duplicate Han paragraph was reverted after the active resolver audit showed the existing section was already present. Revert commit `d072ba1a2b0afe4ac87e27c7b8996f0885766fe6`; the preview job on that commit was cancelled by a concurrent commit, not a build failure. Its Astro build succeeded. The current deployed reader descendant is `d398ee752c305ddacf17646ee4d49439d95f95fc`, Pages run `46578086412`, build/deploy/report jobs `142405570772 / 142405780504 / 142405867716`, artifact `15454155558`, `preview=false`. The subsequent metadata commit `42b1ec8b0907689409377eadc92ea361553ac06e` has `wiki-build` run `46578858262` success and `wiki-preview` success; no reader files changed in that metadata commit.
+- The no-op is intentional: the remaining BACKROOM family is still **57/60 file-level handoffs dispositioned**, **3 exact-media holds**, and accepted A/B remainder **unknown_not_certified_not_zero**. `last_consumed_sha` remains `null`; one Pass09 audit does not close the backlog. Photo and Club-Only consumed SHAs remain unchanged.
