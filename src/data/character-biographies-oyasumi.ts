@@ -42,7 +42,7 @@ export const oyasumiNarrativeCharacterBios: Record<string, CharacterNarrative> =
       {
         title: "Warmth comes out in one sentence",
         paragraphs: [
-          "Oyasumi's affection usually keeps the same compact shape as his jokes. During the reunion, while everybody is doing corpse jokes about the old server moving again, he simply says `Love seeing this server active again.` No performance, no fake legal language, no attempt to make the feeling safer by dressing it as sarcasm. He means the sentence and lets it sit there.",
+          "Oyasumi's affection usually keeps the same compact shape as his jokes. Mugs put an old screenshot back on the Wall on August 11, 2026: Oyasumi's `Stfu I'm typing`, then Mugs four visible minutes later: `aww true luv`. She does not ask him to soften the line; she translates the bluntness into affection and lets the joke stand. During the reunion, while everybody is doing corpse jokes about the old server moving again, he simply says `Love seeing this server active again.` No performance, no fake legal language, no attempt to make the feeling safer by dressing it as sarcasm. He means the sentence and lets it sit there.",
           "That plainness is part of why the line lands. Oya does not need a separate grand voice for sincerity. Sometimes the dry man just stops joking for one beat, says exactly what he is glad about, and then goes back to being available for prosecution."
         ]
       },
