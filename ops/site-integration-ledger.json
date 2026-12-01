@@ -2222,7 +2222,7 @@
     "latest_report_job_id": 141696785822,
     "artifact_id": 15355746420,
     "verified_at": "2026-11-30T07:27:41Z",
-    "notes": "WIKI-only biography-route repair. MAIN already has person-first src/content/people/ephxs.md and reiinnaa.md. WIKI already had structured Cast overlays, dossier snapshots, Quotes/Relationships and the shared Moments Submission Side Door Episode, but neither character had a dedicated narrative module or narrativeRequired guard; the character routes therefore fell back to generic profile copy. Added distinct WIKI-specific narratives for Ephxs and Reiinnaa and made both required. No MAIN prose or duplicate Episode was added. Pass61 Panda/Eos WALTZ and Candy WINTER were checked and are already represented; no duplicate changes. Reader commit 67059e9 passed Build Underlords Wiki run 46372579420 and Pages run 46372579421. Concurrent WIKI HamitteY biography commits 1b1a3fa and 40a9774 were preserved; the latest main head 40a9774 also passed build run 46372970005 and Pages run 46372969983, with wiki-build and wiki-preview statuses success. Run257 current-production recheck: current WIKI main 7fea547092e78f7d65c8c10432b1e768dba17448 passed Build run 46373802366 and Pages production deployment run 46373802345 (deploy job 141696686974, report job 141696785822). Deployment log explicitly says preview=false and pages_build_version exactly 7fea547092e78f7d65c8c10432b1e768dba17448; artifact 15355746420. The Ephxs and Reiinnaa person-first routes remain live. Concurrent HamitteY reader changes in the same WIKI head were preserved and not authored by this BACKROOM repair."
+    "notes": "WIKI-only biography-route repair. MAIN already has person-first src/content/people/ephxs.md and reiinnaa.md. WIKI already had structured Cast overlays, dossier snapshots, Quotes/Relationships and the shared Moments Submission Side Door Episode, but neither character had a dedicated narrative module or narrativeRequired guard; the character routes therefore fell back to generic profile copy. Added distinct WIKI-specific narratives for Ephxs and Reiinnaa and made both required. No MAIN prose or duplicate Episode was added. At the Run254 cross-check, Panda/Eos WALTZ was represented in MAIN and the WIKI structured dossier/Episode, but its visible WIKI Cast narrative gap was not caught; Run343 separately repaired that Cast layer. Candy WINTER remains represented; no duplicate Episode was added. Reader commit 67059e9 passed Build Underlords Wiki run 46372579420 and Pages run 46372579421. Concurrent WIKI HamitteY biography commits 1b1a3fa and 40a9774 were preserved; the latest main head 40a9774 also passed build run 46372970005 and Pages run 46372969983, with wiki-build and wiki-preview statuses success. Run257 current-production recheck: current WIKI main 7fea547092e78f7d65c8c10432b1e768dba17448 passed Build run 46373802366 and Pages production deployment run 46373802345 (deploy job 141696686974, report job 141696785822). Deployment log explicitly says preview=false and pages_build_version exactly 7fea547092e78f7d65c8c10432b1e768dba17448; artifact 15355746420. The Ephxs and Reiinnaa person-first routes remain live. Concurrent HamitteY reader changes in the same WIKI head were preserved and not authored by this BACKROOM repair."
   },
   {
     "id": "backroom-pass35-celeana-trigger-image",
@@ -5379,5 +5379,64 @@
     "verifiedAt": "2026-12-01T09:10:11Z",
     "candidate_hold": "One incident only; do not turn it into a recurring workplace habit. No employer, airport name, passenger permission, media description, or maker/capturer attribution is supplied.",
     "notes": "WIKI-only visible Cast repair: the paragraph was folded into Alkey's existing PETTY CRIMES section, not added as an event-ledger paragraph or a new Episode. MAIN src/content/people/alkey.md was checked at the exact live reader commit and already contains the full bag-cart scene; its blob matches current master. WIKI dossier-snapshots/alkey.md already carries the structured claim. The local clone attempt could not resolve github.com, so the GitHub Actions Astro build and Pages success statuses were used for verification; build run 46613501204 / job 142524461314 passed, and wiki-preview reports success at the production Pages URL. The Pages workflow's separate run ID was not exposed by the available status response."
+  },
+  {
+    "id": "backroom-pass61-panda-eos-waltz-cast-fold-run343",
+    "status": "integrated_verified",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md#Panda + Eos — chosen WALTZ pair; findings-pass-61.md; receipts-pass-61.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-61.md"
+    ],
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate": "Panda + Eos — chosen WALTZ pair",
+    "source_receipt_ids": [
+      "864701966230880266"
+    ],
+    "source_attachment_id": "864701965925220382",
+    "source_attachment_file": "1626230631321.jpg",
+    "source_media_status": "source_blocked_uninspected",
+    "classification": "person_first_cast_biography_relationship_fold",
+    "finding": "Panda's July 13 WALTZ caption adds a chosen creative-pair moment to the existing Panda/Eos Wall relationship. The missing WIKI Cast narrative layer is now folded into Panda's existing Eos section.",
+    "files": [
+      "src/data/character-biographies-panda.ts"
+    ],
+    "publicRoutes": [
+      "/characters/panda/"
+    ],
+    "main_reader_path": "src/content/people/panda.md",
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_blob_sha": "792ae8286cd83daaaaff8d9510b2da4368a14115",
+    "main_live_commit": "c891e783f5b78436f3f870359cfef34bc6dbb97f",
+    "main_production_run": 46614874247,
+    "main_production_job": 142529220071,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_path": "src/data/character-biographies-panda.ts",
+    "wiki_reader_commit": "9429d5245ec8ffc2d7a1bb1ca50a6395ea653ddb",
+    "wiki_build_run": 46618644778,
+    "wiki_build_job": 142542240885,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46618644888,
+    "wiki_pages_deploy_job": 142542510424,
+    "wiki_pages_report_job": 142542668411,
+    "wiki_pages_status": "success",
+    "wiki_pages_build_version": "9429d5245ec8ffc2d7a1bb1ca50a6395ea653ddb",
+    "wiki_pages_artifact_id": 15470509987,
+    "wiki_pages_artifact_digest": "sha256:bbe55f843a197ab3ed21316349366b82319e2d53644fce5cf9552b4693bb2310",
+    "wiki_pages_preview": false,
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "built_html_path": "characters/panda/index.html",
+    "built_html_verified": true,
+    "built_html_contains_caption": true,
+    "built_html_count": 667,
+    "verifiedAt": "2026-12-01T09:40:09Z",
+    "remaining_backroom_file_handoffs": "57/60 dispositioned",
+    "remaining_exact_media_holds": 3,
+    "accepted_AB_remainder": "unknown_not_certified_not_zero",
+    "notes": "WIKI-only Cast narrative repair. MAIN already has a full A WALTZ PARTNER, ALREADY CHOSEN section in src/content/people/panda.md; the current production commit c891e783 includes it and the latest production run's live marker matched that exact commit. WIKI already had the structured Panda dossier claim and the shared photoshoot-waltz-entrants-become-partners-2021 Episode, but the visible Cast narrative in character-biographies-panda.ts lacked the WALTZ choice. Added one paragraph inside HE WILL FILE HIMSELF IF NECESSARY; no new Episode, no duplicated MAIN prose, no image description/creator/capturer/featured-person credit, and no romance/exclusivity claim. The prior Run254 cross-check incorrectly treated dossier/Episode coverage as Cast-narrative coverage; that historical note is corrected above. GitHub Pages build and deployment succeeded for exact commit 9429d52; artifact 15470509987 was extracted and characters/panda/index.html contains the new paragraph and caption. The original image remains uninspected; this text-safe candidate is integrated without closing its media subquestion. BACKROOM remains open and unconsumed."
   }
 ]
