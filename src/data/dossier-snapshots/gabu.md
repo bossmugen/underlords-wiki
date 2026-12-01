@@ -147,6 +147,14 @@ claims:
         href: "/channels/wall"
     note: "The first line is SAID BY Gabu, not evidence of physical conduct. Rich's message is a true Reply to it; the later emote is chronological and has no stored Reply edge."
 
+  - text: "On March 20, 2023, Nobu/Xuseio true-replied to an earlier Wall message with `Nobu and Gabu sound nice together`; an unidentified account answered `get a room`, and Gabu replied directly to Nobu with `I ship`."
+    evidence: "archive-confirmed"
+    date: "2023-03-20"
+    sources:
+      - label: "Wall · Nobu / Gabu name-pairing exchange · 1087347709884776538 / 1087454952286322769 / 1087455833056624650 / 1087457178018910349"
+        href: "/archive/wall"
+    note: "One name-pairing joke, not romance, attraction, relationship status, or a closeness ranking. The Deleted User account remains unresolved."
+
 antiFanon:
   - "Gabu is a woman. Use she/her consistently. Earlier assistant he/him wording is non-canon."
   - "Brazilian, ethnically Japanese, taiko, and coding-professional background are user-confirmed; do not infer additional nationality/citizenship, employer, exact technical specialty, or Japanese language fluency without receipts."
@@ -158,6 +166,7 @@ antiFanon:
   - "Rooks’s October 26, 2020 `That is alabama` target is unresolved; Gabu’s reply is a joke callback, not proof of literal romance, kinship, incest, or the origin of Alabama/Tumbleweed."
   - "QOTD role snapshots do not date Gabu's formal Officer/Underboss appointment chronology."
   - "Cen's September 2021 Discord onboarding was handled by Gabu, not Dean; do not infer the exact assigned role or in-game club membership."
+  - "The March 20, 2023 Nobu/Gabu exchange is one name-pairing joke; do not infer romance, attraction, relationship status, or a closeness ranking. The Deleted User account remains unresolved."
 relatedPeople:
   - "mugen"
   - "anthos"
@@ -180,6 +189,7 @@ tags:
   - "care"
   - "onboarding"
   - "lobby"
+  - "nobu"
 ---
 
 # Gabu
