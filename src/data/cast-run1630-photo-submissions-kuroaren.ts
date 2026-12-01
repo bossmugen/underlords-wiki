@@ -7,7 +7,7 @@ type ArchiveCharacter = Character & {
   antiFanon?: string[];
 };
 
-const unique = <T>(items: T[]): T[] => [...new Set(items];
+const unique = <T>(items: T[]): T[] => [...new Set(items)];
 
 /** Run 1630: add the named WALTZ partner without inventing an account bridge. */
 export function applyRun1630PhotoSubmissionsKuroAren(
