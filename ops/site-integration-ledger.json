@@ -7903,5 +7903,71 @@
     "wiki_reader_commit": "1f4847230f197b633c838231544c1caa9a3d3faf",
     "candidate_hold": "The miner handoff preserves speaker, date, room and exact wording but not the exact message ID; no ID is invented. The quote remains SAID BY Sye, not Mugen self-description. It is not a formal title or romance claim.",
     "notes": "MAIN src/content/people/mugen.md already contains the person-first scene and its blob matches the current live production commit e544a7851328cbac0f3a8ce93d51180e7753b054. WIKI dossier-snapshots/mugen.md already held the structured claim, but the active Cast narrative did not. Added one sentence to the existing 'She tries one clean emotion and everybody panics' section; no new Episode or duplicate dossier. The source candidate's exact message ID remains unavailable; speaker/date/room/wording are preserved, and the line is published without inventing an ID. Direct WIKI commit 1f4847230f197b633c838231544c1caa9a3d3faf had build 46711816681 success, but its Pages run 46711816686 was cancelled by the concurrent Anthos commit fc473615046a14fd0d458cda195e4d2d3babd16a. The current descendant contains the Cast repair; build 46711906578/job 142873378750 passed (670 pages; built-site audit 670 HTML files / 27,151 internal references), and wiki-preview SUCCESS confirms the production Pages URL."
+  },
+  {
+    "id": "photo-anthos-example-photos-cast-fold-run372",
+    "status": "integrated_verified",
+    "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
+    "finding": "Anthos's early Photo Submissions setup routine is now visible in her WIKI Cast story: she posts the January 6 Example Photos block, Ren adds another, and Anthos marks Official Submissions eight minutes later; the same small handoff recurs on February 15, followed by the March FLOWERS one-notice opening and June STALKER example-pack launch. This is a reader-completeness repair to an accepted candidate, not a new A/B finding or a new Episode.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Anthos keeps turning the formatting into an actual launch sequence; #Ren and Anthos have a tiny repeat assembly line",
+    "sourceFiles": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipt-index.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2010-photoshoot-launch-genealogy.md",
+      "src/data/dossier-snapshots/anthos.md"
+    ],
+    "receiptIds": [
+      "796489628907208704",
+      "796493388856688670",
+      "796495347044057098",
+      "810917283755982878",
+      "810917505274347530",
+      "854028905735520266",
+      "854028993870954508",
+      "854029437342056510"
+    ],
+    "sourceBranch": "archive-miner-photo-submissions-2021",
+    "sourceHead": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "clearance": "PUBLIC",
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/anthos.md",
+      "src/content/people/ren.md",
+      "src/lib/photo-submissions-overrides.ts#EXAMPLES FIRST, CONTESTANTS SECOND"
+    ],
+    "mainCurrentMasterHead": "b6a5bc1a9706e4ccbb9c5cc031aab76ece365512",
+    "mainLiveReaderCommit": "eac8ee92ac924b96deb313db40dd879c567f9160",
+    "mainLiveProductionRun": 46709424835,
+    "mainLiveProductionJob": 142864516654,
+    "wikiReaderPaths": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "wikiReaderCommit": "fc473615046a14fd0d458cda195e4d2d3babd16a",
+    "wikiBuildRun": 46711906578,
+    "wikiBuildJob": 142873378750,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46711906385,
+    "wikiPagesBuildJob": 142873496991,
+    "wikiPagesDeployJob": 142873875499,
+    "wikiPagesReportJob": 142874110261,
+    "wikiPagesBuildVersion": "fc473615046a14fd0d458cda195e4d2d3babd16a",
+    "wikiPagesArtifactId": 15523796509,
+    "wikiPagesArtifactSha256": "26d431d37e31ffdc07ad951592477fb9c47d7f27ea0c2faaef2b08d9b7ae4a4b",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/anthos/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "small setup rhythm",
+      "Official Submissions for photos",
+      "fifty-three seconds",
+      "March 8–14 window",
+      "three STALKER examples"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-01T18:13:05Z",
+    "familyRemainsOpen": true,
+    "note": "MAIN already carries the same sequence in Anthos's and Ren's person-first biographies. The WIKI dossier already held the structured claim, but the visible Anthos Cast paragraph omitted the repeat setup and later launch details. Folded those details into the existing Photo Submissions paragraph; no new Episode, formal Photoshoot title, image description, or MADE BY / CAPTURED BY / FEATURING credit."
   }
 ]
