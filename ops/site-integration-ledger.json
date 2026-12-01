@@ -8873,5 +8873,52 @@
     "readerPaths": [
       "src/data/character-biographies-ricochet.ts"
     ]
+  },
+  {
+    "id": "backroom-pass44-nhou-new-year-caption-cast-fold-run403",
+    "family": "BACKROOM",
+    "status": "pending_verification",
+    "finding": "Nhou's January 8, 2021 New Year Photoshoot caption — Dory's `Just keep swimming!`, `Happy New Year :>`, and seventeen cat10 reactions — is now folded into the existing WIKI Cast Photoshoot story. MAIN already carries the fuller person-first version; WIKI's structured dossier already held the claim, but the visible Cast narrative omitted the caption.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-44.md#Nhou — before the poop and duck, Just keep swimming",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-44.md#Nhou — before the poop and duck, Just keep swimming",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-44.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-44.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-44.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-44.md"
+    ],
+    "source_receipt_ids": [
+      "797101365020983296"
+    ],
+    "source_attachment_ids": [
+      "797101364571668490"
+    ],
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/nhou/"
+    ],
+    "files": [
+      "src/data/character-biographies-nhou.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/nhou.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_live",
+    "mainLiveCommit": "8c600c2663f318afaaf69ce09887fd671560a391",
+    "mainProductionRun": 46700082125,
+    "mainProductionJob": 142830842540,
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/nhou.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-nhou.ts"
+    ],
+    "wikiReaderCommit": "62040eda4900c12e1a651d4fafaeef223b0fa5a4",
+    "wikiArtifactPath": "characters/nhou/index.html",
+    "notes": "WIKI-only Cast narrative-completeness repair. MAIN src/content/people/nhou.md already tells the New Year caption in Petty Crimes; its blob at current MAIN live commit 8c600c2663f318afaaf69ce09887fd671560a391 matches current master. WIKI src/data/dossier-snapshots/nhou.md already held the structured caption/reaction claim, but the visible Cast biography omitted it. Folded the line and reaction count into the existing January–July 2021 Photoshoot passage; no new Episode or duplicate dossier. Attachment 797101364571668490 remains visually uninspected; no image description or MADE BY/CAPTURED BY/FEATURING upgrade. Awaiting WIKI build and Pages production verification."
   }
 ]
