@@ -4435,3 +4435,15 @@ State recorded: 2026-12-01T13:49:16.745Z
 - MAIN concurrently advanced to `7b4fd5998f201dea46b6fe20bff7c4b54a57ea6e` with `src/content/people/anayss.md` modified; no combined CI status was reported at the Run396 check. It is not included in the latest verified MAIN production commit `dbd6d961a6820dcde321bb67412c110d06bdee61`. Run396 did not modify this file.
 - The Run396 BACKROOM result remains unchanged: no new reader prose, Suzi Pass30 artifact verification refreshed, 57/60 BACKROOM file handoffs dispositioned, three exact-media holds, accepted A/B remainder unknown/not certified/not zero, no miner consumed SHA advanced.
 - WIKI branch head immediately before this note: `a2e55a416b34f6e0ccb25efbf40b1fae75b302bc`. This addendum records verification boundaries only; it does not claim a new Pages deployment.
+
+
+
+## Run397 — 2026-12-01 — Main HQ Daya/Mugen peer-rhythm Cast narrative repair (pending verification)
+
+- **Source:** `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2110.md#Daya describes the Mugen operating cycle`.
+- **Receipts:** `1034897408489947157`, `1034897442522546276`, `1034897502824050749`, `1034897586622058556`; setup `1034889065868316742`; Daya/Gilli reply chain `1034897271290081411` → `1034897353708154921`.
+- **MAIN comparison:** `src/content/people/mugen.md` already contains Daya's peer operating-manual lines in the person-first biography. No MAIN reader edit.
+- **WIKI gap and repair:** `src/data/dossier-snapshots/mugen.md` already contained the structured claim; `src/data/character-biographies-narrative.ts` did not carry it in the visible Cast narrative. Folded Daya's rhythm read into the existing Mugen 2021–2022 paragraph. No new Episode, no duplicate claim, no literal sleep-cycle assertion. Reader commit `4102fc3489801f7a9986f9ef1c44eb173cffd8ea`.
+- **Verification boundary:** exact current source blob `f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4` contains the new paragraph. Combined status lookup returned no status checks; no build/deploy run ID or production artifact was exposed. Local clone/build could not run because GitHub DNS resolution failed. Keep the WIKI candidate `pending_verification`; do not mark `integrated_verified` or claim deployment.
+- **Backlog:** Main HQ remains 14/47 handoffs; August remains 25/27 central vs 26/27 branch note; accepted A/B remainder remains unknown/not certified/not zero. No consumed SHA advanced.
+- **Additional review:** All Characters HR Run109 checkpoint, site-candidate and exhaustion handoffs reviewed at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`; 100/100 exhausted at current boundary; manifest 90 vs checkpoint/exhaustion 100 discrepancy retained; full merge-base baseline incomplete; null cursor retained.
