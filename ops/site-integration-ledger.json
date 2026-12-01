@@ -5637,5 +5637,64 @@
     "built_html_path": "characters/tofu/index.html",
     "candidate_hold": "The 2021 Cookie screenshot and 2024 Cookie/Tofu screenshots remain uninspected. No visual content, MADE BY, CAPTURED BY, or FEATURING credit was added. The separate COOKIE STARTED IT blame chain remains unresolved.",
     "notes": "WIKI-only Cast repair. The active Tofu 1602 override now shows the 2021 bee-spam accusation, Tofu's promise to repeat it, Cookie's 2024 exposure warning, Tofu's true-reply counter-screenshot, and the watermelon double-down. MAIN Tofu/Cookie pages and the WIKI dossier/Episode already carried the scene; no duplicate Episode was created."
+  },
+  {
+    "id": "backroom-pass52-gabu-front-door-cast-run345",
+    "status": "integrated_verified",
+    "classification": "person_first_cast_narrative_repair",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md#Gabu — small site-safe person expansion; related attribution correction in #Cen",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-52.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-52.md"
+    ],
+    "source_receipt_ids": [
+      "885628704556982332",
+      "885628789193838613",
+      "885629306565443674",
+      "896927530597097533",
+      "900473087999496212"
+    ],
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate": "Gabu — small site-safe person expansion",
+    "finding": "Gabu's September 2021 Discord front-desk work now reads as lived behavior in her WIKI Cast story: the warm intake prompt, role handoff and server map, followed by Ceen's return for NightLife and Scary. MAIN already carried the person-first scene.",
+    "files": [
+      "src/data/character-biographies-run406.ts"
+    ],
+    "publicRoutes": [
+      "/characters/gabu/"
+    ],
+    "main_reader_path": "src/content/people/gabu.md",
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_live_commit": "94033813cfa810634c6d01eb8846ab9b6e6cb147",
+    "main_production_run": 46626147958,
+    "main_production_job": 142568281269,
+    "main_live_verification": "success_exact_live_marker",
+    "wiki_reader_path": "src/data/character-biographies-run406.ts",
+    "wiki_reader_commit": "d00176d44477aedd869316e1e8a643a5b3825199",
+    "wiki_deployed_commit": "cf4491ff1776f8704f367217236fcec5bc5ea5bc",
+    "wiki_build_run": 46629276641,
+    "wiki_build_job": 142579193271,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46629276624,
+    "wiki_pages_build_job": 142579239075,
+    "wiki_pages_deploy_job": 142579549693,
+    "wiki_pages_report_job": 142579685799,
+    "wiki_pages_status": "success",
+    "wiki_pages_build_version": "cf4491ff1776f8704f367217236fcec5bc5ea5bc",
+    "wiki_pages_artifact_id": 15478976672,
+    "wiki_pages_artifact_digest": "sha256:ec82e1e3d54b0ffb3bddcf47bf4433b0ca97608fa6d0588e4c9daed6e0427899",
+    "wiki_pages_preview": false,
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "built_html_path": "characters/gabu/index.html",
+    "built_html_verified": true,
+    "wiki_built_html_count": 667,
+    "wiki_built_internal_references": 27031,
+    "verifiedAt": "2026-12-01T10:48:37.726Z",
+    "candidate_hold": "The two uncaptioned NightLife and Scary attachments remain visually uninspected. Text-only participation is retained; no image contents or MADE BY / CAPTURED BY / FEATURING attribution is inferred.",
+    "notes": "WIKI-only Cast-narrative repair. MAIN Gabu/Ceen biographies already carried the scene; WIKI already had the structured Ceen dossier and Episode cen-gabu-lobby-nightlife-scary-2021. The missing layer was Gabu's own visible Cast story. Rewrote the active September 2021 section in person-first voice; no duplicate Episode, no second Ceen dossier, no invented role title or in-game admission chronology. The first lower-priority run39 edit did not render in the built page; it was removed, and the active run406 module was corrected before final build/deploy. BACKROOM remains open: 57/60 file handoffs dispositioned, three exact-media holds, accepted A/B remainder unknown_not_certified_not_zero, and source branch last_consumed_sha remains null."
   }
 ]
