@@ -20,3 +20,8 @@
 - MAIN HQ `last_consumed_sha` was already at its current HEAD; no cursor update. August cursor unchanged.
 - Additional anti-starvation review: `archive-miner/all-characters-hr-20260828` at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`. Read checkpoint first, then Run109 site-candidate and exhaustion handoffs. 100/100 non-Mugen quarries remain exhausted at the current source boundary; preserve the unresolved manifest 90 vs checkpoint/exhaustion 100 discrepancy. The merge-base baseline remains incomplete (1,209 commits ahead; compare capped at 300 changed files / 292 intake paths), so its `last_consumed_sha` stays null. No public mutation from this branch.
 - No miner branch was merged.
+
+
+## Verification follow-up
+- WIKI workflow run `46755948309`, build job `143031394731`: SUCCESS; combined `wiki-build` and `wiki-preview` checks SUCCESS.
+- No artifact, separate Pages deployment run, production build version, or exact live HTML was exposed. Latest prior production artifact `15538225976` / build version `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95` predates this change. Status remains pending_verification.
