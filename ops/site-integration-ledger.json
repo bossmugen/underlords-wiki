@@ -735,8 +735,9 @@
       "900473087735234560"
     ],
     "main_reader_paths": [
-      "src/content/people/cen.md",
-      "src/content/people/gabu.md"
+      "src/content/people/ceen.md",
+      "src/content/people/gabu.md",
+      "src/pages/people/cen.astro"
     ],
     "main_reader_commit": "61f61dbba096fe084de6699c2e4a8537bd35865d",
     "main_reader_status": "integrated_verified",
@@ -745,7 +746,8 @@
       "src/data/cast.ts",
       "src/data/character-biographies-cen.ts",
       "src/data/character-biographies-all.ts",
-      "src/data/dossier-snapshots/cen.md"
+      "src/data/dossier-snapshots/ceen.md",
+      "src/pages/characters/cen.astro"
     ],
     "wiki_reader_status": "integrated_verified",
     "wiki_reader_commit": "9b14283d381e8b5ba4a71ac2ae38e66fd6b1d61e",
@@ -754,13 +756,14 @@
     "wiki_build_verification": "success",
     "wiki_pages_verification": "success_exact_pages_build_version",
     "verified_at": "2026-11-29T15:33:06Z",
-    "note": "Cen was absent from both reader Casts. Pass52 corrects Pass51's Dean attribution: Gabu authored both Lobby follow-ups. MAIN adds Cen's compact person story and corrects three Ceen typos in Gabu's existing biography; WIKI adds a structured Cast entry, relationship edge, narrative, and dossier snapshot. The two image attachments remain uninspected; POSTED BY Cen only, no visual description or maker/capturer/featured credits. Run215 verification repair: added the required `files` array to both Run214 ledger entries. The original WIKI build failed at `audit:site` because the two new entries used `source_files` but omitted `files`; no Astro compile error occurred. After schema repair, WIKI Build 46278985336 succeeded and Pages deployment 46278985328 published exact pages_build_version d805d2441c392e35bad2958561b3abb927e7de51. MAIN production run 46278930696 verified exact live commit 2fccd08c56e68cc7fad6e32bbf5eb91f74454223.",
+    "note": "Cen was absent from both reader Casts. Pass52 corrects Pass51's Dean attribution: Gabu authored both Lobby follow-ups. MAIN adds Cen's compact person story and corrects three Ceen typos in Gabu's existing biography; WIKI adds a structured Cast entry, relationship edge, narrative, and dossier snapshot. The two image attachments remain uninspected; POSTED BY Cen only, no visual description or maker/capturer/featured credits. Run215 verification repair: added the required `files` array to both Run214 ledger entries. The original WIKI build failed at `audit:site` because the two new entries used `source_files` but omitted `files`; no Astro compile error occurred. After schema repair, WIKI Build 46278985336 succeeded and Pages deployment 46278985328 published exact pages_build_version d805d2441c392e35bad2958561b3abb927e7de51. MAIN production run 46278930696 verified exact live commit 2fccd08c56e68cc7fad6e32bbf5eb91f74454223. Run329 canonicalization repair: Cen and Ceen are the same account by stable Discord ID; the current roster's canonical name is Ceen. Text-safe Pass51/52 material remains under Ceen; duplicate Cen records were removed/redirected. Exact NightLife/Scary attachments remain source-blocked and were not visually described.",
     "files": [
       "src/data/cast-run1625-backroom-cen.ts",
       "src/data/cast.ts",
       "src/data/character-biographies-cen.ts",
       "src/data/character-biographies-all.ts",
-      "src/data/dossier-snapshots/cen.md"
+      "src/data/dossier-snapshots/ceen.md",
+      "src/pages/characters/cen.astro"
     ],
     "main_live_commit": "2fccd08c56e68cc7fad6e32bbf5eb91f74454223",
     "main_workflow_run": 46278930696,
@@ -769,7 +772,22 @@
     "wiki_build_job": 141396611118,
     "wiki_pages_run": 46278985328,
     "wiki_pages_deploy_job": 141396731960,
-    "wiki_pages_build_version": "d805d2441c392e35bad2958561b3abb927e7de51"
+    "wiki_pages_build_version": "d805d2441c392e35bad2958561b3abb927e7de51",
+    "canonicalization_repair": {
+      "status": "pending_verification",
+      "main_commit": "caef522fe8834be083ad4db7607feff093e1b64e",
+      "wiki_commit": "98c7aaafba10a7f8e37ac25e2ebd7bafae13e530",
+      "changes": [
+        "Cen is the 2021 display name for the existing canonical Ceen Staff entry, joined by stable Discord ID 786342670695661599; it is not a second cast member.",
+        "MAIN removed the duplicate content record and retained /people/cen as a redirect to /people/ceen; Gabu's narrative now uses Ceen outside the preserved direct quote.",
+        "WIKI merges Pass 51/52 material into Ceen, removes the separate Cen Cast card and duplicate dossier, rekeys the person-first narrative to ceen, and retains /characters/cen as a redirect to /characters/ceen."
+      ],
+      "media_status": "source_blocked_uninspected",
+      "media_attachment_ids": [
+        "896927530269966366",
+        "900473087735234560"
+      ]
+    }
   },
   {
     "id": "backroom-cen-nightlife-scary-original-media-review",
