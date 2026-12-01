@@ -988,12 +988,12 @@
   },
   {
     "id": "backroom-pass17-mugen-wrong-photo-2026-11-29",
-    "finding": "Mugen's Mafia closing-day wrong-photo admission is folded into the existing WIKI MAFIA crop/QC Episode; MAIN biography and WIKI Cast already carry the person-level read.",
+    "finding": "Mugen's wrong-photo admission is now carried by the existing Mafia crop/QC Episode and the visible person-first Cast biography. MAIN already had the person-level read; the earlier WIKI ledger note overstated Cast coverage—the structured dossier and Episode were present, but the Cast narrative was not.",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-17.md, findings-pass-17.md, receipts-pass-17.md",
     "source_receipt_ids": [
       "836093321813164052"
     ],
-    "status": "integrated",
+    "status": "integrated_verified",
     "integratedDate": "2026-11-29",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -1001,27 +1001,88 @@
       "/characters/mugen"
     ],
     "files": [
-      "src/data/integrator-episodes.ts"
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-mugen.ts"
     ],
-    "main_reader_status": "existing_main_bio_verified_no_reader_change",
+    "main_reader_status": "already_reader_covered_no_change",
     "main_reader_paths": [
       "src/content/people/mugen.md"
     ],
     "main_reader_live_commit": "31be68793a6bfcb71e84814b2611cc0571319393",
     "wiki_existing_cast_status": "existing_cast_dossier_verified_no_reader_change",
     "wiki_existing_cast_path": "src/data/dossier-snapshots/mugen.md",
-    "wiki_reader_status": "integrated_verified",
-    "wiki_reader_commit": "190a707d87cb1fcf5caf809e9c6d6701928aa6be",
-    "wiki_build_run": 46285114326,
-    "wiki_build_job": 141415867090,
-    "wiki_pages_run": 46285114323,
-    "wiki_pages_build_job": 141415867444,
-    "wiki_pages_deploy_job": 141416014384,
-    "wiki_pages_report_job": 141416087058,
-    "wiki_pages_build_version": "190a707d87cb1fcf5caf809e9c6d6701928aa6be",
+    "wiki_reader_status": "integrated_verified_cast_narrative_and_existing_episode_retained",
+    "wiki_reader_commit": "b60444599a5b72bcdc621ad387c2bcc8236d17ad",
+    "wiki_build_run": 46708448929,
+    "wiki_build_job": 142861001096,
+    "wiki_pages_run": 46708448870,
+    "wiki_pages_build_job": 142861000520,
+    "wiki_pages_deploy_job": 142861443762,
+    "wiki_pages_report_job": 142861615259,
+    "wiki_pages_build_version": "d64f09508cba2d4bea4ffd4b233f72684f0775fb",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T16:38:59Z",
-    "note": "The episode keeps Mugen's wrong-photo admission separate from the crop/editor rule: no evidence says her upload mistake was a crop violation. No image creator/capturer/subject attribution was added."
+    "note": "The episode keeps Mugen's wrong-photo admission separate from the crop/editor rule: no evidence says her upload mistake was a crop violation. No image creator/capturer/subject attribution was added.",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "classification": "person_first_cast_narrative_completeness_repair",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-17.md#Mugen — wrong photo on Mafia closing day",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-17.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-17.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-17.md"
+    ],
+    "public_routes": [
+      "/characters/mugen/"
+    ],
+    "main_reader_commit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "main_reader_blob_sha": "ec3a328f3f2875782114f5e3973cf51e15abb411",
+    "main_live_commit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "main_production_run": 46706010708,
+    "main_production_job": 142852214659,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://0ae6f2b0.underlords.pages.dev",
+    "wiki_existing_dossier_path": "src/data/dossier-snapshots/mugen.md",
+    "wiki_existing_dossier_status": "structured_claim_present_no_dossier_change",
+    "wiki_existing_episode_path": "src/data/integrator-episodes.ts",
+    "wiki_existing_episode_status": "existing_mafia_crop_qc_episode_retained_no_duplicate",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-mugen.ts"
+    ],
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_built_internal_references": 27151,
+    "wiki_pages_artifact_id": 15519606987,
+    "wiki_pages_artifact_sha256": "sha256:677fbd84cb0e1966f0b165b3f974a83aa6571821af8e9924c2ac096dc555a1ae",
+    "wiki_pages_preview": false,
+    "wiki_built_output_paths": [
+      "characters/mugen/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "i posted the wrong photo ;w;",
+      "embarrassed hand-raise",
+      "same error pile"
+    ],
+    "wiki_current_live_commit": "d64f09508cba2d4bea4ffd4b233f72684f0775fb",
+    "wiki_current_live_build_run": 46708448929,
+    "wiki_current_live_pages_run": 46708448870,
+    "wiki_current_live_artifact_id": 15519606987,
+    "wiki_current_live_artifact_sha256": "sha256:677fbd84cb0e1966f0b165b3f974a83aa6571821af8e9924c2ac096dc555a1ae",
+    "wiki_current_live_preview": false,
+    "wiki_current_live_built_output_verified": true,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/mugen/",
+    "remaining_candidate_files": {
+      "file_handoffs_total": 60,
+      "file_handoffs_dispositioned": 57,
+      "file_handoffs_remaining": 3,
+      "exact_media_holds": 3
+    },
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
+    "integrated_on": "2026-12-01",
+    "verified_at": "2026-12-01T17:54:40Z",
+    "notes": "Run370 corrected the earlier Cast-coverage assumption. The existing dossier and Mafia crop/QC Episode were already present; the visible Cast biography lacked the wrong-photo admission. Added one paragraph to the existing “Menace with glitter on it” section. MAIN already carried the person-level scene. No new Episode, duplicate dossier, media description, cause-of-error inference, or authorship/subject credit."
   },
   {
     "id": "backroom-pass09-gilli-mugen-early-care-2026-11-29",
@@ -7667,5 +7728,97 @@
       }
     ],
     "notes": "MAIN already carried the Lobby introduction, algebra question, Gabu decree and Nelph 2FA text; only the visible recurrence-search caveat was removed. WIKI dossier and the existing Always Vote Out Gabu Episode already held the structured facts, but the active Cast route lacked the Lobby doorway and Gabu scene. The first build artifact showed the base narrative still rendering, so the active Run410 Tae narrative was explicitly selected; the final live-descendant artifact confirms both scenes. No new Episode, no standing House Law, no promotion date, no first in-game admission, no media description or attribution. The exact image attachments remain separately source-blocked."
+  },
+  {
+    "id": "backroom-pass18-ren-dora-gentle-correction-cast-repair-run370",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "classification": "person_first_cast_narrative_completeness_repair",
+    "finding": "Ren's correction of Dora/Forsaken's outside-edited Photo Submissions entry is folded into Ren's WIKI Cast story: she keeps the rule firm, apologizes, and gives Dora a clean route back into the contest. MAIN already carried the fuller scene.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-18.md#Ren/RV — Haii doraaaa rule enforcement",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-18.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-18.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-18.md"
+    ],
+    "source_receipt_ids": [
+      "872535327926009928",
+      "872536647093338212",
+      "872536796846768199",
+      "879105132304941077"
+    ],
+    "public_routes": [
+      "/characters/ren/"
+    ],
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_reader_paths": [
+      "src/content/people/ren.md"
+    ],
+    "main_reader_commit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "main_reader_blob_sha": "9bce6153558d62aa329e691045f6385700d96c77",
+    "main_live_commit": "e544a7851328cbac0f3a8ce93d51180e7753b054",
+    "main_production_run": 46706010708,
+    "main_production_job": 142852214659,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://0ae6f2b0.underlords.pages.dev",
+    "wiki_existing_dossier_path": "src/data/dossier-snapshots/ren.md",
+    "wiki_existing_dossier_status": "structured_claims_present_no_dossier_change",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "wiki_reader_commit": "e931eb283574bd6ac854628b0579fd463fd4a91d",
+    "wiki_reader_status": "integrated_verified_cast_narrative_repair",
+    "wiki_build_run": 46708448929,
+    "wiki_build_job": 142861001096,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_built_internal_references": 27151,
+    "wiki_pages_run": 46708448870,
+    "wiki_pages_build_job": 142861000520,
+    "wiki_pages_deploy_job": 142861443762,
+    "wiki_pages_report_job": 142861615259,
+    "wiki_pages_build_version": "d64f09508cba2d4bea4ffd4b233f72684f0775fb",
+    "wiki_pages_artifact_id": 15519606987,
+    "wiki_pages_artifact_sha256": "sha256:677fbd84cb0e1966f0b165b3f974a83aa6571821af8e9924c2ac096dc555a1ae",
+    "wiki_pages_preview": false,
+    "wiki_built_output_paths": [
+      "characters/ren/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Haii doraaaa, sorry",
+      "It’s oki if you post the Og pic without the sentence",
+      "Dora was back posting for POPSTAR"
+    ],
+    "wiki_current_live_commit": "d64f09508cba2d4bea4ffd4b233f72684f0775fb",
+    "wiki_current_live_build_run": 46708448929,
+    "wiki_current_live_pages_run": 46708448870,
+    "wiki_current_live_artifact_id": 15519606987,
+    "wiki_current_live_artifact_sha256": "sha256:677fbd84cb0e1966f0b165b3f974a83aa6571821af8e9924c2ac096dc555a1ae",
+    "wiki_current_live_preview": false,
+    "wiki_current_live_built_output_verified": true,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/ren/",
+    "files": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "remaining_candidate_files": {
+      "file_handoffs_total": 60,
+      "file_handoffs_dispositioned": 57,
+      "file_handoffs_remaining": 3,
+      "exact_media_holds": 3
+    },
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
+    "integrated_on": "2026-12-01",
+    "verified_at": "2026-12-01T17:54:40Z",
+    "canon_locks": [
+      "The correction is about an added sentence/outside editing; do not infer image content or image authorship.",
+      "Dora/Forsaken is not literal UL membership, and the WALTZ/POPSTAR interactions do not imply romance.",
+      "No formal officer appointment chronology is inferred from this scene."
+    ],
+    "notes": "Folded into the existing “SHE CAN RUN THE EVENT AND STILL BE THE PUNCHLINE” section. The thirty-six-second sequence—“Haii doraaaa, sorry”, exact rule, then “It’s oki if you post the Og pic without the sentence”—shows firm but repair-oriented moderation. Dora's later POPSTAR post is a return-to-participation callback; no image is described. MAIN already carried the fuller scene and the WIKI dossier already held structured claims. No new Episode or duplicate dossier."
   }
 ]
