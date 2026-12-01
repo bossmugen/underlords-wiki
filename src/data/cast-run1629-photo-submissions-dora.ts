@@ -32,7 +32,8 @@ export function applyRun1629PhotoSubmissionsDora(
       },
       {
         name: "KuroAren",
-        note: "The name Dora puts on the July 10 WALTZ card.",
+        note: "The name Dora puts on the July 10 WALTZ card: `with @KuroAren (Forsaken) :b_doggo:`. The caption keeps the pairing playful without assigning it a relationship label.",
+        href: "/characters/kuroaren",
       },
     ],
   };

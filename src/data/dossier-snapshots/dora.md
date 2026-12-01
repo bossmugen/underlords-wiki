@@ -49,6 +49,7 @@ relatedPeople:
   - "lapis"
   - "ren"
   - "anayss"
+  - "kuroaren"
 tags:
   - "visitor"
   - "Forsaken"
@@ -77,7 +78,7 @@ Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that br
 
 ## Relationships
 
-**KuroAren:** Named by Dora in her own July 10 WALTZ caption.
+**[KuroAren](/characters/kuroaren):** Named by Dora in her own July 10 WALTZ caption; the little doggo tag gives the pairing its tone.
 
 **Lapis:** Named Dora as WALTZ partner two days later; neither pairing establishes romance.
 
