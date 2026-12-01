@@ -796,8 +796,8 @@ export const integratedEpisodes: Episode[] = [
     title: "Always Vote Out Gabu",
     season: "2021",
     date: "January 3, 2021",
-    kind: "One-day administrative decree",
-    logline: "Tae announces `new rule` → `Always vote out gabu`, then later addresses Gabu with `Gabu` → `Go to jail`. The same-day callback is real; a targeted recurrence check found no trustworthy later life for the exact rule, so this remains one afternoon of fake legislation rather than standing House Law.",
+    kind: "One-afternoon Wall decree",
+    logline: "Tae announces `new rule` → `Always vote out gabu`, then about seventy-eight minutes later returns with `Gabu` → `Go to jail`. One rule, one defendant, one sentence; the whole bit fits into an afternoon.",
     cast: ["Tae", "Gabu"]
   },
   {

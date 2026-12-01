@@ -15,6 +15,16 @@ const augmentedSections = baseTae.sections.map((section) => {
     };
   }
 
+  if (section.period === "Running Gags / Wall") {
+    return {
+      ...section,
+      paragraphs: [
+        ...section.paragraphs,
+        "January 3, 2021 is Tae at her most economical: she posts `new rule` → `Always vote out gabu`, then about seventy-eight minutes later returns with `Gabu` → `Go to jail`. She gets from announcement to sentence in four lines. Gabu becomes the day's designated problem, and the whole bit is over before anybody needs to remember it tomorrow."
+      ]
+    };
+  }
+
   if (section.period === "Petty Crimes") {
     return {
       ...section,
