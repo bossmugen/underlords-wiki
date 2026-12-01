@@ -29,7 +29,7 @@ export const run493HishiroNarrativeCharacterBios: Record<string, CharacterNarrat
         "That economy works when the room's names stop behaving, too. On September 18, 2020, Hishiro says `too many anthos`, then gives the mess a game-shaped diagnosis: `just like the game among us, there's 3 impostors and the real one :Hehe:`. One familiar game, one compact line, and the room has a way to laugh at the identity tangle. The later Tumbleweed map gives the running joke a longer afterlife; Hishiro caught it while it was still happening.",
       ),
       "SHE DOES NOT NEED A SPEECH TO BE PRESENT",
-      "The same practical streak shows up when the subject is somebody else's class. When someone complains about an hour-long professor video, Hishiro says she uses video material for related topics with her own students because it keeps their stress level low. She is not arguing that long videos are always good; she is describing a tool that makes a lesson easier on the people watching it. The care is in the reason, not a speech about being caring.",
+      "The same practical streak shows up when the subject is somebody else's class. When someone complains about an hour-long professor video, Hishiro answers from the teaching side: video material for related topics is familiar territory, and `it keeps my students stress level low so its a win win`. The point is not that long videos are always good; it is that Hishiro is thinking about the people on the other side of the lesson. The care is in the reason, not a speech about being caring.",
     ),
   },
 };
