@@ -79,8 +79,8 @@ export const mugenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         period: "2021",
         title: "The rule is not sacred",
         paragraphs: [
-          "Photo Submissions gives a clean little test of what happens when people tell Mugen one of her rules is annoying. The NightLife Magazine round originally restricts where people can shoot. Members push back. Mugen does not spend an hour defending the first draft. She posts: `We hear your concerns and we're revising this month's photoshoot guideline!` Then, louder: `SHOOTS ARE NOW OPEN TO ANY LOCATION`.",
-          "The important part is what happens next: no wounded-authority monologue, no event cancellation, no attempt to make the revision look solemn. She immediately tells everybody to hit the JoJo pose and goes back to yelling `LEGGO STRIPPEEEERS`. Structure mattered. The first version of the structure did not. Mugen can change the rule and keep the party."
+          "NightLife is the cleanest example of Mugen patching a rule in public. The contest opened at 09:09 on October 4; by 16:08, an entry had already landed. The launch post was edited at 16:51:09, and at 16:58:55 Mugen announced that the guideline was changing: shoots could happen anywhere, not only at the suggested Tokyo/Zelan spots. The first wording is gone; the live correction is what remains.",
+          "She did not make the change sound like a defeat. The next instructions are JoJo poses and `LEGGO STRIPPEEEERS`. The event kept moving, and the rule was no longer the thing everybody had to work around."
         ]
       },
       {
