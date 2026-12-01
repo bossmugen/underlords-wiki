@@ -13,6 +13,8 @@ import { lailaNarrativeCharacterBios } from "./character-biographies-laila";
 import { photoQuietProfilesNarrative } from "./character-biographies-photo-submissions-quiet-profiles";
 import { photoValantinaNarrative } from "./character-biographies-photo-valantina";
 import { bishopNarrativeCharacterBios } from "./character-biographies-bishopthaguru";
+import { mariaMoonNarrativeCharacterBios } from "./character-biographies-mariamoon";
+import { run39NarrativeCharacterBios } from "./character-biographies-run39";
 import { run410NarrativeCharacterBios } from "./character-biographies-run410";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
@@ -38,6 +40,8 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...photoQuietProfilesNarrative,
   ...photoValantinaNarrative,
   ...bishopNarrativeCharacterBios,
+  ...mariaMoonNarrativeCharacterBios,
+  anayss: run39NarrativeCharacterBios.anayss,
   tae: run410NarrativeCharacterBios.tae,
 };
 
