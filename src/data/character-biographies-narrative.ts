@@ -107,7 +107,8 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Competence stops being the whole joke",
         paragraphs: [
           "As UL moves further away from being only a Dragon Raja club, Gabu's file broadens. Her Mafia self-mythology casts her as quiet and protective, including the line that anyone hurting her family risks being eaten alive. The werewolf is fiction; the protective orientation has parallels elsewhere. Woosung describes Gabu as someone who validates feelings, gives advice and makes people comfortable. Hydration has already turned care into a running bit. The archive does not require choosing between technical competence and softness.",
-          "In 2024 another small QOTD answer gives the biography a useful outside-UL dimension. When Gilli imagines her working with sea animals, Gabu says she had wanted to go into the 'sea animal area' before becoming a 'tech nerd.' That does not prove a degree or abandoned profession. It does show that the current coding identity was not the only future she once imagined."
+          "In 2024 another small QOTD answer gives the biography a useful outside-UL dimension. When Gilli imagines her working with sea animals, Gabu says she had wanted to go into the 'sea animal area' before becoming a 'tech nerd.' That does not prove a degree or abandoned profession. It does show that the current coding identity was not the only future she once imagined.",
+          "The Wall catches her joining a joke about herself without a long explanation. Nobu says **`Nobu and Gabu sound nice together`**; somebody answers **`get a room`**; Gabu replies directly to Nobu: **`I ship`**. She doesn't duck the bit or make Nobu carry it alone. Nobu supplies the pairing; Gabu gives it the last word. The joke stays about the sound of two names, and Gabu is very much in on it."
         ]
       },
       {
