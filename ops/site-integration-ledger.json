@@ -1698,28 +1698,37 @@
       "src/content/people/tae.md"
     ],
     "mainReaderCommit": "4bab51d55b4271d8ceb628f40e5d3cf531cdb27a",
-    "mainProductionCommit": "c26270d948e6bbe7eda88e5756577ac19880f7b0",
-    "mainWorkflowRun": 46325530868,
-    "mainWorkflowJob": 141543309701,
+    "mainProductionCommit": "18f863d5337bcbb18cd0d2755ce8c12c0170d07a",
+    "mainWorkflowRun": 46608254035,
+    "mainWorkflowJob": 142506483540,
     "mainLiveVerification": "success_exact_live_marker",
     "wikiReaderPaths": [
       "src/data/dossier-snapshots/ren.md",
       "src/data/dossier-snapshots/tae.md"
     ],
     "wikiReaderCommit": "02574e8809e6d7ccfef980abfce0d96fbde385c4",
-    "wikiPagesBuildVersion": "38cfca9b705d20d677cbffbc6eac2538578ccb49",
-    "wikiProductionRun": 46325904439,
-    "wikiProductionDeployJob": 141544606311,
-    "wikiProductionVersionVerification": "success_exact_pages_build_version_preview_false",
-    "verifiedAt": "2026-11-29T23:56:04Z",
+    "wikiPagesBuildVersion": "a786ada3f573a45090534a56ee7585f30c5f3a06",
+    "wikiProductionRun": 46606248913,
+    "wikiProductionDeployJob": 142499892678,
+    "wikiProductionVersionVerification": "success_exact_pages_build_version_and_production_url",
+    "verifiedAt": "2026-12-01T08:36:26.568Z",
     "canonLocks": [
       "Ren's public wording ma bestie tae is preserved as her wording, not upgraded into literal family or romance.",
       "The pickup-line material itself is not reproduced; only the public exchange is narrated.",
       "No maker, capturer, or featured-person credit is inferred from the post."
     ],
-    "note": "MAIN uses the exchange inside Ren and Tae's person-first biographies; WIKI uses separate structured Cast dossier sections. Both reader commits are ancestors of the current exact production versions. No separate Episode and no duplicated MAIN/WIKI prose.",
-    "wikiProductionBuildRun": 46325904418,
-    "wikiProductionReportJob": 141544679573
+    "note": "MAIN uses the exchange inside Ren and Tae's person-first biographies; WIKI uses separate structured Cast dossier sections. Both reader commits are ancestors of the current exact production versions. No separate Episode and no duplicated MAIN/WIKI prose. Run340 final verification: MAIN master commit 18f863d (run 46608254035/job 142506483540) passed the full production verification and exact Cloudflare live-marker check at https://c9114645.underlords.pages.dev. WIKI main a786ada3 passed build 46606248884/job 142499656148 and Pages deploy 46606248913/job 142499892678 with exact Pages build version; artifact 15465289461. No reader copy changed in this verification-only run.",
+    "wikiProductionBuildRun": 46606248884,
+    "wikiProductionReportJob": 142500021933,
+    "mainCurrentMasterHead": "18f863d5337bcbb18cd0d2755ce8c12c0170d07a",
+    "mainDeploymentUrl": "https://c9114645.underlords.pages.dev",
+    "wikiCurrentCommit": "a786ada3f573a45090534a56ee7585f30c5f3a06",
+    "wikiBuildRun": 46606248884,
+    "wikiBuildJob": 142499656148,
+    "wikiPagesRun": 46606248913,
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15465289461,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/"
   },
   {
     "id": "photo-dean-supporttech-bridge-main-bio-repair-run244",
