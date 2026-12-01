@@ -3040,33 +3040,34 @@
       "752227579771224124",
       "752227616878100551"
     ],
-    "status": "integrated",
-    "integratedDate": "2026-11-30",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/anayss/"
     ],
     "files": [
-      "src/data/dossier-snapshots/anayss.md"
+      "src/data/dossier-snapshots/anayss.md",
+      "src/data/character-bios-officers-anayss-deep.ts"
     ],
     "main_reader_status": "integrated_verified",
     "main_reader_path": "src/content/people/anayss.md",
     "main_reader_commit": "a2aad87bed4118df9fec5d7c9a1df646946a757a",
-    "wiki_reader_commit": "98ff2a5b92a72bd4c9db9a5ccf020b8198842246",
-    "wiki_build_run": 46454339535,
-    "wiki_build_job": 141973069628,
+    "wiki_reader_commit": "7847828ff33c2f245e161b4908564370fa670a97",
+    "wiki_build_run": 46670133136,
+    "wiki_build_job": 142722765077,
     "wiki_build_status": "success",
     "wiki_pages_check": "wiki-preview",
     "wiki_pages_status": "success",
-    "wiki_pages_run": 46454339677,
-    "wiki_pages_deploy_job": 141973465584,
-    "wiki_pages_report_job": 141973633408,
-    "wiki_pages_build_version": "98ff2a5b92a72bd4c9db9a5ccf020b8198842246",
+    "wiki_pages_run": 46670133156,
+    "wiki_pages_deploy_job": 142723292566,
+    "wiki_pages_report_job": 142723497673,
+    "wiki_pages_build_version": "7847828ff33c2f245e161b4908564370fa670a97",
     "wiki_pages_preview": false,
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/anayss/",
-    "wiki_live_verification": "success_exact_head_build_and_github_pages_deploy",
-    "verifiedAt": "2026-11-30T15:48:15Z",
-    "note": "MAIN uses a short Petty Crimes bullet; WIKI uses a concise structured dossier detail with distinct copy. No separate Episode because this is one personal-interest disclosure.",
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "verifiedAt": "2026-12-01T14:41:54Z",
+    "note": "MAIN src/content/people/anayss.md already carries the one-off otter-video detail in Petty Crimes, and the WIKI dossier already held its structured claim. This run fills the missing visible Cast Petty Crimes layer in src/data/character-bios-officers-anayss-deep.ts. The wording stays a single personal-interest confession, not a recurring otter habit. Built output verified at characters/anayss/index.html; no image content is involved.",
     "main_state_commit": "ffb41cf60eefc6016d1f8f259804cfde57b41dfb",
     "main_state_workflow_run": 46455262946,
     "main_state_workflow_job": 141976394463,
@@ -3084,7 +3085,16 @@
     "wiki_state_pages_report_job": 141976265414,
     "wiki_state_pages_build_version": "e5cedd518a0e0b1cdda82e4f3abfc177a32a1702",
     "wiki_state_pages_preview": false,
-    "wiki_state_verified_at": "2026-11-30T15:52:06Z"
+    "wiki_state_verified_at": "2026-11-30T15:52:06Z",
+    "wikiReaderPathsChanged": [
+      "src/data/character-bios-officers-anayss-deep.ts"
+    ],
+    "wiki_pages_build_job": 142722994926,
+    "wiki_pages_artifact_id": 15498949001,
+    "wiki_pages_artifact_digest": "sha256:633ee92da7187126690ee9dcac6a2b5721302a4bcc1216ecf47e347feac3cb93",
+    "wiki_built_output_verified": true,
+    "wiki_built_html_count": 668,
+    "wiki_built_html_path": "characters/anayss/index.html"
   },
   {
     "id": "photo-gabu-runbook-cast-voice-repair-run275",
@@ -3709,12 +3719,13 @@
   },
   {
     "id": "main-hq-rummy-courtroom-petty-crimes-cast-fold-run295",
-    "finding": "Rummy's homethey_ Wall defense→prosecution reversal and Cookie's one-off `Rummy moments xD` wording folded into the existing WIKI Cast biography; MAIN already carries the fuller person-first story.",
-    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0345.md, hourly-findings-2026-08-25-0345.md, open-questions-2026-08-25-0345.md",
+    "finding": "Rummy's Wall defense/prosecution relationship thread now also carries Cookie's echo of the August 2024 stink accusation and Tofu's September question proposing a Cookie/Rummy stink-off.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-0345.md, hourly-findings-2026-08-25-0345.md, open-questions-2026-08-25-0345.md; archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-0245.md#Rummy stink competition",
     "source_candidate_files": [
       "site-candidates-2026-08-25-0345.md",
       "hourly-findings-2026-08-25-0345.md",
-      "open-questions-2026-08-25-0345.md"
+      "open-questions-2026-08-25-0345.md",
+      "hourly-findings-2026-08-25-0245.md#Rummy stink competition"
     ],
     "source_receipt_ids": [
       "973671748769812510",
@@ -3724,10 +3735,13 @@
       "1046359093734023209",
       "1046359386278338640",
       "1046359448253382747",
-      "1262144146639163513"
+      "1262144146639163513",
+      "1273452793931370547",
+      "1273452859115180113",
+      "1283840497617735792"
     ],
-    "status": "integrated",
-    "integratedDate": "2026-11-30",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/rummy"
@@ -3738,19 +3752,19 @@
     "main_reader_status": "existing_main_bio_verified_no_change",
     "main_reader_path": "src/content/people/rummy.md",
     "wiki_reader_status": "integrated_verified",
-    "wiki_reader_commit": "aa70a58f7a5a9e97e1b959c349bcdab1f2f8f6f0",
-    "wiki_build_run": 46508734296,
-    "wiki_build_job": 142165970670,
-    "wiki_pages_run": 46509744764,
-    "wiki_pages_build_job": 142169532166,
-    "wiki_pages_deploy_job": 142169864552,
-    "wiki_pages_report_job": 142170090528,
-    "wiki_pages_build_version": "11c522a613e5e0978d32e61b12c6686caf80b2a2",
-    "wiki_pages_artifact_id": 15423205873,
+    "wiki_reader_commit": "7847828ff33c2f245e161b4908564370fa670a97",
+    "wiki_build_run": 46670133136,
+    "wiki_build_job": 142722765077,
+    "wiki_pages_run": 46670133156,
+    "wiki_pages_build_job": 142722994926,
+    "wiki_pages_deploy_job": 142723292566,
+    "wiki_pages_report_job": 142723497673,
+    "wiki_pages_build_version": "7847828ff33c2f245e161b4908564370fa670a97",
+    "wiki_pages_artifact_id": 15498949001,
     "wiki_pages_preview": false,
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
-    "verifiedAt": "2026-11-30T20:47:55Z",
-    "note": "WIKI-only narrative repair. MAIN already carries the richer person-first story. Existing BLING expansion was already present. `IMG_1535.png` remains source-blocked pending accessible, approved original bytes. The Plague Inc. line remains a probable contagion-joke mutation pending its parent context; it was not rewritten as a confirmed spelling callback. The 2022 Rich parent behind `LEAVE RUMMY ALONE` remains unresolved; no intimacy label was added.",
+    "verifiedAt": "2026-12-01T14:41:54Z",
+    "note": "MAIN src/content/people/rummy.md already carries the fuller person-first stink sequence and the WIKI dossier already records the proposed stink-off as a structured Running Gag. This run fills the missing visible Cast relationship detail in src/data/character-biographies-rummy.ts: Cookie repeats the charge and Tofu asks whether Cookie and Rummy have a stink-off. No actual contest is asserted and the attached 20240912_102251.jpg remains uninspected. The earlier BLING image IMG_1535.png remains source-blocked.",
     "source_files_read": [
       "checkpoint.md",
       "manifest.md",
@@ -3759,10 +3773,14 @@
       "hourly-findings-2026-08-25-0345.md",
       "receipt-delta-2026-08-26-0345.md",
       "open-questions-2026-08-25-0345.md",
-      "open-questions-2026-08-26-0345-delta.md"
+      "open-questions-2026-08-26-0345-delta.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-0245.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md"
     ],
     "source_blocked_assets": [
-      "IMG_1535.png"
+      "IMG_1535.png",
+      "20240912_102251.jpg"
     ],
     "wiki_reader_build_run": 46508734296,
     "wiki_reader_build_job": 142165970670,
@@ -3782,7 +3800,18 @@
     "wiki_metadata_pages_report_job": 142170090528,
     "wiki_metadata_pages_build_version": "11c522a613e5e0978d32e61b12c6686caf80b2a2",
     "wiki_metadata_pages_artifact_id": 15423205873,
-    "wiki_metadata_pages_preview": false
+    "wiki_metadata_pages_preview": false,
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-rummy.ts"
+    ],
+    "wiki_build_status": "success",
+    "wiki_pages_artifact_digest": "sha256:633ee92da7187126690ee9dcac6a2b5721302a4bcc1216ecf47e347feac3cb93",
+    "wiki_built_output_verified": true,
+    "wiki_built_html_count": 668,
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "wiki_pages_check": "wiki-preview",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/rummy/",
+    "wiki_built_html_path": "characters/rummy/index.html"
   },
   {
     "id": "backroom-pass42-tae-sota-context-dignity-cast-fold-run295",
