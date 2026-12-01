@@ -7070,5 +7070,75 @@
     },
     "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
     "note": "WIKI-only Cast-narrative repair. MAIN's Gabu biography already carried the person-first scene and is live; no duplicate MAIN prose. The WIKI already had the structured gabu-sye-saber-photoshoot-closure-2021 Episode; no duplicate Episode or new dossier claim. The Cast bio now explains the collaboration and Gabu's test-before-production habit. September 20 scheduled close versus Sota's September 24 public close remains unexplained; no bot-failure or extension is inferred. BACKROOM remains open: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero, last_consumed_sha null."
+  },
+  {
+    "id": "aug-run14-15-snow-vc-monch-cast-repair-run365",
+    "family": "AUGUST_REUNION",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "classification": "person_first_cast_narrative_repair_and_wall_exhibit",
+    "finding": "Snow's November 4, 2020 Wall/VC exchange is now a lived character detail: he tries to keep his best material in VC, Anthos calls the feed 'monch', and Zoshaa calls out the one-freezie double standard.",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run14-site-candidates.md#Snow VC/monch/one-freezie; hourly-2026-08-26-run15-site-candidates.md#Snow's best material stays in VC",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run14-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run14-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run14-receipts.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run15-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run15-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run15-receipts.md"
+    ],
+    "source_receipt_ids": [
+      "773643330105245717",
+      "773643428893556746",
+      "773643501048168448",
+      "773644023415046194",
+      "773644073465544704"
+    ],
+    "public_routes": [
+      "/channels/wall-of-shame-fame/",
+      "/characters/snow/"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_paths": [
+      "src/lib/wall-archive-exhibits.ts"
+    ],
+    "main_live_commit": "f1198f16b965183bd3c21a5fec29a37748d3e06c",
+    "main_production_run": 46693244564,
+    "main_production_job": 142806112803,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "wiki_reader_commit": "3ff2f2b15f8e60956bb199ab6128488a4609f21a",
+    "wiki_build_run": 46693435866,
+    "wiki_build_job": 142806797966,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_built_internal_references": 27151,
+    "wiki_pages_run": 46693435630,
+    "wiki_pages_build_job": 142806871062,
+    "wiki_pages_deploy_job": 142807292832,
+    "wiki_pages_report_job": 142807607046,
+    "wiki_pages_build_version": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "wiki_pages_artifact_id": 15511372244,
+    "wiki_pages_artifact_sha256": "sha256:eb53a818910c6b8678a8118a5ad5f5f5e8395e3a4cc603668627a94882e49c9d",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": false,
+    "wiki_built_output_paths": [],
+    "wiki_built_output_contains": [],
+    "wiki_existing_episode": null,
+    "wiki_existing_episode_status": "no_episode_created_person_first_cast_fold",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/snow/",
+    "wiki_live_commit": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "verified_at": "2026-12-01T16:38:50Z",
+    "remaining_candidate_files": {
+      "file_handoffs_total": 27,
+      "file_handoffs_remaining": 25
+    },
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
+    "note": "MAIN owns the scene as a Wall exhibit; WIKI folds it into Snow's existing 2020 Wall/VC character read. The structured Snow dossier already had the claim, so no duplicate dossier or Episode was created. MAIN Snow profile remains publication: review. Build audit and exact Pages deployment passed; the Pages artifact was not extracted for a content-level artifact inspection. The Run14/15 files remain open for their other subcandidates. August inventory remains 25/27 file handoffs (branch note still says 26/27); distinct accepted A/B remainder remains unknown/not_certified/not_zero."
   }
 ]

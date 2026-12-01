@@ -4110,3 +4110,28 @@ State recorded: 2026-12-01T13:49:16.745Z
 - **Verification:** WIKI build `46693435866` / job `142806797966` **SUCCESS** (670 HTML pages; 27,151 internal references). Pages run `46693435630`, deploy job `142807292832` **SUCCESS**, `preview=false`, exact `pages_build_version=117632c0b31ef82126c8cb5c2813ddfe5cf4fb81`. Artifact `15511372244` (`sha256:eb53a818910c6b8678a8118a5ad5f5f5e8395e3a4cc603668627a94882e49c9d`) was extracted; `characters/gabu/index.html` contains the new section title and all five ordered paragraphs.
 - **Branch census / anti-starvation:** The full census found 138 repository branches and 30 miner refs (26 slash-style, 4 hyphen-style), with 0 newly discovered, 0 advanced, and 0 missing refs. The louvre branch received a checkpoint-first partial review; no new A/B candidate or materially different source route, and the raw-package boundary remains blocked. Neither Backroom nor louvre consumed SHA advanced; both one-time baselines remain incomplete.
 - **Remaining BACKROOM debt:** 57/60 file-level handoffs dispositioned; 3 exact-media holds remain (Cen NightLife/SCARY, Celeana trigger, Tae roach-casualty screenshot). Separate Pass36 IMG_8410, Pass40 Rich visual, unavailable 6 war room.zip bytes, and Pass53/55/56 Officers Only material remain blocked or withheld. Distinct accepted A/B remainder remains `unknown_not_certified_not_zero`; do not close the family from this repair.
+
+
+## Run 365 — August Reunion: Snow's VC / MONCH / one-freezie Cast repair (2026-12-01)
+
+### Branch census and source review
+- Full MAIN census: **30** miner refs (26 `archive-miner/*`, 4 `archive-miner-*`) across 138 repository branches; 0 new, 0 advanced, 0 missing. No miner branch was merged.
+- Primary source: `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Read checkpoint first, then Run14/Run15 site candidates, findings, and receipts. Receipts: `773643330105245717`, `773643428893556746`, `773643501048168448`, `773644023415046194`, `773644073465544704`.
+- MAIN HQ continuation: `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; checkpoint plus 03:45, 04:45, and 05:45 candidate files reviewed. Rummy BLING/context-defense/dark-mode and Gilli/Ansun/Moon details are already represented; Tofu's underlying offense remains unresolved. No duplicate copy.
+- Recovery/anti-starvation: Club-Only 2021–2026 and Club-Only 2020 checkpoints re-read at their consumed HEADs, no deltas. All Characters HR Run109 findings/receipts/rabbit-holes/site candidates/exhaustion ledger/manifest reviewed; keep `last_consumed_sha=null` because merge-base baseline is incomplete and 100/100 checkpoint vs 90 manifest remains unresolved.
+
+### Reader changes
+- MAIN `src/lib/wall-archive-exhibits.ts`: added the November 4, 2020 Wall exhibit “THE BEST MATERIAL WAS MONCH” at `/channels/wall-of-shame-fame/`.
+- WIKI `src/data/character-biographies-snow.ts`: folded ShiyaX's screenshot request, Snow's “best material in vc” reply, Anthos's “monch” review, and Zoshaa's one-freezie complaint into Snow's existing 2020 Wall/VC character read at `/characters/snow/`.
+- WIKI's structured `src/data/dossier-snapshots/snow.md` already contained the claim. No duplicate dossier or Episode. MAIN's `src/content/people/snow.md` remains `publication: review`; it was not promoted.
+
+### Verification
+- MAIN reader commit `f1198f16b965183bd3c21a5fec29a37748d3e06c`; Cloudflare production run `46693244564` / job `142806112803`: **SUCCESS**, exact live marker matched. Astro build: 306 pages; built-output link audit: 10,548 internal hrefs across 307 generated HTML pages; 132 public person files.
+- WIKI reader commit `3ff2f2b15f8e60956bb199ab6128488a4609f21a`; live descendant `117632c0b31ef82126c8cb5c2813ddfe5cf4fb81`. Build `46693435866` / job `142806797966`: **SUCCESS**, 670 HTML pages and 27,151 internal references. Pages run `46693435630`: build `142806871062`, deploy `142807292832`, report `142807607046` all **SUCCESS**; `preview=false`; exact Pages build version `117632c0b31ef82126c8cb5c2813ddfe5cf4fb81`; live URL `https://bossmugen.github.io/underlords-wiki/`. Artifact `15511372244` SHA-256 `eb53a818910c6b8678a8118a5ad5f5f5e8395e3a4cc603668627a94882e49c9d` was produced but not extracted for a separate content-level artifact inspection.
+- The direct WIKI reader commit's earlier Pages workflow had successful deploy/report jobs despite the overall run being marked cancelled; the current descendant has a clean successful build and deployment.
+
+### Publication debt and consumption
+- August remains **25/27** file-level handoffs in the central inventory; the branch note still says **26/27**. Preserve the discrepancy. Distinct accepted A/B remainder is **unknown / not certified / not zero**; Run14/15 and the family remain open.
+- Main HQ remains **14/47**; this run did not close the family. Exact media/source holds remain separate from text-safe candidates.
+- MAIN public ledger still has one WAITING Photo aggregate and four WITHHELD rows; WIKI still has one pending Photo aggregate, nine uninspected-source holds, and one unavailable raw ZIP. Those families remain with their existing owners. No withheld or source-blocked item was promoted.
+- No miner `last_consumed_sha` advanced. The All Characters null cursor remains null; Club-Only 2021–2026 and 2020 remain consumed through HEAD.
