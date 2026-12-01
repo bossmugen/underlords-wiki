@@ -5512,11 +5512,18 @@
       "/characters/oyasumi/"
     ],
     "main_reader_path": "src/content/people/oyasumi.md",
-    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_status": "existing_MAIN_person_bio_verified_live_no_change",
     "wiki_reader_path": "src/data/character-biographies-oyasumi.ts",
     "built_html_path": "characters/oyasumi/index.html",
     "candidate_hold": "One reunion-morning incident only; no recurring #freesnow movement or formal detention policy inferred.",
-    "notes": "WIKI-only Cast repair. The visible Oyasumi biography now includes Snow's complaint, Oya's #freesnow tag, and Moon's Get back in there you! reply plus kidnapping GIFs. No new Episode or duplicated Snow paragraph."
+    "notes": "WIKI-only Cast repair. The visible Oyasumi biography now includes Snow's complaint, Oya's #freesnow tag, and Moon's Get back in there you! reply plus kidnapping GIFs. No new Episode or duplicated Snow paragraph.",
+    "main_metadata_commit": "dc6b0583ca913dbd94099e40ce42c4e6a1bcc049",
+    "main_live_commit": "dc6b0583ca913dbd94099e40ce42c4e6a1bcc049",
+    "main_production_run": 46630603847,
+    "main_production_job": 142583914840,
+    "main_live_url": "https://407b8fec.underlords.pages.dev",
+    "main_live_marker_verified": true,
+    "main_reader_paths_changed": []
   },
   {
     "status": "integrated_verified",
@@ -5568,11 +5575,18 @@
       "/characters/gilli/"
     ],
     "main_reader_path": "src/content/people/gilli.md",
-    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_status": "existing_MAIN_person_bio_verified_live_no_change",
     "wiki_reader_path": "src/data/character-biographies-gilli.ts",
     "built_html_path": "characters/gilli/index.html",
     "candidate_hold": "The exact April 2021 screenshot remains uninspected; no description or creator/capturer credit. The account identity is stable-ID grounded; how Gilli knew Josh beforehand remains unstated.",
-    "notes": "WIKI-only Cast repair. The stable account is 186245940699463680; same account is greeted as Josh and self-identifies as Joshx. The visible narrative now connects the 2020 Lobby doorway to the five-month Wall memory without inventing relationship origin or closeness."
+    "notes": "WIKI-only Cast repair. The stable account is 186245940699463680; same account is greeted as Josh and self-identifies as Joshx. The visible narrative now connects the 2020 Lobby doorway to the five-month Wall memory without inventing relationship origin or closeness.",
+    "main_metadata_commit": "dc6b0583ca913dbd94099e40ce42c4e6a1bcc049",
+    "main_live_commit": "dc6b0583ca913dbd94099e40ce42c4e6a1bcc049",
+    "main_production_run": 46630603847,
+    "main_production_job": 142583914840,
+    "main_live_url": "https://407b8fec.underlords.pages.dev",
+    "main_live_marker_verified": true,
+    "main_reader_paths_changed": []
   },
   {
     "status": "integrated_verified",
@@ -5632,11 +5646,18 @@
       "src/content/people/tofu.md",
       "src/content/people/cookie.md"
     ],
-    "main_reader_status": "existing_main_bios_verified_no_change",
+    "main_reader_status": "existing_MAIN_person_bio_verified_live_no_change",
     "wiki_reader_path": "src/data/character-biographies-tofu-1602.ts",
     "built_html_path": "characters/tofu/index.html",
     "candidate_hold": "The 2021 Cookie screenshot and 2024 Cookie/Tofu screenshots remain uninspected. No visual content, MADE BY, CAPTURED BY, or FEATURING credit was added. The separate COOKIE STARTED IT blame chain remains unresolved.",
-    "notes": "WIKI-only Cast repair. The active Tofu 1602 override now shows the 2021 bee-spam accusation, Tofu's promise to repeat it, Cookie's 2024 exposure warning, Tofu's true-reply counter-screenshot, and the watermelon double-down. MAIN Tofu/Cookie pages and the WIKI dossier/Episode already carried the scene; no duplicate Episode was created."
+    "notes": "WIKI-only Cast repair. The active Tofu 1602 override now shows the 2021 bee-spam accusation, Tofu's promise to repeat it, Cookie's 2024 exposure warning, Tofu's true-reply counter-screenshot, and the watermelon double-down. MAIN Tofu/Cookie pages and the WIKI dossier/Episode already carried the scene; no duplicate Episode was created.",
+    "main_metadata_commit": "dc6b0583ca913dbd94099e40ce42c4e6a1bcc049",
+    "main_live_commit": "dc6b0583ca913dbd94099e40ce42c4e6a1bcc049",
+    "main_production_run": 46630603847,
+    "main_production_job": 142583914840,
+    "main_live_url": "https://407b8fec.underlords.pages.dev",
+    "main_live_marker_verified": true,
+    "main_reader_paths_changed": []
   },
   {
     "id": "backroom-pass52-gabu-front-door-cast-run345",
