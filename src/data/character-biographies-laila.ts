@@ -9,7 +9,7 @@ export const lailaNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "GILLI WAS ALREADY AT THE DOOR",
         paragraphs: [
-          "On January 16, 2021, MEE6 posts the welcome and asks for IGN, club, and age. One-point-six-three-seven seconds later, Gilli answers: `Welcome! One sec while I assign your roles hun`. The Discord tour and club-rules directions follow.",
+          "On January 16, 2021, MEE6 posts the welcome and asks for IGN, club, and age. 1.637 seconds later, Gilli answers: `Welcome! One sec while I assign your roles hun`. The Discord tour and club-rules directions follow.",
           "The timing is ridiculous in the best way, but the useful part is the handoff. Gilli does not leave a newcomer with a bot prompt and a vague sense that there must be a map somewhere. There is a person at the door, an offer to sort the roles, and an actual route through the server. Gilli becomes the first named connection in Laila's UL story through ordinary welcome-desk work."
         ]
       },
