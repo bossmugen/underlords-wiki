@@ -202,6 +202,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rummy", "Panda", "Tae", "Ren", "Ansun", "Rich"]
   },
   {
+    id: "wall-light-mode-prosecution-2020-2024",
+    title: "The Wall Put Light Mode on Trial, Again.",
+    season: "2020–2024",
+    date: "August 31, 2020 – October 10, 2024",
+    kind: "Wall of Shame-Fame / recurring UI joke / cross-cast running gag",
+    logline: "Ansun called light mode a curse in August 2020 (750079897027870790). By August 2021 Ren was saying the panic haunted everybody (877706597479116860), while Rummy admitted she was on Team White (877716913311064064). Gilli and Anayss were already in the same argument; a month later Baby Lyssa and Marian escalated the charge to sin and Satan (886046715487064124; 886046854570209300). In November 2022 Torr called light mode evil and Rich sent Rummy to her room for using it (1037518729279451176; 1037522036379111447). Oyasumi kept reaching for the same external Tenor cat-blind/flashbang GIF on March 19 and September 25, 2023, then again on October 10, 2024 (1087126417864659054; 1155979862385885214; 1293972065115967641). By May 8, 2024 he had written the verdict himself: \"The only thing shameful here is the fact that you're on light mode\" (1237737503801344071). Marian's January 2024 white-screen complaint also caught Nobu's fake reassurance and delayed *Nyaa*~ before her immediate regret (1197710609869975632; 1197711732253134928). Rich's October 2024 dark-side recollection and Rummy's MONTHS ago relapse answer show the case still being reopened (1294301478542118923; 1294333582164234321; 1294496149339635733). Anti-light-mode humor is generic internet culture, not UL's invention; this is the Wall's own sequence of charges, props, and repeat defendants. The GIF is external Tenor material, not UL-made.",
+    cast: ["Ansun", "Ren", "Gilli", "Anayss", "Rummy", "Baby Lyssa", "Marian", "Torr", "Rich", "Oyasumi", "Nobu"]
+  },
+  {
     id: "sota-claims-the-fame-half-of-the-wall-2023",
     title: "Sota Claims the Fame Half of the Wall.",
     season: "2023",
