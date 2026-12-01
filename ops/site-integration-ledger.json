@@ -5094,5 +5094,58 @@
     "verifiedAt": "2026-12-01T05:08:30Z",
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
     "notes": "WIKI-only visible Cast narrative repair. MAIN src/content/people/gilli.md already carried the BEACH launch and August shared-example scenes. The structured WIKI dossier and existing Episodes were retained; no duplicate Episode or identical MAIN prose was added. The WIKI build passed with 666 pages; UL site audit passed with two warnings; built-site audit passed with 666 HTML files and 27,028 internal references. The deployed artifact's characters/gilli/index.html contains the new June/Anayss/August passages, and the existing BEACH Episode route contains its known receipt IDs. No image description or MADE BY/CAPTURED BY/FEATURING credit was inferred."
+  },
+  {
+    "id": "photo-waltz-entrant-counterpart-cross-round-run331",
+    "finding": "WALTZ's named counterparts came from the same Photoshoot participant pool: Eos had posted a MAFIA entry in April; Panda named Eos in July as `with my only @Eos`; Ren named Tae `the bestie` in July, and Tae later posted a SCARY entry in October. The WIKI dossier references the Eos/Panda crossover and the structured Episode carries the full caption and cross-round story.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1145-waltz-participants-as-partners.md",
+    "source_receipt_ids": [
+      "835588639068782633",
+      "864701966230880266",
+      "865078249850929162",
+      "900770811525361705"
+    ],
+    "source_receipt_ids_note": "835588639068782633 is Eos's April MAFIA post; 864701966230880266 is Panda/Marian Kage's July WALTZ post and exact `with my only @Eos` caption; 865078249850929162 is Ren's July `bestie` caption for Tae; 900770811525361705 is Tae's October SCARY entry. Captions are attributed to their posters; no image maker/capturer/featured-person credit is inferred.",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/eos/",
+      "/episodes/photoshoot-waltz-entrants-become-partners-2021/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/eos.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_path": "src/lib/photo-submissions-overrides.ts",
+    "main_reader_commit": "de3af3fbeb5c42b58861acd66b82bb23e81e25d5",
+    "main_live_commit": "de3af3fbeb5c42b58861acd66b82bb23e81e25d5",
+    "main_workflow_run": 46588170305,
+    "main_workflow_job": 142439084944,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://underlords.pages.dev/",
+    "wiki_reader_status": "already_reader_covered_no_reader_edit",
+    "wiki_reader_paths_changed": [],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/eos.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_reader_commit": "13cbd7c1134a9e8e0c8be8462cdaa4d1fa4d40c5",
+    "wiki_build_run": 46589066496,
+    "wiki_build_job": 142442081437,
+    "wiki_pages_run": 46589066546,
+    "wiki_pages_deploy_job": 142442399176,
+    "wiki_pages_report_job": 142442541714,
+    "wiki_pages_build_version": "13cbd7c1134a9e8e0c8be8462cdaa4d1fa4d40c5",
+    "wiki_pages_artifact_id": 15459105436,
+    "wiki_pages_preview": false,
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "episode_routes": [
+      "/episodes/photoshoot-waltz-entrants-become-partners-2021/"
+    ],
+    "verifiedAt": "2026-12-01T06:18:16.334Z",
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "notes": "WIKI's Eos dossier references the Panda/Marian crossover by receipt, while the structured WALTZ Episode carries the exact `with my only @Eos` caption and the Ren/Tae cross-round continuation. No WIKI reader-copy change was required. Current main build 46589066496/job 142442081437 succeeded; Pages run 46589066546 deploy job 142442399176 succeeded with preview=false and exact pages_build_version 13cbd7c1134a9e8e0c8be8462cdaa4d1fa4d40c5. Artifact 15459105436 was inspected: rendered characters/eos and episodes/photoshoot-waltz-entrants-become-partners-2021 HTML contain `with my only` and receipt 864701966230880266. MAIN's channel-owner event beat is live in de3af3fbeb5c42b58861acd66b82bb23e81e25d5. The same source is used differently: MAIN room chronology, WIKI structured dossier/Episode."
   }
 ]
