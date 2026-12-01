@@ -32,6 +32,7 @@ export const oyasumiNarrativeCharacterBios: Record<string, CharacterNarrative> =
       {
         title: "Everybody knows how to prosecute him",
         paragraphs: [
+          "A day earlier, Ren posted a new do-not-disturb background with `No molestar` at the bottom. Oyasumi read it as `no molester` and said so, turning a phone setting into an allegation before the reunion had even got going.",
           "By the 2026 reunion, Oyasumi tries to apply for normalcy in public: `I hope I appear relatively normal. Fingers crossed.` Ren immediately rejects the application with `Normal and UL in the same sentence` and an elongated `Sureeeeeeee`; Mugen wheezes. Oya phrases normalcy like a claim awaiting review, and the room already has counterevidence ready.",
           "Less than an hour later he asks everybody to pray for him because he got a paper cut. Rummy offers rubbing alcohol. The normalcy petition has lasted magnificently poorly.",
           "Kiro later creates an even better record-management failure. Kiro writes `I love feet`; Oya follows with a `Dab me up` GIF, realizes what the pairing now looks like, and files `Ignore the last part`. Kiro returns later with `I chose not to` and a kiss GIF while Mugen arrives with popcorn. Oya's correction has failed, so instead of abandoning the scene he eventually sends a kiss GIF back. He starts by trying to amend the record and ends by co-authoring the exhibit. That is Oya's Screenshot Court problem in its purest form."
