@@ -75,4 +75,46 @@ export function applyRun1620PhotoSubmissionsAizzy(
   if (!archiveGroup.characterIds.includes("aizzy")) {
     archiveGroup.characterIds.push("aizzy");
   }
+
+  const roseIndex = characters.findIndex(
+    (character) =>
+      character.id === "rose" ||
+      (character as ArchiveCharacter).stableDiscordIds?.includes("659305268684783628"),
+  );
+  if (roseIndex < 0) {
+    throw new Error("Run 1620 expected canonical Rose / DarkAsrai; refusing to leave the shared POPSTAR scene one-sided.");
+  }
+
+  const rose = characters[roseIndex] as ArchiveCharacter;
+  const relationships = [...(rose.relationships ?? [])];
+  const aizzyRelationship = {
+    name: "Aizzy",
+    note: "On August 17, 2021, Rose / DarkAsrai's POPSTAR caption names Aizzy as the person posing alongside her on the ferris wheel. A specific shared photo scene, not a relationship label or image-credit claim.",
+    href: "/characters/aizzy",
+  };
+  const existingRelationshipIndex = relationships.findIndex(
+    (relationship) => relationship.name.toLowerCase() === "aizzy",
+  );
+  if (existingRelationshipIndex >= 0) {
+    relationships[existingRelationshipIndex] = {
+      ...relationships[existingRelationshipIndex],
+      ...aizzyRelationship,
+    };
+  } else {
+    relationships.push(aizzyRelationship);
+  }
+
+  characters[roseIndex] = {
+    ...rose,
+    relationships,
+    tags: [...new Set([...(rose.tags ?? []), "Photo Submissions", "POPSTAR"])],
+    claims: [...new Set([
+      ...(rose.claims ?? []),
+      "On August 17, 2021, Rose / DarkAsrai's POPSTAR caption names Aizzy as the person posing alongside her on the ferris wheel.",
+    ])],
+    antiFanon: [...new Set([
+      ...(rose.antiFanon ?? []),
+      "The caption establishes a named shared pose only; it does not establish romance, exclusivity, image maker, capturer, or depicted-avatar identity.",
+    ])],
+  } as ArchiveCharacter;
 }
