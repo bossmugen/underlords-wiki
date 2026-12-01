@@ -4354,3 +4354,10 @@ State recorded: 2026-12-01T13:49:16.745Z
 - Build verified 306 pages, 307 generated HTML pages, 10,549 internal hrefs, and 132 public person Markdown bodies. Core stories, Illien, Club-Only, archive images, and historical reader-debt checks passed.
 - The prior Main failure (run `46728838935`) was fixed in `98e4da4`: WIKI-only `/characters/cele/` was removed from the MAIN Cele ledger row; MAIN retains `/people/celeana/` and WIKI owns `/characters/cele/`.
 - Shiki's MAIN reader text was already live at content commit `304a0d187e3f82785049c05e00705c8b0cbc1b1d`; the later `98e4da4` deployment includes the verified cross-surface ledger correction without duplicating prose.
+
+
+## Branch backlog census — Run390
+
+- **Review-overdue (9):** `archive-miner-photo-submissions-2021`, `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`.
+- **Delegated publication (11):** `archive-miner-wall-hourly-20260824`, `archive-miner/chat-2026-08-19-1857-a634`, `archive-miner/chat-2026-08-19-2252-pr-slice-character-7f31`, `archive-miner/chat-2026-08-19-2312-b7d4`, `archive-miner/chat-2026-08-24-2252-pr-slice-character`, `archive-miner/chat-pr-handoffs-2026-08-24-2300`, `archive-miner/chat-pr-slice-character-e18c-hourly`, `archive-miner/meems-2020-2025`, `archive-miner/mugen-person-first-20260828-tmp`, `archive-miner/slice-2020-2021-20260824-2325`, `archive-miner/slice-z90-final-2026-08-24-2325`.
+- **Null consumed cursor (6):** `archive-miner/all-characters-hr-20260828`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/whiskey-longitudinal-hourly`. The All Characters branch received a partial checkpoint-first review only; its null cursor remains open.
