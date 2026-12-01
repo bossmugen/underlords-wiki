@@ -6,35 +6,35 @@ aliases:
 roles: []
 eraStart: 2021
 eraEnd: 2021
-summary: "A Forsaken visitor who took UL's Photoshoot invitation seriously: partnered with Lapis for WALTZ, received a gentle editing correction from Ren, and came back for POPSTAR."
+summary: "A Forsaken visitor who took UL's Photoshoot invitation seriously: named KuroAren on one WALTZ card, appeared on Lapis's two days later, got a gentle correction from Ren, and came back for POPSTAR."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
-  - text: "On July 10, 2021, Dora directly identified her club as Forsaken in the UL Lobby; Anayss welcomed her and pointed her to Photo Submissions."
+  - text: "Lobby arrival: Dora identifies Forsaken; Anayss welcomes Dora and points toward Photo Submissions."
     evidence: "archive-confirmed"
     date: "2021-07-10"
     sources:
       - label: "Lobby · 863452254141153341 / 863452739798171709"
         href: "/channels/lobby"
-  - text: "On July 10, Dora named KuroAren in her own WALTZ submission; on July 12, Lapis posted another WALTZ entry naming Dora as partner. These are two dated creative pairings, not an exclusive couple."
+  - text: "WALTZ partner cards: Dora names KuroAren on July 10; Lapis names Dora on July 12."
     evidence: "archive-confirmed"
     date: "2021-07-12"
     sources:
       - label: "Photo Submissions · 864076757694152724"
         href: "/events/photo-submissions"
-  - text: "On August 4, Ren explained that Dora's added sentence violated the outside-editing rule and explicitly welcomed an original-picture resubmission."
+  - text: "DUSK TIL DAWN correction: Ren flags the added sentence, explains the no-outside-editing rule, and offers the original-picture route."
     evidence: "archive-confirmed"
     date: "2021-08-04"
     sources:
       - label: "Photo Submissions · 872536647093338212 / 872536796846768199"
         href: "/events/photo-submissions"
-  - text: "Later on August 4, Dora posted a DUSK TIL DAWN attachment after Ren offered the original-picture route. The missing reply parent prevents identifying it as a corrected version of the earlier image."
+  - text: "Later on August 4, Dora posts another DUSK TIL DAWN attachment."
     evidence: "archive-confirmed"
     date: "2021-08-04"
     sources:
       - label: "Photo Submissions · 872636046922379324 / 872636046653947944"
         href: "/events/photo-submissions"
-  - text: "On August 22, Dora returned with an attachment-led POPSTAR entry."
+  - text: "August 22 return: Dora enters POPSTAR."
     evidence: "archive-confirmed"
     date: "2021-08-22"
     sources:

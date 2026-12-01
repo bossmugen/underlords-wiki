@@ -553,7 +553,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "August 4, 2021",
     kind: "Photo Submissions / DUSK TIL DAWN / rule enforcement and repair",
-    logline: "Ren tells Dora that outside editing is not allowed, then gets specific: in this case, the problem is the added sentence. 35.704 seconds later she offers the fix: post the original picture without the sentence. The rule stays firm, but Ren's greeting and immediate workaround make the correction feel like a way back in, not a boot from the runway.",
+    logline: "Ren tells Dora the outside-editing rule is still in force, points to the added sentence, and offers the clean fix 35.704 seconds later: post the original picture without the sentence. Firm rule, warm greeting, a way back in.",
     cast: ["Dora", "Ren"]
   },
     {
