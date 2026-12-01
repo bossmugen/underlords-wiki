@@ -14,7 +14,7 @@ claims:
     sources:
       - label: "Photo Submissions · Waltz · 864076757694152724"
         href: "/archive/photo-submissions"
-  - text: "In the same Waltz round, dorα/Forsaken also appeared in a submission with KuroAren. These are staged contest pairings, not evidence of exclusive personal relationships."
+  - text: "In the same Waltz round, Dora/Forsaken also appears in a submission with KuroAren; the partner cards overlap."
     evidence: "archive-confirmed"
     date: "2021-07"
 antiFanon:
