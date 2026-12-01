@@ -4386,3 +4386,10 @@ State recorded: 2026-12-01T13:49:16.745Z
 - **Ledger:** `ops/site-integration-ledger.json` row `backroom-pass30-suzi-healer-chase-cast-repair-run392` is `integrated_verified`. Corrected the older Pass30/31 note: multitasking was already in the Cast intro; the healer chase had been in MAIN and the WIKI dossier/Episode, but not the visible WIKI Cast narrative.
 - **BACKROOM remains open:** 57/60 file-level handoffs dispositioned; three exact-media holds remain (Cen NightLife/SCARY, Celeana trigger image, Tae roach-casualty screenshot). Distinct accepted A/B remainder remains `unknown_not_certified_not_zero`. Do not infer family exhaustion or advance its null consumed cursor from this one repair.
 - **Consumption:** BACKROOM `last_consumed_sha=null`; no miner branch merged. See MAIN Run392 state/inventory for the full 30-branch census and additional anti-starvation review.
+
+
+### Run392 verification follow-up — current Pages descendant
+
+- The Run392 WIKI reader commit `da708c00521f631c5197c50b2b57bf9d40dd3548` remains the source commit for the Suzi Cast repair. The current `main` blob for `src/data/character-biographies-suzimasu.ts` is identical to that reader commit and contains `Suzi sir stop running lemme heal uuuu`.
+- The Run392 state/ledger descendant `7bceb4d1b1119dd4c6b68c4cc51037ebfaa72c61` passed build `46740350510` / job `142975478194` and `wiki-preview` SUCCESS.
+- Current WIKI main descendant at this follow-up is `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95`; build `46740666944` / job `142976614536` SUCCESS and exact-commit `wiki-preview` SUCCESS at `https://bossmugen.github.io/underlords-wiki/`. The build run did not expose an artifact for direct HTML extraction; the source-blob identity and built-site audit are the available verification.
