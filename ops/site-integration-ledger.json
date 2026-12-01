@@ -7142,6 +7142,99 @@
       "file_handoffs_remaining": 25
     },
     "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
-    "note": "MAIN owns the scene as a Wall exhibit; WIKI folds it into Snow's existing 2020 Wall/VC character read. The structured Snow dossier already had the claim, so no duplicate dossier or Episode was created. MAIN Snow profile remains publication: review. Build audit and exact Pages deployment passed; the Pages artifact was not extracted for a content-level artifact inspection. The Run14/15 files remain open for their other subcandidates. August inventory remains 25/27 file handoffs (branch note still says 26/27); distinct accepted A/B remainder remains unknown/not_certified/not_zero."
+    "note": "MAIN owns the scene as a Wall exhibit; WIKI folds it into Snow's existing 2020 Wall/VC character read. The structured Snow dossier already had the claim, so no duplicate dossier or Episode was created. MAIN Snow profile remains publication: review. Build audit and exact Pages deployment passed; the Pages artifact was not extracted for a content-level artifact inspection. The Run14/15 files remain open for their other subcandidates. August inventory remains 25/27 file handoffs (branch note still says 26/27); distinct accepted A/B remainder remains unknown/not_certified/not_zero.",
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ]
+  },
+  {
+    "id": "photo-laila-cast-narrative-voice-repair-run365",
+    "finding": "Laila's early-repeat story now has a dedicated person-first Cast narrative: Gilli's 1.637-second welcome and the LOVE → Lonely → Flowers returns are one lived biography rather than separate event notes.",
+    "source": "archive-miner-photo-submissions-2021 · site-candidate-2026-08-27-0010-early-repeat-entry-context.md#_-Laila-_",
+    "source_receipt_ids": [
+      "800197411184050256",
+      "800197418440327239",
+      "800197628763045898",
+      "805686930972737556",
+      "812055517882613810",
+      "818481503155650623"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/laila"
+    ],
+    "files": [
+      "src/data/character-biographies-laila.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "sourceFiles": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-early-repeat-entry-context.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipts-2026-08-27-0010.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index-addendum-2026-08-27-0010.md"
+    ],
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_reader_paths": [
+      "src/content/people/laila.md"
+    ],
+    "main_reader_commit": "cb420f2824de9cc1efa76e515c4bf281c94aee8e",
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "cb420f2824de9cc1efa76e515c4bf281c94aee8e",
+    "main_workflow_run": 46694295786,
+    "main_workflow_job": 142809884648,
+    "main_live_url": "https://underlords.pages.dev/people/laila/",
+    "wiki_reader_status": "integrated_verified_cast_narrative_voice_repair",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-laila.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wiki_reader_commit": "6de7d92f399a73b001ecc551833f2adbcf91a367",
+    "wiki_build_run": 46692641524,
+    "wiki_build_job": 142803935401,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46692641073,
+    "wiki_pages_build_job": 142804072877,
+    "wiki_pages_deploy_job": 142804435602,
+    "wiki_pages_report_job": 142804628545,
+    "wiki_pages_build_version": "6de7d92f399a73b001ecc551833f2adbcf91a367",
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15512197340,
+    "wiki_pages_artifact_sha256": "sha256:7713640d8d802c70b0b530849404bc7580965c7dbf3947e0e1a5c70801e475ec",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/laila/index.html"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/laila.md",
+      "src/data/integrator-episodes.ts#photoshoot-love-theme-announcement-2021"
+    ],
+    "wiki_existing_episode_status": "already_present_retained_no_duplicate",
+    "wiki_current_live_commit": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "wiki_current_live_build_run": 46693435866,
+    "wiki_current_live_build_job": 142806797966,
+    "wiki_current_live_pages_run": 46693435630,
+    "wiki_current_live_pages_build_job": 142806871062,
+    "wiki_current_live_deploy_job": 142807292832,
+    "wiki_current_live_report_job": 142807607046,
+    "wiki_current_live_pages_build_version": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "wiki_current_live_pages_preview": false,
+    "wiki_current_live_artifact_id": 15511372244,
+    "wiki_current_live_artifact_sha256": "sha256:eb53a818910c6b8678a8118a5ad5f5f5e8395e3a4cc603668627a94882e49c9d",
+    "wiki_current_live_built_output_verified": true,
+    "wiki_current_live_built_output_paths": [
+      "characters/laila/index.html"
+    ],
+    "wiki_current_live_built_output_contains": [
+      "GILLI WAS ALREADY AT THE DOOR",
+      "LOVE, LONELY, FLOWERS",
+      "PETTY CRIMES",
+      "1.637 seconds later",
+      "Attendance: immaculate"
+    ],
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/laila/",
+    "verifiedAt": "2026-12-01T16:43:00Z",
+    "note": "MAIN already carried the fuller person-first biography and its current production commit includes the unchanged page; no MAIN prose was duplicated. The WIKI dossier and the structured Photoshoot Episode were already present, but the visible Cast route lacked a dedicated person-first narrative layer. Added the Laila narrative and made the route narrative-required. The story folds Gilli's welcome, role assignment and tour/rules handoff into the entry-point relationship beat, then treats LOVE → Lonely → Flowers as one recurring-participation pattern. The small section is titled Petty Crimes. The reader commit 6de7d92 passed the WIKI build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked. Current deployed descendant 117632c0 also passed build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked at characters/laila/index.html. No new Episode, image inspection, identity/age/membership/role claim, literal relationship label, or MADE BY / CAPTURED BY / FEATURING credit. This is a visible Cast voice/completeness repair to an already-integrated candidate, not a new A/B finding or Photo-family closure."
   }
 ]
