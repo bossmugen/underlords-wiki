@@ -8440,5 +8440,60 @@
     "wiki_built_output_artifact_id": 15538225976,
     "wiki_built_output_artifact_digest": "sha256:23a4064e32082db3d55e51db4c028518379e9efdafeff0afad52a930472da9bf",
     "wiki_built_output_contains": "characters/suzimasu/index.html contains exact text `Suzi sir stop running lemme heal uuuu` in the Petty Crimes section."
+  },
+  {
+    "id": "aug-run19-sarabunny-2021-welcome-run393",
+    "family": "AUGUST_REUNION",
+    "finding": "Fold Mugen's actual May 25, 2021 Lobby welcome into SaraBunny's existing Cast dossier: `Glad you can make it to the server` before the role/map handoff.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run19-site-candidates.md#SaraBunny gets her Discord-entry date",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run19-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run19-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run19-receipts.md"
+    ],
+    "receipt_ids": [
+      "846796371104890910",
+      "846796610578677820"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/sarabunny/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/sarabunny.md"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/sarabunny.md"
+    ],
+    "mainStatus": "integrated_verified",
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/sarabunny.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/dossier-snapshots/sarabunny.md"
+    ],
+    "readerCommit": "d07c5fa64bfaa0c7dcc41417b3e6c83411207f95",
+    "mainReaderCommit": "34429bee84cd17b845a342430fc0dd535b2000ac",
+    "mainWorkflowRunId": 46740646235,
+    "mainWorkflowJobId": 142976540355,
+    "mainLiveVerification": "success_exact_live_marker",
+    "buildRunId": 46741118135,
+    "buildJobId": 142978252314,
+    "buildConclusion": "success",
+    "pagesRunId": 46741118019,
+    "deployJobId": 142978787182,
+    "reportJobId": 142978964322,
+    "pagesBuildVersion": "c45f48e22e3fea925442504261b50f889534aa79",
+    "pagesArtifactId": 15539271498,
+    "pagesArtifactDigest": "sha256:d3cbbf73fd212a9fb7f832d7da1fca2bce7e73d5a672bae1b8389bdefd14cc20",
+    "pagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-01T20:48:16.423Z",
+    "notes": "The existing MAIN biography already connected Sara's 2021 Discord arrival to her 2026 return, but summarized Mugen's welcome as generic role/map processing. The exact welcome is now folded into that existing paragraph; WIKI records it in Cast, Relationships and the existing 2021 Episode row. Built artifact characters/sarabunny/index.html was inspected and contains the exact line. This is a Discord-side welcome, not proof of first in-game admission; no age or relationship rank was added. The same source receipts appear in a separate Backroom Beach-round row for the distinct Photoshoot claim; this row covers the welcome wording only."
   }
 ]
