@@ -402,7 +402,7 @@
   },
   {
     "id": "backroom-pass22-snow-wall-archivist-bait-2026-11-29",
-    "finding": "Snow's October 16, 2020 Wall-archivist bait scene added to the existing structured Snow self-filing Episode; MAIN biography already carried the person-first version",
+    "finding": "Snow's October 16, 2020 Wall-archivist bait scene now appears in both the structured self-filing Episode and the person-first WIKI Cast biography; the MAIN Snow draft remains publication: review.",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-22.md#Snow / Wall; checkpoint-pass-22.md; findings-pass-22.md; receipts-pass-22.md; rabbit-holes-pass-22.md",
     "source_receipt_ids": [
       "766861274872545300",
@@ -411,29 +411,53 @@
       "766862398890967050",
       "766862463697420308"
     ],
-    "status": "integrated",
-    "integratedDate": "2026-11-29",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
     "clearance": "PUBLIC",
     "publicRoutes": [
-      "/episodes/snow-self-files-wall-shame-2020-2021"
+      "/episodes/snow-self-files-wall-shame-2020-2021",
+      "/characters/snow/"
     ],
     "files": [
-      "src/data/integrator-episodes.ts"
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-snow.ts"
     ],
-    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_status": "withheld_publication_review",
     "main_reader_path": "src/content/people/snow.md",
-    "main_reader_live_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
+    "main_reader_live_commit": null,
     "wiki_reader_status": "integrated_verified",
-    "wiki_reader_commit": "f5e0a1460d9d20588fc074b71fdf17999124ceaf",
-    "wiki_build_run": 46255623571,
-    "wiki_build_job": 141323456021,
-    "wiki_pages_run": 46255623563,
-    "wiki_pages_deploy_job": 141323602565,
-    "wiki_pages_report_job": 141323668826,
-    "wiki_pages_build_version": "f5e0a1460d9d20588fc074b71fdf17999124ceaf",
+    "wiki_reader_commit": "d398ee752c305ddacf17646ee4d49439d95f95fc",
+    "wiki_build_run": 46578086523,
+    "wiki_build_job": 142405510309,
+    "wiki_pages_run": 46578086412,
+    "wiki_pages_deploy_job": 142405780504,
+    "wiki_pages_report_job": 142405867716,
+    "wiki_pages_build_version": "d398ee752c305ddacf17646ee4d49439d95f95fc",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
-    "verifiedAt": "2026-11-29",
-    "note": "The WIKI Cast dossier already had the October 16 claim/narrative; this adds the missing dated beat to the structured Episode and extends its date range. MAIN already tells the fuller biography version. Preserve source labels as written; Kuki's identity and Snow's triggering remark remain unresolved. No formal Wall role or image attribution is inferred."
+    "verifiedAt": "2026-12-01T04:52:17.583Z",
+    "note": "The WIKI Cast dossier already had the October 16 claim/narrative; this adds the missing dated beat to the structured Episode and extends its date range. MAIN already tells the fuller biography version. Preserve source labels as written; Kuki's identity and Snow's triggering remark remain unresolved. No formal Wall role or image attribution is inferred. Run327: Main HQ 05:45 supplied a corroborating handoff for the same receipt family; the missing WIKI Cast narrative is now in src/data/character-biographies-snow.ts. The existing Episode and dossier claim were not duplicated. MAIN's Snow profile remains publication: review and was not promoted. Pages artifact 15454155558 was inspected; /characters/snow/ contains the new paragraph.",
+    "wiki_reader_paths": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "wiki_pages_build_job": 142405570772,
+    "wiki_pages_artifact_id": 15454155558,
+    "wiki_pages_artifact_sha256": "8e2a99905ba8512e26b0f12617200fdca6973773d5ca0de3ea051985d004029b",
+    "built_output_verified": true,
+    "verified_routes": [
+      "/characters/snow/"
+    ],
+    "corroborating_source_handoffs": [
+      {
+        "source_branch": "archive-miner/main-hq-hourly",
+        "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+        "files": [
+          "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0545.md",
+          "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0545.md",
+          "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0545.md"
+        ],
+        "reviewed_at": "2026-12-01T04:52:17.583Z"
+      }
+    ]
   },
   {
     "id": "main-hq-snow-jag-public-records-2020-run201",
@@ -4853,5 +4877,54 @@
     "wiki_latest_live_pages_artifact_digest": "sha256:7e7fd6f3b6e86aba21bc5a02b4797e33a88c561d3db2ffa1907032a0412aeea5",
     "verifiedAt": "2026-12-01T04:25:05Z",
     "note": "WIKI-only Cast narrative repair: MAIN already carried Ansun's line and WIKI's structured dossier already contained the public affection. The Cast biography now lets it interact with the `Who's kiro` routine. `I love you` remains ordinary affectionate peer language, not a romance claim; no Episode was created. A subsequent unrelated WIKI Photo/WALTZ commit 3178a1e also built and deployed preview=false; its artifact still contains this passage."
+  },
+  {
+    "id": "main-hq-gabu-alabama-reassurance-cast-run327",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0545.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0545.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0545.md"
+    ],
+    "source_receipt_ids": [
+      "770333362899386418",
+      "770335186407260203"
+    ],
+    "finding": "Gabu's Alabama/Tumbleweed one-line reassurance to Rooks now appears in the person-first WIKI Cast biography; MAIN already carried the lived scene and the broader trope page.",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gabu/"
+    ],
+    "files": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_path": "src/content/people/gabu.md",
+    "main_reader_live_commit": "5809fd99dd2074462306078c4c984918a255c602",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "wiki_reader_commit": "d398ee752c305ddacf17646ee4d49439d95f95fc",
+    "wiki_build_run": 46578086523,
+    "wiki_build_job": 142405510309,
+    "wiki_pages_run": 46578086412,
+    "wiki_pages_build_job": 142405570772,
+    "wiki_pages_deploy_job": 142405780504,
+    "wiki_pages_report_job": 142405867716,
+    "wiki_pages_build_version": "d398ee752c305ddacf17646ee4d49439d95f95fc",
+    "wiki_pages_artifact_id": 15454155558,
+    "wiki_pages_artifact_sha256": "8e2a99905ba8512e26b0f12617200fdca6973773d5ca0de3ea051985d004029b",
+    "built_output_verified": true,
+    "verified_routes": [
+      "/characters/gabu/"
+    ],
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-01T04:52:17.583Z",
+    "note": "MAIN src/content/people/gabu.md already contains the person-first Alabama/Tumbleweed callback and src/content/records-tropes.json carries the broader motif; the WIKI dossier snapshot already held the structured claim. This adds only the missing WIKI Cast narrative. No biological family, literal romance, or formal role is inferred."
   }
 ]
