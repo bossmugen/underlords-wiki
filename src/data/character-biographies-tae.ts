@@ -30,7 +30,6 @@ export const taeNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-      {
         period: "Relationships — Ren",
         title: "Ren can call her bestie and still file the evidence",
         paragraphs: [
@@ -38,6 +37,7 @@ export const taeNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "Tae was not only somebody else's WALTZ partner. On October 21, she posted her own SCARY entry. Ren could choose her for one prompt and Tae could enter the next round herself. The captions tell us who posted and who was named, not who took either picture."
         ]
       },
+      {
         period: "Relationships — Yaza",
         title: "Pushy care is probable; the friendship rank stays somebody else's wording",
         paragraphs: [
