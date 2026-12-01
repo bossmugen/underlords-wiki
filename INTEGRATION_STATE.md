@@ -4153,3 +4153,8 @@ State recorded: 2026-12-01T13:49:16.745Z
 
 ### Run365 cross-integrator metadata validation correction
 - The initial WIKI metadata commit `5da34f598f67834228d0ce399f3be4d7dd3a2407` failed `audit:site` because the new Gabu row omitted the required `files` array. Gabu's row was corrected in `a91094c98bc16cba7227a8d9c3e4360b453af893`, but that build then exposed a second schema omission in the concurrent Snow Cast row: its existing `wiki_reader_paths_changed` named `src/data/character-biographies-snow.ts`, but it lacked the required `files` array. This metadata-only correction sets `files` to that same reader path. No Snow reader copy or ownership decision is changed here; the row remains with its assigned integrator. The corrected WIKI metadata commit must pass the build/audit and Pages workflow before being treated as verified.
+
+
+### Run365 WIKI route-scope correction
+- WIKI ledger `public_routes` is WIKI-only. The Snow row now lists `/characters/snow/` only; MAIN's `/channels/wall-of-shame-fame/` remains in MAIN `publicDestinations` and the cross-surface narrative, not in the WIKI route array.
+- The current pre-correction WIKI descendant `0b784c40f6d4a96b5719379e737a241114be3bdf` built and deployed successfully (build `46695461867`, Pages deploy `46695461897`, exact `pages_build_version=0b784c40f6d4a96b5719379e737a241114be3bdf`). The route-only correction will be verified by its own build/deploy.
