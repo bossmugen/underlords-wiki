@@ -202,6 +202,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rummy", "Panda", "Tae", "Ren", "Ansun", "Rich"]
   },
   {
+    id: "rummy-mia-shortness-solidarity-2022",
+    title: "Rummy Appealed Her Height. Then She Shared the Verdict.",
+    season: "2022",
+    date: "December 22–28, 2022",
+    kind: "Wall / short-person appeal / peer reassurance",
+    logline: "On December 22, Rich’s short-person thread gets Rummy’s appeal: `I’m still growing` (1055736048203857940). Six days later she tells Mia `its okay mia i short too` (1057867464656044214); Mia answers with a wide-eyed emote (1057867534168248402). Rummy can still argue her own case, then stand beside somebody else when the same joke lands on them. It is a tiny two-person court with no tape measure and, mercifully, no judge.",
+    cast: ["Rummy", "Mia", "Rich"]
+  },
+  {
     id: "sota-claims-the-fame-half-of-the-wall-2023",
     title: "Sota Claims the Fame Half of the Wall.",
     season: "2023",

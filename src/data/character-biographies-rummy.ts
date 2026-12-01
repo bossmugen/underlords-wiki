@@ -84,10 +84,11 @@ export const rummyNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "PETTY CRIMES",
         paragraphs: [
           "Rummy has defended a pancake after the room had already sentenced it to charcoal. She did not win in any meaningful sense, but appeals remain part of the judicial process.",
-          "Her spelling became socially recognizable enough for Rich to call it an infection, Opalite to call it `Rumfection`, and other people to keep the word alive. Containment has failed.",
+          "Her height defense lasted six days before changing sides. On December 22, 2022, she told Rich’s short-person thread `I’m still growing`; by December 28, she was telling Mia `its okay mia i short too`. She could appeal the joke when it landed on her, then stand beside somebody else when it landed there. The court still has no tape measure.",
+          "Her spelling got so recognizable that Rich called it an infection, Opalite named it `Rumfection`, and the room kept the word alive. Containment has failed.",
           "Rich has also cited her twice for the apparently recurring offense of using light mode. His sentences escalate from `goto your room` to `put that freaking thing in dark mode dammit`; Rummy's own exhibit contains the theatrically spaced `l i g h t`. Rehabilitation unsuccessful.",
           "Torr once alleged that her only guilt was `the overuse of the semi colon`. Rummy's delayed response was an `:EmoJi_stupid:` reaction. The punctuation tribunal adjourned without reform.",
-          "The archive has also preserved `doegor`, a Rummy-shaped piece of linguistic debris that later gets reused as a callback. Nobody is being foolish enough to claim the surviving post invented the word.",
+          "`doegor` is one of those Rummy-shaped scraps of language the room kept picking up and reusing. Nobody needs a patent office to enjoy it.",
           "She is apparently expected to know BL well enough that one wrong series title threatens global stability. Her defense was correction speed, which means she accepted the jurisdiction of the fake licensing board immediately.",
           "Moon has subjected her to the `BLING exam`, meaning `Boys Love InterNational Global`. No legitimate educational body was consulted, mercifully.",
           "She can react to embarrassment as though the keyboard itself is trying to flee the premises: capitals, elongated vowels, keyboard smash, anime-running GIF. Subtlety has left the server.",

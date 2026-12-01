@@ -5805,5 +5805,42 @@
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
     "verifiedAt": "2026-12-01T11:48:33Z",
     "notes": "MAIN's event timeline already carried the operational sequence; MAIN Mugen biography now makes the live correction part of the person story. WIKI's dossier claim already carried the structured timing; WIKI Cast biography now folds the same scene into the person-first narrative. No duplicate Episode was created and no identical prose was mirrored. The pre-edit launch body is not preserved; the 16:08 entrant remains unidentified and is not treated as the cause. Receipt 894617321711210547 remains a source conflict: the Photo receipt index maps it to Mugen's 09:09 opening, while the prior WIKI Photo ledger mapped it to Ansun's 09:05 pre-launch image. That ID was removed from attributed receipts and held in source_receipt_conflicts; only 894735368291778570 is attributed to the public correction. No image contents or MADE BY/CAPTURED BY/FEATURING credit inferred. Candidate-level repair only; Photo family remains open with two aggregate handoffs and accepted A/B remainder unknown_not_certified_not_zero."
+  },
+  {
+    "id": "main-hq-rummy-mia-shortness-cast-episode-run349",
+    "family": "AUGUST_REUNION_MAIN_HQ",
+    "classification": "person_first_cast_and_episode_repair",
+    "finding": "The December 2022 Rummy/Mia shortness exchange was already person-first on MAIN and present in the WIKI dossier; WIKI Cast now folds it into Rummy's Petty Crimes, and the Episode index exposes the shift from self-defence to solidarity.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0045.md#Rummy/Mia shortness exchange",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0045.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0045.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0045.md"
+    ],
+    "source_receipt_ids": [
+      "1055736048203857940",
+      "1057867464656044214",
+      "1057867534168248402"
+    ],
+    "status": "pending_verification",
+    "files": [
+      "src/data/character-biographies-rummy.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "publicRoutes": [
+      "/characters/rummy/",
+      "/episodes/rummy-mia-shortness-solidarity-2022/"
+    ],
+    "mainReaderPathsChanged": [],
+    "main_reader_status": "already_present",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-rummy.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_reader_status": "pending_verification",
+    "notes": "MAIN src/content/people/rummy.md already carries the fuller person-first scene; WIKI dossier-snapshots/rummy.md already has the structured claim and short-person appeal section. This commit repairs the missing WIKI Cast synthesis and adds a separate structured Episode. The Nhou/Snow image-dependent subcandidate in the same handoff remains source-blocked; no visual content is described."
   }
 ]
