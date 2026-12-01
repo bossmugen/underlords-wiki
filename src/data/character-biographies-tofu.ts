@@ -106,7 +106,8 @@ export const tofuNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         paragraphs: [
           "The small direct self-reports are extremely Tofu. Favorite flavor answer: `Caramel. Anything caramel.` Sleep setup: fan, beach noises on Google Home and PPOMO ASMR on the television, all at once. Apparently one ambience source would be cowardice.",
           "Asked about a hypothetical creepy disturbance at 2 a.m., Tofu's answer is essentially a customer-service boundary applied to the paranormal: come back during business hours; `2am is me time.` The same brain that can overfunction at work is apparently unwilling to extend office hours to ghosts.",
-          "The retail-delay routine belongs here too as comic garnish even though it also says something serious about boundaries. Fake urgency, equipment failure, remote printer errands and vanishing when whistled at like a dog are all direct self-described tactics, not a recommendation or a universal claim about how Tofu handles conflict."
+          "The retail-delay routine belongs here too as comic garnish even though it also says something serious about boundaries. Fake urgency, equipment failure, remote printer errands and vanishing when whistled at like a dog are all direct self-described tactics, not a recommendation or a universal claim about how Tofu handles conflict.",
+          "Tofu can turn a food opinion into a full court filing. When the Wall argued about mustard on watermelon, she skipped the condiment question and prosecuted the fruit itself: `Watermelon is gross, fight me`, then `Watermelon is disgusting!`. Ren was still curious about the combination; Tofu had already convicted the melon.",
         ]
       },
       {
