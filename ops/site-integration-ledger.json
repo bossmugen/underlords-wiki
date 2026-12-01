@@ -6997,5 +6997,78 @@
       "src/data/character-biographies-mugen.ts",
       "src/data/dossier-snapshots/mugen.md"
     ]
+  },
+  {
+    "id": "backroom-pass10-gabu-sye-saber-cast-repair-run365",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "classification": "person_first_cast_narrative_repair",
+    "finding": "Gabu's 2021 Saber workflow is folded into her WIKI Cast story: she accepts Sye's simpler on/off design, tests the public FESTIVAL close before scheduling production, and later lets Saber close SCARY. MAIN already carried the person-first scene.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-10.md#A Gabu — Test It Before You Trust It; #B Gabu + Sye — tiny code-review desk",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-10.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-10.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-10.md"
+    ],
+    "source_receipt_ids": [
+      "876635477782966353",
+      "876670397666439219",
+      "887154953485955084",
+      "887166930052579388",
+      "890996087488393317",
+      "902240809565446245"
+    ],
+    "public_routes": [
+      "/characters/gabu/"
+    ],
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_reader_paths": [
+      "src/content/people/gabu.md"
+    ],
+    "main_live_commit": "f1198f16b965183bd3c21a5fec29a37748d3e06c",
+    "main_production_run": 46693244564,
+    "main_production_job": 142806112803,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "wiki_reader_commit": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "wiki_build_run": 46693435866,
+    "wiki_build_job": 142806797966,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_built_internal_references": 27151,
+    "wiki_pages_run": 46693435630,
+    "wiki_pages_build_job": 142806871062,
+    "wiki_pages_deploy_job": 142807292832,
+    "wiki_pages_build_version": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "wiki_pages_artifact_id": 15511372244,
+    "wiki_pages_artifact_sha256": "sha256:eb53a818910c6b8678a8118a5ad5f5f5e8395e3a4cc603668627a94882e49c9d",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/gabu/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "The robot gets a runbook; Gabu still checks the date",
+      "Sye looked at Gabu's separate open/close events",
+      "By SCARY in October, Saber itself was posting the public close"
+    ],
+    "wiki_existing_episode": "src/data/integrator-episodes.ts#gabu-sye-saber-photoshoot-closure-2021",
+    "wiki_existing_episode_status": "already_present_no_change",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/gabu/",
+    "wiki_live_commit": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "verified_at": "2026-12-01T16:38:52Z",
+    "remaining_candidate_files": {
+      "file_handoffs_total": 60,
+      "file_handoffs_remaining": 3
+    },
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
+    "note": "WIKI-only Cast-narrative repair. MAIN's Gabu biography already carried the person-first scene and is live; no duplicate MAIN prose. The WIKI already had the structured gabu-sye-saber-photoshoot-closure-2021 Episode; no duplicate Episode or new dossier claim. The Cast bio now explains the collaboration and Gabu's test-before-production habit. September 20 scheduled close versus Sota's September 24 public close remains unexplained; no bot-failure or extension is inferred. BACKROOM remains open: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero, last_consumed_sha null."
   }
 ]
