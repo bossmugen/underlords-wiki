@@ -1,48 +1,33 @@
 import type { CharacterBio } from "./character-bios";
 
 export const deepOfficerCharacterBios: Record<string, CharacterBio> = {
+
   sye: {
-    dek:"Caporegime, Game Officer, systems brain, room-router, recipe gremlin, and recurring proof that competence in UL mostly means noticing what broke before somebody else walks into it.",
+    dek:"Caporegime, Game Officer, room-router, exacting visual judge, recipe gremlin, and the person who can fix the clock then forget the bot.",
     overview:[
-      "Sye / Life / Syenitha is a current Caporegime / Secretary and Game Officer. The archive does not give a safe appointment ladder for those current roles, so the better introduction starts with what she is visibly doing long before the titles can be dated: configuring event-announcement machinery, correcting schedule details, relaying maintenance warnings, and telling people where conversation actually belongs.",
-      "The recurring habit is not permanent technical mastery. It is mismatch detection. In Saber she notices the date is wrong. During daylight-saving trouble she names Gabu as the person recalibrating the schedule while handling the public explanation. In a communal poster she spots the version-control failure that would make somebody else's doodle disappear. When Dragon Raja throws a maintenance alert, she turns the system state into the only instruction the room really needs: `PLEASE LOG OFF`.",
-      "That same brain survives off duty. Rich cooks and Sye is suddenly policing baking soda versus flour, garlic technique, omelette scale, PCs, and geography in the same voice-room sidecar. Ren asks for pasta and gets a technically detailed recipe containing `Flesh Protein`, `NOT BACON`, repeated fire warnings, and the exhausted handoff `There pasta recipe Ren`. The expertise is real enough to be specific; the register remains aggressively Sye.",
-      "The funniest contradiction arrives later. In 2025 the person who had spent years around Saber types `/kill saber`, comes back five days later with `i forgot how to uses this bot xD`, invokes help, and remembers Snow has the other schedule. That is not decline and it is not a gotcha. UL's maintenance culture was always distributed. Eventually the expert gets to be the one asking the machine how it works too."
+      "Sye is the room's mismatch detector. She notices when the event clock, a photo, a shared file, or a room instruction is off, then gives the next useful step. She can be dry and brief when nothing needs explaining, then gloriously specific when the result depends on a setting, an angle, an ingredient, or somebody's missing contribution.",
+      "She works alongside Snow, Gabu, and later maintainers on Saber rather than treating the machine as her private kingdom. People carry her wording into rooms where she is not present; when somebody returns, she can greet them warmly and move straight into practical help.",
+      "Off duty, the same exactness follows her into art, food, games, and ordinary chat. She can spend a hundred tries on a Photoshoot entry, give Ren a recipe with `NOT BACON`, mourn a doodle with `RIP my doodle`, then laugh when she forgets the bot she once helped configure."
     ],
     history:[
-      {date:"September–November 2020",title:"Inside the scheduling machinery",text:"The stable `sycessences` account configures Saber's event-announcement format in September. In November Snow tells Gabu to add recurring events; Sye tells Gabu to change the date; Gabu answers `omg how`. The scene shows practical authority without proving a formal mentorship or appointment chronology."},
-      {date:"November 7, 2021",title:"The repair gets a named human",text:"Daylight saving knocks Discord timing out of sync. Sye tells Staff to be patient while Gabu recalibrates the schedule, and the notice receives nine heart reactions. Sye handles the explanatory layer while explicitly crediting the person doing the repair instead of absorbing the work into a generic Staff voice."},
-      {date:"May–September 2022",title:"The Wall is not general chat",text:"Sye writes `Please don’t used this channel for general conversation`. Ren cites her by name the next night — `like sye said` — and months later again routes people `To whiskey` with `Like sye sye said`. Sye's own June Lobby welcome supplies the positive destination: Tour, Biodata, then `Our main chat is here!!` with Whiskey."},
-      {date:"November 22, 2022",title:"System alert → human instruction",text:"Sye relays that the server is going down for maintenance and four seconds later writes `PLEASE LOG OFF`. The source supports translation of an upstream alert into action, not control of the maintenance itself."},
-      {date:"June 8, 2023",title:"The missing doodle is the bug",text:"During the communal poster, Sye worries that two people editing separate copies will cause a newer version to drop somebody else's doodle. Wolf suggests moving a doodle on another layer; Sye clarifies that mobility is not the point — losing a contribution is. The technical failure matters because a person's work disappears."},
-      {date:"February 23, 2024",title:"The model fails on Rummy",text:"Rummy posts `Me thirsty for man mitty`; Gabu answers `We know you`. Sye arrives later with `What`, `rumi what`, and `This is a different side of Rumi I never seen`. With bots, the mismatch gets a correction. With Rummy, apparently the diagnostic tree ends in disbelief."},
-      {date:"January–February 2025",title:"Recipes for Disaster, unfortunately competent",text:"Sye answers Ren's pasta request with a long Pasta alla Zozzona recipe and later posts a Hong Kong shrimp wonton noodle soup recipe involving a `Whole ass Chicken` and `8+ hours of your life`. The archive supports substantial cooking/domain knowledge delivered in her normal clown register, not a professional-chef credential."},
-      {date:"July 30 – August 4, 2025",title:"The maintainer forgets the bot",text:"Sye posts `/kill saber`, later admits `i forgot how to uses this bot xD`, invokes help, and points to Snow's alternate schedule. The scene mirrors earlier moments when Snow himself could forget commands: competence in this system was shared, revisable, and human."},
-      {date:"August 2026",title:"I blame Life",text:"Oyasumi says UL fell off in 2021. Sye disputes the periodization — `Yall started to disappear in 2024` — then says `But I blame life`, `I am Life`, and runs. She becomes historian and punchline in one motion."
-      }
+      {date:"The first impression",title:"She wants the picture to work",text:"Sye can offer help, accept the thanks, and puncture her own decision with `JK3` and `HEHE`. In the photo-contest discussion she argues that the images should actually be visible, then puts herself on the candid-photo casualty list with `that's why I'm in yours`. Her promotion joke — `Even if i do get promoted, dont think i will change` — is a promise about her voice, not a new personality."},
+      {date:"When people carry her words",title:"The room keeps quoting Sye",text:"Sye tells the Wall `Please don’t used this channel for general conversation`; Ren repeats the rule with `like sye said` and later routes people `To whiskey`. Sye supplies the positive destination in Lobby with Tour, Biodata, and `Our main chat is here!!`. Gabu still pages her for a specific Saber edit, while Sye is just as willing to credit Gabu's own repair work."},
+      {date:"Outside the control room",title:"The exactness follows her home",text:"During the communal poster, Sye catches the version-control problem that would erase somebody else's doodle. With Rich she moves between baking soda, `NOT FLOUR`, garlic technique, omelette scale, PCs, and California. Ren's pasta request gets a technically detailed recipe with `Flesh Protein`, `NOT BACON`, and the handoff `There pasta recipe Ren`. Then Rummy says something unexpected and Sye arrives with `rumi what`."},
+      {date:"Still herself",title:"The expert forgets the bot and laughs",text:"Sye posts `/kill saber`, returns five days later with `i forgot how to uses this bot xD`, invokes help, and remembers Snowden has the other schedule. When the Dragon Raja club shuts down, she makes the distinction plain: `Only the in-game club is shutting down`. At the reunion she corrects the room's timeline, blames `life`, and turns her own Life alias into the punchline."}
     ],
     characterNotes:[
-      {title:"Mismatch detector",text:"Sye's recurring move is noticing that reality no longer matches the model: wrong date, shifted schedule, missing doodle, surprising Rummy patch, recipe failure mode. The response is usually immediate and practical."},
-      {title:"Competence without wizard mythology",text:"Snow, Gabu, Sye, and later maintainers pass Saber work sideways, ask one another for help, and forget things at different times. Sye is technically useful precisely because the archive does not need to pretend she is omniscient."},
-      {title:"Ren",text:"Ren repeatedly remembers and reuses Sye's room-routing guidance by name. That is strong social afterlife for a line, not proof Sye invented UL's entire room structure or held an exclusive onboarding post."},
-      {title:"Gabu",text:"Their Saber evidence runs both directions: Sye corrects, Gabu thanks, Sye publicly credits Gabu's recalibration, and Gabu later pages Sye for another edit. Shared literacy beats a fake mentor-successor ladder."},
-      {title:"Food, but make it an engineering problem",text:"The cooking material is funny because Sye's technical specificity and UL diction coexist. `NOT BACON` is both instruction and character voice."
-      }
+      {title:"Pineapple complaint",text:"The pizza bot should `At least put more pineapples`. Sye has filed the complaint."},
+      {title:"Snow's biology",text:"Sye can say Snow lays eggs filled with bunnies and leave the room to deal with that image."},
+      {title:"Silent goth cat girl loner",text:"Her own description. Her tastes run Gothic, Romantic, and Pastel-Goth; her interests wander through creature design, animal anatomy, organic chemistry, and physics."},
+      {title:"RIP my doodle",text:"A missing doodle gets a tiny funeral, even after Sye checks the change log and discovers she did not touch the file."},
+      {title:"Care has a menu",text:"Sye names Acts of Service and food as ways she gives care. What she wants back is presence, listening, and a welcome when she is not drained."}
     ],
     roleNotes:[
-      "Current Caporegime / Secretary.",
-      "Current Game Officer.",
-      "Earlier Saber, room-routing, and event work are behavior evidence; they do not safely date either current appointment."
+      "Caporegime / Secretary — her authority shows up as the useful sentence, the clear next step, and people trusting her with a practical fix.",
+      "Game Officer — she keeps event routines legible and continues human QOTD participation when the Barista goes quiet.",
+      "Saber work is shared with Snow, Gabu, and later maintainers; Sye can be the person with the answer today and the person asking tomorrow."
     ],
-    canonNotes:[
-      "Sye = Life = Syenitha = Sadako = sycessences = ƐℲı˥. Sye is not Syv.",
-      "Do not turn Snow → Gabu → Sye into a hierarchy or clean maintainer succession. The archive shows overlapping, bidirectional handoffs.",
-      "Ren repeating `like sye said` does not make Sye sole author or owner of UL's room structure, Wall policy, or welcome packet.",
-      "The Rummy scene supports surprise and peer characterization, not romance, attraction, or a closeness tier.",
-      "The Rich voice-room sidecar does not prove Sye and Rich were alone.",
-      "The recipe material supports detailed cooking knowledge, not a professional chef title or certification.",
-      "Current command titles must not be backdated from export-time role arrays."
-    ]
+    canonNotes:[]
   },
 
   gilli: {
