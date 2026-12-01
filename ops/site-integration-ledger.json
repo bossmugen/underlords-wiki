@@ -6595,7 +6595,7 @@
       "761274227423969341",
       "761275885822148649"
     ],
-    "status": "pending_publication",
+    "status": "integrated_verified",
     "integrated_date": "2026-12-01",
     "clearance": "PUBLIC",
     "public_routes": [
@@ -6621,6 +6621,23 @@
     "wiki_initial_pages_run": 46675097122,
     "wiki_initial_pages_build_job": 142740629929,
     "wiki_initial_build_result": "failed_audit_site_two_preexisting_ledger_rows_missing_files; fixed in this ledger commit",
-    "notes": "MAIN already has the quote-credit and UL greetings material in Illien's person-first page; the current master blob matches the exact MAIN live reader commit. WIKI's structured dossier already had the quote and UL greetings claim/Episode, so this is a Cast narrative completeness repair only. The reader commit is pending verification until the repaired current-head build and Pages deployment succeed. No new Episode or duplicate dossier. The Eli commands are pretend social gestures; the August quote is not a formal UL motto."
+    "notes": "MAIN already has the quote-credit and UL greetings material in Illien's person-first page; the current master blob matches the exact MAIN live reader commit 9043848eca03ca0c1782d09b4af79d52f8b76c00 (Cloudflare run 46672879214/job 142732637804). WIKI's structured dossier already had the quote and UL greetings claim/Episode, so this is a Cast narrative completeness repair only. WIKI reader commit cb926fbfaa1fe5f0777eb525f11fd90cfbfe63fd plus ledger schema repair 533301b71b10e28f57c276b76e0555788c0fd155 and final reader polish commit f158d6ac49c4883f8d432f49ddbfe3e8ce6e282e are deployed. Build 46675441586/job 142741874082 SUCCESS: 668 pages, 27,074 internal references. Pages 46675441308: build job 142742063706 SUCCESS, deploy job 142742404819 SUCCESS, report job 142742606719 SUCCESS; preview=false; exact pages_build_version f158d6ac49c4883f8d432f49ddbfe3e8ce6e282e. Artifact 15503145412 digest sha256:421381aa6d8c242cb651e68a8e640086534e712e8f4b2cb7c0ddfaeaae120f5d inspected; characters/illien/index.html contains the August quote-credit exchange, UL greetings, bite correction, and goodnight group hug. Initial build 46675097014 failed only because two pre-existing ledger rows lacked required files arrays; Tofu and Pass27 rows were repaired, and the next current-head build passed. No new Episode or duplicate dossier. The Eli commands are pretend social gestures; the August quote is not a formal UL motto.",
+    "wiki_reader_current_commit": "f158d6ac49c4883f8d432f49ddbfe3e8ce6e282e",
+    "wiki_deployed_commit": "f158d6ac49c4883f8d432f49ddbfe3e8ce6e282e",
+    "wiki_build_run": 46675441586,
+    "wiki_build_job": 142741874082,
+    "wiki_pages_run": 46675441308,
+    "wiki_deploy_job": 142742404819,
+    "wiki_report_job": 142742606719,
+    "wiki_pages_build_version": "f158d6ac49c4883f8d432f49ddbfe3e8ce6e282e",
+    "wiki_pages_artifact_id": 15503145412,
+    "wiki_pages_artifact_digest": "sha256:421381aa6d8c242cb651e68a8e640086534e712e8f4b2cb7c0ddfaeaae120f5d",
+    "wiki_pages_preview": false,
+    "wiki_built_output_paths": [
+      "characters/illien/index.html"
+    ],
+    "wiki_built_output_verified": true,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verified_at": "2026-12-01T15:09:11Z"
   }
 ]
