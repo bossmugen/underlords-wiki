@@ -65,6 +65,7 @@ import { applyRun1628BackroomGhouliePanda } from "./cast-run1628-backroom-ghouli
 import { applyRun1629PhotoSubmissionsDora } from "./cast-run1629-photo-submissions-dora";
 import { applyRun1630PhotoSubmissionsKuroAren } from "./cast-run1630-photo-submissions-kuroaren";
 import { applyRun1631PhotoSubmissionsTamika } from "./cast-run1631-photo-submissions-tamika";
+import { applyRun1632BackroomShimoko } from "./cast-run1632-backroom-shimoko";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
@@ -133,6 +134,7 @@ applyRun1628BackroomGhouliePanda(allCharacters);
 applyRun1629PhotoSubmissionsDora(allCharacters, previousGroups);
 applyRun1630PhotoSubmissionsKuroAren(allCharacters, previousGroups);
 applyRun1631PhotoSubmissionsTamika(allCharacters, previousGroups);
+applyRun1632BackroomShimoko(allCharacters, previousGroups);
 
 export const castGroups = previousGroups;
 export const characterById = new Map(allCharacters.map((character) => [character.id, character]));
