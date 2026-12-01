@@ -19,9 +19,13 @@ export const run493HishiroNarrativeCharacterBios: Record<string, CharacterNarrat
   hishiro: {
     ...hishiroBase,
     sections: appendToSection(
-      hishiroBase.sections,
+      appendToSection(
+        hishiroBase.sections,
+        "SHE DOES NOT NEED A SPEECH TO BE PRESENT",
+        "The Wall turns that economy into a filing style. When Anthos is wrestling with screenshot edits, Hishiro points out that Android can edit a screenshot right away; Anthos says she is on a Mac, and Hishiro instantly adjusts with `oh emulator`. Problem reframed, no speech required. Her own Wall filings get even shorter: most of the surviving attachment drops arrive without captions, and twice on separate dates the image lands first and `:Hehe:` follows a few seconds later. Apparently that is a complete legal brief. The same woman who knows how the screenshot machinery works is perfectly happy to let the screenshot do the talking once it exists — practical about the mechanics, gleeful about the consequences.",
+      ),
       "SHE DOES NOT NEED A SPEECH TO BE PRESENT",
-      "The Wall turns that economy into a filing style. When Anthos is wrestling with screenshot edits, Hishiro points out that Android can edit a screenshot right away; Anthos says she is on a Mac, and Hishiro instantly adjusts with `oh emulator`. Problem reframed, no speech required. Her own Wall filings get even shorter: most of the surviving attachment drops arrive without captions, and twice on separate dates the image lands first and `:Hehe:` follows a few seconds later. Apparently that is a complete legal brief. The same woman who knows how the screenshot machinery works is perfectly happy to let the screenshot do the talking once it exists — practical about the mechanics, gleeful about the consequences.",
+      "That economy works when the room's names stop behaving, too. On September 18, 2020, Hishiro says `too many anthos`, then gives the mess a game-shaped diagnosis: `just like the game among us, there's 3 impostors and the real one :Hehe:`. One familiar game, one compact line, and the room has a way to laugh at the identity tangle. The later Tumbleweed map gives the running joke a longer afterlife; Hishiro caught it while it was still happening.",
     ),
   },
 };
