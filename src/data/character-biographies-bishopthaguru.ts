@@ -23,7 +23,7 @@ export const bishopNarrativeCharacterBios: Record<string, CharacterNarrative> = 
       {
         title: "THE SAME JOKE GETS A WALTZ",
         paragraphs: [
-          "On July 19, Bishop posts a WALTZ entry with Tofu as his partner and captions it: “Teaching @Tofu🐝 to Waltz turned out to be a lot cuter than expected... ☺️”. “Teaching” puts him in the active seat; “turned out” lets the surprise show. A few weeks after the mock interrogation, he is comfortable enough to let the sentence be sweet. It is a dance caption, not a relationship announcement.",
+          "On July 19, Bishop posts a WALTZ entry with Tofu as his partner and captions it: “Teaching @Tofu🐝 to Waltz turned out to be a lot cuter than expected... ☺️”. “Teaching” puts him in the active seat; “turned out” lets the surprise show. A few weeks after the mock interrogation, he is comfortable enough to let the sentence be sweet. ",
         ],
       },
       {
