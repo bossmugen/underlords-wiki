@@ -79,7 +79,8 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Joining while still unsure of the room",
         paragraphs: [
           "Gabu's earliest character material is valuable because it does not look like the later Underboss file. In September 2020, Anayss describes a DM exchange in which both women are effectively telling each other they do not understand what is going on. Gabu quotes the confession and answers with delighted all-caps agreement. It is mutual confusion rather than incompetence, and it gives the later story somewhere to go.",
-          "Gabu later explains the social side herself in QOTD. English felt like a barrier when she joined. Anthos encouraged her. Ansun/Souta was among the first people she talked to while both were newer. Her own joke for the change is that she went from shy toward more 'dumdum.' The wording matters because it frames confidence as permission to become less guarded, not as a total personality replacement."
+          "Gabu later explains the social side herself in QOTD. English felt like a barrier when she joined. Anthos encouraged her. Ansun/Souta was among the first people she talked to while both were newer. Her own joke for the change is that she went from shy toward more 'dumdum.' The wording matters because it frames confidence as permission to become less guarded, not as a total personality replacement.",
+          "By October 26, Gabu was comfortable enough to use the room's most cursed shorthand as reassurance. Rooks says `That is alabama`; Gabu quotes him and answers `uwu dw look at me anthos and ansun`. She does not unpack the math. She points at herself, Anthos and Ansun and trusts the room to follow. The `dw` is the funny part: a little `don't worry` delivered as if this relationship math is perfectly ordinary."
         ]
       },
       {
