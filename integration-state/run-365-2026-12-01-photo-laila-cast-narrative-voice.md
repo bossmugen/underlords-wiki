@@ -25,3 +25,11 @@ Photo family remains open: 28/28 named candidate files classified, 34/34 heading
 ## Concurrent WIKI ledger validation repair
 
 The metadata commits 5da34f598f67834228d0ce399f3be4d7dd3a2407 and 5d601fb53ae2133ad92260700ef65abd82a2dbef failed the integration-ledger validator because new Run365 Gabu and Snow entries omitted their required files arrays. Gabu's files array was repaired in a concurrent follow-up; this commit adds src/data/character-biographies-snow.ts to Snow's entry and records Laila's WIKI Cast narrative repair. The corrected full build and Pages deployment must pass before the metadata is considered complete.
+
+
+## Final WIKI live verification after metadata/route-scope repairs
+
+- Current WIKI main commit 91aa359f1968f2c93a832a39fd89f003e6c926d5 passed Build Underlords Wiki run 46695704153/job 142814966482 and Deploy Underlords Wiki Preview run 46695704071 (build 142814966908, deploy 142815333010, report 142815505010). Pages preview=false; exact Pages version 91aa359f1968f2c93a832a39fd89f003e6c926d5.
+- Artifact 15511733695 / sha256 e8d3b691b0c89e1d4f4f4ebe2caeea790978d160c8c1ca36272def8e17b26573 was extracted (1,343 entries). Laila, Gabu, and Snow Cast routes were checked; Laila's new narrative and Petty Crimes section are present.
+- WIKI ledger: 128 entries; no missing files arrays. Gabu and Snow metadata repairs and Snow's WIKI-only route-scope correction passed.
+- MAIN current live commit cb420f2824de9cc1efa76e515c4bf281c94aee8e passed production run 46694295786/job 142809884648.

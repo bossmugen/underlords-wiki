@@ -7210,20 +7210,22 @@
       "src/data/integrator-episodes.ts#photoshoot-love-theme-announcement-2021"
     ],
     "wiki_existing_episode_status": "already_present_retained_no_duplicate",
-    "wiki_current_live_commit": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
-    "wiki_current_live_build_run": 46693435866,
-    "wiki_current_live_build_job": 142806797966,
-    "wiki_current_live_pages_run": 46693435630,
-    "wiki_current_live_pages_build_job": 142806871062,
-    "wiki_current_live_deploy_job": 142807292832,
-    "wiki_current_live_report_job": 142807607046,
-    "wiki_current_live_pages_build_version": "117632c0b31ef82126c8cb5c2813ddfe5cf4fb81",
+    "wiki_current_live_commit": "91aa359f1968f2c93a832a39fd89f003e6c926d5",
+    "wiki_current_live_build_run": 46695704153,
+    "wiki_current_live_build_job": 142814966482,
+    "wiki_current_live_pages_run": 46695704071,
+    "wiki_current_live_pages_build_job": 142814966908,
+    "wiki_current_live_deploy_job": 142815333010,
+    "wiki_current_live_report_job": 142815505010,
+    "wiki_current_live_pages_build_version": "91aa359f1968f2c93a832a39fd89f003e6c926d5",
     "wiki_current_live_pages_preview": false,
-    "wiki_current_live_artifact_id": 15511372244,
-    "wiki_current_live_artifact_sha256": "sha256:eb53a818910c6b8678a8118a5ad5f5f5e8395e3a4cc603668627a94882e49c9d",
+    "wiki_current_live_artifact_id": 15511733695,
+    "wiki_current_live_artifact_sha256": "sha256:e8d3b691b0c89e1d4f4f4ebe2caeea790978d160c8c1ca36272def8e17b26573",
     "wiki_current_live_built_output_verified": true,
     "wiki_current_live_built_output_paths": [
-      "characters/laila/index.html"
+      "characters/laila/index.html",
+      "characters/gabu/index.html",
+      "characters/snow/index.html"
     ],
     "wiki_current_live_built_output_contains": [
       "GILLI WAS ALREADY AT THE DOOR",
@@ -7234,6 +7236,7 @@
     ],
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/laila/",
     "verifiedAt": "2026-12-01T16:43:00Z",
-    "note": "MAIN already carried the fuller person-first biography and its current production commit includes the unchanged page; no MAIN prose was duplicated. The WIKI dossier and the structured Photoshoot Episode were already present, but the visible Cast route lacked a dedicated person-first narrative layer. Added the Laila narrative and made the route narrative-required. The story folds Gilli's welcome, role assignment and tour/rules handoff into the entry-point relationship beat, then treats LOVE → Lonely → Flowers as one recurring-participation pattern. The small section is titled Petty Crimes. The reader commit 6de7d92 passed the WIKI build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked. Current deployed descendant 117632c0 also passed build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked at characters/laila/index.html. No new Episode, image inspection, identity/age/membership/role claim, literal relationship label, or MADE BY / CAPTURED BY / FEATURING credit. This is a visible Cast voice/completeness repair to an already-integrated candidate, not a new A/B finding or Photo-family closure."
+    "note": "MAIN already carried the fuller person-first biography and its current production commit includes the unchanged page; no MAIN prose was duplicated. The WIKI dossier and the structured Photoshoot Episode were already present, but the visible Cast route lacked a dedicated person-first narrative layer. Added the Laila narrative and made the route narrative-required. The story folds Gilli's welcome, role assignment and tour/rules handoff into the entry-point relationship beat, then treats LOVE → Lonely → Flowers as one recurring-participation pattern. The small section is titled Petty Crimes. The reader commit 6de7d92 passed the WIKI build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked. Current deployed descendant 117632c0 also passed build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked at characters/laila/index.html. No new Episode, image inspection, identity/age/membership/role claim, literal relationship label, or MADE BY / CAPTURED BY / FEATURING credit. This is a visible Cast voice/completeness repair to an already-integrated candidate, not a new A/B finding or Photo-family closure.",
+    "wiki_current_live_verified_at": "2026-12-01T16:49:40Z"
   }
 ]

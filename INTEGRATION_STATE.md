@@ -4158,3 +4158,10 @@ State recorded: 2026-12-01T13:49:16.745Z
 ### Run365 WIKI route-scope correction
 - WIKI ledger `public_routes` is WIKI-only. The Snow row now lists `/characters/snow/` only; MAIN's `/channels/wall-of-shame-fame/` remains in MAIN `publicDestinations` and the cross-surface narrative, not in the WIKI route array.
 - The current pre-correction WIKI descendant `0b784c40f6d4a96b5719379e737a241114be3bdf` built and deployed successfully (build `46695461867`, Pages deploy `46695461897`, exact `pages_build_version=0b784c40f6d4a96b5719379e737a241114be3bdf`). The route-only correction will be verified by its own build/deploy.
+
+
+### Run365 final live verification after WIKI route-scope correction
+- Current WIKI main commit 91aa359f1968f2c93a832a39fd89f003e6c926d5 passed Build Underlords Wiki run 46695704153/job 142814966482 and Deploy Underlords Wiki Preview run 46695704071 (build 142814966908, deploy 142815333010, report 142815505010). All succeeded; Pages preview=false; exact pages_build_version 91aa359f1968f2c93a832a39fd89f003e6c926d5.
+- Artifact 15511733695, SHA-256 e8d3b691b0c89e1d4f4f4ebe2caeea790978d160c8c1ca36272def8e17b26573, extracted (1,343 entries). Verified characters/laila/index.html contains the Gilli welcome, LOVE/Lonely/Flowers, Petty Crimes, 1.637-second timing, and “Attendance: immaculate.” Gabu and Snow Cast routes also exist in the built output.
+- The WIKI ledger now has 128 entries and no missing files property. The Gabu and Snow files-array repairs passed. The Snow WIKI route-scope correction passed this build/deploy; MAIN-only Wall route remains in MAIN's ledger.
+- MAIN production commit cb420f2824de9cc1efa76e515c4bf281c94aee8e passed run 46694295786/job 142809884648 with exact live marker.
