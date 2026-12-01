@@ -25,3 +25,8 @@
 ## Verification follow-up
 - WIKI workflow run `46755948309`, build job `143031394731`: SUCCESS; combined `wiki-build` and `wiki-preview` checks SUCCESS.
 - No artifact, separate Pages deployment run, production build version, or exact live HTML was exposed. Latest prior production artifact `15538225976` / build version `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95` predates this change. Status remains pending_verification.
+
+
+## Exact reader/live comparison
+- MAIN current Mugen blob `ec3a328f3f2875782114f5e3973cf51e15abb411` matches the last verified production commit `dbd6d961a6820dcde321bb67412c110d06bdee61` (run `46741889003`).
+- WIKI current narrative blob `f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4` differs from last verified Pages commit `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95` / live blob `b31fd2dd93f9e340dfe071a4e31c8d6ad4c6e53f`. The deployed WIKI version does not yet contain the Daya paragraph.
