@@ -547,6 +547,15 @@ export const integratedEpisodes: Episode[] = [
     logline: "On July 10 dora/Forsaken submits a WALTZ picture captioned with KuroAren. Two days later Lapis posts another WALTZ entry naming dora as the partner. Same dance prompt, same dora, two different people choosing to stage pictures together. It's a tiny but useful snapshot of how casually a paired contest could move between friends. Neither caption appoints a permanent couple, identifies the photographer, or makes the dance anything more than a dated creative collaboration.",
     cast: ["dora", "KuroAren", "Lapis"]
   },
+  {
+    id: "dora-sentence-edit-repair-2021",
+    title: "The Sentence Had to Go. Dora Could Stay.",
+    season: "2021",
+    date: "August 4, 2021",
+    kind: "Photo Submissions / DUSK TIL DAWN / rule enforcement and repair",
+    logline: "Ren tells Dora that outside editing is not allowed, then gets specific: in this case, the problem is the added sentence. 35.704 seconds later she offers the fix: post the original picture without the sentence. The rule stays firm, but Ren's greeting and immediate workaround make the correction feel like a way back in, not a boot from the runway.",
+    cast: ["Dora", "Ren"]
+  },
     {
     id: "stalker-photoshoot-round-open-extension-close-2021",
     title: "STALKER's Deadline Moved. The Old Calendar Stayed Put.",
