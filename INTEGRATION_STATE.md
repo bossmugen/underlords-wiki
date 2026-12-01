@@ -4067,3 +4067,34 @@ State recorded: 2026-12-01T13:49:16.745Z
 - The stale Run 351 Ren/RV watermelon-curiosity note is already `integrated_verified` in the WIKI ledger and current Pages artifact; its Petty Crimes line is present. Inventory reconciliation is recorded on MAIN.
 - No miner `last_consumed_sha` advanced for BACKROOM or Daycare; both remain incomplete-baseline/recovery cursors. Club-Only 2021–2026 and 2020 HEADs already equal their consumed SHAs; no cursor change.
 - Daycare's Gilli voice-effect item remains delegated; Club-Only 2021–2026 target-room locality remains blocked; Club-Only 2020 still lacks split archive parts `.z02–.z07` and the inspectable Feli↔Mugs Tumbleweed artifact. No raw archives were re-mined.
+
+
+## Run 364 — BACKROOM Pass 40 Mugen entrance-exam Cast repair (2026-12-01)
+
+### Branch census and review
+- MAIN master census: **30** miner refs (26 `archive-miner/*`, 4 `archive-miner-*`), across 138 repository branches; 0 newly discovered and 0 advanced heads. All 30 `last_seen_sha` values were refreshed. Nine branches remain `review_overdue`; six have null consumed cursors. No miner branch was merged.
+- Primary BACKROOM branch: `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read Pass 40 checkpoint/findings/receipts/site-candidate and compared the candidate with both current reader surfaces.
+- Pass 32–35 candidates checked during this pass (Panda/Eos, Pride, Crystalia, Noether/Hami, Feli, Hishiro, Tae/Ren) were already present on active reader surfaces; no duplicate prose was added.
+- Pass 40 Rich dead-account visual remains held: the screenshot set is uninspected, and the text tags `@Ricochet` while the hard canon keeps Rich/DragonRich separate from Ricochet. Do not guess the visual action or identity bridge.
+- Anti-starvation branch: `archive-miner/daycare-2020-2026-hourly` checkpoint-first review reached its final 2026-09-22 10:02 handoff. Quarry remains exhausted at the accessible source boundary. Gilli's paid voice-effect-tool Petty Crimes candidate (receipt `844392765743431722`) remains delegated to the Daycare publication owner; no publication by this integrator.
+
+### Reader changes and surface split
+- **MAIN:** `src/content/people/mugen.md` already contained the staff entrance-exam scene in the Mugs section. No duplicate MAIN edit. Its live production commit `d6d1da3a4009b1016d22a5e08fe037adc64d9fe8` passed Cloudflare workflow `46683891423` / job `142772400139`; exact live marker matched.
+- **WIKI:** `src/data/character-biographies-mugen.ts` now folds the fake qualification / Kahoot exchange into the existing “The rule is not sacred” character read. `src/data/dossier-snapshots/mugen.md` adds the structured July 28, 2021 claim and backstage boundary. The existing `entrance-exam-kahoot-2021` Episode was already present; no duplicate Episode was created.
+
+### Exact source and receipts
+- `site-candidates-pass-40.md#Fake staff entrance exam -> Kahoot`, plus `findings-pass-40.md` and `receipts-pass-40.md`.
+- Receipt IDs: `869942657189814292` (Snow), `869944680626925639` (Mugen), `869945430484607056` (Anayss).
+- WIKI reader commit: `04687e793dfde8900adbc50a91a214313e9c25dc`.
+- Initial attempt `e7bd39ca6d53b055ed07323d4b86329fa25a47ba` failed with a missing comma at `character-biographies-mugen.ts:84`; corrected commit is the one verified below.
+
+### Verification
+- WIKI Astro build `46687083353` / job `142783900926`: **SUCCESS**. Dossier sync built 119 committed character dossiers; site audit passed with 3 existing orphan-page warnings; built-site audit passed with **670 HTML files and 27,151 internal references**.
+- WIKI Pages `46687082699`: build job `142783899400`, deploy job `142784302701`, report job `142784524806`: all **SUCCESS**, `preview=false`, exact `pages_build_version=04687e793dfde8900adbc50a91a214313e9c25dc`.
+- Artifact `15509191729`, SHA-256 `281c2a2cf20ca6647e0cdc031d9f002fc0d2f1696486fe5bfb9d9c65b3c410ee`, extracted and inspected. `characters/mugen/index.html` contains the new Cast paragraph, all three receipt IDs in the existing Episode, and the existing Episode route.
+- WIKI live URL: https://bossmugen.github.io/underlords-wiki/characters/mugen/
+
+### Publication debt and consumption
+- BACKROOM inventory remains **57/60 file-level handoffs dispositioned**, with **3 exact-media holds**. Distinct accepted A/B remainder remains **unknown / not certified / not zero**. This is one verified reader-completeness repair, not family exhaustion.
+- The exact media holds remain separate: Cen NightLife/Scary, Celeana trigger image, Tae roach-casualty screenshot. Other source-blocked/restricted items remain blocked or withheld; no private Officers Only material was published.
+- BACKROOM `last_consumed_sha` remains null because its one-time merge-base baseline is incomplete. Daycare `last_consumed_sha` also remains null; the delegated Gilli item is not consumed by this integrator. No miner consumed cursor advanced.

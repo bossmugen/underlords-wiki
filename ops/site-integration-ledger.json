@@ -6926,5 +6926,72 @@
       "characters/anthos/index.html"
     ],
     "notes": "MAIN already carried the pinned index and label set; WIKI's existing Tumbleweed Episode already represented the object. The Cast biography now folds in the mixed label list and Anthos's maintenance habit. Joke labels such as `wife???` and `boyfriend` are not asserted as literal relationships. `silent but deadly` is preserved only as an index label; its reason remains unresolved and is not treated as a personality trait. Reader commit f6a939 was deployed directly; current live descendant 346a885 also contains the copy."
+  },
+  {
+    "id": "backroom-pass40-mugen-staff-entrance-exam-cast-repair-run364",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "finding": "Mugen's July 2021 fake staff entrance-exam joke is folded into her existing WIKI Cast narrative; the structured dossier claim is added. The WIKI already had the searchable Kahoot Episode, and MAIN already had the person-first scene.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md#Fake staff entrance exam -> Kahoot",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-40.md"
+    ],
+    "source_receipt_ids": [
+      "869942657189814292",
+      "869944680626925639",
+      "869945430484607056"
+    ],
+    "public_routes": [
+      "/characters/mugen/",
+      "/episodes/entrance-exam-kahoot-2021/"
+    ],
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_reader_paths": [
+      "src/content/people/mugen.md"
+    ],
+    "main_live_commit": "d6d1da3a4009b1016d22a5e08fe037adc64d9fe8",
+    "main_production_run": 46683891423,
+    "main_production_job": 142772400139,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-mugen.ts",
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "wiki_reader_commit": "04687e793dfde8900adbc50a91a214313e9c25dc",
+    "wiki_build_run": 46687083353,
+    "wiki_build_job": 142783900926,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_built_internal_references": 27151,
+    "wiki_pages_run": 46687082699,
+    "wiki_pages_build_job": 142783899400,
+    "wiki_pages_deploy_job": 142784302701,
+    "wiki_pages_report_job": 142784524806,
+    "wiki_pages_build_version": "04687e793dfde8900adbc50a91a214313e9c25dc",
+    "wiki_pages_artifact_id": 15509191729,
+    "wiki_pages_artifact_sha256": "sha256:281c2a2cf20ca6647e0cdc031d9f002fc0d2f1696486fe5bfb9d9c65b3c410ee",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/mugen/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Mugen could invent a qualification in one sentence; Anayss was already trying to turn it into quiz night.",
+      "869942657189814292",
+      "entrance-exam-kahoot-2021"
+    ],
+    "wiki_existing_episode": "src/data/integrator-episodes.ts#entrance-exam-kahoot-2021",
+    "wiki_existing_episode_status": "already_present_no_change",
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/mugen/",
+    "wiki_live_commit": "04687e793dfde8900adbc50a91a214313e9c25dc",
+    "verified_at": "2026-12-01T16:09:59.185Z",
+    "note": "MAIN already carries the staff entrance-exam scene in Mugen's Mugs section; no duplicate MAIN prose was added. WIKI's existing Entrance Exam → Kahoot Episode was already searchable; this repair closes the visible Cast-narrative and dossier-claim gap in distinct person-first prose. The first reader attempt e7bd39ca6d53b055ed07323d4b86329fa25a47ba failed because a paragraph separator comma was missing; corrected commit 04687e793dfde8900adbc50a91a214313e9c25dc passed the current Astro build, built-site audit, and Pages deploy with preview=false and exact Pages version. Artifact 15509191729 was extracted; characters/mugen/index.html contains the new Cast paragraph and Episode route. The exam remains joke-language, not a formal hiring/training process. Pass32–35 material sampled this run was already reader-covered and was not duplicated. Pass40 Rich dead-account visual remains source-blocked/unresolved: the image set is uninspected and the text tags @Ricochet while the user canon keeps Rich/DragonRich separate from Ricochet; no identity bridge or visual action was invented. BACKROOM is not family-closed: 57/60 file-level handoffs dispositioned, 3 exact-media holds, distinct accepted A/B remainder unknown/not certified/not zero. No miner consumed cursor advanced."
   }
 ]
