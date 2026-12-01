@@ -5825,7 +5825,7 @@
       "1057867464656044214",
       "1057867534168248402"
     ],
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "files": [
       "src/data/character-biographies-rummy.ts",
       "src/data/integrator-episodes.ts"
@@ -5840,7 +5840,131 @@
       "src/data/character-biographies-rummy.ts",
       "src/data/integrator-episodes.ts"
     ],
-    "wiki_reader_status": "pending_verification",
-    "notes": "MAIN src/content/people/rummy.md already carries the fuller person-first scene; WIKI dossier-snapshots/rummy.md already has the structured claim and short-person appeal section. This commit repairs the missing WIKI Cast synthesis and adds a separate structured Episode. The Nhou/Snow image-dependent subcandidate in the same handoff remains source-blocked; no visual content is described."
+    "wiki_reader_status": "integrated_verified",
+    "notes": "MAIN src/content/people/rummy.md already carries the fuller person-first scene; WIKI dossier-snapshots/rummy.md already has the structured claim and short-person appeal section. This commit repairs the missing WIKI Cast synthesis and adds a separate structured Episode. The Nhou/Snow image-dependent subcandidate in the same handoff remains source-blocked; no visual content is described. Run351 verification: current WIKI main 2362124 is built by 46649116071 and deployed to Pages by 46649116513 (preview=false; pages_build_version matches 2362124). Artifact 15489166552 inspected: 667 HTML entries; both routes present and key text rendered. MAIN src/content/people/rummy.md already carried the fuller person-first scene. The separate Nhou/Snow image hold is tracked independently; it does not block this text-safe candidate.",
+    "verified_at": "2026-12-01T12:31:00Z",
+    "verified_reader_commit": "236212483caa56ff7ddee16f07c657373a8e4531",
+    "verified_build_run_id": 46649116071,
+    "verified_pages_run_id": 46649116513,
+    "verified_pages_build_version": "236212483caa56ff7ddee16f07c657373a8e4531",
+    "verified_artifact_id": 15489166552,
+    "verified_routes": [
+      "/characters/rummy/",
+      "/episodes/rummy-mia-shortness-solidarity-2022/"
+    ],
+    "verified_output_checks": [
+      "Both routes exist in the deployed Pages artifact",
+      "Rummy Cast page contains “I’m still growing”",
+      "Rummy/Mia Episode contains the shortness-solidarity exchange"
+    ]
+  },
+  {
+    "id": "aug-2026-xephy-pre-qotd-chronology-correction-run11",
+    "family": "AUGUST_REUNION_MAIN_HQ",
+    "status": "integrated_verified",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · Run08 Xephy chronology correction",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7c22c79b77449e9202d8c97ec7f773da0",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run08-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run08-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run08-receipts.md"
+    ],
+    "receipt_ids": [
+      "1537893209739366430",
+      "1537892694867583108",
+      "1537892742938763275"
+    ],
+    "mainReaderPathsChanged": [
+      "src/lib/history-chronicle-overrides.ts"
+    ],
+    "wikiReaderPathsChanged": [],
+    "main_reader_status": "integrated_verified",
+    "wiki_reader_status": "already_present",
+    "main_reader_commit": "673e2c05ce9f22b8d9c452bb4a576c85304362f7",
+    "main_build_run_id": 46649250278,
+    "main_build_job_id": 142648677468,
+    "main_production_live_commit": "673e2c05ce9f22b8d9c452bb4a576c85304362f7",
+    "main_build_result": "success; Astro build and verify:dist passed; 306 pages; 10,545 internal hrefs verified",
+    "wiki_reader_commit": "236212483caa56ff7ddee16f07c657373a8e4531",
+    "wiki_build_run_id": 46649116071,
+    "wiki_pages_run_id": 46649116513,
+    "wiki_pages_build_version": "236212483caa56ff7ddee16f07c657373a8e4531",
+    "wiki_artifact_id": 15489166552,
+    "notes": "The Main history chronicle had stale wording that made the QOTD retrieval burst sound like the cause of Xephy's return. It now says Xephy had already reached Mugen before the burst; QOTD is the room hearing the news, not the cause. Main Mugen and Xephy bios already had the correct chronology. WIKI Cast/dossier already had the correct spontaneous-return read, so no duplicate WIKI prose was added. The private DM screenshot remains backstage; no private DM text or image was published."
+  },
+  {
+    "id": "main-hq-nhou-snow-stripper-knowledge-image-2021",
+    "family": "AUGUST_REUNION_MAIN_HQ",
+    "status": "source_blocked_uninspected",
+    "source": "archive-miner/main-hq-hourly · 2026-08-26 00:45 PDT site-candidate",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172dfda4bb61b62e2514a8c6d4472600b2a77e6",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0045.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0045.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0045.md"
+    ],
+    "receipt_ids": [
+      "869759473806344202"
+    ],
+    "attachment_ids": [
+      "869759472963301386"
+    ],
+    "media_filename": "image0-096e1fc2694c504d.jpg",
+    "media_size_bytes": 5235058,
+    "main_reader_paths_already_present": [
+      "src/content/people/nhou.md",
+      "src/content/people/snow.md"
+    ],
+    "wiki_reader_paths_already_present": [
+      "src/data/dossier-snapshots/nhou.md",
+      "src/data/dossier-snapshots/snow.md"
+    ],
+    "main_reader_status": "text_already_present_visual_blocked",
+    "wiki_reader_status": "text_already_present_visual_blocked",
+    "notes": "The text/tagging is already present on both surfaces. The exact attachment binary is absent from the accessible miner-branch intake; no image description, subject inference, or MADE BY/CAPTURED BY/FEATURING credit is permitted. Hold only the image; this does not block the text-safe candidate."
+  },
+  {
+    "id": "aug-2026-nobu-slide-into-dms-visual-run08",
+    "family": "AUGUST_REUNION_MAIN_HQ",
+    "status": "source_blocked_uninspected",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · Run08 R8-02",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7c22c79b77449e9202d8c97ec7f773da0",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run08-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run08-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run08-receipts.md"
+    ],
+    "receipt_ids": [
+      "1537894329438445679",
+      "1537894660113178644"
+    ],
+    "media_filename": "Screenshot_20260814_114402_Discord-3d82a402ab680c77.jpg",
+    "main_reader_status": "text_context_already_present_visual_blocked",
+    "wiki_reader_status": "text_context_already_present_visual_blocked",
+    "notes": "Miner visually inspected the direct-message screenshot; the exact binary is not present in the accessible branch. Existing text context already carries the “slide to their DMs” reunion bit. Do not identify the featured person or infer maker/capturer; keep only the visual asset blocked."
+  },
+  {
+    "id": "aug-2026-anthos-clown-summons-visual-run03",
+    "family": "AUGUST_REUNION_MAIN_HQ",
+    "status": "source_blocked_uninspected",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · Run03 media addendum / Run08 R8-03 cross-reference",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7c22c79b77449e9202d8c97ec7f773da0",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run03-media.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-26-2303-pdt/hourly-2026-08-26-run03-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-26-2303-pdt/hourly-2026-08-26-run03-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-26-2303-pdt/hourly-2026-08-26-run03-receipts.md"
+    ],
+    "receipt_ids": [],
+    "media_filename": "Screenshot_20260814_122309_Discord-639427c8d08d83f6.jpg",
+    "main_reader_status": "text_already_present_visual_blocked",
+    "wiki_reader_status": "text_already_present_visual_blocked",
+    "notes": "The miner inspected the screenshot, but the binary is absent from the accessible branch and no stable Discord message ID is visible. The text summons already appears in existing Mugen/WIKI material. The featured person is unidentified; do not infer maker, capturer, or featured identity. Keep only the visual asset blocked."
   }
 ]
