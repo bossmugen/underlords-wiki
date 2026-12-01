@@ -24,6 +24,10 @@ export const dayaNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "Daya's relationship with procedure gets much funnier when there is no procedure at all. During the 2021 `wet enforcer` mess, Shiki points out that she is not even in UL. A normal response would be to abandon the premise. Daya instead starts manufacturing jurisdiction out of bathwater: `Who showered me with the bathwater?`, names Tae, and announces that this put her under `UL Law` as if somebody had misplaced the relevant statute.",
           "The room does not stop her. Tae starts negotiating who is supposed to bathe her; Daya keeps arguing the bit; Ren eventually launches what amounts to a social intervention. Nobody needs the premise explained because the pleasure is in watching Daya build paperwork around nonsense that did not exist thirty seconds earlier. She does not merely join the joke. She gives the joke a department.",
           "A few weeks later the same instinct reappears in miniature. Something ridiculous happens, Daya goes `This calls for an investigation >:O`, follows with `O - O`, then summons the Boss herself: `Mugen.` / `Make this a priority.` The pause after the name is perfect. Daya has gone from reacting to the scene to assigning it a case number in her head, and Mugen has apparently been drafted as senior management before anybody has approved the investigation.",
+        ]
+      },
+      {
+        period: "Wall citizenship",
         title: "THE PROSECUTION AND DEFENSE SHARE A LOGIN",
         paragraphs: [
           "Daya is excellent on the Wall because she is comfortable on both sides of the glass. She can look at Ren and demand `Care to explain yourself D:<`, threaten investigations, collect a case, or turn Gilli's nonsense back on her. Then the evidence rotates and suddenly Daya is the exhibit: `Look at my no shame ass.` Later she upgrades the posture to `i am shameless 😎` and immediately follows it with `i have no rebuttal`. The sunglasses do not save the defense. They make losing look intentional.",
