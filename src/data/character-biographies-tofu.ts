@@ -33,6 +33,7 @@ export const tofuNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "The Wall defendant came back for a dance lesson",
         paragraphs: [
           "Tofu had already decided BishopThaGuru was excellent Wall material. She told him anything involving him was bound to end up on the Wall of Shame; Bishop came back with the obvious cross-examination: `Why? What have you heard? Who you talk to? You with the feds?` When he asked whether that was a compliment or a warning, Tofu answered with one word: `Both.` The verdict worked because Bishop kept playing along. Nobody needed to stop the joke and explain the joke.",
+          "On June 26, Tofu’s STALKER entry carried the production note `Breaking Raja logic for this pic`. She did not stop to explain the workaround; the one-line caption was enough. Tofu can be deadpan about the joke and practical about getting the frame: if Raja’s normal rules are in the way, they can lose for a minute.",
           "On July 19, Bishop chose Tofu as his WALTZ partner and captioned the entry `Teaching @Tofu🐝 to Waltz turned out to be a lot cuter than expected... ☺️`. Three weeks after the Wall interrogation, the same pair had a gentler little scene together. The deadpan judge was still part of Bishop's joke; this time the joke had a dance lesson."
         ]
       },
