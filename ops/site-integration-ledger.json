@@ -1173,7 +1173,12 @@
     "source_receipt_ids": [
       "879227238904647712",
       "879366584458698843",
-      "879411671125352568"
+      "879411671125352568",
+      "713270627842261043",
+      "879056169249931344",
+      "879056178078974022",
+      "879056603305898024",
+      "888631944601038908"
     ],
     "source_timestamp_notes": [
       "2021-08-22 21:55 — Valantina POPSTAR post",
@@ -1186,32 +1191,61 @@
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/people/valantina",
-      "/episodes/popstar-deadline-moved-2021"
+      "/episodes/popstar-deadline-moved-2021",
+      "/characters/valantina/"
     ],
-    "files": [],
-    "main_reader_status": "copy_repaired_run253",
+    "files": [
+      "src/data/character-biographies-photo-valantina.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "main_reader_status": "existing_person_first_biography_verified_no_change",
     "main_reader_path": "src/content/people/valantina.md",
-    "main_reader_commit": "f3e10dec602b5f09f1fba805b791ce019c297701",
-    "main_workflow_run": 46346987286,
-    "main_workflow_job": 141611476609,
+    "main_reader_commit": "1ff8cbe5b1db92c81ed295730d48c8b2e842b925",
+    "main_workflow_run": 46700321311,
+    "main_workflow_job": 142831713964,
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
     "main_live_commit": "f3e10dec602b5f09f1fba805b791ce019c297701",
     "main_live_url": "https://underlords.pages.dev/people/valantina",
-    "wiki_reader_status": "updated_structured_dossier_copy_repair_run253",
+    "wiki_reader_status": "integrated_verified_person_first_cast_narrative_repair_run366",
     "wiki_reader_paths_existing": [
       "src/data/integrator-episodes.ts#popstar-deadline-moved-2021",
       "src/data/dossier-snapshots/valantina.md"
     ],
-    "wiki_reader_commit": "ae29296b9d1916b5175057451d903482f6143c1b",
-    "wiki_build_run": 46346992321,
-    "wiki_build_job": 141611492444,
-    "wiki_pages_run": 46346992398,
-    "wiki_pages_deploy_job": 141611637145,
-    "wiki_pages_report_job": 141611714688,
+    "wiki_reader_commit": "6e80ddbbc2a8f7ccac4ed8b2cd40b5ecccfb14d7",
+    "wiki_build_run": 46700892895,
+    "wiki_build_job": 142833791143,
+    "wiki_pages_run": 46700892868,
+    "wiki_pages_deploy_job": 142834332957,
+    "wiki_pages_report_job": 142834526625,
     "wiki_pages_build_version": "ae29296b9d1916b5175057451d903482f6143c1b",
-    "wiki_live_verification": "success_exact_pages_deploy_on_main_head",
-    "verifiedAt": "2026-11-30T03:26:19Z",
-    "note": "Run253 copy/structure repair only; no new A/B or duplicate Episode. MAIN Valantina bio now has person-first copy, no public archive-report caveats, and a non-empty Petty Crimes section for the eight hug reactions. WIKI Cast dossier now has structured Relationships and Quotes, retaining the existing POPSTAR deadline Episode and Gallery notes. MAIN exact live commit f3e10dec via workflow 46346987286/job 141611476609 SUCCESS. WIKI exact reader commit ae29296 via build 46346992321/job 141611492444 and Pages deploy 46346992398/job 141611637145 SUCCESS. Photo family remains pending_publication/review_overdue; 2 cumulative handoffs open and accepted A/B remainder unknown/not certified/not zero."
+    "wiki_live_verification": "success_exact_main_pages_deploy_and_artifact_inspection",
+    "verifiedAt": "2026-12-01T17:16:08Z",
+    "note": "Run253 copy/structure repair only; no new A/B or duplicate Episode. MAIN Valantina bio now has person-first copy, no public archive-report caveats, and a non-empty Petty Crimes section for the eight hug reactions. WIKI Cast dossier now has structured Relationships and Quotes, retaining the existing POPSTAR deadline Episode and Gallery notes. MAIN exact live commit f3e10dec via workflow 46346987286/job 141611476609 SUCCESS. WIKI exact reader commit ae29296 via build 46346992321/job 141611492444 and Pages deploy 46346992398/job 141611637145 SUCCESS. Photo family remains pending_publication/review_overdue; 2 cumulative handoffs open and accepted A/B remainder unknown/not certified/not zero. Run366 follow-up: the WIKI Cast route previously showed a placeholder THE SHORT VERSION narrative despite the structured dossier. Replaced it with a person-first Cast story, registered valantina as narrativeRequired, and verified the exact Pages artifact. MAIN biography already covered the story and was not duplicated. Existing popstar-deadline-moved-2021 Episode reused; no new A/B, Episode, image description, or media credit.",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-photo-valantina.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15516651216,
+    "wiki_pages_artifact_sha256": "e9bb2fe1e81216f284143fe8cd1b7ef350c46b954def0b0f7e2ccadd93e1fc95",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/valantina/index.html",
+      "characters/lilly/index.html",
+      "characters/ten/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "THE LOBBY GETS CONFETTI",
+      "COUNCIL, THEN THE PHOTO ROOM",
+      "THE DEADLINE CAN ARGUE WITH ITSELF",
+      "SHE COMES BACK WITH LESS TO SAY",
+      "PETTY CRIMES"
+    ],
+    "wiki_live_commit": "6e80ddbbc2a8f7ccac4ed8b2cd40b5ecccfb14d7",
+    "wiki_live_verified_at": "2026-12-01T17:16:08Z",
+    "main_reader_paths": [
+      "src/content/people/valantina.md"
+    ]
   },
   {
     "id": "photo-han-popstar-opening-narrative-run226",
