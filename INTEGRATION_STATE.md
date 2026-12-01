@@ -3862,14 +3862,14 @@ The miner branch HEAD equals its consumed SHA; no cursor was advanced. Do not ma
 - The schema-repair commit passed the fresh Astro build, `audit:site`, `audit:built`, and Pages deployment. Four no-WIKI-reader-change/source-blocked rows now have explicit empty `files` arrays; the Ghoulie row lists its exact reader paths. The three pre-existing orphan-page warnings (Cen, Key, Torr) remain non-blocking.
 
 
-## Run351 addendum — Pass21 Ren/RV food curiosity (pending verification)
+## Run351 addendum — Pass21 Ren/RV food curiosity (verified)
 
 - **Source:** `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `checkpoint-pass-21.md`, `site-candidates-pass-21.md#The Watermelon-Mustard Tribunal`, `findings-pass-21.md`, `receipts-pass-21.md`.
 - **Receipt:** `860707618045296688` — Ren/RV: `Is it bad I wanna try it`.
 - **Identity:** RV, RΣN, and r._v are confirmed aliases for Ren in the existing MAIN/WIKI identity maps; this is not a name-similarity inference.
 - **MAIN:** `src/content/people/ren.md` now has a small `PETTY CRIMES` section for her curiosity. No claim that she tried or consumed the combination.
 - **WIKI:** `src/data/character-biographies-ren.ts` folds the line into the existing PETTY CRIMES section; `src/data/dossier-snapshots/ren.md` gains the structured claim.
-- **Verification:** pending the current MAIN Cloudflare build/live marker and WIKI Astro/Pages build/deployment. Keep this subcandidate pending until both surfaces verify.
+- **Verification:** success on both surfaces. MAIN commit `81d8249097d01814203e2ff41189f1afb65ad44a` passed Cloudflare production run **46654276390** / job **142666451660**, with exact live marker. WIKI commit `863537e87c50cc704f6e93dc6a6b0c496e349ed3` passed Astro build **46654325656** / job **142666587906** and Pages **46654325652** (deploy **142666848546**, report **142667027959**), `preview=false`. Artifact **15491981947** (`sha256:4db9d8e9e6a3912cb6d8e12b4f8ef18a08a6efd3c7eda1e38d026b2c9e666d00`) was inspected; `characters/ren/index.html` contains the new paragraph.
 - This is separate from the already-verified Ghoulie subcandidate; no new Episode. BACKROOM remains open and `last_consumed_sha` remains null.
 
 

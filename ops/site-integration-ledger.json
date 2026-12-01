@@ -6037,7 +6037,7 @@
   {
     "id": "backroom-pass21-ren-watermelon-curiosity-run351",
     "family": "BACKROOM",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md; site-candidates-pass-21.md#The Watermelon-Mustard Tribunal; findings-pass-21.md; receipts-pass-21.md",
     "source_branch": "archive-miner/backroom-deals-2026-08-24",
     "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
@@ -6060,12 +6060,37 @@
     "mainReaderPathsChanged": [
       "src/content/people/ren.md"
     ],
-    "main_reader_status": "pending_verification",
+    "main_reader_status": "integrated_verified",
     "wikiReaderPathsChanged": [
       "src/data/character-biographies-ren.ts",
       "src/data/dossier-snapshots/ren.md"
     ],
-    "wiki_reader_status": "pending_verification",
-    "notes": "Ren/RV is confirmed as the same person by the current identity mapping. This folds her 'Is it bad I wanna try it' line into Petty Crimes on both surfaces and adds the structured dossier claim. The line is curiosity only, not proof she tried or ate watermelon with mustard. No new Episode is warranted; this is a tiny person-level food preference."
+    "wiki_reader_status": "integrated_verified",
+    "notes": "Ren/RV is confirmed as the same person by the current identity mapping. This folds her 'Is it bad I wanna try it' line into Petty Crimes on both surfaces and adds the structured dossier claim. The line is curiosity only, not proof she tried or ate watermelon with mustard. No new Episode is warranted; this is a tiny person-level food preference. Verification: MAIN commit 81d8249097d01814203e2ff41189f1afb65ad44a passed Cloudflare production run 46654276390/job 142666451660; exact live marker matched. WIKI commit 863537e87c50cc704f6e93dc6a6b0c496e349ed3 passed build 46654325656/job 142666587906 and Pages 46654325652 (deploy 142666848546, report 142667027959), preview=false. Artifact 15491981947 (sha256:4db9d8e9e6a3912cb6d8e12b4f8ef18a08a6efd3c7eda1e38d026b2c9e666d00) was unpacked; characters/ren/index.html contains the new paragraph.",
+    "verified_at": "2026-12-01T13:17:28.183Z",
+    "verified_reader_commit": "863537e87c50cc704f6e93dc6a6b0c496e349ed3",
+    "verified_build_run_id": 46654325656,
+    "verified_build_job_id": 142666587906,
+    "verified_pages_run_id": 46654325652,
+    "verified_pages_deploy_job_id": 142666848546,
+    "verified_pages_report_job_id": 142667027959,
+    "verified_pages_build_version": "863537e87c50cc704f6e93dc6a6b0c496e349ed3",
+    "verified_artifact_id": 15491981947,
+    "verified_artifact_digest": "sha256:4db9d8e9e6a3912cb6d8e12b4f8ef18a08a6efd3c7eda1e38d026b2c9e666d00",
+    "verified_pages_preview": false,
+    "verified_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verified_routes": [
+      "/characters/ren/"
+    ],
+    "verified_output_checks": [
+      "Astro build, site graph audit, and built-output audit passed.",
+      "Pages deploy job reported preview=false and Pages build version matched 863537e87c50cc704f6e93dc6a6b0c496e349ed3.",
+      "Downloaded Pages artifact 15491981947; characters/ren/index.html contains the Ren/RV 'Is it bad I wanna try it' Petty Crimes paragraph."
+    ],
+    "main_reader_commit": "81d8249097d01814203e2ff41189f1afb65ad44a",
+    "main_production_run": 46654276390,
+    "main_production_job": 142666451660,
+    "main_live_url": "https://779b9e5e.underlords.pages.dev",
+    "main_live_verification": "success_exact_master_build_deploy_live_marker"
   }
 ]
