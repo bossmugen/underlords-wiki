@@ -4926,5 +4926,72 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-01T04:52:17.583Z",
     "note": "MAIN src/content/people/gabu.md already contains the person-first Alabama/Tumbleweed callback and src/content/records-tropes.json carries the broader motif; the WIKI dossier snapshot already held the structured claim. This adds only the missing WIKI Cast narrative. No biological family, literal romance, or formal role is inferred."
+  },
+  {
+    "id": "photo-gilli-beach-example-cast-fold-run329",
+    "finding": "Gilli's June 1 BEACH example-to-opening handoff now appears in the visible person-first Cast story, alongside the later shared Example Photos rhythm with Ren. MAIN already had the fuller biography scene; the existing WIKI BEACH Episode and dossier were retained.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Beach gets a mood board in five minutes flat — CORRECTED; #Ren quietly becomes one of the people keeping the visual brief alive; #Gilli and Ren overlap on Aug. 1 instead of one person owning the job",
+    "source_receipt_ids": [
+      "849378136923832320",
+      "849378339021520957",
+      "850859310183088128",
+      "871516734203527198",
+      "871516826079731712",
+      "876518547826819121",
+      "876519248116219915",
+      "876863548733681695"
+    ],
+    "source_receipt_ids_note": "Known IDs cover Anayss's June 1 example post, Gilli's June 1 BEACH opening, Anayss's June 5 BEACH entry, the August 1 and August 15 Gilli/Ren example posts, and Gilli's POPSTAR opening. The first Gilli June 1 example post and Anthos's two June 1 example posts are timestamped in the cumulative candidate handoff but their message IDs were not surfaced there or in the receipt index; no IDs were invented.",
+    "source_timestamp_notes": [
+      "2021-06-01 13:00 — Gilli posts the first BEACH Example Photos image; exact message ID not surfaced",
+      "2021-06-01 13:04 — Anthos adds two example images; exact message IDs not surfaced",
+      "2021-06-01 13:05 — Anayss adds an example image (849378136923832320)",
+      "2021-06-01 13:06 — Gilli opens BEACH submissions (849378339021520957)",
+      "2021-06-05 — Anayss posts her own blank-caption BEACH entry (850859310183088128)",
+      "2021-08-01 — Gilli posts Example Photos (871516734203527198); Ren follows 22 seconds later (871516826079731712)",
+      "2021-08-15 — Gilli posts Example Photos (876518547826819121); Ren follows (876519248116219915); Gilli opens POPSTAR the next morning (876863548733681695)"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gilli/",
+      "/episodes/beach-example-photos-five-minute-launch-2021/",
+      "/episodes/gilli-ren-august-example-photos-2021/"
+    ],
+    "files": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "main_reader_status": "existing_main_bio_verified_no_change",
+    "main_reader_path": "src/content/people/gilli.md",
+    "main_reader_commit": "5809fd99dd2074462306078c4c984918a255c602",
+    "main_live_commit": "5809fd99dd2074462306078c4c984918a255c602",
+    "main_workflow_run": 46578425467,
+    "main_workflow_job": 142406640005,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://underlords.pages.dev/",
+    "main_deployment_preview_url": "https://554c49a1.underlords.pages.dev",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "wiki_reader_commit": "04ee44bf0c45bce48be6ec46f5978d68ead9bf5b",
+    "wiki_build_run": 46580611890,
+    "wiki_build_job": 142413912298,
+    "wiki_pages_run": 46580611784,
+    "wiki_pages_deploy_job": 142414190177,
+    "wiki_pages_report_job": 142414289040,
+    "wiki_pages_build_version": "04ee44bf0c45bce48be6ec46f5978d68ead9bf5b",
+    "wiki_pages_artifact_id": 15454756384,
+    "wiki_pages_artifact_digest": "sha256:4d6cb74e7d833889c7dce83a656495558bbb10c855b527c600a2a0678f3dfb35",
+    "wiki_pages_preview": false,
+    "live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "episode_routes": [
+      "/episodes/beach-example-photos-five-minute-launch-2021/",
+      "/episodes/gilli-ren-august-example-photos-2021/"
+    ],
+    "verifiedAt": "2026-12-01T05:08:30Z",
+    "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "notes": "WIKI-only visible Cast narrative repair. MAIN src/content/people/gilli.md already carried the BEACH launch and August shared-example scenes. The structured WIKI dossier and existing Episodes were retained; no duplicate Episode or identical MAIN prose was added. The WIKI build passed with 666 pages; UL site audit passed with two warnings; built-site audit passed with 666 HTML files and 27,028 internal references. The deployed artifact's characters/gilli/index.html contains the new June/Anayss/August passages, and the existing BEACH Episode route contains its known receipt IDs. No image description or MADE BY/CAPTURED BY/FEATURING credit was inferred."
   }
 ]
