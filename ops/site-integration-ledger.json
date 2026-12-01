@@ -6227,7 +6227,7 @@
   {
     "id": "backroom-pass21-watermelon-mustard-tofu-suzi-cast-fold-run354",
     "family": "BACKROOM",
-    "status": "pending_publication",
+    "status": "integrated_verified",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-21.md#The Watermelon-Mustard Tribunal",
     "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#The Watermelon-Mustard Tribunal",
     "source_branch": "archive-miner/backroom-deals-2026-08-24",
@@ -6276,9 +6276,31 @@
       "src/data/dossier-snapshots/tofu.md",
       "src/data/dossier-snapshots/suzimasu.md"
     ],
-    "wiki_reader_status": "pending_verification",
+    "wiki_reader_status": "integrated_verified",
     "classification": "person_first_cast_narrative_repair",
     "clearance": "PUBLIC",
-    "notes": "MAIN already carries the food scene in both person pages. WIKI structured dossier claims already exist for Tofu and Suzi; the missing layer was their visible Cast narrative. Baby Lyssa's Cast scene and Ren's curiosity are already integrated; Woohyuk's sweet-water line is already in his WIKI dossier/Cast; Anthos' `he ATE` referent remains unresolved. No new Episode. Do not claim anyone ate watermelon with mustard; do not describe the uninspected Suzi video."
+    "notes": "MAIN already carries the food scene in both person pages. WIKI structured dossier claims already exist for Tofu and Suzi; the missing layer was their visible Cast narrative. Baby Lyssa's Cast scene and Ren's curiosity are already integrated; Woohyuk's sweet-water line is already in his WIKI dossier/Cast; Anthos' `he ATE` referent remains unresolved. No new Episode. Do not claim anyone ate watermelon with mustard; do not describe the uninspected Suzi video. Verified on WIKI commit 41dfd9540c3def98b0f594294a852195f75e4fd7; build 46657815428/job 142678931392; Pages 46657817013/deploy 142679320636/report 142679494619; preview=false; artifact 15494020505 inspected.",
+    "verified_at": "2026-12-01T13:35:49Z",
+    "verified_reader_commit": "41dfd9540c3def98b0f594294a852195f75e4fd7",
+    "verified_build_run_id": 46657815428,
+    "verified_build_job_id": 142678931392,
+    "verified_pages_run_id": 46657817013,
+    "verified_pages_deploy_job_id": 142679320636,
+    "verified_pages_report_job_id": 142679494619,
+    "verified_pages_build_version": "41dfd9540c3def98b0f594294a852195f75e4fd7",
+    "verified_artifact_id": 15494020505,
+    "verified_artifact_digest": "sha256:85f49d2b53ba520ae8d8e4d0179652168cb1f03b9f483b17bb156097ca532648",
+    "verified_pages_preview": false,
+    "verified_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verified_routes": [
+      "/characters/tofu/",
+      "/characters/suzimasu/"
+    ],
+    "verified_output_checks": [
+      "Astro build and audit:built passed: 668 HTML files and 27,074 internal references.",
+      "Pages deploy reported success with preview=false and exact Pages build version 41dfd9540c3def98b0f594294a852195f75e4fd7.",
+      "Artifact 15494020505 inspected: characters/tofu/index.html contains the watermelon verdict in Petty Crimes.",
+      "Artifact 15494020505 inspected: characters/suzimasu/index.html contains the EXPLAINATION/Lizzo/Tofu fruit-defense paragraph; the video itself is not described."
+    ]
   }
 ]
