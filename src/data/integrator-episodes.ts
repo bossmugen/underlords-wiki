@@ -1303,14 +1303,6 @@ export const integratedEpisodes: Episode[] = [
     logline: "Rich writes 'That me when I’m shirtless in vc' (884558665024151603). Ren replies directly: 'I’m still wondering how you’re alive' (884559468929646592). Rich volunteers the comparison; Ren turns one line into an existential audit.",
     cast: ["Rich","Ren"]
   },
-  {
-    id: "wall-fame-moment-peoples-history-2020-2022",
-    title: "I Have a FAME Moment RN",
-    season: "2020–2022",
-    date: "August 22, 2020 – January 1, 2022",
-    kind: "Wall / Shame-Fame / room history / quote preservation",
-    logline: "In the surviving August 2020 sequence, Mugen tags Ren with `@RΣN here ya go bb ❤️`; Rooks thanks her for `saving these`, and Ansun jokes that he is `a good number of these` (746933977511624736, 746937809880875018, 746937826645639209). Three days later Ren says she had pictured a `hall of fame`, then adds `wall of shame works too` (747910237121413300, 747910257187094629). The Wall's other half is just as alive in 2021: Marian says she will get Eos onto the Wall even if she has to shame herself doing it; Eos answers `im gonna strangle you` (847240233917743124, 847240385347584001). In September, Han asks for a `FAME moment`; Marian points to the proposal Eos had made to her, Gilli calls it their first Fame moment, and Han files his own win: `I survived another day at work` (890248339898134548, 890248638931038258, 890248742769406003, 890249377589907466, 890249410246766693). Ren's January 2022 description gives the room its own caption: `shame worthfull moments of People’s history` (927030617122701352). The Wall could roast someone, save a line, keep a proposal, and give an ordinary workday its flowers. Shame and Fame were not competing departments; the room happily ran both.",
-    cast: ["Mugen", "Ren", "Rooks", "Ansun", "Marian", "Eos", "Han", "Gilli"]
-  },
+
 
 ];
