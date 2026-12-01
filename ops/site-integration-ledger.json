@@ -8659,9 +8659,14 @@
     ],
     "wiki_reader_commit": "4102fc3489801f7a9986f9ef1c44eb173cffd8ea",
     "wiki_reader_blob_sha": "f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4",
-    "wiki_build_status": "no_status_checks_reported",
+    "wiki_build_status": "success",
     "wiki_deployment_status": "not_verified",
     "verified_at": null,
-    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. Combined status returned no checks, no workflow run/artifact was available, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected."
+    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. Combined status returned no checks, no workflow run/artifact was available, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected. Exact-commit workflow run 46755948309: build job 143031394731 SUCCESS; combined statuses wiki-build and wiki-preview SUCCESS. No artifact was produced, no Pages deployment job/run was exposed, and production HTML/commit could not be inspected; keep pending_verification.",
+    "wiki_build_run": 46755948309,
+    "wiki_build_job": 143031394731,
+    "wiki_preview_status": "success",
+    "wiki_preview_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_artifacts": []
   }
 ]
