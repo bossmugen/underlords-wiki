@@ -1,7 +1,7 @@
 ---
 import WikiLayout from "../../layouts/WikiLayout.astro";
 import "../../styles/characters.css";
-import { castGroups, characterById } from "../../data/cast";
+import { allCharacters, castGroups, characterById } from "../../data/cast";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const url = (path: string) => `${base}${path}` || path;
@@ -32,9 +32,18 @@ const publicGroupLabels: Record<string, string> = {
   "archive-cast": "Archive / Extended Cast",
 };
 
+const archiveGroup = castGroups.find((group) => group.id === "archive-cast");
+const archiveCharacterIds = [...new Set([
+  ...(archiveGroup?.characterIds ?? []),
+  ...allCharacters
+    .filter((person) => person.billing === "legacy" || person.tags?.includes("Archive cast"))
+    .map((person) => person.id),
+])];
 const visibleGroups = publicGroupOrder
-  .map((id) => castGroups.find((group) => group.id === id))
-  .filter((group) => group !== undefined);
+  .map((id) => id === "archive-cast"
+    ? { id: "archive-cast", characterIds: archiveCharacterIds }
+    : castGroups.find((group) => group.id === id))
+  .filter((group) => group !== undefined && group.characterIds.length > 0);
 const randomCharacterIds = visibleGroups.flatMap((group) => group?.characterIds ?? []).filter((id) => characterById.has(id));
 ---
 <WikiLayout title="Strippers | Underlords" description="The people of Underlords: biographies, aliases, roles, relationships, reputations, habits, and Petty Crimes.">

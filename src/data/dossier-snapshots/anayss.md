@@ -165,7 +165,7 @@ claims:
       - label: "Club Only · Anayss · 752227579771224124 / 752227616878100551"
         href: "/channels/club-only"
 
-  - text: "On September 1, 2021, Anayss tagged HamitteY and Nhou in the Wall with \`we lost a moo!\`."
+  - text: "On September 1, 2021, Anayss tagged HamitteY and Nhou in the Wall with `we lost a moo!`."
     evidence: "archive-confirmed"
     date: "2021-09-01"
     sources:
