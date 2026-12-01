@@ -7238,5 +7238,96 @@
     "verifiedAt": "2026-12-01T16:43:00Z",
     "note": "MAIN already carried the fuller person-first biography and its current production commit includes the unchanged page; no MAIN prose was duplicated. The WIKI dossier and the structured Photoshoot Episode were already present, but the visible Cast route lacked a dedicated person-first narrative layer. Added the Laila narrative and made the route narrative-required. The story folds Gilli's welcome, role assignment and tour/rules handoff into the entry-point relationship beat, then treats LOVE → Lonely → Flowers as one recurring-participation pattern. The small section is titled Petty Crimes. The reader commit 6de7d92 passed the WIKI build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked. Current deployed descendant 117632c0 also passed build and Pages deployment with preview=false and exact Pages version; its artifact was extracted and checked at characters/laila/index.html. No new Episode, image inspection, identity/age/membership/role claim, literal relationship label, or MADE BY / CAPTURED BY / FEATURING credit. This is a visible Cast voice/completeness repair to an already-integrated candidate, not a new A/B finding or Photo-family closure.",
     "wiki_current_live_verified_at": "2026-12-01T16:49:40Z"
+  },
+  {
+    "id": "backroom-pass03-07-anthos-sota-cast-repair-run366",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "classification": "person_first_cast_narrative_completeness_repair",
+    "finding": "Anthos's early Sota dynamic now reads as repeated, deadpan nominations for the explosive end of the problem: a self-match in Fight Club, bomb duty in Keep Talking and Nobody Explodes, and a later separate Defend Boss bomb complaint. The WIKI Cast story now carries the relationship beat; MAIN already had the person-first scenes.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-03.md#Anthos vs Anthos; site-candidates-pass-07.md#Bomb incompetence/terror has an earlier Anthos scene, but it is a different game",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-07.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-07.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-07.md"
+    ],
+    "source_receipt_ids": [
+      "756650337028276244",
+      "756650372411687056",
+      "756650632152088629",
+      "756597970316689539",
+      "756598016869400746",
+      "756598050801189037",
+      "769739584874479616",
+      "769739776848166942"
+    ],
+    "public_routes": [
+      "/characters/anthos/"
+    ],
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_reader_paths": [
+      "src/content/people/anthos.md"
+    ],
+    "main_live_commit": "b0c86ac38f42d71b91b51de5c98e072b3f97b626",
+    "main_production_run": 46695312955,
+    "main_production_job": 142813545818,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_reader_blob_sha": "af94ab51c7840c5934b7a480487733401bc2f46b",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "wiki_reader_commit": "2114fbc9cec71de59f176314a19790fe477b2999",
+    "wiki_build_run": 46697804241,
+    "wiki_build_job": 142822589510,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_built_internal_references": 27151,
+    "wiki_pages_run": 46697804247,
+    "wiki_pages_build_job": 142822589780,
+    "wiki_pages_deploy_job": 142823001870,
+    "wiki_pages_report_job": 142823184773,
+    "wiki_pages_build_version": "2114fbc9cec71de59f176314a19790fe477b2999",
+    "wiki_pages_artifact_id": 15514587890,
+    "wiki_pages_artifact_sha256": "sha256:49a13981b6a861269e39e33300640ccda9a8881d5a8cc1d9e11aeffc39cf0bcd",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/anthos/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Fight Club matchup",
+      "u rlly want me to defuse a bomb",
+      "so much trust uwu",
+      "Defend Boss alert",
+      "September–October 2020"
+    ],
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/anthos/",
+    "canon_locks": [
+      "The Fight Club self-match is a joke proposal, not a literal fight or combat event.",
+      "Keep Talking and Nobody Explodes and Dragon Raja Defend Boss are separate bomb scenes; do not merge their mechanics.",
+      "Sota's description of Anthos killing the team with bombs is contemporaneous game-chaos language, not proof of intentional sabotage.",
+      "Anthos's reaction GIF is a posted response; no maker/capturer/subject attribution is inferred."
+    ],
+    "notes": "WIKI-only Cast narrative repair. MAIN src/content/people/anthos.md already carried the person-first scenes; its live commit b0c86ac passed Cloudflare run 46695312955/job 142813545818 with the exact live marker, and the current MAIN blob matches that deployed file. WIKI's structured Anthos dossier already held the claims, and the earlier Run264 'covered on both surfaces' note referred to that structured coverage plus the MAIN biography; the visible WIKI Cast narrative was still missing this relationship beat. Folded the Pass03 and Pass07 scenes into the existing September–October 2020 section in src/data/character-biographies-anthos.ts. No new Episode or duplicate dossier. WIKI build 46697804241/job 142822589510 passed (670 HTML pages, 27,151 internal references); Pages 46697804247 build/deploy/report jobs 142822589780/142823001870/142823184773 all succeeded, preview=false, exact Pages build version 2114fbc9cec71de59f176314a19790fe477b2999. Artifact 15514587890 was extracted; characters/anthos/index.html contains the new paragraph and all key wording. BACKROOM remains open: 57/60 file-level handoffs dispositioned, 3 exact-media holds; the distinct accepted A/B candidate remainder remains unknown_not_certified_not_zero. Do not infer the 3 holds are the entire candidate remainder; last_consumed_sha remains null pending completion of the one-time baseline.",
+    "integrated_on": "2026-12-01",
+    "verified_at": "2026-12-01T17:00:26Z",
+    "files": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "remaining_candidate_files": {
+      "file_handoffs_total": 60,
+      "file_handoffs_dispositioned": 57,
+      "file_handoffs_remaining": 3,
+      "exact_media_holds": 3
+    },
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero"
   }
 ]
