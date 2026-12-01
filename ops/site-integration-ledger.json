@@ -6033,5 +6033,39 @@
       "Downloaded Pages artifact 15489904926; characters/baby-lyssa/index.html contains the new watermelon-mustard / Google-search / colonizer-verdict paragraph."
     ],
     "notes": "undefined Verification: Astro build 46652455546/job 142659960825 succeeded; Pages run 46652456468 deploy job 142660245780 and report job 142660437548 succeeded, preview=false. Artifact 15489904926 (sha256:8dcad20d3e7e8277cc18781b567ec8035c8d533224bae63906c604307159046b) was unpacked and characters/baby-lyssa/index.html checked for the exact new paragraph. Three existing orphan-page warnings (Cen, Key, Torr) remain non-blocking; no audit errors."
+  },
+  {
+    "id": "backroom-pass21-ren-watermelon-curiosity-run351",
+    "family": "BACKROOM",
+    "status": "pending_verification",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md; site-candidates-pass-21.md#The Watermelon-Mustard Tribunal; findings-pass-21.md; receipts-pass-21.md",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-21.md"
+    ],
+    "receipt_ids": [
+      "860707618045296688"
+    ],
+    "files": [
+      "src/data/character-biographies-ren.ts",
+      "src/data/dossier-snapshots/ren.md"
+    ],
+    "publicRoutes": [
+      "/characters/ren/"
+    ],
+    "mainReaderPathsChanged": [
+      "src/content/people/ren.md"
+    ],
+    "main_reader_status": "pending_verification",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-ren.ts",
+      "src/data/dossier-snapshots/ren.md"
+    ],
+    "wiki_reader_status": "pending_verification",
+    "notes": "Ren/RV is confirmed as the same person by the current identity mapping. This folds her 'Is it bad I wanna try it' line into Petty Crimes on both surfaces and adds the structured dossier claim. The line is curiosity only, not proof she tried or ate watermelon with mustard. No new Episode is warranted; this is a tiny person-level food preference."
   }
 ]

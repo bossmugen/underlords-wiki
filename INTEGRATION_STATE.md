@@ -3860,3 +3860,14 @@ The miner branch HEAD equals its consumed SHA; no cursor was advanced. Do not ma
 - The Run351 reader commit `f5022530c4cd1b8006e228c3cfebf1e8cd27f7ef` then inherited those four errors and added a fifth because the new Ghoulie row used `reader_paths` without the audit-required `files` key.
 - Repair: added explicit empty `files: []` arrays to the four no-WIKI-reader-change / source-blocked rows, and exact Cast/dossier paths to the Ghoulie row. No source-blocked media was reclassified or exposed.
 - The schema-repair commit passed the fresh Astro build, `audit:site`, `audit:built`, and Pages deployment. Four no-WIKI-reader-change/source-blocked rows now have explicit empty `files` arrays; the Ghoulie row lists its exact reader paths. The three pre-existing orphan-page warnings (Cen, Key, Torr) remain non-blocking.
+
+
+## Run351 addendum — Pass21 Ren/RV food curiosity (pending verification)
+
+- **Source:** `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `checkpoint-pass-21.md`, `site-candidates-pass-21.md#The Watermelon-Mustard Tribunal`, `findings-pass-21.md`, `receipts-pass-21.md`.
+- **Receipt:** `860707618045296688` — Ren/RV: `Is it bad I wanna try it`.
+- **Identity:** RV, RΣN, and r._v are confirmed aliases for Ren in the existing MAIN/WIKI identity maps; this is not a name-similarity inference.
+- **MAIN:** `src/content/people/ren.md` now has a small `PETTY CRIMES` section for her curiosity. No claim that she tried or consumed the combination.
+- **WIKI:** `src/data/character-biographies-ren.ts` folds the line into the existing PETTY CRIMES section; `src/data/dossier-snapshots/ren.md` gains the structured claim.
+- **Verification:** pending the current MAIN Cloudflare build/live marker and WIKI Astro/Pages build/deployment. Keep this subcandidate pending until both surfaces verify.
+- This is separate from the already-verified Ghoulie subcandidate; no new Episode. BACKROOM remains open and `last_consumed_sha` remains null.

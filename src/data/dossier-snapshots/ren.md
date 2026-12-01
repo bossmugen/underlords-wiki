@@ -284,6 +284,14 @@ claims:
         href: "/channels/wall"
     note: "Ren's 2021 answer is the direct scene; later messages show related house use, not proven direct derivation. Do not claim UL invented shared-braincell humor or that the Moo exchange is its origin."
 
+  - text: "During the July 2, 2021 Wall watermelon-mustard argument, Ren asked `Is it bad I wanna try it` while the room was reacting to the trend."
+    evidence: "archive-confirmed"
+    date: "2021-07-02"
+    sources:
+      - label: "Backroom Pass 21 · Wall · 860707618045296688"
+        href: "/archive/wall"
+    note: "RV is Ren under the confirmed identity mapping. The line records curiosity only; it does not show she tried or consumed the combination."
+
 antiFanon:
   - "Quote collecting is archive-observable behavior; it does not make Ren the formal Wall archivist unless a dated appointment is recovered."
   - "Social Ctrl+F / house index / identity-repair language is character interpretation, not a formal UL appointment."
