@@ -6433,5 +6433,18 @@
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
     "verifiedAt": "2026-12-01T14:15:24Z",
     "notes": "MAIN uses a richer person-first story and a source receipt; WIKI uses a Cast-history fold and structured dossier claim. The existing Aizzy ferris-wheel Episode is retained; no standalone Episode was added. The September 16 attachment remains uninspected and is POSTED BY Rose only. This is one cross-branch Photo Submissions publication item, not a Birthday/PR/VC family takeover and not Photo-family closure."
+  },
+  {
+    "id": "photo-sye-cast-person-first-voice-rewrite-run360",
+    "status": "integrated_verified",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-1445-sye-new-year-frontstage-backstage.md; receipt 796514531010019328",
+    "files": [
+      "src/data/character-biographies-sye.ts",
+      "src/data/character-bios-officers-deep.ts"
+    ],
+    "readerPaths": [
+      "/characters/sye"
+    ],
+    "notes": "WIKI-only Cast voice repair to an already accepted Photo Submissions scene, not a new A/B finding. The visible biography now treats Sye as a person first: dry delivery, exact standards, shared Saber work, room-routing that Ren carries forward, practical care, cooking, the communal doodle, Rummy surprise, and the 2026 reunion correction. The separate structured dossier now uses thematic reference beats and a real Petty Crimes list; the rendered route has exactly one Petty Crimes heading. Removed visible archive-narrator / anti-fanon prose from the Cast bio. MAIN /people/sye already carried the accepted New Year Photoshoot and Example Photos story and Petty Crimes; no MAIN reader prose was duplicated. Existing WIKI dossier claims/antiFanon and Episode/quote structures remain the reference layer. No new Episode, no image description, and no MADE BY / CAPTURED BY / FEATURING credit. Reader commits: 2aad2c6bb4c27414670e7baf00fda434b5854c0d (narrative), 3464f0f8f5820922714ca91d100e63472767dda6 (avoid duplicate Petty Crimes heading), 5abdd1f93666d6304aad321a49a1c905046e3618 (structured Cast dossier repair). Final current WIKI main 5116e3ecc1040198cea57f88df551e00c201a5fa includes the concurrent Anayss/Rummy Cast commit without losing these changes. Astro build 46671003348/job 142725877650 SUCCESS: 668 HTML pages and 27,074 internal references; three pre-existing orphan warnings remain for /characters/cen, /characters/key, /characters/torr. GitHub Pages run 46671003401, deploy job 142726351700, report job 142726557605 SUCCESS; preview=false; exact pages_build_version 5116e3ecc1040198cea57f88df551e00c201a5fa. Artifact 15500292259 (sha256 2e8872b7f62d804bba93e5b92eeed758235d4b91015ff18809787f2f94098476) inspected: /characters/sye contains the new person-first narrative, one Petty Crimes section, and none of the old visible archive-caveat phrases."
   }
 ]
