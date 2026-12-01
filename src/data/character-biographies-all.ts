@@ -293,6 +293,8 @@ mergeNarrativeModule(allNarrativeCharacterBios, ameModule);
 mergeNarrativeModule(allNarrativeCharacterBios, run111Module);
 mergeNarrativeModule(allNarrativeCharacterBios, run165Module);
 mergeNarrativeModule(allNarrativeCharacterBios, run253SuzimasuModule);
+// Ansun's dedicated Cast story is the canonical person-first owner; keep it after historical overlays.
+mergeNarrativeModule(allNarrativeCharacterBios, ansunModule);
 delete allNarrativeCharacterBios.amexistir;
 
 // Universal rule: every public character route resolves to a biography-shaped story.
