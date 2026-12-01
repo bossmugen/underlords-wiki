@@ -45,6 +45,13 @@ claims:
     sources:
       - label: "Main HQ · site-candidates-2026-08-26-1345.md · receipt 839317723020656690"
     note: "The burial line is a joke, not an actual threat. It adds a specific Gilli-authored mutation to the existing hydration pattern; the exact day is not asserted here."
+  - text: "On April 22, 2021, Gilli directly used the Drink Water / Eat Food Reminder ping: `D R I N K  W A T E R :water:`."
+    evidence: "archive-confirmed"
+    date: "2021-04-22"
+    sources:
+      - label: "Backroom Pass 19 · Announcements · 834874392847712316"
+        href: "/channels/announcements"
+    note: "This is public message use of the reminder lane, not evidence of who created or assigned the role."
   - text: "Mugen’s early practical check-ins with Gilli include `hydrate bb` after a lingering headache (2020-09-27) and `be safe bb` twenty seconds after Gilli said she was driving to work (2020-10-01)."
     evidence: "archive-confirmed"
     date: "2020-09-27 – 2020-10-01"
