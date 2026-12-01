@@ -3977,5 +3977,65 @@
     "readerVerifiedAt": "2026-11-30T23:41:20Z",
     "verifiedAt": "2026-11-30T23:42:00Z",
     "note": "WIKI-only Cast narrative-completeness repair. MAIN already had the person-first Bishop/Tofu section; WIKI's Tofu and Bishop dossier snapshots and structured teaching-tofu-to-waltz Episode already carried the scene, but Tofu's visible Cast narrative omitted it. Folded the scene into Tofu's existing person-first biography; no new Episode or duplicate dossier. Pass08 Shiya `Relax Refresh Renew` is already on MAIN and WIKI through the earlier Photoshoot-captions integration; no duplicate. `Broken Contests` etymology remains a negative result and was not published. Attachment 866931277654917140 remains uninspected; no visual description, creator/capturer/featured-person inference, or romance label."
+  },
+  {
+    "id": "main-hq-rummification-run306",
+    "family": "MAIN_HQ",
+    "finding": "Snow's March 1, 2023 Wall line `Rummification strikes even the debate team` extends the Rumfection joke vocabulary; WIKI records it in Rummy's structured Cast dossier and distinct narrative.",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1852-addendum.md",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1852-addendum.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1852-addendum.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1852-addendum.md"
+    ],
+    "source_receipt_ids": [
+      "1080615874957946950"
+    ],
+    "media_attachment_ids": [
+      "1080615874760822825"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-11-30",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/rummy/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/rummy.md",
+      "src/data/character-biographies-rummy.ts"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_paths": [
+      "src/content/people/rummy.md",
+      "src/pages/lore/spelling-crimes.astro"
+    ],
+    "main_reader_commit": "210c15bbb2c3696fb66027f6006cc272ee251236",
+    "main_production_run": 46540727362,
+    "main_production_job": 142278397192,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/dossier-snapshots/rummy.md",
+      "src/data/character-biographies-rummy.ts"
+    ],
+    "readerCommit": "33a4a1543e661a093166585601c7e9a035552aac",
+    "buildRunId": 46540776169,
+    "buildJobId": 142278562787,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46540776138,
+    "wikiPagesBuildJob": 142278563530,
+    "wikiPagesDeployJob": 142278814262,
+    "wikiPagesReportJob": 142278930839,
+    "wikiPagesBuildVersion": "33a4a1543e661a093166585601c7e9a035552aac",
+    "wikiPagesArtifactId": 15435932234,
+    "wikiPagesPreview": false,
+    "wikiPagesTarget": "https://bossmugen.github.io/underlords-wiki/",
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/rummy/",
+    "wikiArtifactPath": "characters/rummy/index.html",
+    "wikiArtifactAudit": "Rummification phrase present in built HTML",
+    "verifiedAt": "2026-11-30T23:57:44Z",
+    "notes": "MAIN and WIKI use the same source differently: MAIN folds it into Rummy's existing person-first Rumfection story and the Spelling Crimes culture index; WIKI records the structured Cast claim and distinct narrative. No new Episode. Snow's attachment remains uninspected; no image description or inference about what was struck. The 17:45 Rummy/Bubbles text items were already covered; Namo GIF remains source-blocked. Scar/Gilli harem escalation was already present on MAIN and WIKI. Main HQ remains 17/47 file-level handoffs; accepted A/B remainder unknown/not certified/not zero."
   }
 ]

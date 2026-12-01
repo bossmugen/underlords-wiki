@@ -3131,3 +3131,15 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 - Live URL: https://bossmugen.github.io/underlords-wiki/characters/tofu/
 - BACKROOM remains open: last recorded file-level disposition is 57/60; three exact-media handoffs remain; accepted A/B candidate remainder is still unknown / not certified / not zero. This candidate-level repair does not consume the branch. `last_consumed_sha` stays null.
 - No MAIN reader edit was needed because the person-first scene was already present.
+
+
+## Run 306 — 2026-11-30 — Main HQ: Rummification
+
+- **Source:** `archive-miner/main-hq-hourly` · `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1852-addendum.md`, plus the matching findings and receipt-delta handoffs.
+- **Receipt:** Snow's March 1, 2023 Wall text `Rummification strikes even the debate team` (`1080615874957946950`). Attachment `1080615874760822825` remains uninspected; no visual claim.
+- **MAIN reader:** `src/content/people/rummy.md` and `src/pages/lore/spelling-crimes.astro`; reader commit `210c15bbb2c3696fb66027f6006cc272ee251236`; production run `46540727362` / job `142278397192` SUCCESS; exact live production marker matched.
+- **WIKI reader:** `src/data/dossier-snapshots/rummy.md` and `src/data/character-biographies-rummy.ts`; reader commit `33a4a1543e661a093166585601c7e9a035552aac`; Astro build run `46540776169` / job `142278562787` SUCCESS. Pages run `46540776138`: build `142278563530`, deploy `142278814262`, report `142278930839` SUCCESS; `preview=false`; exact `pages_build_version` `33a4a1543e661a093166585601c7e9a035552aac`; artifact `15435932234`. Built `characters/rummy/index.html` inspected; new phrase present.
+- **Surface split:** MAIN folds the term into Rummy's existing person-first Rumfection story and Spelling Crimes index. WIKI records the structured Cast claim and distinct narrative. No new Episode or mirrored prose.
+- **Dedupe / holds:** 17:45 Rummy/Bubbles text was already covered; Namo comedy-duo GIF remains source-blocked pending accessible, approved media. Scar/Gilli harem escalation was already present on MAIN and WIKI. Snow's attachment remains uninspected.
+- **Remaining debt:** Main HQ remains 17/47 file-level handoffs; accepted A/B remainder unknown / not certified / not zero. August remains 25/27 central inventory vs 26/27 branch-note discrepancy. No family marked exhausted.
+- **Consumption:** full census 138 total / 30 miner (26 slash, 4 hyphen), zero new or advanced. No `last_consumed_sha` advanced; no miner branches merged.
