@@ -119,7 +119,7 @@ claims:
     sources:
       - label: "Photo Submissions · NightLife Magazine live location revision"
         href: "/events/photo-submissions"
-    note: "Photo miner site-candidates-hourly.md, 'NightLife gets hot-patched after the doors are already open'. The export retains only the post-edit launch body. Do not reconstruct original wording, identify the 16:08 entrant, or claim that entrant caused the revision. The edit-to-revision connection is strongly contextual, not a recovered before/after diff."
+    note: "Photo miner site-candidates-hourly.md, 'NightLife gets hot-patched after the doors are already open'. The export retains only the post-edit launch body. Do not reconstruct original wording, identify the 16:08 entrant, or claim that entrant caused the revision. The edit-to-revision connection is strongly contextual, not a recovered before/after diff. The launch-post ID is not asserted: the Photo receipt index maps 894617321711210547 to Mugen's 09:09 opening, while the WIKI Photo ledger maps the same ID to Ansun's 09:05 pre-launch image; preserve this conflict unresolved pending source-level correction."
   - text: "Mugen repeatedly draws serious boundaries in casual language. Slice preserves `everyone is impulsive but minors are a no fly zone pls` and her objection to someone saving another person's photo without permission; Whiskey later shows her supporting recognizability accommodations when April Fools nickname chaos made the server harder for some members to navigate."
     evidence: "archive-confirmed"
     date: "2020–2023"
