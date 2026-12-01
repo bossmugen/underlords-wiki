@@ -77,6 +77,7 @@ export const archiveCharacterBios = {
     ],
     history:[
       {date:"July 11, 2021",title:"DarkAsrai says R O S E",text:"The stable account self-identifies as Rose in Lobby. That is the clean identity bridge; the historical age field stays out of the public character read."},
+      {date:"August–September 2021",title:"A named plus-one, then another entry",text:"Rose's August POPSTAR caption names Aizzy as the person posing with her on a ferris wheel. On September 16, she posts an image-only entry during the FESTIVAL window. One entry gives the scene a companion; the next is simply another turn at the photo counter."},
       {date:"November 7, 2022",title:"Recognition before paperwork",text:"Gilli recognizes Rose's return immediately, then asks for intake fields to redo the role assignment. The archive proves return recognition without supplying a precise absence chronology."},
       {date:"January 1, 2023",title:"Combat as memory test",text:"Rose says `Bet wanna fight me XD` and then frames combat with Rummy's old account as a test of how much she remembers. The archive does not identify a winner or a permanent trainer/rival relationship."},
       {date:"April 3, 2023",title:"She knows the Wall will get her",text:"After wheeze emotes, Rose writes `I knew id get in here`. The self-awareness survives even though the triggering exhibit remains unreconstructed."},

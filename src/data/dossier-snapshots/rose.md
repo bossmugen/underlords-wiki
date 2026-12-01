@@ -57,6 +57,15 @@ claims:
       - label: "Photo Submissions · POPSTAR · 877411249099538502"
         href: "/channels/photo-submissions"
     note: "The mention resolves to Aizzy / aizzy92016 / stable account 536863103342608385. Rose posted the caption; image maker, capturer, and depicted-avatar attribution remain unassigned."
+  - text: "On September 16, 2021, Rose posted an image-only FESTIVAL submission during the announced September 13–20 window."
+    evidence: "archive-confirmed"
+    date: "2021-09-16"
+    sources:
+      - label: "Photo Submissions · FESTIVAL · 888233833135226880"
+        href: "/channels/photo-submissions"
+      - label: "Announcements · FESTIVAL window · 887986397166841906"
+        href: "/channels/announcements"
+    note: "POSTED BY Rose only. The attachment is uninspected; image maker, capturer, editor, and featured-person attribution remain unresolved."
   - text: "On April 5, 2023, Rose wrote `Beat me to it`; roughly two minutes later she posted two image attachments herself."
     evidence: "archive-confirmed"
     date: "2023-04-05"
@@ -100,6 +109,7 @@ antiFanon:
   - "The New Year combat exchange supports playful mutual game-sparring shorthand with Rummy, not a trainer/rival title, a fixed sparring partnership, real-world violence, or a winner."
   - "`I knew id get in here` is Wall self-awareness. Do not reconstruct the unseen exhibit, claim who submitted it, or decide the accusation was accurate without the underlying context."
   - "Rose's April 5 attachments are POSTED BY Rose only. Do not turn that into MADE BY, CAPTURED BY, or FEATURING without media-level support."
+  - "The September 16 FESTIVAL attachment is POSTED BY Rose only; do not infer maker, capturer, editor, or featured-person credit or describe uninspected pixels."
   - "Rose's May 31 `they taste like chicken` line is an absurd co-riff after Xuseio states he misread something as `children`; do not turn it into a literal taste, violence, harm, or screenshot-content claim."
   - "Historical Staff metadata does not date Rose's original Staff appointment or establish current office."
   - "Dream-kitchen/choux evidence supports a strong cooking interest, not professional culinary credentials."
@@ -119,6 +129,7 @@ tags:
   - "qotd"
   - "photo-submissions"
   - "popstar"
+  - "festival"
   - "cooking"
 ---
 
@@ -165,3 +176,7 @@ That is enough to call serious cooking/baking interest. It is not enough to call
 ## Relationships
 
 **Aizzy.** In the August 17, 2021 POPSTAR entry, Rose captions the submission **`Posing with @Aizzy on the ferris wheel`**. The caption gives them a specific shared scene: Aizzy is named as the person posing with Rose, without turning one photograph into a relationship label.
+
+## Episodes
+
+**September 16, 2021 — FESTIVAL.** Rose posted an image-only entry during the September 13–20 submission window. The attachment stays undescribed; the useful record is that she came back for another round.
