@@ -5259,10 +5259,10 @@
     "mainReaderPaths": [
       "src/content/people/gilli.md"
     ],
-    "mainReaderCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
-    "mainProductionRun": 46600201465,
-    "mainProductionJob": 142479240517,
-    "mainLiveCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
+    "mainReaderCommit": "5cade90e7e85dd1deec3dae74fe6a48def2f8831",
+    "mainProductionRun": 46601066653,
+    "mainProductionJob": 142482093180,
+    "mainLiveCommit": "b4b8884ad10ee6050766a4e31242cc97fa944c9d",
     "wikiReaderCommit": "901981daac7504cc22fb9bb3f97452327aed992d",
     "wikiBuildRun": 46599889096,
     "wikiBuildJob": 142478163092,
@@ -5273,6 +5273,11 @@
     "wikiPagesArtifactId": 15462339239,
     "wikiPagesPreview": false,
     "verifiedAt": "2026-12-01T07:40:44Z",
-    "notes": "WIKI-only Cast narrative fold plus structured Gilli claim. Ren's care style now includes the self-care-police prehistory; Gilli's biography shows her April 22 use of the shared Drink Water / Eat Food Reminder lane and the overlap between their voices. The existing ren-self-care-police-hydration-2021 Episode and Ren dossier claim remain the structured timeline/provenance owners; no duplicate Episode. MAIN Gilli's person-first page carries the complementary relationship read. MAIN commit b58e5d3f361d37935dd084ac043e16d11c87a093 passed production run 46600201465/job 142479240517 and exact live marker. WIKI build 46599889096/job 142478163092 passed sync:dossiers, audit:site, Astro build, and audit:built (666 HTML pages, 26,996 internal references); Pages 46599889178 deployed preview=false with exact pages_build_version 901981daac7504cc22fb9bb3f97452327aed992d and artifact 15462339239. Role creation/appointment chronology remains unresolved; no formal governance or literal-violence claim."
+    "notes": "WIKI-only Cast narrative fold plus structured Gilli claim. Ren's care style now includes the self-care-police prehistory; Gilli's biography shows her April 22 use of the shared Drink Water / Eat Food Reminder lane and the overlap between their voices. The existing ren-self-care-police-hydration-2021 Episode and Ren dossier claim remain the structured timeline/provenance owners; no duplicate Episode. MAIN Gilli reader commit 5cade90e7e85dd1deec3dae74fe6a48def2f8831; its first successful build ran on b58e5d3f361d37935dd084ac043e16d11c87a093 after the Mugen frontmatter schema repair, run 46600201465/job 142479240517. MAIN ledger metadata commit b4b8884ad10ee6050766a4e31242cc97fa944c9d passed production run 46601066653/job 142482093180 with exact live marker. WIKI reader commit 901981daac7504cc22fb9bb3f97452327aed992d passed build 46599889096/job 142478163092 and Pages 46599889178 (deploy 142478474931, report 142478583811), preview=false, exact pages_build_version, artifact 15462339239; 666 pages and 26,996 internal references audited. Role creation/appointment chronology remains unresolved; no formal governance or literal-violence claim.",
+    "mainBuildCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
+    "mainBuildRun": 46600201465,
+    "mainBuildJob": 142479240517,
+    "mugenSchemaRepairCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker"
   }
 ]
