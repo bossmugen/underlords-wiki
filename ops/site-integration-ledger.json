@@ -6509,7 +6509,10 @@
     "wiki_built_output_verified": true,
     "media_status": "source_blocked_uninspected",
     "verified_at": "2026-12-01T14:56:00Z",
-    "note": "WIKI-only Cast narrative-completeness repair. The MAIN person page and WIKI structured dossier already contained the caption; the active Cast narrative did not. Folded into the existing June–July 2021 section before the WALTZ callback. Current production artifact c607 includes the paragraph. Attachment 858525835145510912 remains uninspected; no visual description or maker/capturer/featured-person credit. No new Episode or duplicate dossier."
+    "note": "WIKI-only Cast narrative-completeness repair. The MAIN person page and WIKI structured dossier already contained the caption; the active Cast narrative did not. Folded into the existing June–July 2021 section before the WALTZ callback. Current production artifact c607 includes the paragraph. Attachment 858525835145510912 remains uninspected; no visual description or maker/capturer/featured-person credit. No new Episode or duplicate dossier.",
+    "files": [
+      "src/data/character-biographies-tofu.ts"
+    ]
   },
   {
     "id": "backroom-pass27-wall-self-filing-bridge-run358",
@@ -6564,6 +6567,60 @@
     ],
     "wiki_built_output_verified": true,
     "verified_at": "2026-12-01T14:56:00Z",
-    "note": "No WIKI reader edit: the existing kitchen-evidence-room Episode already contains Mugen's July 7 quote, and the c607 Pages artifact contains it. MAIN now uses the same source differently: channel history explains the process shift, while Baby Lyssa's bio folds it into the later self-filing arc. No image, relationship, or joke-role inference."
+    "note": "No WIKI reader edit: the existing kitchen-evidence-room Episode already contains Mugen's July 7 quote, and the c607 Pages artifact contains it. MAIN now uses the same source differently: channel history explains the process shift, while Baby Lyssa's bio folds it into the later self-filing arc. No image, relationship, or joke-role inference.",
+    "files": [
+      "src/data/integrator-episodes-wall-20260828.ts"
+    ]
+  },
+  {
+    "id": "backroom-pass28-illien-cast-narrative-repair-run361",
+    "family": "BACKROOM",
+    "finding": "Illien's August 15 quote-credit exchange and October 1 UL greetings sequence are folded into his visible Cast biography. MAIN already carried the person-first scenes; WIKI's structured dossier already held the claims and episode, but the Cast narrative did not.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-28.md#Illien person page — bot-action taxonomy / Mugen goodnight; #Illien/Mugen tiny quote artifact",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-28.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-28.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-28.md"
+    ],
+    "source_receipt_ids": [
+      "744241914680836166",
+      "744241970842566756",
+      "761271525193154561",
+      "761271553807089686",
+      "761273441553875025",
+      "761274177508212766",
+      "761274227423969341",
+      "761275885822148649"
+    ],
+    "status": "pending_publication",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "public_routes": [
+      "/characters/illien/"
+    ],
+    "files": [
+      "src/data/character-biographies-illien.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/illien.md"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_live_commit": "9043848eca03ca0c1782d09b4af79d52f8b76c00",
+    "main_production_run": 46672879214,
+    "main_production_job": 142732637804,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-illien.ts"
+    ],
+    "wiki_reader_commit": "cb926fbfaa1fe5f0777eb525f11fd90cfbfe63fd",
+    "wiki_initial_build_run": 46675097014,
+    "wiki_initial_build_job": 142740626702,
+    "wiki_initial_pages_run": 46675097122,
+    "wiki_initial_pages_build_job": 142740629929,
+    "wiki_initial_build_result": "failed_audit_site_two_preexisting_ledger_rows_missing_files; fixed in this ledger commit",
+    "notes": "MAIN already has the quote-credit and UL greetings material in Illien's person-first page; the current master blob matches the exact MAIN live reader commit. WIKI's structured dossier already had the quote and UL greetings claim/Episode, so this is a Cast narrative completeness repair only. The reader commit is pending verification until the repaired current-head build and Pages deployment succeed. No new Episode or duplicate dossier. The Eli commands are pretend social gestures; the August quote is not a formal UL motto."
   }
 ]
