@@ -7997,5 +7997,49 @@
       "characters/anthos/index.html"
     ],
     "wikiFinalMetadataVerifiedAt": "2026-12-01T18:20:43Z"
+  },
+  {
+    "id": "main-hq-nobu-namo-gif-media-run373",
+    "family": "MAIN_HQ",
+    "status": "source_blocked_uninspected",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1745.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1745.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1745.md"
+    ],
+    "receipt_ids": [
+      "1055733525560700948",
+      "1055909420560830564"
+    ],
+    "media_attachment_ids": [
+      "1055733525350994010"
+    ],
+    "main_reader_status": "integrated_verified_text_only",
+    "main_reader_paths": [
+      "src/content/people/nobu.md"
+    ],
+    "main_reader_commit": "72e302637ff6c327de2dec4011e1fc363801a2fa",
+    "main_live_commit": "72e302637ff6c327de2dec4011e1fc363801a2fa",
+    "main_production_run": 46718345683,
+    "wiki_reader_status": "already_reader_covered_no_change",
+    "wiki_reader_paths": [
+      "src/data/character-biographies-nobu.ts",
+      "src/data/dossier-snapshots/nobu.md"
+    ],
+    "wiki_live_commit": "7204c8eeac75a56bf2d4d3d8d853b1d4687a7543",
+    "wiki_build_run": 46713904417,
+    "wiki_pages_run": 46713904545,
+    "wiki_built_output_verified": true,
+    "note": "The text-only 'try again' / 'Finesse of a comedy duo' scene is already present in the WIKI Cast biography and dossier, and is now integrated into the MAIN Nobu biography. The GIF itself remains uninspected and blocked.",
+    "files": [
+      "src/data/character-biographies-nobu.ts",
+      "src/data/dossier-snapshots/nobu.md"
+    ],
+    "attachment_ids": [
+      "1055733525350994010"
+    ],
+    "notes": "Gabu is POSTED BY for the GIF only; do not infer MADE BY, CAPTURED BY, or FEATURING. Preserve Nobu's lowercase 'namo' wording without mapping it to another account. The upstream parent 1055607409378336778 remains uninspected. No image or visual description is published."
   }
 ]
