@@ -10,6 +10,7 @@ import { characterBios } from "./character-bios";
 // character route sees instead of letting a role/profile card win by accident.
 import * as akaminModule from "./character-biographies-akamin";
 import * as alkeyModule from "./character-biographies-alkey";
+import * as ansunModule from "./character-biographies-ansun";
 import * as ameModule from "./character-biographies-ame";
 import * as anthosModule from "./character-biographies-anthos";
 import * as babyLyssaModule from "./character-biographies-baby-lyssa";
@@ -136,7 +137,7 @@ import { extendedCharacterBios } from "./character-bios-extended";
 
 const finishedNarrativeModules = [
   akaminModule,
-  alkeyModule, ameModule, anthosModule, babyLyssaModule, beaederModule, chibiterasuModule, chibiterasuRun37Module, celeModule, cenModule, clownModule, cookieModule, dayaModule,
+  alkeyModule, ansunModule, ameModule, anthosModule, babyLyssaModule, beaederModule, chibiterasuModule, chibiterasuRun37Module, celeModule, cenModule, clownModule, cookieModule, dayaModule,
   feliModule, feliRun38Module, genGreyModule, ghosttModule, gilliModule, hanModule, hishiroCoreModule,
   hyalunaModule, illienModule, kaedeModule, keyModule, kiroModule, lanModule, lillyModule, lillyRun1306Module, miaModule, miihiModule,
   momoModule, moonModule, mugenModule, nelphModule, nemoModule, newModule, nhouModule, nobuModule,
