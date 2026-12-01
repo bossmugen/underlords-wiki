@@ -5332,5 +5332,52 @@
     "mainBuildJob": 142479240517,
     "mugenSchemaRepairCommit": "b58e5d3f361d37935dd084ac043e16d11c87a093",
     "mainLiveVerification": "success_exact_master_build_deploy_live_marker"
+  },
+  {
+    "id": "aug-run17-alkey-bag-cart-cast-fold-run342",
+    "status": "integrated_verified",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run17-site-candidates.md#ALKEY — THE BAG-CART NAP",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run17-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run17-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run17-receipts.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run17-rabbit-holes.md"
+    ],
+    "source_receipt_ids": [
+      "1537960010808828024",
+      "1537960402707554325",
+      "1538012920611479653",
+      "1538012982485983243",
+      "1538013105781481532",
+      "1538013175063253034",
+      "1538013215844208650"
+    ],
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "classification": "person_first_biography_narrative_repair",
+    "finding": "Alkey's one-off airport baggage-cart nap is now folded into the existing WIKI Cast Petty Crimes section. MAIN already carried the full person-first scene, and the WIKI dossier already held the structured claim.",
+    "files": [
+      "src/data/character-biographies-alkey.ts"
+    ],
+    "publicRoutes": [
+      "/characters/alkey/"
+    ],
+    "main_reader_path": "src/content/people/alkey.md",
+    "main_reader_commit": "8478fe0a06173bf28acb4330b38d2d48f760d9e2",
+    "main_production_run": 46610911410,
+    "main_production_job": 142515600262,
+    "main_live_verification": "success_exact_live_marker",
+    "wiki_reader_path": "src/data/character-biographies-alkey.ts",
+    "wiki_reader_commit": "6929a51db657f68ad4929e47661dff94ad43eb7d",
+    "wiki_build_run": 46613501204,
+    "wiki_build_job": 142524461314,
+    "wiki_build_status": "success",
+    "wiki_preview_status": "success",
+    "wiki_preview_target_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_pages_preview": false,
+    "verifiedAt": "2026-12-01T09:10:11Z",
+    "candidate_hold": "One incident only; do not turn it into a recurring workplace habit. No employer, airport name, passenger permission, media description, or maker/capturer attribution is supplied.",
+    "notes": "WIKI-only visible Cast repair: the paragraph was folded into Alkey's existing PETTY CRIMES section, not added as an event-ledger paragraph or a new Episode. MAIN src/content/people/alkey.md was checked at the exact live reader commit and already contains the full bag-cart scene; its blob matches current master. WIKI dossier-snapshots/alkey.md already carries the structured claim. The local clone attempt could not resolve github.com, so the GitHub Actions Astro build and Pages success statuses were used for verification; build run 46613501204 / job 142524461314 passed, and wiki-preview reports success at the production Pages URL. The Pages workflow's separate run ID was not exposed by the available status response."
   }
 ]
