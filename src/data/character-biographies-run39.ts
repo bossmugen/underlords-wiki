@@ -136,16 +136,16 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
 
   hamittey: {
     intro: [
-      "HamitteY / Wichita is older UL than the later Wall deli counter makes him look. `Wichita` is Hami's Dragon Raja IGN, and that name already belongs to UL's earliest-member layer. By February he can identify ShiyaX as `the auuuuu guy`: the recurring noise is already enough to point the room toward the person it means.",
-      "Hami's name becomes a communal food-processing project. Anayss, Sycee, Snow, and Noether keep revising the label—Unsugar, Salty, CHEAP, then back again—while Hami answers with cat emotes and lets the room keep packaging him. The joke is not that Hami disappears into the label; it is that he stays in the conversation while everybody else tries to set the price."
+      "HamitteY / Wichita was in the house long before the Wall started selling the name by the pound. `Wichita` is Hami's Dragon Raja IGN, and that name already belongs to UL's earliest-member layer. By February, Hami can identify ShiyaX as `the auuuuu guy`: one recurring noise is enough to point the room toward the person it means.",
+      "Hami's name becomes a communal food-processing project. Anayss, Sycee, Snow, and Noether keep revising the label—Unsugar, Salty, CHEAP, then back again—while Hami answers with cat emotes and lets the room keep packaging the name. The joke is not that the label swallows Hami; Hami stays in the conversation while everybody else tries to set the price."
     ],
     sections: [
       {
         period: "2020 – early 2021",
         title: "Wichita was here before the deli labels",
         paragraphs: [
-          "At the Lobby desk on January 17, 2021, Hami answers the usual IGN / club / age prompt with `Wichita / Underlords / 23`. Mugen cheers `Yaaaay it worked xD`, points him toward the server map, and moves on; by March 12, the same account is posting in the Flowers Photoshoot round. The form is a Discord-door moment in an already-established UL life, not the beginning of Hami's time in the house.",
-          "The February `get the auuuuu guy` line is tiny but revealing. Hami does not ask who ShiyaX is; he points at the member through a sound the house already associates with him. It is the kind of shorthand that works because the room has heard it enough times to recognize the person before the username."
+          "At the Lobby desk on January 17, 2021, Hami answers the usual IGN / club / age prompt with `Wichita / Underlords / 23`. Mugen cheers `Yaaaay it worked xD`, points Hami toward the server map, and moves on; by March 12, the same account is posting in the Flowers Photoshoot round. The form is a Discord-door moment in an already-established UL life, not the beginning of Hami's time in the house.",
+          "The February `get the auuuuu guy` line is tiny but revealing. Hami does not ask who ShiyaX is; the familiar sound is enough to point the room toward the person meant. It is the kind of shorthand that works because UL has heard it enough times to recognize the person before the username."
         ]
       },
       {
@@ -161,20 +161,20 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "When context arrives, use the emergency exit",
         paragraphs: [
           "Across three Wall dates Hami reuses the same Peepo walking-out-the-door GIF. The February use is especially clean: Noether tries to explain the scene with `Someone want eat hami, i only said that , context pls`; twenty-eight seconds later Hami posts the exit-door GIF. No counterargument. No revised filing. Due process has arrived and the defendant has left the building.",
-          "The GIF becomes a reusable defense move. It fits the deli episode beautifully: when the room renames Hami, he reacts from inside the packaging; when somebody tries to explain why he is in evidence, sometimes the only contribution needed is a tiny person walking out a door."
+          "The GIF becomes a reusable defense move. It fits the deli episode beautifully: when the room renames Hami, Hami reacts from inside the packaging; when somebody tries to explain the latest Hami exhibit, sometimes the only contribution needed is a tiny person walking out a door."
         ]
       },
       {
         period: "July 2022",
         title: "Noether and Hami become a renewable Wall commodity",
         paragraphs: [
-          "By July Anayss tags Noether and HamitteY together and thanks them for `so much material`. Ansun immediately adds another absurd Hami line and Noether keeps the exchange moving. The exact surrounding images stay attribution-fenced, but the peer recognition is explicit: this recurring interaction has become dependable Wall fuel.",
+          "By July Anayss tags Noether and HamitteY together and thanks the pair for `so much material`. Ansun immediately adds another absurd Hami line and Noether keeps the exchange moving. The exact surrounding images stay attribution-fenced, but the peer recognition is explicit: this recurring interaction has become dependable Wall fuel.",
           "By then the room expects Noether/Hami interaction to produce evidence. One of UL's earliest members has somehow become a renewable commodity, available in unsugar, salty, cheap, dessert-dispute, and emergency-exit editions."
         ]
       }
     ],
     closing: [
-      "Hami's file is a nice reminder that longevity does not have to look solemn. The early layer is Wichita and house fluency. The later layer is a group of adults turning his name into a deli-price system and thanking him for the resulting screenshot supply.",
+      "Hami's file is a nice reminder that longevity does not have to look solemn. The early layer is Wichita and house fluency. The later layer is a group of adults turning the name into a deli-price system and thanking Hami for the resulting screenshot supply.",
       "The labels keep changing, but Hami stays recognizable inside the bit—sometimes with a cat, sometimes with a Peepo already halfway out the door. The house keeps finding new ways to put the same name on the menu."
     ]
   },
