@@ -44,7 +44,6 @@ export const keyNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-      {
         period: "February 24, 2022",
         title: "He comes back to audit his own case file",
         paragraphs: [
