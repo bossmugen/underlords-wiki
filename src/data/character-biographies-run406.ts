@@ -5,10 +5,10 @@ const gabuBase = narrativeCharacterBios.gabu;
 
 const gabuFrontDesk: NarrativeSection = {
   period: "September 2021",
-  title: "The control-room person is also standing at the front door",
+  title: "The front desk has a person on the other side",
   paragraphs: [
-    "The systems work was never confined to bots. On September 9, 2021, the stable `whoamii_9` account is Gabu handling Cen / Ceen's Discord onboarding herself: she asks for the fields needed for role assignment, then closes the loop with a welcome, the assigned role, and the server map. It is small work and therefore excellent character evidence. The same person editing event machinery behind the wall is also willing to stand in the foyer and make sure one human being knows where the rooms are.",
-    "That scene also corrects an old handoff error: this particular onboarding belongs to Gabu, not Dean. It does not prove exclusive authority over admissions or date Ceen's original in-game membership. What it does show is lived responsibility. Gabu's technical usefulness and her social usefulness are not separate careers; both involve noticing the missing next step and supplying it."
+    "Gabu's front desk has the same practical warmth as her bot work. On September 9, 2021, she greets Ceen (then displayed as Cen) with `Heeya @Cen uwu`, asks for `ign/club/age for role assignment plsss tks!`, and follows up with `Welcome @Cen !!`, a role assignment and the server map. The `plsss tks!` matters: the request is clear, but it still sounds like Gabu talking to a person rather than processing a ticket.",
+    "Ceen fills in the fields with `shy` in the club slot; a month later, Ceen is back with NightLife and Scary Photoshoot entries, both without captions. Gabu gets the details, gives the welcome, hands over the map, and leaves the next step obvious. It is the same practical instinct as keeping Saber on schedule, except this time the handoff is a person, not an event ID."
   ]
 };
 
