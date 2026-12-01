@@ -4447,3 +4447,10 @@ State recorded: 2026-12-01T13:49:16.745Z
 - **Verification boundary:** exact current source blob `f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4` contains the new paragraph. Combined status lookup returned no status checks; no build/deploy run ID or production artifact was exposed. Local clone/build could not run because GitHub DNS resolution failed. Keep the WIKI candidate `pending_verification`; do not mark `integrated_verified` or claim deployment.
 - **Backlog:** Main HQ remains 14/47 handoffs; August remains 25/27 central vs 26/27 branch note; accepted A/B remainder remains unknown/not certified/not zero. No consumed SHA advanced.
 - **Additional review:** All Characters HR Run109 checkpoint, site-candidate and exhaustion handoffs reviewed at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`; 100/100 exhausted at current boundary; manifest 90 vs checkpoint/exhaustion 100 discrepancy retained; full merge-base baseline incomplete; null cursor retained.
+
+
+### Run397 verification follow-up — 2026-12-01
+
+- Exact-commit WIKI workflow run [46755948309](https://github.com/bossmugen/underlords-wiki/actions/runs/46755948309), build job `143031394731`: **SUCCESS**. Combined checks `wiki-build` and `wiki-preview` both report SUCCESS; the preview target is the public Pages URL.
+- The run exposes only the build job and no artifact; artifact listing is empty. No separate Pages production deployment run/build-version/artifact was exposed, so the exact live production commit and built HTML remain unverified. The latest previously verified production artifact remains the earlier Run396 artifact `15538225976` / build version `d07c5fa64bfaa0c7dcc41417b3e6c83411207f95`, which predates this Daya narrative change.
+- Keep `main-hq-daya-mugen-peer-rhythm-run397` **pending_verification** until the exact Pages production version contains the new Cast paragraph. Do not claim deployed.
