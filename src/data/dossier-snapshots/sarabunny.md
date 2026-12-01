@@ -9,7 +9,7 @@ summary: "SaraBunny entered the Discord already naming Underlords as her club, p
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
-  - text: "On May 25, 2021, stable account 250001036251627520 (`foxcat`) self-identified in Lobby as `SaraBunny` and named Underlords as her club; Mugen welcomed her, completed the Discord-side role handoff, and pointed her to the server map."
+  - text: "On May 25, 2021, stable account 250001036251627520 (`foxcat`) self-identified in Lobby as `SaraBunny` and named Underlords as her club; Mugen replied `Glad you can make it to the server`, completed the Discord-side role handoff, and pointed her to the server map."
     evidence: "archive-confirmed"
     date: "2021-05-25"
     sources:
@@ -82,14 +82,14 @@ A 2021 UL regular whose visible trail runs from ordinary Discord logistics and P
 
 | Person | Documented connection |
 | --- | --- |
-| Mugen | Handled Sara's 2021 Discord orientation; greeted her by nickname in August 2026, receiving affectionate replies and hearts |
+| Mugen | Welcomed Sara in Lobby with `Glad you can make it to the server`, completed the role/map handoff, then greeted her as `BUNNY` in 2026; Sara answered with hearts |
 | Gilli | Recognized Sara's August 18 return with an exuberant repeated name and `long time no seeeee` |
 
 ## Episodes
 
 | Date | Scene | Reference |
 | --- | --- | --- |
-| 2021-05-25 | Self-identifies as SaraBunny / Underlords; Mugen welcomes her and routes her to the server map | Lobby |
+| 2021-05-25 | Self-identifies as SaraBunny / Underlords; Mugen replies `Glad you can make it to the server` and routes her to the map | Lobby |
 | 2021-06-04–07 | Asked about submission limits, entered the BEACH round without a caption, then gave a brief absence notice | Club Only / BEACH Photo Submissions |
 | 2021-07-09 | The `brr` hearing | Club Only |
 | 2026-08-14 | Mugen's `BUNNY` greeting and Sara's `my loves` reply | August Reunion Run 18 |
