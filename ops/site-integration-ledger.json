@@ -6990,7 +6990,7 @@
     "wiki_built_output_paths": [
       "characters/illien/index.html"
     ],
-    "notes": "MAIN already carried the June Clash of Swords schedule credit and the `obsessive` correction. WIKI's structured Illien dossier already contained the supporting claims; this is a Cast-narrative completeness repair. The schedule and wording correction are folded into existing sections; no new Episode or duplicate dossier was created. Pass30 Suzi multitasking/healer material and Pass31 Illien `alcoholic noodle` were already represented and were not duplicated. Reader commit f6a939 was deployed directly; current live descendant 346a885 also contains the copy."
+    "notes": "MAIN already carried the June Clash of Swords schedule credit and the `obsessive` correction. WIKI's structured Illien dossier already contained the supporting claims; this is a Cast-narrative completeness repair. The schedule and wording correction are folded into existing sections; no new Episode or duplicate dossier was created. Pass30 Suzi multitasking was already present in the WIKI Cast intro; the healer-chase claim and Episode were in the structured dossier and MAIN biography, but the visible Cast narrative omitted the anecdote. That omission was repaired in Run392; see `backroom-pass30-suzi-healer-chase-cast-repair-run392`. Pass31 Illien `alcoholic noodle` remains represented and was not duplicated. Reader commit f6a939 was deployed directly; current live descendant 346a885 also contains the copy."
   },
   {
     "family": "BACKROOM",
@@ -8372,5 +8372,58 @@
         "verify:dist:historical-reader-debts"
       ]
     }
+  },
+  {
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/suzimasu.md"
+    ],
+    "main_live_commit": "e77a6d8d1416ebffba3aab4010d5f86cf1f078f3",
+    "main_production_run": 46733517942,
+    "main_production_job": 142951040278,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_reader_blob_matches_live_commit": true,
+    "wiki_reader_commit": "da708c00521f631c5197c50b2b57bf9d40dd3548",
+    "wiki_deployed_commit": "da708c00521f631c5197c50b2b57bf9d40dd3548",
+    "wiki_reader_build_run": 46739608588,
+    "wiki_reader_build_job": 142972817893,
+    "wiki_build_status": "success",
+    "wiki_preview_status": "success",
+    "wiki_live_verification": "success_exact_commit_wiki_build_and_wiki_preview_status",
+    "wiki_current_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_built_output_verified": false,
+    "wiki_built_output_note": "The build run exposed no artifact for direct HTML extraction. Exact-commit wiki-build and wiki-preview statuses both succeeded; source blob at the deployed commit contains the paragraph, and audit:built passed.",
+    "verified_at": "2026-12-01T20:40:11.801Z",
+    "id": "backroom-pass30-suzi-healer-chase-cast-repair-run392",
+    "finding": "Nothien's early-game plea — `Suzi sir stop running lemme heal uuuu` — gives the founding-era profile one small moving-target scene. The polite `sir` is losing to the stretched-out plea from a healer trying to keep a teammate in range.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-30.md#Suzi — four things at once / healer chase",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-30.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-30.md"
+    ],
+    "source_receipt_ids": [
+      "696939165996286005"
+    ],
+    "public_routes": [
+      "/characters/suzimasu/"
+    ],
+    "files": [
+      "src/data/character-biographies-suzimasu.ts"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-suzimasu.ts"
+    ],
+    "wiki_built_output_paths": [
+      "characters/suzimasu/index.html"
+    ],
+    "notes": "MAIN src/content/people/suzimasu.md already carried the person-first healer-chase scene; its exact blob matches current live MAIN commit e77a6d8. WIKI dossier-snapshots/suzimasu.md already held the structured claim and Episode, but the visible Cast narrative did not mention Nothien's chase. Added one paragraph to the existing PETTY CRIMES section in src/data/character-biographies-suzimasu.ts. WIKI reader commit da708c passed Astro build 46739608588/job 142972817893; exact-commit combined status reports wiki-build SUCCESS and wiki-preview SUCCESS at the public Pages URL. The build run exposed no artifact, so no independent HTML grep was possible. No new Episode or duplicate dossier; no permanent playstyle claim."
   }
 ]
