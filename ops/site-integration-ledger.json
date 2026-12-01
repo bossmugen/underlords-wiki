@@ -6092,5 +6092,95 @@
     "main_production_job": 142666451660,
     "main_live_url": "https://779b9e5e.underlords.pages.dev",
     "main_live_verification": "success_exact_master_build_deploy_live_marker"
+  },
+  {
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-21.md"
+    ],
+    "clearance": "PUBLIC",
+    "classification": "person_first_cast_narrative_repair",
+    "status": "pending_publication",
+    "wiki_reader_status": "pending_verification",
+    "main_reader_status": "existing_main_bio_verified_live_no_change",
+    "main_live_commit": "81d8249097d01814203e2ff41189f1afb65ad44a",
+    "main_production_run": 46654276390,
+    "main_production_job": 142666451660,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "verified_at": null,
+    "notes": "MAIN already carries the person-first scene and its current production commit contains the exact reader text. WIKI structured dossier claims already exist; the missing layer was the visible Cast narrative. No new Episode is warranted. Keep the Oct. 30 underlying charge unidentified; do not infer real age or image content.",
+    "id": "backroom-pass21-snow-self-file-cast-run354",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-21.md#Snow preemptive self-shame exploit",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#Snow preemptive self-shame exploit",
+    "source_receipt_ids": [
+      "771866252250578945"
+    ],
+    "finding": "Snow's preemptive self-Wall post shows him treating the Wall like a game whose rules he can beat by filing his own embarrassment first. The existing Nov. 4 voice-chat countermeasure makes the contradiction funnier: sometimes he submits himself; sometimes he moves the good material out of screenshot range.",
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "main_reader_paths": [
+      "src/content/people/snow.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-snow.ts"
+    ]
+  },
+  {
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-21.md"
+    ],
+    "clearance": "PUBLIC",
+    "classification": "person_first_cast_narrative_repair",
+    "status": "pending_publication",
+    "wiki_reader_status": "pending_verification",
+    "main_reader_status": "existing_main_bio_verified_live_no_change",
+    "main_live_commit": "81d8249097d01814203e2ff41189f1afb65ad44a",
+    "main_production_run": 46654276390,
+    "main_production_job": 142666451660,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "verified_at": null,
+    "notes": "MAIN already carries the person-first scene and its current production commit contains the exact reader text. WIKI structured dossier claims already exist; the missing layer was the visible Cast narrative. No new Episode is warranted. Keep the Oct. 30 underlying charge unidentified; do not infer real age or image content.",
+    "id": "backroom-pass21-snow-fountain-of-youth-cast-run354",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-21.md#Snow-old → Fountain-of-Youth mutation",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#Snow-old → Fountain-of-Youth mutation",
+    "source_receipt_ids": [
+      "1094846260021842022",
+      "1094846569993478155",
+      "1094851890057068556"
+    ],
+    "finding": "The old-man joke acquires a supernatural supply chain: Nobu calls Ren a child, Kiro crowns RV the Fountain of Youth, and Moon blames Snow for handing it over. The Cast pages now tell the same joke from Snow's mock responsibility and Ren's unexpected promotion.",
+    "files": [
+      "src/data/character-biographies-snow.ts",
+      "src/data/character-biographies-ren.ts"
+    ],
+    "publicRoutes": [
+      "/characters/snow/",
+      "/characters/ren/"
+    ],
+    "main_reader_paths": [
+      "src/content/people/snow.md",
+      "src/content/people/ren.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-snow.ts",
+      "src/data/character-biographies-ren.ts"
+    ]
   }
 ]
