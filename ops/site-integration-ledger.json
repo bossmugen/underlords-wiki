@@ -2098,7 +2098,7 @@
     "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
     "publicRoutes": [],
     "files": [],
-    "notes": "Run797 2026-12-01T00:46:32Z: the Ansun Cast narrative layer is now repaired; MAIN /people/ansun already carried both scenes. WIKI dossier and existing Episodes were already present, but the rendered Cast story omitted the April COLORS setup and October NightLife pre-launch image. Reader commit 4def1f62c9c2c5f96cfae9834e2951594338beb7 passed build 46547464342 and Pages run 46547464039 (deploy/report success; preview=false; exact pages_build_version; artifact 15440300210 contains the rendered Cast paragraph). The older Run303 Grimlee pending-verification note is superseded by the Run304 artifact/deploy verification and must not be treated as still pending. This aggregate family row remains pending_publication because two aggregate handoffs remain open and accepted A/B remainder is unknown/not certified/not zero. Do not infer exhaustion or advance the Photo cursor.\nRun310 2026-12-01T00:58:43Z: checkpoint-first publication-debt audit on archive-miner-photo-submissions-2021 at HEAD/last_consumed d45d441feca0110e9495f49b13df9666982bb45c. Read the current checkpoint, both aggregate handoffs, both integrator handoffs, manifest, integration-state, open-questions, receipt-index and media-index; reconciled against MAIN's current channel override/person ledger and WIKI's structured Cast/Episode rows. No unrepresented file-level text-safe A/B or new WIKI reader gap was found. The most recent reader gap (Ansun's April COLORS setup + October NightLife pre-launch image) is already integrated and verified at 4def1f62c9c2c5f96cfae9834e2951594338beb7; build 46547464342; Pages deploy 46547464039; artifact 15440300210. The aggregate family row remains pending_publication: 28 named files / 34 headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded), 0 unrepresented text-safe A/B in the classified set, two aggregate handoffs open, distinct accepted A/B remainder unknown/not certified/not zero. Exact source dependencies remain in run310_audit; no reader path changed and no Photo consumed SHA advanced.",
+    "notes": "Run797 2026-12-01T00:46:32Z: the Ansun Cast narrative layer is now repaired; MAIN /people/ansun already carried both scenes. WIKI dossier and existing Episodes were already present, but the rendered Cast story omitted the April COLORS setup and October NightLife pre-launch image. Reader commit 4def1f62c9c2c5f96cfae9834e2951594338beb7 passed build 46547464342 and Pages run 46547464039 (deploy/report success; preview=false; exact pages_build_version; artifact 15440300210 contains the rendered Cast paragraph). The older Run303 Grimlee pending-verification note is superseded by the Run304 artifact/deploy verification and must not be treated as still pending. This aggregate family row remains pending_publication because two aggregate handoffs remain open and accepted A/B remainder is unknown/not certified/not zero. Do not infer exhaustion or advance the Photo cursor.\nRun310 2026-12-01T00:58:43Z: checkpoint-first publication-debt audit on archive-miner-photo-submissions-2021 at HEAD/last_consumed d45d441feca0110e9495f49b13df9666982bb45c. Read the current checkpoint, both aggregate handoffs, both integrator handoffs, manifest, integration-state, open-questions, receipt-index and media-index; reconciled against MAIN's current channel override/person ledger and WIKI's structured Cast/Episode rows. No unrepresented file-level text-safe A/B or new WIKI reader gap was found. The most recent reader gap (Ansun's April COLORS setup + October NightLife pre-launch image) is already integrated and verified at 4def1f62c9c2c5f96cfae9834e2951594338beb7; build 46547464342; Pages deploy 46547464039; artifact 15440300210. The aggregate family row remains pending_publication: 28 named files / 34 headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded), 0 unrepresented text-safe A/B in the classified set, two aggregate handoffs open, distinct accepted A/B remainder unknown/not certified/not zero. Exact source dependencies remain in run310_audit; no reader path changed and no Photo consumed SHA advanced.\nRun323 2026-12-01: checkpoint-first cross-surface audit against current MAIN channel/person pages and WIKI Cast/dossier/narrative/Episode/route resolver. The 28 named candidate files and 34 aggregate headings remain classified: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B in that classified set. Two aggregate handoffs remain open; accepted A/B remainder is still unknown/not certified/not zero. The one newly found reader defect was HamitteY's selected WIKI run39 Cast narrative using he/him despite unconfirmed pronouns; repaired name-first and deployed on WIKI commit 94ea2324d015a1450b2db4a70fe8b02908b68601 (build 46569903761/job 142378165611; Pages run 46569903807, build job 142378165923, deploy job 142378427737, report job 142378541633; wiki-build and wiki-preview statuses success on exact commit). MAIN /people/hamittey already used name/neutral phrasing; no duplicate MAIN copy. Source candidate site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md; receipts 800632681950871552 and 819966871330750494 (Lobby role/map context 800632847504769055). No new A/B, no new Episode, no media description or creator/capturer/featured credit.\nRemaining dependencies: winner→poster bridge 795646309440815114; missing reply parents 835940038549569627 and 872535327926009928; inaccessible original media 835598011547516950 and 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event-channel audience/visibility; unsupported media credits. Process each safe text candidate independently; do not infer exhaustion or zero remainder.",
     "last_verified_at": "2026-11-30T11:41:33.083Z",
     "last_verified_head_sha": "88efb26a67eb323bbb46a5b6dec8accaac82ea65",
     "build_run_id": 46411286081,
@@ -2536,7 +2536,7 @@
       "800632681950871552",
       "819966871330750494"
     ],
-    "finding": "The Wichita → Flowers chronology was already represented on both reader surfaces. This repair removes unsupported, contradictory gendered pronouns from HamitteY's MAIN biography and WIKI dossier/rich narrative; no pronoun is inferred.",
+    "finding": "The earlier correction made the MAIN biography, WIKI dossier, and WIKI rich helper name-neutral. A later rendered-route audit found that the selected run39 Cast narrative still retained gendered wording; the actual visible-route correction is separately recorded in Run323.",
     "files": [
       "src/data/character-biographies-hamittey.ts",
       "src/data/dossier-snapshots/hamittey.md",
@@ -2593,7 +2593,7 @@
       "public_url": "https://bossmugen.github.io/underlords-wiki/",
       "verified_at": "2026-11-30T22:15:48Z"
     },
-    "notes": "\nRun301: The rendered Cast route resolves HamitteY to character-biographies-run39.ts, not the rich character-bios-run256-photo-hamittey.ts helper; [id].astro suppresses rich overview/history when a narrative exists. Folded the exact Jan 17 Lobby self-ID and Mar 12 Flowers post into the rendered narrative and removed archive-report caveats."
+    "notes": "\nRun301: The rendered Cast route resolves HamitteY to character-biographies-run39.ts, not the rich character-bios-run256-photo-hamittey.ts helper; [id].astro suppresses rich overview/history when a narrative exists. Folded the exact Jan 17 Lobby self-ID and Mar 12 Flowers post into the rendered narrative and removed archive-report caveats.\nRun323 scope clarification: the actual rendered Cast narrative in character-biographies-run39.ts still contained he/him wording after the earlier dossier/rich-helper repair. That remaining visible-route defect is corrected and verified in photo-hamittey-rendered-cast-pronoun-neutrality-run323. Do not treat the earlier helper/dossier repair alone as proof the visible route was neutral."
   },
   {
     "id": "backroom-anayss-battle-briefing-bio-fold-run269",
@@ -4620,5 +4620,56 @@
     "notes": "WIKI-only reader-completeness repair. MAIN already has the person page and Photo Submissions channel treatment; no MAIN reader copy was duplicated. The WIKI Cast record/dossier existed, but the character route had no narrative override and did not require one; the dossier's Episode link had no matching Episode object. Added a dedicated person-first Cast narrative with Petty Crimes, created the structured MAFIA→BEACH Episode, and explicitly wired/required the narrative in character-page-data.ts. Built artifact inspected: characters/confident-kitten-50951/index.html (12,928 bytes) contains the new Cast heading, Petty Crimes, both receipt IDs and the two-round line; episodes/confident-kitten-mafia-beach-2021/index.html (11,978 bytes) exists and contains both receipt IDs and the Episode title. No image content was inferred; no pronouns, stable account-ID merge, MADE BY, CAPTURED BY or FEATURING credit was added. The displayed handle remains the displayed handle. GitHub Pages deploy log confirms preview=false and pages_build_version exactly matches reader commit. Source precision correction: both receipt IDs are listed in people-index.md itself; receipt-index.md does not contain this handle/IDs and is not cited as the source for this candidate.",
     "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index.md#confident_kitten_50951",
     "runNumber": 318
+  },
+  {
+    "id": "photo-hamittey-rendered-cast-pronoun-neutrality-run323",
+    "family": "PHOTO_SUBMISSIONS",
+    "finding": "The actual WIKI /characters/hamittey Cast route selected character-biographies-run39.ts, which still contained unsupported he/him wording despite the earlier dossier/rich-helper repair. Rewrote the rendered narrative with name-first phrasing; no pronouns are assigned.",
+    "source": "archive-miner-photo-submissions-2021:archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+    "source_candidate_file": "site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+    "source_receipt_ids": [
+      "800632681950871552",
+      "800632847504769055",
+      "819966871330750494"
+    ],
+    "receipt_ids": [
+      "800632681950871552",
+      "800632847504769055",
+      "819966871330750494"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/hamittey/"
+    ],
+    "files": [
+      "src/data/character-biographies-run39.ts"
+    ],
+    "main_reader_status": "existing_main_reader_verified_no_change",
+    "main_reader_paths": [
+      "src/content/people/hamittey.md"
+    ],
+    "main_reader_live_commit": "4004db2988beeb63cb8526bf0c0ac18fe026d24d",
+    "main_workflow_run": 46567304538,
+    "main_workflow_job": 142369395574,
+    "main_live_verification": "success_exact_live_marker_on_reader_commit",
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-run39.ts"
+    ],
+    "wiki_reader_commit": "94ea2324d015a1450b2db4a70fe8b02908b68601",
+    "wiki_build_run": 46569903761,
+    "wiki_build_job": 142378165611,
+    "wiki_pages_run": 46569903807,
+    "wiki_pages_build_job": 142378165923,
+    "wiki_pages_deploy_job": 142378427737,
+    "wiki_pages_report_job": 142378541633,
+    "wiki_pages_preview": false,
+    "wiki_live_verification": "success_wiki_build_and_pages_deploy_on_exact_current_main_head",
+    "live_url": "https://bossmugen.github.io/underlords-wiki/characters/hamittey/",
+    "verifiedAt": "2026-12-01T03:38:46Z",
+    "note": "Copy/identity-safety repair only; no new A/B claim, no new Episode, and no duplicate MAIN prose. The Cast route's narrative resolver is now name-first throughout the HamitteY section; the WIKI dossier already said pronouns were unconfirmed. No image content or MADE BY / CAPTURED BY / FEATURING credit was added.",
+    "runNumber": 323
   }
 ]
