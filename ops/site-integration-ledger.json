@@ -1403,7 +1403,8 @@
       "/episodes/juicy-cookie-crop-editor-paradox-2021"
     ],
     "files": [
-      "src/data/integrator-episodes.ts"
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-gilli.ts"
     ],
     "episode_id": "juicy-cookie-crop-editor-paradox-2021",
     "main_reader_status": "existing_person_first_bio_covered_no_change",
@@ -1423,13 +1424,45 @@
     "wiki_preview_target": "https://bossmugen.github.io/underlords-wiki/",
     "wiki_pages_build_version": "2089ff34fe17855b90eaacf400445a54399353df",
     "wiki_verification": "success_exact_pages_build_version_preview_false",
-    "verifiedAt": "2026-11-29T22:16:00Z",
-    "note": "WIKI-only copy repair: MAIN's person-first Cookie biography already carries the scene. Reader commit 5c2ed is included in exact current Pages build version 2089ff34 (run 46316106869, deploy job 141513506860, preview=false). The later WIKI main metadata head f3f6e81 is build/state-ledger metadata only; current Pages remains on 2089ff34, which includes the reader. First preview deploy attempt 46315622685 was cancelled; subsequent exact Pages deployment succeeded. Missing reply parent and anonymous follow-up identity remain unresolved/backstage.",
+    "verifiedAt": "2026-12-01T06:14:40Z",
+    "note": "WIKI-only copy repair: MAIN's person-first Cookie biography already carries the scene. Reader commit 5c2ed is included in exact current Pages build version 2089ff34 (run 46316106869, deploy job 141513506860, preview=false). The later WIKI main metadata head f3f6e81 is build/state-ledger metadata only; current Pages remains on 2089ff34, which includes the reader. First preview deploy attempt 46315622685 was cancelled; subsequent exact Pages deployment succeeded. Missing reply parent and anonymous follow-up identity remain unresolved/backstage. Run331: BACKROOM Pass11 is a derivative handoff for the same Cookie crop/editor evidence family, not a second Episode. MAIN's Gilli biography already carries the person-first scene; WIKI's structured dossier claim and Episode existed, but the rendered Gilli Cast narrative omitted the April rule-enforcement beat. Added it to src/data/character-biographies-gilli.ts. WIKI build 46588821058 succeeded; Pages run 46588820921 succeeded with preview=false, exact pages_build_version d0abd75b8d35f67f83f317b6d058f737ee52e2c1, artifact 15458218090; built characters/gilli/index.html contains the new paragraph. The original reply parent remains 835940038549569627, not Cookie's later crop message; no direct-reply, image-maker, capturer, or featured-person claim added.",
     "wiki_pages_run": 46316106869,
     "wiki_pages_deploy_job": 141513506860,
     "wiki_current_head_pages_run": 46316106869,
     "wiki_current_head_pages_deploy_job": 141513506860,
-    "wiki_current_head_pages_build_version": "2089ff34fe17855b90eaacf400445a54399353df"
+    "wiki_current_head_pages_build_version": "2089ff34fe17855b90eaacf400445a54399353df",
+    "wiki_reader_paths": [
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "wiki_cast_reader_path": "src/data/character-biographies-gilli.ts",
+    "wiki_cast_reader_commit": "d0abd75b8d35f67f83f317b6d058f737ee52e2c1",
+    "wiki_cast_build_run": 46588821058,
+    "wiki_cast_build_job": 142441259960,
+    "wiki_cast_pages_run": 46588820921,
+    "wiki_cast_pages_deploy_job": 142441424998,
+    "wiki_cast_pages_report_job": 142441539164,
+    "wiki_cast_pages_build_version": "d0abd75b8d35f67f83f317b6d058f737ee52e2c1",
+    "wiki_cast_pages_artifact_id": 15458218090,
+    "wiki_cast_pages_preview": false,
+    "cross_source_handoffs": [
+      {
+        "source_branch": "archive-miner/backroom-deals-2026-08-24",
+        "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+        "source_files": [
+          "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-11.md",
+          "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-11.md",
+          "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-11.md"
+        ],
+        "receipt_ids": [
+          "835940155058946059",
+          "835940165959811103",
+          "835940185379438653",
+          "835981780900642876"
+        ],
+        "disposition": "derivative_corroboration_same_evidence_family"
+      }
+    ]
   },
   {
     "id": "backroom-pass59-nelph-win-or-lose-callout-run235",
