@@ -9,6 +9,7 @@ import { confidentKittenNarrativeCharacterBios } from "./character-biographies-c
 import { photoLenaTamikaNarrative } from "./character-biographies-photo-submissions-lena-tamika";
 import { shimokoNarrativeCharacterBios } from "./character-biographies-backroom-shimoko";
 import { syvNarrativeCharacterBios } from "./character-biographies-syv";
+import { lailaNarrativeCharacterBios } from "./character-biographies-laila";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -29,6 +30,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...photoLenaTamikaNarrative,
   ...shimokoNarrativeCharacterBios,
   ...syvNarrativeCharacterBios,
+  ...lailaNarrativeCharacterBios,
 };
 
 const richScore = (path: string): number => {
@@ -109,7 +111,7 @@ const richRequired = new Set([
 const narrativeRequired = new Set([
   "acoryuie", "sye", "syv", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
   "hyaluna", "ritha", "suzimasu", "yumi", "key", "nelph", "kaede", "hishiro", "eos", "crystalia", "miihi", "qin-mu",
-  "dean", "gabu", "hamittey", "grimlee", "dora", "confident-kitten-50951", "kuroaren", "lena", "tamika", "shimoko",
+  "dean", "gabu", "hamittey", "laila", "grimlee", "dora", "confident-kitten-50951", "kuroaren", "lena", "tamika", "shimoko",
 ]);
 
 export const resolveCharacterPageData = (character: Character) => {
