@@ -35,10 +35,9 @@ export const lexiNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "MUGEN OPENS THE DOOR; LEXI MAKES HERSELF AT HOME",
         paragraphs: [
-          "When LEXI later explains how she got there, her version is simple: Mugen invited her. That sits neatly beside Mugen's much wider habit of being a social bridge between people and rooms. For LEXI, the interesting part is what happens after the invitation. She arrives carrying another club label, gets pointed toward the Discord Tour, and then proceeds to build her actual place in UL through ordinary interaction instead of through a title.",
+          "On January 11, LEXI answered the Lobby's intake prompt with `Okaa-san, LoliParadise, S8`—IGN, club, server. She was joining UL's Discord while still naming LoliParadise as her Dragon Raja club. Gilli pointed her toward the Discord Tour; within minutes, LEXI was in Whiskey with an anime reaction GIF. Later, she credited Mugen's invitation. The social bridge was Mugen's; the place LEXI made after crossing it was her own.",
           "She did not just drop an anime GIF into Whiskey and disappear. Over five weeks in early 2021, LEXI posted entries for LOVE, Lonely, and Flowers in Photo Submissions. Three rounds, three returns; the creative side of her presence was just as real as the chat-side affection. She kept showing up with something to submit, then went right back to telling people she loved them.",
           "She does not need a formal office to become recognizable. Care aimed at Staff, anime reactions, the Alkey exchanges, the smudged note — these are all small social acts, but together they make a person very quickly. LEXI's belonging is visible less in what the intake form called her than in how comfortable she becomes addressing people as though the emotional volume is already allowed to be high.",
-          "That makes her a good example of the kind of person UL's Discord could keep around its edges without flattening into roster bureaucracy. She can arrive through Mugen, present another club at the door, and still become part of the room's lived social texture. The human route is more interesting than trying to turn the doorway into a promotion chart anyway."
         ]
       },
       {
