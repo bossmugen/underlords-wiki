@@ -71,7 +71,7 @@ export function applyRun1632BackroomShimoko(
       if (index >= 0) relationships[index] = relationship;
       else relationships.push(relationship);
     }
-    characters[existingIndex] = {
+    const merged: ArchiveCharacter = {
       ...current,
       ...addition,
       aliases: [...new Set([...(current.aliases ?? []), ...(addition.aliases ?? [])])],
@@ -82,6 +82,7 @@ export function applyRun1632BackroomShimoko(
       claims: [...new Set([...(current.claims ?? []), ...(addition.claims ?? [])])],
       antiFanon: [...new Set([...(current.antiFanon ?? []), ...(addition.antiFanon ?? [])])],
     };
+    characters[existingIndex] = merged;
   } else {
     characters.push(addition);
   }
