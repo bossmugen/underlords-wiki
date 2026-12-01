@@ -4037,5 +4037,345 @@
     "wikiArtifactAudit": "Rummification phrase present in built HTML",
     "verifiedAt": "2026-11-30T23:57:44Z",
     "notes": "MAIN and WIKI use the same source differently: MAIN folds it into Rummy's existing person-first Rumfection story and the Spelling Crimes culture index; WIKI records the structured Cast claim and distinct narrative. No new Episode. Snow's attachment remains uninspected; no image description or inference about what was struck. The 17:45 Rummy/Bubbles text items were already covered; Namo GIF remains source-blocked. Scar/Gilli harem escalation was already present on MAIN and WIKI. Main HQ remains 17/47 file-level handoffs; accepted A/B remainder unknown/not certified/not zero."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "wikiReaderCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "buildRunId": 46544644217,
+    "buildJobId": 142292031931,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46544888193,
+    "wikiPagesBuildJob": 142292887928,
+    "wikiPagesDeployJob": 142293139950,
+    "wikiPagesReportJob": 142293284679,
+    "wikiPagesBuildVersion": "d25fc4ff787335c7d81e50749b8e63959c45ea3a",
+    "wikiPagesArtifactId": 15437477930,
+    "wikiPagesArtifactDigest": "sha256:ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "readerVerifiedAt": "2026-12-01T00:24:35Z",
+    "verifiedAt": "2026-12-01T00:25:00Z",
+    "id": "august-snow-oldman-cast-narrative-run307",
+    "family": "AUGUST_REUNION",
+    "finding": "Snow's old-man reputation is a running room-wide bit from the fake fiftieth and MySpace Grandpa through 2022 forgetfulness jokes to the 2026 reunion's Mesozoic/Babylonian exaggerations. The Cast narrative now carries that full arc rather than stopping at the early age jokes.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#Old Man Snow",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md"
+    ],
+    "source_receipt_ids": [
+      "748575587022536726",
+      "748575666202476615",
+      "748575770275741727",
+      "928733566488174643",
+      "928733629021032589",
+      "928739116928098304"
+    ],
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/snow.md"
+    ],
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/snow.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "wikiArtifactPath": "characters/snow/index.html",
+    "wikiArtifactAudit": "pass: built HTML contains `Mesozoic buddy` and `raining nude bush hours`",
+    "notes": "MAIN already carried the full old-man story; WIKI's structured dossier had the claim, but the visible Cast narrative stopped earlier. Added one synthesized 2020–2026 reputation section. No year-by-year event ledger and no image description."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "wikiReaderCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "buildRunId": 46544644217,
+    "buildJobId": 142292031931,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46544888193,
+    "wikiPagesBuildJob": 142292887928,
+    "wikiPagesDeployJob": 142293139950,
+    "wikiPagesReportJob": 142293284679,
+    "wikiPagesBuildVersion": "d25fc4ff787335c7d81e50749b8e63959c45ea3a",
+    "wikiPagesArtifactId": 15437477930,
+    "wikiPagesArtifactDigest": "sha256:ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "readerVerifiedAt": "2026-12-01T00:24:35Z",
+    "verifiedAt": "2026-12-01T00:25:00Z",
+    "id": "main-hq-snow-bushes-cast-narrative-run307",
+    "family": "MAIN_HQ",
+    "finding": "The November 4, 2020 Wall throwback about Snow being left naked in the bushes now appears in the visible WIKI Cast biography, folded into his existing room-reputation story. The claimed picture remains uninspected and is not described.",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0345.md#Snow bushes callback",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0345.md"
+    ],
+    "source_receipt_ids": [
+      "754138916931502080",
+      "754138929997021226",
+      "754138974221631518",
+      "773639722797891624",
+      "773639756390203404",
+      "773641063256424498"
+    ],
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/snow.md"
+    ],
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/snow.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "wikiArtifactPath": "characters/snow/index.html",
+    "wikiArtifactAudit": "pass: built HTML contains `raining nude bush hours`",
+    "notes": "MAIN and WIKI dossier already held the text claim; the Cast narrative did not. Gilli's recollection is attributed as recollection; the later `i have picture` remains a text claim only. No visual inspection, photo description, or original-incident date claim."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "wikiReaderCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "buildRunId": 46544644217,
+    "buildJobId": 142292031931,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46544888193,
+    "wikiPagesBuildJob": 142292887928,
+    "wikiPagesDeployJob": 142293139950,
+    "wikiPagesReportJob": 142293284679,
+    "wikiPagesBuildVersion": "d25fc4ff787335c7d81e50749b8e63959c45ea3a",
+    "wikiPagesArtifactId": 15437477930,
+    "wikiPagesArtifactDigest": "sha256:ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "readerVerifiedAt": "2026-12-01T00:24:35Z",
+    "verifiedAt": "2026-12-01T00:25:00Z",
+    "id": "august-key-woohyuk-cast-narrative-run307",
+    "family": "AUGUST_REUNION",
+    "finding": "Key's 2021 Woohyuk vehicle-plan exchange is now folded into Key's visible WIKI Cast story as a compact relationship portrait: literal clarification, escalating absurdity, then the failed `dont tell mugs` secrecy clause.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#Key and Woohyuk car escalation",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run02-receipts.md"
+    ],
+    "source_receipt_ids": [
+      "1536936223891922995"
+    ],
+    "publicRoutes": [
+      "/characters/key/"
+    ],
+    "files": [
+      "src/data/character-biographies-key.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/key.md"
+    ],
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/key.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-key.ts"
+    ],
+    "wikiArtifactPath": "characters/key/index.html",
+    "wikiArtifactAudit": "pass: built HTML contains `THE ONLY THING KEY TRIED`",
+    "notes": "MAIN already had the full person-first scene and WIKI dossier already had its structured Episode/claim. Added only the missing Cast narrative layer; no duplicate Episode and no real-violence/relationship inference."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "wikiReaderCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "buildRunId": 46544644217,
+    "buildJobId": 142292031931,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46544888193,
+    "wikiPagesBuildJob": 142292887928,
+    "wikiPagesDeployJob": 142293139950,
+    "wikiPagesReportJob": 142293284679,
+    "wikiPagesBuildVersion": "d25fc4ff787335c7d81e50749b8e63959c45ea3a",
+    "wikiPagesArtifactId": 15437477930,
+    "wikiPagesArtifactDigest": "sha256:ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "readerVerifiedAt": "2026-12-01T00:24:35Z",
+    "verifiedAt": "2026-12-01T00:25:00Z",
+    "id": "august-tae-search-crash-cast-narrative-run307",
+    "family": "AUGUST_REUNION",
+    "finding": "Tae's August 2026 search-crash exchange is now folded into her existing Screenshot Court/Wall section, connecting her hope of leaving an impression to the search function's dramatic response to her name.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#Tae search crash",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run02-receipts.md"
+    ],
+    "source_receipt_ids": [
+      "1536935166122008636"
+    ],
+    "publicRoutes": [
+      "/characters/tae/"
+    ],
+    "files": [
+      "src/data/character-biographies-tae.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/tae.md"
+    ],
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/tae.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-tae.ts"
+    ],
+    "wikiArtifactPath": "characters/tae/index.html",
+    "wikiArtifactAudit": "pass: built HTML contains `I DID THE SAME THING AND IT CRASHED MY PC`",
+    "notes": "MAIN and WIKI dossier already had the exchange; the visible Cast narrative did not. No cause was assigned to either crash."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "wikiReaderCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "buildRunId": 46544644217,
+    "buildJobId": 142292031931,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46544888193,
+    "wikiPagesBuildJob": 142292887928,
+    "wikiPagesDeployJob": 142293139950,
+    "wikiPagesReportJob": 142293284679,
+    "wikiPagesBuildVersion": "d25fc4ff787335c7d81e50749b8e63959c45ea3a",
+    "wikiPagesArtifactId": 15437477930,
+    "wikiPagesArtifactDigest": "sha256:ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "readerVerifiedAt": "2026-12-01T00:24:35Z",
+    "verifiedAt": "2026-12-01T00:25:00Z",
+    "id": "august-ren-breaststroke-cast-narrative-run307",
+    "family": "AUGUST_REUNION",
+    "finding": "Ren's four-year custody of Mugs's breaststroke typo is now visible in the WIKI Cast biography as a recurring memory/quote-keeping behavior; the structured WIKI running-gag entry and MAIN spelling-crimes material were already present.",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#Mugen spelling breaststroke",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run02-receipts.md"
+    ],
+    "source_receipt_ids": [
+      "973675315169738804",
+      "973676738573918298",
+      "1537087561283928194"
+    ],
+    "publicRoutes": [
+      "/characters/ren/"
+    ],
+    "files": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/ren.md",
+      "src/pages/lore/spelling-crimes.astro"
+    ],
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/ren.md#Breaststroke"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "wikiArtifactPath": "characters/ren/index.html",
+    "wikiArtifactAudit": "pass: built HTML contains `breaststroke`",
+    "notes": "This is a person-first Cast fold, not a new spelling-crimes page. The crop itself was not used as a visual source."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "wikiReaderCommit": "8f23a1a51c776389e22ae2af4fbad6b7071d6907",
+    "buildRunId": 46544644217,
+    "buildJobId": 142292031931,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46544888193,
+    "wikiPagesBuildJob": 142292887928,
+    "wikiPagesDeployJob": 142293139950,
+    "wikiPagesReportJob": 142293284679,
+    "wikiPagesBuildVersion": "d25fc4ff787335c7d81e50749b8e63959c45ea3a",
+    "wikiPagesArtifactId": 15437477930,
+    "wikiPagesArtifactDigest": "sha256:ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "readerVerifiedAt": "2026-12-01T00:24:35Z",
+    "verifiedAt": "2026-12-01T00:25:00Z",
+    "id": "main-hq-ren-collective-moo-braincell-run307",
+    "family": "MAIN_HQ",
+    "finding": "Ren's August 31, 2021 answer to Baby Lyssa's `what is` in the Moo thread — `Collective Moo braincell` — is now a person-first read on both surfaces and a structured WIKI Running Gag; later shared-braincell messages are related house usage, not proven direct derivation.",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0345.md#Ren naming live nonsense",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0345.md"
+    ],
+    "source_receipt_ids": [
+      "882377528977805323",
+      "882378727248506901",
+      "1080596156784054352",
+      "1120885020354162788"
+    ],
+    "publicRoutes": [
+      "/characters/ren/"
+    ],
+    "files": [
+      "src/data/character-biographies-ren.ts",
+      "src/data/dossier-snapshots/ren.md"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_paths": [
+      "src/content/people/ren.md"
+    ],
+    "main_reader_commit": "a43d1ac90249374877f392e10b8fa55f625dba7b",
+    "main_production_run": 46544498266,
+    "main_production_job": 142291518971,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_commit": "a43d1ac90249374877f392e10b8fa55f625dba7b",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-ren.ts",
+      "src/data/dossier-snapshots/ren.md"
+    ],
+    "wikiArtifactPath": "characters/ren/index.html",
+    "wikiArtifactAudit": "pass: built HTML contains `Collective Moo braincell` and `breaststroke`",
+    "notes": "MAIN reader paragraph is live at the exact verified production commit. WIKI adds the visible character read plus the structured Running Gag. No claim that UL invented shared-braincell humor or that the Moo line originated later wording."
   }
 ]

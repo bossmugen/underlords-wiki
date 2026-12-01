@@ -3143,3 +3143,28 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 - **Dedupe / holds:** 17:45 Rummy/Bubbles text was already covered; Namo comedy-duo GIF remains source-blocked pending accessible, approved media. Scar/Gilli harem escalation was already present on MAIN and WIKI. Snow's attachment remains uninspected.
 - **Remaining debt:** Main HQ remains 17/47 file-level handoffs; accepted A/B remainder unknown / not certified / not zero. August remains 25/27 central inventory vs 26/27 branch-note discrepancy. No family marked exhausted.
 - **Consumption:** full census 138 total / 30 miner (26 slash, 4 hyphen), zero new or advanced. No `last_consumed_sha` advanced; no miner branches merged.
+
+## Run307 — 2026-12-01 — August Reunion + Main HQ Cast narrative repair
+
+**Reader commit:** `8f23a1a51c776389e22ae2af4fbad6b7071d6907` (five WIKI reader/dossier paths). A later unrelated Dora Cast commit `d25fc4ff787335c7d81e50749b8e63959c45ea3a` became the current live Pages version and includes these reader changes.
+
+**WIKI reader paths changed:**
+- `src/data/character-biographies-snow.ts` — one synthesized 2020–2026 reputation section, covering the MySpace/forgetfulness/Mesozoic age-running bit and the November 2020 bushes callback. The dossier already had the structured claims; the visible Cast narrative was thin.
+- `src/data/character-biographies-key.ts` — folded the 2021 Key/Woohyuk vehicle-plan exchange into Key's person-first relationship story. The dossier's structured Episode already existed.
+- `src/data/character-biographies-tae.ts` — folded the August 2026 search-crash exchange into Tae's existing Screenshot Court/Wall section. The dossier already had the claim.
+- `src/data/character-biographies-ren.ts` — added Ren's four-year breaststroke custody and the Collective Moo braincell naming beat to her existing quote-keeping/naming behavior.
+- `src/data/dossier-snapshots/ren.md` — added the structured Collective Moo braincell Running Gag and claim metadata.
+
+**Source handoffs:** August branch `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md` plus `hourly-2026-08-26-run02-receipts.md`; Main HQ branch `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0345.md`, `hourly-findings-2026-08-26-0345.md`, and `receipt-delta-2026-08-26-0345.md`.
+
+**Receipt IDs:** Snow old-man arc `748575587022536726`, `748575666202476615`, `748575770275741727`, `928733566488174643`, `928733629021032589`, `928739116928098304`; Snow bushes callback `754138916931502080`, `754138929997021226`, `754138974221631518`, `773639722797891624`, `773639756390203404`, `773641063256424498`; Key/Woohyuk `1536936223891922995`; Tae search crash `1536935166122008636`; Ren breaststroke `973675315169738804`, `973676738573918298`, `1537087561283928194`; Ren braincell `882377528977805323`, `882378727248506901`, `1080596156784054352`, `1120885020354162788`.
+
+**Cross-surface disposition:** MAIN already carried Snow, Key, Tae, breaststroke and the Wall throwback-shames scene; no duplicate MAIN prose was added for those. MAIN Ren received the new Collective Moo braincell paragraph at `src/content/people/ren.md`, verified in production commit `a43d1ac90249374877f392e10b8fa55f625dba7b` (run `46544498266`, job `142291518971`). WIKI already had the structured dossiers/Episode for Snow, Key, Tae and breaststroke, but the Cast narrative was missing these beats.
+
+**WIKI verification:** Build run `46544644217`, job `142292031931`, success. Pages run `46544888193`: build job `142292887928`, deploy job `142293139950`, report job `142293284679`, all success; `preview=false`; live Pages build version `d25fc4ff787335c7d81e50749b8e63959c45ea3a`; artifact `15437477930`; SHA-256 `ffa03c61d6e641b2ca1e7a9430f234c136a78c1c53cb6c7d086b750e58029654`. Downloaded artifact and inspected exact built routes: `characters/snow/index.html` contains `Mesozoic buddy` and `raining nude bush hours`; `characters/key/index.html` contains `THE ONLY THING KEY TRIED`; `characters/tae/index.html` contains `I DID THE SAME THING AND IT CRASHED MY PC`; `characters/ren/index.html` contains `Collective Moo braincell` and `breaststroke`. Build audit: 664 HTML files and 26,915 internal references; two non-blocking possible-orphan warnings (`/characters/key`, `/characters/torr`).
+
+**Build correction:** Initial WIKI build run `46544454294` failed at `character-biographies-key.ts:47` because the inserted section had a duplicate object opener. Follow-up fixes corrected Key/Snow section boundaries, Tae/Ren paragraph separators, and duplicate Ren dossier markers. Final reader build and Pages artifact pass above include the corrected output.
+
+**Held:** Main HQ 03:45 Mean Tree image `Screenshot_20201223-064941_Discord.jpg` / attachment `791286428838658048` remains source-blocked pending accessible, inspected bytes; Nelph's local-business fragment remains context-insufficient. The claimed Snow picture was not available or inspected; only the text callback was used. No visual descriptions were published.
+
+**Backlog remains open:** August remains 25/27 central vs 26/27 branch-note; Main HQ remains 17/47 file-level handoffs. The 03:45 Main HQ file is only partially dispositioned; no family-level closure and no miner consumption SHA advancement. The full branch census and Club-Only 2021/2020 checkpoint continuations are recorded in MAIN's branch-state/inventory commit.
