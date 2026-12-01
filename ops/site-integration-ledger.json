@@ -4570,7 +4570,7 @@
     "notes": "WIKI-only Cast narrative repair. MAIN /people/ansun already carried both scenes. The WIKI dossier and both Episodes were retained; no new Episode, duplicate MAIN prose, image description, or MADE BY/CAPTURED BY/FEATURING credit. Initial artifact audits after the first two attempts showed the older run39/rich biography still winning; the final explicit override in character-page-data.ts made the dedicated person-first biography render. Final artifact 15440300210 contains the April 2 COLORS setup, Ren's September 12 credit, and October 4 NightLife beat. The WIKI reader commit passed Astro build and Pages deployment with preview=false and exact Pages version."
   },
   {
-    "id": "photo-confident-kitten-cast-episode-repair-run317",
+    "id": "photo-confident-kitten-cast-episode-repair-run318",
     "family": "PHOTO_SUBMISSIONS",
     "finding": "The visible WIKI Cast route for confident_kitten_50951 now has a person-first narrative and its existing dossier's MAFIA→BEACH Episode link now resolves to a real structured Episode.",
     "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index.md#confident_kitten_50951",
@@ -4619,6 +4619,7 @@
     "wikiLiveVerification": "success_exact_pages_build_version_and_built_html_content",
     "verifiedAt": "2026-12-01T02:35:33Z",
     "notes": "WIKI-only reader-completeness repair. MAIN already has the person page and Photo Submissions channel treatment; no MAIN reader copy was duplicated. The WIKI Cast record/dossier existed, but the character route had no narrative override and did not require one; the dossier's Episode link had no matching Episode object. Added a dedicated person-first Cast narrative with Petty Crimes, created the structured MAFIA→BEACH Episode, and explicitly wired/required the narrative in character-page-data.ts. Built artifact inspected: characters/confident-kitten-50951/index.html (12,928 bytes) contains the new Cast heading, Petty Crimes, both receipt IDs and the two-round line; episodes/confident-kitten-mafia-beach-2021/index.html (11,978 bytes) exists and contains both receipt IDs and the Episode title. No image content was inferred; no pronouns, stable account-ID merge, MADE BY, CAPTURED BY or FEATURING credit was added. The displayed handle remains the displayed handle. GitHub Pages deploy log confirms preview=false and pages_build_version exactly matches reader commit.",
-    "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index.md#confident_kitten_50951"
+    "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index.md#confident_kitten_50951",
+    "runNumber": 318
   }
 ]
