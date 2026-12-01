@@ -4377,5 +4377,63 @@
     "wikiArtifactPath": "characters/ren/index.html",
     "wikiArtifactAudit": "pass: built HTML contains `Collective Moo braincell` and `breaststroke`",
     "notes": "MAIN reader paragraph is live at the exact verified production commit. WIKI adds the visible character read plus the structured Running Gag. No claim that UL invented shared-braincell humor or that the Moo line originated later wording."
+  },
+  {
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
+    "clearance": "PUBLIC",
+    "readerCommit": "20779f0107955ed2a375258a4cf324d3989de246",
+    "wikiReaderCommit": "20779f0107955ed2a375258a4cf324d3989de246",
+    "buildRunId": 46546745317,
+    "buildJobId": 142299374511,
+    "buildConclusion": "success",
+    "wikiPagesRun": 46546745372,
+    "wikiPagesBuildJob": 142299420349,
+    "wikiPagesDeployJob": 142299668078,
+    "wikiPagesReportJob": 142299827365,
+    "wikiPagesBuildVersion": "20779f0107955ed2a375258a4cf324d3989de246",
+    "wikiPagesArtifactId": 15438922316,
+    "wikiPagesArtifactDigest": "sha256:5d19ec89615b997f5ac2a57037ec330dcb31c4634b78b2468d448aba1400ddd0",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/gilli/",
+    "readerVerifiedAt": "2026-12-01T00:38:45Z",
+    "verifiedAt": "2026-12-01T00:38:45Z",
+    "id": "backroom-pass42-key-gilli-og-wall-shamer-cast-fold-run308",
+    "family": "BACKROOM",
+    "finding": "Gilli's direct reply to Key's February 24, 2022 Wall self-audit is now folded into her own person-first WIKI Cast narrative. It deepens her old-hand Wall reputation and the room's lived memory without creating a second event entry.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-42.md#Key — auditing his own Wall appearances",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-42.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-42.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-42.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-42.md"
+    ],
+    "source_receipt_ids": [
+      "946484073768054815",
+      "946563974328119307"
+    ],
+    "publicRoutes": [
+      "/characters/gilli/"
+    ],
+    "files": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/gilli.md"
+    ],
+    "wikiExistingReaderPaths": [
+      "src/data/character-biographies-key.ts",
+      "src/data/dossier-snapshots/gilli.md",
+      "src/data/integrator-episodes-wall-20260829.ts"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "wikiArtifactPath": "characters/gilli/index.html",
+    "wikiArtifactAudit": "pass: downloaded GitHub Pages artifact 15438922316; built characters/gilli/index.html contains `OG wall of shamer here uwu` and the new Petty Crimes/camera-roll paragraph.",
+    "notes": "MAIN already carries the direct Key/Gilli scene in Gilli's person-first biography. WIKI already had Key's self-audit in Key's Cast narrative, Gilli's structured dossier claim, and the existing Wall-history Episode; only Gilli's own Cast narrative was missing her side of the exchange. Folded it into the existing Petty Crimes/camera-roll passage. No duplicate Episode, no founder/first-poster claim, and no media inspection or visual attribution."
   }
 ]
