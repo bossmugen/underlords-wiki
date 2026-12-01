@@ -4,6 +4,7 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 import { grimleeNarrativeCharacterBios } from "./character-biographies-grimlee";
 import { doraNarrativeCharacterBios } from "./character-biographies-dora";
 import { ansunNarrativeCharacterBios } from "./character-biographies-ansun";
+import { hishiroNarrativeCharacterBios } from "./character-biographies-hishiro";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -19,6 +20,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...grimleeNarrativeCharacterBios,
   ...doraNarrativeCharacterBios,
   ...ansunNarrativeCharacterBios,
+  ...hishiroNarrativeCharacterBios,
 };
 
 const richScore = (path: string): number => {
