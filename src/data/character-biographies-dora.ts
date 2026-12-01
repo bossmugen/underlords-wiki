@@ -10,8 +10,8 @@ export const doraNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         period: "July 2021",
         title: "The visitor who came to play",
         paragraphs: [
-          "Anayss welcomes Dora in Lobby, learns she is from Forsaken, and points her to Photo Submissions. Dora does not stop at the door: she enters WALTZ and names KuroAren. On July 12, Lapis posts a separate WALTZ entry naming Dora as partner. Two captions, two choices, no need to turn the dance card into a romance plot.",
-          "Lapis's post draws ten Froggy_Blush reactions. The room is cheering the pairing as a contest moment; nobody needs to write a marriage certificate.",
+          "Anayss welcomes Dora in Lobby, learns she is from Forsaken, and points her to Photo Submissions. Dora does not stop at the door: she enters WALTZ and names KuroAren. On July 12, Lapis posts a separate WALTZ entry naming Dora as partner. Two captions, two choices, and the room immediately has opinions.",
+          "Lapis's post draws ten Froggy_Blush reactions. Lapis's post draws ten Froggy_Blush reactions. The room is not shy about cheering a good pairing.",
         ],
       },
       {
