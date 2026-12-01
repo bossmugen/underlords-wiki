@@ -6106,15 +6106,15 @@
     ],
     "clearance": "PUBLIC",
     "classification": "person_first_cast_narrative_repair",
-    "status": "pending_publication",
-    "wiki_reader_status": "pending_verification",
+    "status": "integrated_verified",
+    "wiki_reader_status": "integrated_verified",
     "main_reader_status": "existing_main_bio_verified_live_no_change",
     "main_live_commit": "81d8249097d01814203e2ff41189f1afb65ad44a",
     "main_production_run": 46654276390,
     "main_production_job": 142666451660,
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
-    "verified_at": null,
-    "notes": "MAIN already carries the person-first scene and its current production commit contains the exact reader text. WIKI structured dossier claims already exist; the missing layer was the visible Cast narrative. No new Episode is warranted. Keep the Oct. 30 underlying charge unidentified; do not infer real age or image content.",
+    "verified_at": "2026-12-01T13:30:49Z",
+    "notes": "MAIN already carries the person-first scene and its current production commit contains the exact reader text. WIKI structured dossier claims already exist; the missing layer was the visible Cast narrative. No new Episode is warranted. Keep the Oct. 30 underlying charge unidentified; do not infer real age or image content. Verified on WIKI commit 44169b0ea20505ebfb84ec852f39dd84bdc2a25b; build 46656917397/job 142675778515; Pages 46656916713 deploy 142676200955/report 142676365149; preview=false; artifact 15492840761 inspected.",
     "id": "backroom-pass21-snow-self-file-cast-run354",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-21.md#Snow preemptive self-shame exploit",
     "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#Snow preemptive self-shame exploit",
@@ -6133,6 +6133,26 @@
     ],
     "wikiReaderPathsChanged": [
       "src/data/character-biographies-snow.ts"
+    ],
+    "verified_reader_commit": "44169b0ea20505ebfb84ec852f39dd84bdc2a25b",
+    "verified_build_run_id": 46656917397,
+    "verified_build_job_id": 142675778515,
+    "verified_pages_run_id": 46656916713,
+    "verified_pages_deploy_job_id": 142676200955,
+    "verified_pages_report_job_id": 142676365149,
+    "verified_pages_build_version": "44169b0ea20505ebfb84ec852f39dd84bdc2a25b",
+    "verified_artifact_id": 15492840761,
+    "verified_artifact_digest": "sha256:4b35c54ccd5b3ee86d97feaa72b894ce52ed911c0139c6806a2de13363bf3017",
+    "verified_pages_preview": false,
+    "verified_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verified_output_checks": [
+      "Astro build, audit:site, and audit:built passed; 668 HTML files and 27,074 internal references.",
+      "Pages deploy reported success, preview=false, and exact Pages build version 44169b0ea20505ebfb84ec852f39dd84bdc2a25b.",
+      "Downloaded artifact 15492840761; characters/snow/index.html contains the Oct. 30 self-filing paragraph and Fountain-of-Youth mutation.",
+      "Downloaded artifact 15492840761; characters/ren/index.html contains the Fountain-of-Youth Petty Crimes callback."
+    ],
+    "verified_routes": [
+      "/characters/snow/"
     ]
   },
   {
@@ -6148,15 +6168,15 @@
     ],
     "clearance": "PUBLIC",
     "classification": "person_first_cast_narrative_repair",
-    "status": "pending_publication",
-    "wiki_reader_status": "pending_verification",
+    "status": "integrated_verified",
+    "wiki_reader_status": "integrated_verified",
     "main_reader_status": "existing_main_bio_verified_live_no_change",
     "main_live_commit": "81d8249097d01814203e2ff41189f1afb65ad44a",
     "main_production_run": 46654276390,
     "main_production_job": 142666451660,
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
-    "verified_at": null,
-    "notes": "MAIN already carries the person-first scene and its current production commit contains the exact reader text. WIKI structured dossier claims already exist; the missing layer was the visible Cast narrative. No new Episode is warranted. Keep the Oct. 30 underlying charge unidentified; do not infer real age or image content.",
+    "verified_at": "2026-12-01T13:30:49Z",
+    "notes": "MAIN already carries the person-first scene and its current production commit contains the exact reader text. WIKI structured dossier claims already exist; the missing layer was the visible Cast narrative. No new Episode is warranted. Keep the Oct. 30 underlying charge unidentified; do not infer real age or image content. Verified on WIKI commit 44169b0ea20505ebfb84ec852f39dd84bdc2a25b; build 46656917397/job 142675778515; Pages 46656916713 deploy 142676200955/report 142676365149; preview=false; artifact 15492840761 inspected.",
     "id": "backroom-pass21-snow-fountain-of-youth-cast-run354",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-21.md#Snow-old → Fountain-of-Youth mutation",
     "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#Snow-old → Fountain-of-Youth mutation",
@@ -6181,6 +6201,84 @@
     "wikiReaderPathsChanged": [
       "src/data/character-biographies-snow.ts",
       "src/data/character-biographies-ren.ts"
+    ],
+    "verified_reader_commit": "44169b0ea20505ebfb84ec852f39dd84bdc2a25b",
+    "verified_build_run_id": 46656917397,
+    "verified_build_job_id": 142675778515,
+    "verified_pages_run_id": 46656916713,
+    "verified_pages_deploy_job_id": 142676200955,
+    "verified_pages_report_job_id": 142676365149,
+    "verified_pages_build_version": "44169b0ea20505ebfb84ec852f39dd84bdc2a25b",
+    "verified_artifact_id": 15492840761,
+    "verified_artifact_digest": "sha256:4b35c54ccd5b3ee86d97feaa72b894ce52ed911c0139c6806a2de13363bf3017",
+    "verified_pages_preview": false,
+    "verified_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verified_output_checks": [
+      "Astro build, audit:site, and audit:built passed; 668 HTML files and 27,074 internal references.",
+      "Pages deploy reported success, preview=false, and exact Pages build version 44169b0ea20505ebfb84ec852f39dd84bdc2a25b.",
+      "Downloaded artifact 15492840761; characters/snow/index.html contains the Oct. 30 self-filing paragraph and Fountain-of-Youth mutation.",
+      "Downloaded artifact 15492840761; characters/ren/index.html contains the Fountain-of-Youth Petty Crimes callback."
+    ],
+    "verified_routes": [
+      "/characters/snow/",
+      "/characters/ren/"
     ]
+  },
+  {
+    "id": "backroom-pass21-watermelon-mustard-tofu-suzi-cast-fold-run354",
+    "family": "BACKROOM",
+    "status": "pending_publication",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-21.md#The Watermelon-Mustard Tribunal",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#The Watermelon-Mustard Tribunal",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-21.md"
+    ],
+    "source_receipt_ids": [
+      "860706792131264534",
+      "860707527230357514",
+      "860707042544320523",
+      "860707128837537853"
+    ],
+    "receipt_ids": [
+      "860706792131264534",
+      "860707527230357514",
+      "860707042544320523",
+      "860707128837537853"
+    ],
+    "finding": "Tofu's watermelon verdict and Suzi's defense of the fruit are now folded into their own person-first Cast narratives. Tofu skips the mustard question and prosecutes watermelon itself; Suzi supplies the viral-reference context and refuses the slander. This is food-opinion/person texture, not proof anyone ate the combination.",
+    "files": [
+      "src/data/character-biographies-tofu.ts",
+      "src/data/character-biographies-suzimasu.ts"
+    ],
+    "publicRoutes": [
+      "/characters/tofu/",
+      "/characters/suzimasu/"
+    ],
+    "mainReaderPathsChanged": [
+      "src/content/people/tofu.md",
+      "src/content/people/suzimasu.md"
+    ],
+    "main_reader_status": "existing_main_bio_verified_live_no_change",
+    "main_live_commit": "81d8249097d01814203e2ff41189f1afb65ad44a",
+    "main_production_run": 46654276390,
+    "main_production_job": 142666451660,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-tofu.ts",
+      "src/data/character-biographies-suzimasu.ts"
+    ],
+    "wikiExistingDossierPaths": [
+      "src/data/dossier-snapshots/tofu.md",
+      "src/data/dossier-snapshots/suzimasu.md"
+    ],
+    "wiki_reader_status": "pending_verification",
+    "classification": "person_first_cast_narrative_repair",
+    "clearance": "PUBLIC",
+    "notes": "MAIN already carries the food scene in both person pages. WIKI structured dossier claims already exist for Tofu and Suzi; the missing layer was their visible Cast narrative. Baby Lyssa's Cast scene and Ren's curiosity are already integrated; Woohyuk's sweet-water line is already in his WIKI dossier/Cast; Anthos' `he ATE` referent remains unresolved. No new Episode. Do not claim anyone ate watermelon with mustard; do not describe the uninspected Suzi video."
   }
 ]
