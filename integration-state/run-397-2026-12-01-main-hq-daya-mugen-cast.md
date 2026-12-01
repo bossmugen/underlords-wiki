@@ -1,0 +1,22 @@
+# Run397 — 2026-12-01 — Main HQ Daya/Mugen peer-rhythm Cast repair
+
+## Source and reconciliation
+- Miner branch: `archive-miner/main-hq-hourly`, HEAD `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; intake `archive-intake/main-hq-2022-2026-tail-20260819/`.
+- Candidate: `site-candidates-2026-08-26-2110.md#Daya describes the Mugen operating cycle`.
+- Receipts: Wall `1034897408489947157`, `1034897442522546276`, `1034897502824050749`, `1034897586622058556`; setup `1034889065868316742`; reply chain `1034897271290081411` → `1034897353708154921`.
+- The handoff describes Daya's peer caricature: Mugen has a quick outburst, goes quiet / naps, then comes back with another scream. Gilli's screenshot attachment `1034889065423708160` is POSTED BY Gilli and remains uninspected; no visual claim is made.
+- MAIN already folds this into `src/content/people/mugen.md` as a person-first scene. No MAIN prose was duplicated.
+- WIKI already had the structured claim in `src/data/dossier-snapshots/mugen.md`, but the visible Cast narrative omitted it. Added the peer read inside Mugen's existing 2021–2022 narrative section in `src/data/character-biographies-narrative.ts`. No new Episode, no second dossier claim, and no literal sleep-cycle assertion.
+
+## Publication and verification
+- WIKI reader commit: `4102fc3489801f7a9986f9ef1c44eb173cffd8ea`; new blob `f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4`.
+- Exact current WIKI main source was re-read and contains the new paragraph.
+- `get_commit_combined_status` returned no status checks for the reader commit at review time; PR workflow lookup also returned none. No build run ID, Pages deployment run, artifact, or exact production version is available. Local clone/build was blocked by GitHub DNS resolution failure. **Status remains pending_verification; do not claim deployed or integrated_verified.**
+- MAIN reader path unchanged; latest known MAIN production verification remains the prior exact-live-marker result. No new MAIN deployment is claimed.
+
+## Backlog and consumption
+- Main HQ file-level handoffs remain 14/47; August Reunion remains 25/27 central vs 26/27 in the branch note. Accepted A/B remainder remains unknown / not certified / not zero.
+- Run27 Persephone / SaraBunny / Seth and Run28 Momo Anansa / Fire Legacy are already represented; no duplicate copy was added.
+- MAIN HQ `last_consumed_sha` was already at its current HEAD; no cursor update. August cursor unchanged.
+- Additional anti-starvation review: `archive-miner/all-characters-hr-20260828` at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`. Read checkpoint first, then Run109 site-candidate and exhaustion handoffs. 100/100 non-Mugen quarries remain exhausted at the current source boundary; preserve the unresolved manifest 90 vs checkpoint/exhaustion 100 discrepancy. The merge-base baseline remains incomplete (1,209 commits ahead; compare capped at 300 changed files / 292 intake paths), so its `last_consumed_sha` stays null. No public mutation from this branch.
+- No miner branch was merged.
