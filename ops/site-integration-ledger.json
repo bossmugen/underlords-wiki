@@ -5973,7 +5973,7 @@
   },
   {
     "id": "backroom-pass21-ghoulie-watermelon-mustard-cast-fold-run351",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md#July 2, 2021 watermelon + mustard tribunal; findings-pass-21.md; receipts-pass-21.md",
     "receipts": [
       "860706777889112075",
@@ -5991,6 +5991,47 @@
     "files": [
       "src/data/character-biographies-baby-lyssa.ts",
       "src/data/dossier-snapshots/baby-lyssa.md"
-    ]
+    ],
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-21.md"
+    ],
+    "receipt_ids": [
+      "860706777889112075",
+      "860707042544320523",
+      "860707118825603082"
+    ],
+    "wiki_reader_status": "integrated_verified",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-baby-lyssa.ts",
+      "src/data/dossier-snapshots/baby-lyssa.md"
+    ],
+    "publicRoutes": [
+      "/characters/baby-lyssa/"
+    ],
+    "verified_at": "2026-12-01T13:07:30.382Z",
+    "verified_reader_commit": "f5022530c4cd1b8006e228c3cfebf1e8cd27f7ef",
+    "verified_build_run_id": 46652455546,
+    "verified_build_job_id": 142659960825,
+    "verified_pages_run_id": 46652456468,
+    "verified_pages_deploy_job_id": 142660245780,
+    "verified_pages_report_job_id": 142660437548,
+    "verified_pages_build_version": "a6b1a331c9225f73c3221f3777e0ea5520aafc54",
+    "verified_artifact_id": 15489904926,
+    "verified_artifact_digest": "sha256:8dcad20d3e7e8277cc18781b567ec8035c8d533224bae63906c604307159046b",
+    "verified_pages_preview": false,
+    "verified_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "verified_routes": [
+      "/characters/baby-lyssa/"
+    ],
+    "verified_output_checks": [
+      "Astro build, site graph audit, and built-output audit passed.",
+      "Pages deploy job reported preview=false and Pages build version matched a6b1a331c9225f73c3221f3777e0ea5520aafc54.",
+      "Downloaded Pages artifact 15489904926; characters/baby-lyssa/index.html contains the new watermelon-mustard / Google-search / colonizer-verdict paragraph."
+    ],
+    "notes": "undefined Verification: Astro build 46652455546/job 142659960825 succeeded; Pages run 46652456468 deploy job 142660245780 and report job 142660437548 succeeded, preview=false. Artifact 15489904926 (sha256:8dcad20d3e7e8277cc18781b567ec8035c8d533224bae63906c604307159046b) was unpacked and characters/baby-lyssa/index.html checked for the exact new paragraph. Three existing orphan-page warnings (Cen, Key, Torr) remain non-blocking; no audit errors."
   }
 ]

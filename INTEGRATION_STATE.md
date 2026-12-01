@@ -3841,22 +3841,22 @@ The miner branch HEAD equals its consumed SHA; no cursor was advanced. Do not ma
 - Consumption: BACKROOM and All Characters HR remain null-cursor/overdue; Club-Only 2021–2026 remains at its already-consumed HEAD e45fb11c9239e236231bb65645dfd0285bc0078b. No miner branch merged or cherry-picked.
 
 
-## Run351 — BACKROOM Pass21 Ghoulie watermelon-mustard Cast repair (pending verification)
+## Run351 — BACKROOM Pass21 Ghoulie watermelon-mustard Cast repair (verified)
 
 - **Source branch:** `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Root `checkpoint.md` was read first; Pass61 checkpoint/site-candidates/findings/receipts were rechecked, then Pass21 candidate, findings, and receipts were reconciled.
 - **Exact candidate:** `site-candidates-pass-21.md#July 2, 2021 watermelon + mustard tribunal`; `findings-pass-21.md`; `receipts-pass-21.md`. Ghoulie receipts: `860706777889112075`, `860707042544320523`, `860707118825603082`.
 - **MAIN:** `src/content/people/baby-lyssa.md` already contains Ghoulie's specific reaction in Petty Crimes. Its current master blob `bc1654c82ed2604c0368b695bd7122719b1ccd3a` matches the same path at verified live reader commit `95c79967d02edb53934a8936226c8d9faa3b4d20`; Cloudflare production run **46639768103**, job **142615554202**, previously confirmed the exact live marker. No duplicate MAIN paragraph was added.
 - **WIKI reader change:** `src/data/character-biographies-baby-lyssa.ts` now folds the Google-search / `colonizer shit` reaction into the existing **Petty Crimes** section. `src/data/dossier-snapshots/baby-lyssa.md` gains the structured July 2 claim and receipt references. The existing Tofu Cast mention and Woohyuk dossier wording remain distinct; no new Episode was created.
-- **Verification:** pending current-main Astro build, Pages deployment, and built-output inspection. WIKI ledger candidate `backroom-pass21-ghoulie-watermelon-mustard-cast-fold-run351` is `pending_verification` until those checks succeed.
+- **Verification:** success. Schema-repair commit `a6b1a331c9225f73c3221f3777e0ea5520aafc54` passed Astro build **46652455546** / job **142659960825** and Pages **46652456468** (deploy job **142660245780**, report job **142660437548**), with `preview=false`; Pages build version exactly matched the commit. Artifact **15489904926** (`sha256:8dcad20d3e7e8277cc18781b567ec8035c8d533224bae63906c604307159046b`) was inspected; `characters/baby-lyssa/index.html` contains the new paragraph. WIKI ledger candidate is now `integrated_verified`.
 - **Dedupe / safety:** the unidentified `he` in Anthos's setup line remains unresolved; no claim that Ghoulie or another UL member ate watermelon with mustard. No image contents, creator, capturer, featured-person, or formal role claim is inferred.
 - **Anti-starvation:** `archive-miner/whiskey-longitudinal-hourly` at HEAD `590142954991a8ee352a6451942e40cf1d546275` was checkpoint-reviewed first, then its cumulative findings/site candidates/rabbit holes and the latest Aug. 30 checkpoint delta. Its null-baseline review remains incomplete; no public change or consumed SHA advance.
 - **BACKROOM remains open:** 57/60 file-level handoffs remain dispositioned; three exact-media holds remain (Cen NightLife/SCARY, Celeana trigger image, Tae roach-casualty screenshot). Separate Pass36/40 visual holds, unavailable `6 war room.zip`, and restricted Officers Only material remain blocked/withheld. Accepted A/B remainder remains unknown/not certified/not zero. `last_consumed_sha` remains null.
 - No miner branch was merged or cherry-picked.
 
 
-### Run351 WIKI build failure and schema repair
+### Run351 WIKI build failure and schema repair — resolved
 
 - The first WIKI build on the preceding `7e04fcffe4408a878ce255f34b21873df18f83e1` commit already failed in `npm run audit:site`: four pre-existing ledger rows lacked the required `files` array. The Astro compilation step itself passed, but the audit exited 1, so no Pages artifact was uploaded.
 - The Run351 reader commit `f5022530c4cd1b8006e228c3cfebf1e8cd27f7ef` then inherited those four errors and added a fifth because the new Ghoulie row used `reader_paths` without the audit-required `files` key.
 - Repair: added explicit empty `files: []` arrays to the four no-WIKI-reader-change / source-blocked rows, and exact Cast/dossier paths to the Ghoulie row. No source-blocked media was reclassified or exposed.
-- Current verification remains pending a fresh Astro + audit + Pages run on the schema-repair commit. The candidate stays `pending_verification` until that succeeds.
+- The schema-repair commit passed the fresh Astro build, `audit:site`, `audit:built`, and Pages deployment. Four no-WIKI-reader-change/source-blocked rows now have explicit empty `files` arrays; the Ghoulie row lists its exact reader paths. The three pre-existing orphan-page warnings (Cen, Key, Torr) remain non-blocking.
