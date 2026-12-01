@@ -32,31 +32,31 @@ export const photoQuietProfilesNarrative: Record<string, CharacterNarrative> = {
         title: "WHEN SOMEONE SAYS JAIL, LILLY OFFERS COMPANY",
         paragraphs: [
           "Shiki says he can go to jail chat. Lilly answers, ill join you in jail bb. Shiki closes with jail ok. No hearing is required. Shiki names a destination; Lilly's first contribution is that he will not have to go alone.",
-          "The Wall's reaction tray gives Lilly another compact social language. On one December exhibit, nineteen distinct pout variants have exactly two resolved reactors: Rooks and Lilly. The duet works without either person needing to type a sentence; both people know the vocabulary."
+          "The Wall's reaction tray gives Lilly another compact social language. On one December exhibit, nineteen different pout variants turn into a duet between Rooks and Lilly. Neither needs to type a sentence; both know the vocabulary."
         ]
       },
       {
         title: "PETTY CRIMES",
         paragraphs: [
           "Snow's two-L spelling ruling; the OOP response to a Wall attachment; a full-volume I LOVE YOU after Ren's shout; volunteering for jail company; and nineteen separate ways to pout at one exhibit.",
-          "Effie later says Lilly asked for a garlic-eggplant recipe. Effie describes scaling a family recipe, tasting it, checking the result with her father, and sending Lilly a Google Doc. The exchange leaves Lilly with a very ordinary and excellent place in the room's food logistics: somebody worth sending the recipe to."
+          "A garlic-eggplant recipe makes its way into Lilly's orbit: Effie scales a family recipe, tastes it, checks the result with her father, and sends Lilly a Google Doc. It is a very ordinary and excellent place in the room's food logistics: somebody worth sending the recipe to."
         ]
       }
     ],
     closing: [
-      "Lilly's social style is participation by quick response. She does not need to be the person running the room, and she does not wait for a formal invitation to join the joke. If the room is worrying, she can be part of the worry; if it is going to jail, she can come along; if the receipt pile is moving without her, she will find it."
+      "Lilly's social style is participation by quick response. She does not need to be the person running the room, and she does not wait for a formal invitation to join the joke. If the room is worrying, she can be part of the worry; if it is going to jail, she can come along; if the conversation is moving without her, she will find it."
     ]
   },
   ten: {
     intro: [
-      "Ten has a talent for catching whatever language the room offers and returning it before the bit cools down. A bark gets a bark back. A screenshot embarrassment becomes a legacy plan. A request for Tumbleweed paperwork gets head empty rn and a preference for Anthos apprenticeship like in the game. The recurring trait is not a specific joke; it is how quickly Ten can make somebody else's premise feel like his own.",
+      "Ten has a talent for catching whatever language the room offers and returning it before the bit cools down. A bark gets a bark back. A screenshot embarrassment becomes a legacy plan. A request for Tumbleweed paperwork gets head empty rn and a preference for Anthos apprenticeship like in the game. What keeps recurring is how quickly Ten makes somebody else's premise feel like his own.",
       "Ten's character lives in the response: self-deprecating without going quiet, happy to borrow a role or a phrase, and willing to turn a screenshot into a family estate plan if the room is going to keep saving them anyway."
     ],
     sections: [
       {
         title: "THE LOBBY GOT A BARK; THE ROOM BARKED BACK",
         paragraphs: [
-          "Ten's August 2020 Lobby entrance begins with *barks*. Gilli answers HI BB and handles the welcome; Mugen supplies Woof; Anayss adds the conventional Welcome!! Gilli later sends Ten @Ten! owO, and Ten returns owo; almost immediately. Gilli uses that register with other people too, so this is not a secret Ten/Gilli dialect. The useful part is Ten's ease with the room's offered language.",
+          "Ten's August 2020 Lobby entrance begins with *barks*. Gilli answers HI BB and handles the welcome; Mugen supplies Woof; Anayss adds the conventional Welcome!! Gilli later sends Ten @Ten! owO, and Ten returns owo; almost immediately. Ten catches the offered language and settles into the room's rhythm.",
           "Ten catches the offered language immediately. Somebody throws a sound across the Lobby, and Ten is already answering in kind."
         ]
       },
