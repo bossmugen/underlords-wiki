@@ -69,6 +69,13 @@ export const celeNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        title: "THE WALL GOT THE SCREAMS; PHOTOSHOOT GOT THE ENTRIES",
+        paragraphs: [
+          "Cele's creative side was quieter than her Wall defense department, but it kept turning up. Under the Celeana name, she submitted Photoshoot entries from February through October 2021 — February, March, April, May, twice in June, then October. She was not a one-round cameo. The entries kept arriving while the rest of UL was busy turning every theme into a municipal emergency.",
+          "Her June 18 STALKER caption is the one that gives the habit a voice: `just the daily tree climbing to spy on ppl✨👅✨`. The word `daily` makes the whole operation sound like a normal errand; the sparkles and tongue-face are doing their best to make tree-based surveillance look cute. She could yell `GOODBYE` when the Wall turned toward her, but she also knew how to keep quietly contributing when the room handed her a creative premise. Same person, different department."
+        ]
+      },
+      {
         title: "PETTY CRIMES",
         paragraphs: [
           "Cele once discovers the salt emoji and reacts like Discord has handed her classified technology. She announces the discovery in all caps and then immediately sends 🧂 by itself, which is exactly what one should do when entrusted with this level of power.",
