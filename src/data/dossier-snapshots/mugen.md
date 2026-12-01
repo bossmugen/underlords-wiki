@@ -280,6 +280,14 @@ claims:
         href: "/channels/whiskey-room"
     note: "The exact Sye wording is preserved, including its typo. The true appointment chronology remains unresolved in this exchange; use dated primary role evidence and user-confirmed canon."
 
+  - text: "On July 28, 2021, after Snow joked about Staff knowledge of pasties and their `applicationly use`, Mugen said others had not needed an `entrance exam` but that it was standard knowledge among Staff; Anayss immediately replied that it was giving her Kahoot ideas."
+    evidence: "archive-confirmed"
+    date: "2021-07-28"
+    sources:
+      - label: "Wall · 2021-07-28 · 869942657189814292 / 869944680626925639 / 869945430484607056"
+        href: "/channels/wall"
+    note: "The entrance exam is joke-language, not a formal admissions or training process. The exact referent of `that` remains contextual."
+
 relatedPeople:
   - "dean"
   - "key"
