@@ -90,6 +90,14 @@ claims:
       - label: "Slice of Life recovered transcript"
         href: "/channels/slice"
     note: "Exact message-level join: message 767373330797166623 → IMG_CITY_EDIT07-880202ab7865cc73.jpg + IMG_CITY_EDIT13-6546df7c16269164.jpg. Posted-by is proven; captured-by / made-by and exact location are not inferred."
+  - text: "On September 18, 2020, Hishiro compared the live Anthos identity confusion to Among Us: `just like the game among us, there's 3 impostors and the real one :Hehe:`."
+    evidence: "archive-confirmed"
+    date: "2020-09-18"
+    sources:
+      - label: "Club-Only · 2020-09-18 · Hishiro 756684806993084477 / Ren 756685135419670528 / Hishiro 756685601285341274"
+        href: "/archive/club-only"
+    note: "Hishiro does not name the three impostors; do not assign them to Ansun, Ren, or Gabu from this line."
+
 antiFanon:
   - "Do not infer Officer rank from Hishiro's visibility, usefulness, or activity. Her primary Biodata shelf is Staff."
   - "The archive mentions Hishiro's students, but the surviving material does not establish a complete teaching role, institution, duration, or formal title."
