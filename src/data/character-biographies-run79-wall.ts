@@ -72,25 +72,14 @@ const ghosttPorpcornSection: NarrativeSection = {
   ]
 };
 
-const gabuPettyCrimesSection: NarrativeSection = {
-  period: "Petty Crimes",
-  title: "Petty Crimes",
-  paragraphs: [
-    "Clothing policy, revised in public. On September 6, 2021, Gabu starts with `This is why I'm not naked anymoreeee`, then cancels the policy in the same breath: `everyone wants my nipples cold lol so imma strip`. Rich answers `Go for this is strip club`; a few minutes later Gabu adds `:bunpoledance:`. She writes the announcement, supplies its exception, and keeps the bit moving herself."
-  ],
-};
-
 export const run79WallNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   gabu: {
     ...gabuBase,
-    sections: [
-      ...insertBeforeTitle(
-        gabuBase.sections,
-        "Becoming part of the machinery",
-        gabuReceiptSection,
-      ),
-      gabuPettyCrimesSection,
-    ],
+    sections: insertBeforeTitle(
+      gabuBase.sections,
+      "Becoming part of the machinery",
+      gabuReceiptSection,
+    ),
   },
   anthos: {
     ...anthosBase,
