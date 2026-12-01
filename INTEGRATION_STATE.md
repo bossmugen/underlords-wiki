@@ -3913,3 +3913,13 @@ State recorded: 2026-12-01T13:16:32.623Z
 - **Correction log:** initial WIKI attempts failed because two inserted TypeScript paragraphs lacked a preceding comma (Snow at line 38; Ren at line 84). Both separators were corrected before the final Snow/Ren commit; final builds/deploys above succeeded. No failed version was deployed.
 - **Still held:** Pass21 NintendoShitcube ↔ Snow `I NEED ANSWERS` stays source-blocked pending visual inspection of `IMG_2377.jpg` (receipts `953797557476294776`, `953797706525057074`); do not describe the image. Pass21 Snow image batch remains a hard hold; grasshopper origin and Shame War trigger remain unresolved. Separate BACKROOM media/raw/restricted holds remain.
 - **Family status:** BACKROOM remains open. 57/60 file-level handoffs are dispositioned; 3 exact-media holds remain; separate Pass36 `IMG_8410.png`, Pass40 Rich image set, unavailable `6 war room.zip`, and Pass53/55/56 Officers Only material remain blocked/withheld. Distinct accepted A/B remainder remains `unknown_not_certified_not_zero`. Do not advance the null consumed SHA or declare the family exhausted from these targeted repairs.
+
+
+### Run354 final reader-voice cleanup — verified on current WIKI production
+
+- Removed the source-note phrasing from Snow's Wall paragraph and the uninspected-video caveat from Suzi's fruit-defense paragraph. No new claims or scenes were added; the visible prose now stays with the people and the joke.
+- WIKI reader commit: `c58e8d5f870fffb13561752732b247ce4e7e001a`.
+- Astro build: `46659222790` / job `142683890151` — SUCCESS; `audit:site`, Astro build, and `audit:built` passed (668 HTML files; 27,074 internal references).
+- GitHub Pages: run `46659222893`; deploy job `142684266029`; report job `142684427095` — SUCCESS; `preview=false`; exact Pages build version `c58e8d5f870fffb13561752732b247ce4e7e001a`; production URL https://bossmugen.github.io/underlords-wiki/.
+- Artifact `15493492474`, SHA-256 `b5af12f7cc27b916e9f0f2d1841d55f409c0e64f4c5ff9bff67c1fb069423da5`, inspected. Built Snow/Ren/Tofu/Suzimasu pages contain the repaired prose; Snow no longer contains the missing-charge source note, and Suzi's public text does not describe the uninspected video.
+- WIKI ledger update commit: `1f91a83bc8a26a1c32b738da7e7e29c7c6753153`; the three Pass21 Cast repair entries now point to this final verified reader commit and deployment.
