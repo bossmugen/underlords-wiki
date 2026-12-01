@@ -8310,6 +8310,30 @@
     ],
     "verifiedAt": "2026-12-01T19:46:22Z",
     "familyRemainsOpen": true,
-    "note": "MAIN already carries the scene in Shiki's person-first biography, and its source blob matches the current live production commit. The WIKI dossier already had the structured claim, but the active Cast narrative did not. Folded the scene into Shiki's existing conditional/refusal story and added `shiki` to `narrativeRequired`. No new Episode, Running Gag, Gallery item, media description, or creator credit. The party-team line is kept as chronological proximity rather than a direct reply to the bot dogpile. Main HQ remains open: 14/47 file-level handoffs remain, distinct accepted A/B remainder is unknown_not_certified_not_zero, and source/media holds are not cleared."
+    "note": "MAIN already carries the scene in Shiki's person-first biography, and its source blob matches the current live production commit. The WIKI dossier already had the structured claim, but the active Cast narrative did not. Folded the scene into Shiki's existing conditional/refusal story and added `shiki` to `narrativeRequired`. No new Episode, Running Gag, Gallery item, media description, or creator credit. The party-team line is kept as chronological proximity rather than a direct reply to the bot dogpile. Main HQ remains open: 14/47 file-level handoffs remain, distinct accepted A/B remainder is unknown_not_certified_not_zero, and source/media holds are not cleared.",
+    "mainCurrentProductionCommit": "98e4da4ba46648184296aced791f0a68a99e1618",
+    "mainCurrentProductionRun": 46731424238,
+    "mainCurrentProductionJob": 142943527689,
+    "mainCurrentProductionUrl": "https://07bb1a1e.underlords.pages.dev",
+    "mainCurrentProductionVerifiedAt": "2026-12-01T19:54:10.284Z",
+    "mainCurrentProductionStatus": "success_exact_live_marker",
+    "mainRouteCorrectionCommit": "98e4da4ba46648184296aced791f0a68a99e1618",
+    "mainRouteCorrectionId": "backroom-pass22-celeana-photoshoot-cast-fold-run377",
+    "mainRouteCorrection": "Removed WIKI-only /characters/cele/ from MAIN publicDestinations; the WIKI route remains owned by the WIKI ledger.",
+    "mainBuildSummary": {
+      "pages": 306,
+      "htmlPages": 307,
+      "internalHrefs": 10549,
+      "publicPersonMarkdownBodies": 132,
+      "verificationScripts": [
+        "verify:dist:core",
+        "verify:dist:illien",
+        "verify:dist:public-person-files",
+        "verify:dist:club-only",
+        "verify:dist:links",
+        "verify:dist:archive-images",
+        "verify:dist:historical-reader-debts"
+      ]
+    }
   }
 ]

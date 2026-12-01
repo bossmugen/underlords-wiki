@@ -39,3 +39,11 @@
 - Main HQ: 14/47 file-level handoffs remain; distinct accepted A/B remainder is not certified zero. Continue one candidate at a time; keep exact media and unresolved-parent/identity holds blocked.
 - August Reunion: keep the family open until every accepted A/B candidate has a concrete disposition and every source-only hold is either cleared by approved accessible media or explicitly source-blocked.
 - All Characters HR: six null-cursor branches remain globally pending; this branch is one of them and is still overdue for a full baseline review.
+
+
+## MAIN final verification — Run390
+
+- MAIN publishing commit `98e4da4ba46648184296aced791f0a68a99e1618` is live. Production run `46731424238`, job `142943527689`, completed successfully; Cloudflare's live production marker matched the exact Git commit. Deployment URL: `https://07bb1a1e.underlords.pages.dev`.
+- Build verified 306 pages, 307 generated HTML pages, 10,549 internal hrefs, and 132 public person Markdown bodies. Core stories, Illien, Club-Only, archive images, and historical reader-debt checks passed.
+- The prior Main failure (run `46728838935`) was fixed in `98e4da4`: WIKI-only `/characters/cele/` was removed from the MAIN Cele ledger row; MAIN retains `/people/celeana/` and WIKI owns `/characters/cele/`.
+- Shiki's MAIN reader text was already live at content commit `304a0d187e3f82785049c05e00705c8b0cbc1b1d`; the later `98e4da4` deployment includes the verified cross-surface ledger correction without duplicating prose.
