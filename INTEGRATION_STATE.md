@@ -3886,3 +3886,15 @@ The miner branch HEAD equals its consumed SHA; no cursor was advanced. Do not ma
 - **Accounting:** Main HQ remains 15/47 file-level handoffs; August remains 25/27 central inventory versus 26/27 branch-note. Both assigned miner HEADs still equal their consumed SHAs; no cursor advance. Neither family is closed.
 
 State recorded: 2026-12-01T13:16:32.623Z
+
+
+## Run353 — 2026-12-01 — Syv's missing Cast story (reader commit pending verification)
+
+- **Assigned Photo source:** `archive-miner-photo-submissions-2021`, HEAD `d45d441feca0110e9495f49b13df9666982bb45c`; checkpoint read first, then the exact candidate `site-candidate-2026-08-25-1345-syv-scary-darkness.md` and current MAIN/WIKI reader owners.
+- **Receipts:** BEACH `850889189578768415`; SCARY `900109479109095494`; SCARY opening `900068070364684408`. The entry is POSTED BY Syv; its caption is SAID BY Syv. The pictures remain undescribed; no MADE BY, CAPTURED BY, or FEATURING credit is added.
+- **Gap found:** MAIN `src/content/people/syv.md` already carries the person-first Beach→Scary story. WIKI `src/data/dossier-snapshots/syv.md` and the existing Episode `sarabunny-beach-syveon-scary-2021` already contain the structured scene. However, the visible Cast route `/characters/syv/` still resolved to the generic VIP helper biography: Syv had no dedicated narrative module and was absent from `narrativeRequired`. Earlier checks verified the dossier/Episode, not the rendered Cast story.
+- **WIKI reader files changed:** `src/data/character-biographies-syv.ts` (new person-first Cast story); `src/data/character-biographies-all.ts` (register the finished narrative); `src/data/character-page-data.ts` (explicit route override and required-narrative guard).
+- **No new Episode:** reuse `sarabunny-beach-syveon-scary-2021`. No duplicate dossier claim, no MAIN copy, and no image description.
+- **Verification:** pending this reader commit's Astro build, Pages deployment, exact Pages build-version check, and built HTML inspection. Do not mark integrated until all pass.
+- **Anti-starvation:** `archive-miner/all-characters-hr-20260828` checkpoint and Run109 findings/receipts/rabbit-holes/site-candidates/exhaustion ledger were reviewed. Eos/Ansun remain exhausted at the current boundary; HamitteY/Jas do not reopen. Preserve the manifest 90 vs checkpoint/exhaustion 100 conflict; merge-base baseline remains incomplete, so its consumed SHA stays null.
+- **Photo family:** still open; 28/28 named files and 34/34 headings remain dispositioned, 2 aggregate handoffs remain open, accepted A/B remainder unknown/not certified/not zero. No Photo consumed-SHA advance.

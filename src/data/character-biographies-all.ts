@@ -65,6 +65,7 @@ import * as shiyaxModule from "./character-biographies-shiyax";
 import * as snowModule from "./character-biographies-snow";
 import * as suzimasuModule from "./character-biographies-suzimasu";
 import * as syeModule from "./character-biographies-sye";
+import * as syvModule from "./character-biographies-syv";
 import * as tenModule from "./character-biographies-ten";
 import * as tofuModule from "./character-biographies-tofu";
 import * as tonyTonyChopperModule from "./character-biographies-tonytonychopper";
@@ -145,7 +146,7 @@ const finishedNarrativeModules = [
   hyalunaModule, illienModule, kaedeModule, keyModule, kiroModule, lanModule, lillyModule, lillyRun1306Module, miaModule, miihiModule,
   momoModule, moonModule, mugenModule, nelphModule, nemoModule, newModule, nhouModule, nobuModule,
   noetherModule, nuienModule, oyasumiModule, pandaModule, qinMuModule, plateletModule, renModule, rithaModule,
-  rooksModule, rummyModule, richModule, scarModule, shikiModule, shiyaxModule, snowModule, suzimasuModule, syeModule,
+  rooksModule, rummyModule, richModule, scarModule, shikiModule, shiyaxModule, snowModule, suzimasuModule, syeModule, syvModule,
   tenModule, tofuModule, tonyTonyChopperModule, xephyModule, yassrModule, yelikModule, yumiModule, zeppModule, zyrcantModule,
   run40Module,
   tofu1602Module,
