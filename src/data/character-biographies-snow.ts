@@ -55,7 +55,6 @@ export const snowNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-      {
         period: "2022–2023",
         title: "The old-man allegation becomes a role he performs back — without losing the technical self-correction",
         paragraphs: [
