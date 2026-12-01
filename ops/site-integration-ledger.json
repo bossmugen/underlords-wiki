@@ -774,9 +774,9 @@
     "wiki_pages_deploy_job": 141396731960,
     "wiki_pages_build_version": "d805d2441c392e35bad2958561b3abb927e7de51",
     "canonicalization_repair": {
-      "status": "pending_verification",
+      "status": "integrated_verified",
       "main_commit": "caef522fe8834be083ad4db7607feff093e1b64e",
-      "wiki_commit": "98c7aaafba10a7f8e37ac25e2ebd7bafae13e530",
+      "wiki_commit": "f02c46cc167d46c5e8cd0d8806ff483c93b0627f",
       "changes": [
         "Cen is the 2021 display name for the existing canonical Ceen Staff entry, joined by stable Discord ID 786342670695661599; it is not a second cast member.",
         "MAIN removed the duplicate content record and retained /people/cen as a redirect to /people/ceen; Gabu's narrative now uses Ceen outside the preserved direct quote.",
@@ -786,7 +786,30 @@
       "media_attachment_ids": [
         "896927530269966366",
         "900473087735234560"
-      ]
+      ],
+      "main_workflow_run": 46581117823,
+      "main_workflow_job": 142415634398,
+      "main_live_verification": "success_exact_live_marker",
+      "main_live_url": "https://underlords.pages.dev/",
+      "wiki_build_run": 46581452892,
+      "wiki_build_job": 142416192196,
+      "wiki_build_status": "success",
+      "wiki_pages_run": 46581452906,
+      "wiki_pages_build_job": 142416767765,
+      "wiki_pages_deploy_job": 142416967861,
+      "wiki_pages_report_job": 142417056684,
+      "wiki_pages_build_version": "f02c46cc167d46c5e8cd0d8806ff483c93b0627f",
+      "wiki_pages_artifact_id": 15455177198,
+      "wiki_pages_preview": false,
+      "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+      "verified_at": "2026-12-01T05:14:52Z",
+      "failed_attempt": {
+        "commit": "98c7aaafba10a7f8e37ac25e2ebd7bafae13e530",
+        "build_run": 46581284493,
+        "build_job": 142416192196,
+        "error": "audit:site found stale ledger path src/data/dossier-snapshots/cen.md after the Ceen consolidation; the current ops ledger points to ceen.md."
+      },
+      "notes": "The Ceen consolidation is verified on both surfaces. WIKI commit 98c7aa failed only the site-graph ledger check because the old Cen dossier path remained in the ledger; the subsequent f02c46c metadata repair points to the canonical ceen.md dossier. Current WIKI build and Pages deploy succeeded, preview=false, with exact pages_build_version matching the main head. The /characters/cen route remains an intentional redirect to /characters/ceen. NightLife/Scary media remain uninspected and source-blocked."
     }
   },
   {

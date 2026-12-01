@@ -3528,3 +3528,12 @@ The Baby Lyssa Wall-competition material was already present on both surfaces an
 - Both aggregate handoffs remain open: `site-candidates.md` and `site-candidates-hourly.md`. Distinct accepted A/B remainder remains unknown / not certified / not zero. This Cast repair does not exhaust the family and does not advance the Photo consumed SHA.
 - Remaining holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - The exact original media for Confident Kitten remains source-blocked even though its text-safe two-round Cast/Episode treatment is integrated. Other publication families remain assigned to their respective integrators.
+
+
+## Run328 — Ceen canonicalization verification repair (2026-12-01T05:16:00Z)
+
+- WIKI main at `f02c46cc167d46c5e8cd0d8806ff483c93b0627f` now passes the full build and Pages deployment. The earlier `98c7aaafba10a7f8e37ac25e2ebd7bafae13e530` build failed only because the integration ledger still referenced deleted `src/data/dossier-snapshots/cen.md`; the current ledger correctly points to `src/data/dossier-snapshots/ceen.md`.
+- WIKI build `46581452892` / job `142416192196`: success. Pages run `46581452906`: build `142416767765`, deploy `142416967861`, report `142417056684`: success; `preview=false`, `pages_build_version=f02c46cc167d46c5e8cd0d8806ff483c93b0627f`, artifact `15455177198`, live URL `https://bossmugen.github.io/underlords-wiki/`.
+- MAIN Ceen canonicalization commit `caef522fe8834be083ad4db7607feff093e1b64e` passed production build/deploy run `46581117823` / job `142415634398`; Cloudflare confirmed the exact live marker.
+- `/characters/cen/` remains an intentional redirect to `/characters/ceen/`. The NightLife/Scary attachments remain source-blocked and were not described. No WIKI reader-content edit was made in this repair.
+- August Run13 Tumbleweed resurfacing is already present in WIKI Episode `tumbleweed-family-tree-returns-2026` and Rummy's dossier/Cast; no duplicate WIKI paragraph or Episode is needed.
