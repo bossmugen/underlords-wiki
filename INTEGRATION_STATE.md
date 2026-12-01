@@ -3428,3 +3428,54 @@ The Run317 WIKI verification line above has been corrected: the exact build/depl
 ### Surface split
 - MAIN reader prose was already present for all three scenes; no duplicate MAIN biography paragraphs were added.
 - WIKI repaired the visible Cast narratives only. The structured dossier claims already existed; no duplicate Episodes or identical MAIN prose were created.
+
+
+## Run327 — Main HQ 05:45 Snow/Gabu Cast completion (2026-12-01T04:54:29.157Z)
+
+### Branch census and review
+
+- Full main-site branch census: **138 repository branches; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 missing identities, 0 newly discovered, 0 advanced heads**. Every active miner ref was resolved directly and compared with `last_seen_sha`; no miner branch was merged.
+- Assigned publication branches reviewed directly at their current heads:
+  - `archive-miner/main-hq-hourly` — `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c` (consumed head unchanged)
+  - `archive-miner/aug-2026-living-ensemble-hourly` — `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b` (consumed head unchanged)
+  - `archive-miner/club-only-2021-2026-hourly` — `e45fb11c9239e236231bb65645dfd0285bc0078b` (checkpoint/findings/receipts/rabbit-holes/site-candidates reread; no delta)
+  - `archive-miner-clubonly-2020-hourly` — `ed66714f8d2c18f23bbb2b951bf305f0fa913f21` (checkpoint/site candidates and latest handoff reread; no delta)
+  - `archive-miner/daycare-2020-2026-hourly` — `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c` (checkpoint-first partial anti-starvation review; baseline remains null; delegated to its owner)
+- Nine branches remain `review_overdue`: `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`, and `archive-miner-photo-submissions-2021`. Eleven delegated publication branches remain with their separate owners.
+
+### Reader repair
+
+Source handoff reviewed directly on `archive-miner/main-hq-hourly`:
+
+- `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0545.md`
+- `archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-0545.md`
+- `archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-0545.md`
+
+**WIKI Cast paths changed:**
+
+- `src/data/character-biographies-snow.ts` — folded the October 16, 2020 Wall-bait exchange into Snow's person-first account: he deliberately gives Sycee/Kuki/Anayss material to post, notices the people waiting for him, and feeds the joke rather than merely being caught by it.
+- `src/data/character-biographies-narrative.ts` — folded Gabu's October 26, 2020 Alabama/Tumbleweed reassurance to Rooks into her lived social style: the `uwu dw look at me anthos and ansun` answer, with no literal family or romance inference.
+
+Receipt IDs:
+- Snow: `766861274872545300`, `766861682391252992`, `766861777865932812`, `766862398890967050`, `766862463697420308`
+- Gabu: `770333362899386418`, `770335186407260203`
+- Baby Lyssa subcandidate: `824501922379595786`, `824502021343150101`, `824502070425026570`, `824502085885755412`, `824502141905010718`, `824503689170780221`
+
+The Baby Lyssa Wall-competition material was already present on both surfaces and was treated as duplicate/corroboration. Snow's existing WIKI structured Episode (`snow-self-files-wall-shame-2020-2021`) and dossier claim were retained; no duplicate Episode or claim was created. The WIKI ledger's existing Snow receipt-family row was extended with the Main HQ corroborating handoff and the new Cast path. A separate Gabu Cast ledger row was added. WIKI ledger commit: `612b788b481e517a5660f68e2f9cbb3b46011df8`; entry count: 92.
+
+### Verification
+
+- WIKI reader commit: `d398ee752c305ddacf17646ee4d49439d95f95fc`
+- Astro build: run `46578086523`, job `142405510309` — success
+- GitHub Pages: run `46578086412`; build job `142405570772`, deploy job `142405780504`, report job `142405867716` — success, `preview=false`, `pages_build_version=d398ee752c305ddacf17646ee4d49439d95f95fc`
+- Built artifact: `15454155558`, SHA-256 `8e2a99905ba8512e26b0f12617200fdca6973773d5ca0de3ea051985d004029b`. Inspected `characters/snow/index.html` and `characters/gabu/index.html`; both new paragraphs are present.
+- MAIN reader content did not change. Current MAIN master/live reader commit: `5809fd99dd2074462306078c4c984918a255c602`; production run `46578425467`, job `142406640005` — success. No Cloudflare deployment was requested by this WIKI-only reader repair.
+
+### Cross-surface disposition and remaining debt
+
+- MAIN `src/content/people/gabu.md` and `src/content/records-tropes.json` already carry the Alabama/Tumbleweed scene. MAIN `src/content/people/snow.md` contains a draft narrative but remains `publication: review`; it was **not** promoted. This repair is intentionally WIKI-only for Snow.
+- Main HQ file-level handoffs: **8/47 remain** after dispositioning the 2026-08-26 05:45 handoff. Accepted A/B remainder remains `unknown_not_certified_not_zero`; the family is not exhausted.
+- August Reunion: preserve the **25/27 central vs 26/27 branch-note** discrepancy. The Mugen slide visual and Gilli media remain source-blocked pending accessible approved binaries.
+- WIKI publication ledger still has one unrelated `pending_publication` row (Photo Submissions) and seven source-blocked rows; these remain with their separate owners. No `pending_verification` row was left by this run.
+- Club-Only 2021–2026 remains at 11 locked A/B findings with RH-001–010 unchanged; target-room source-locality is still blocked. Club-Only 2020's Feli↔Mugs pinned-artifact and `.z02–.z07` dependencies remain unresolved. Daycare's Gilli voice-effect-tool candidate remains delegated.
+- No miner `last_consumed_sha` advanced: reviewed branches were already at consumed HEADs; Daycare's baseline remains null. No branch was merged or wholesale copied.
