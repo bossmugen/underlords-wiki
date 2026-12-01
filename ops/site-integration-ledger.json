@@ -2098,7 +2098,7 @@
     "clearance": "UNRESOLVED_AGGREGATE_HANDOFF",
     "publicRoutes": [],
     "files": [],
-    "notes": "Run797 2026-12-01T00:46:32Z: the Ansun Cast narrative layer is now repaired; MAIN /people/ansun already carried both scenes. WIKI dossier and existing Episodes were already present, but the rendered Cast story omitted the April COLORS setup and October NightLife pre-launch image. Reader commit 4def1f62c9c2c5f96cfae9834e2951594338beb7 passed build 46547464342 and Pages run 46547464039 (deploy/report success; preview=false; exact pages_build_version; artifact 15440300210 contains the rendered Cast paragraph). The older Run303 Grimlee pending-verification note is superseded by the Run304 artifact/deploy verification and must not be treated as still pending. This aggregate family row remains pending_publication because two aggregate handoffs remain open and accepted A/B remainder is unknown/not certified/not zero. Do not infer exhaustion or advance the Photo cursor.",
+    "notes": "Run797 2026-12-01T00:46:32Z: the Ansun Cast narrative layer is now repaired; MAIN /people/ansun already carried both scenes. WIKI dossier and existing Episodes were already present, but the rendered Cast story omitted the April COLORS setup and October NightLife pre-launch image. Reader commit 4def1f62c9c2c5f96cfae9834e2951594338beb7 passed build 46547464342 and Pages run 46547464039 (deploy/report success; preview=false; exact pages_build_version; artifact 15440300210 contains the rendered Cast paragraph). The older Run303 Grimlee pending-verification note is superseded by the Run304 artifact/deploy verification and must not be treated as still pending. This aggregate family row remains pending_publication because two aggregate handoffs remain open and accepted A/B remainder is unknown/not certified/not zero. Do not infer exhaustion or advance the Photo cursor.\nRun310 2026-12-01T00:58:43Z: checkpoint-first publication-debt audit on archive-miner-photo-submissions-2021 at HEAD/last_consumed d45d441feca0110e9495f49b13df9666982bb45c. Read the current checkpoint, both aggregate handoffs, both integrator handoffs, manifest, integration-state, open-questions, receipt-index and media-index; reconciled against MAIN's current channel override/person ledger and WIKI's structured Cast/Episode rows. No unrepresented file-level text-safe A/B or new WIKI reader gap was found. The most recent reader gap (Ansun's April COLORS setup + October NightLife pre-launch image) is already integrated and verified at 4def1f62c9c2c5f96cfae9834e2951594338beb7; build 46547464342; Pages deploy 46547464039; artifact 15440300210. The aggregate family row remains pending_publication: 28 named files / 34 headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded), 0 unrepresented text-safe A/B in the classified set, two aggregate handoffs open, distinct accepted A/B remainder unknown/not certified/not zero. Exact source dependencies remain in run310_audit; no reader path changed and no Photo consumed SHA advanced.",
     "last_verified_at": "2026-11-30T11:41:33.083Z",
     "last_verified_head_sha": "88efb26a67eb323bbb46a5b6dec8accaac82ea65",
     "build_run_id": 46411286081,
@@ -2117,7 +2117,7 @@
       "src/data/character-biographies-shiyax.ts",
       "src/data/cast-run1531-wall-shiyax.ts"
     ],
-    "lastReviewedAt": "2026-12-01T00:46:32Z",
+    "lastReviewedAt": "2026-12-01T00:58:43Z",
     "lastReviewedHead": "d45d441feca0110e9495f49b13df9666982bb45c",
     "lastVerifiedAt": "2026-11-30T21:19:11.152Z",
     "lastMainMetadataCommit": "9021375219bc670b300dc29e9d8c39347feb36a2",
@@ -2145,6 +2145,45 @@
       "superseded_headings": 1,
       "unrepresented_file_level_text_safe_ab": 0,
       "accepted_ab_remainder": "unknown_not_certified"
+    },
+    "run310_audit": {
+      "reviewed_at": "2026-12-01T00:58:43Z",
+      "source_branch": "archive-miner-photo-submissions-2021",
+      "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+      "source_files": [
+        "checkpoint.md",
+        "site-candidates.md",
+        "site-candidates-hourly.md",
+        "integrator-handoff-2026-08-26.md",
+        "integrator-handoff-2026-08-27.md",
+        "integrator-handoff-2026-10-30-exhausted.md",
+        "manifest.md",
+        "integration-state.md",
+        "open-questions.md",
+        "receipt-index.md",
+        "media-index.md"
+      ],
+      "named_candidate_files_classified": 28,
+      "aggregate_headings_dispositioned": 34,
+      "reader_covered": 14,
+      "workflow_verified": 16,
+      "source_provenance_blocked": 3,
+      "superseded": 1,
+      "unrepresented_file_level_text_safe_ab": 0,
+      "aggregate_handoffs_remaining": 2,
+      "accepted_ab_remainder": "unknown_not_certified_not_zero",
+      "reader_paths_changed": [],
+      "reader_gap_found": false,
+      "consumed_sha_advanced": false,
+      "blocked_receipt_ids": [
+        "795646309440815114",
+        "835940038549569627",
+        "872535327926009928",
+        "835598011547516950",
+        "850373606083919892",
+        "897041554089332737",
+        "907472763281887304"
+      ]
     }
   },
   {
