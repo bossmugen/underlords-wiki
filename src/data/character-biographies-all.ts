@@ -106,6 +106,7 @@ import * as run530Module from "./character-biographies-run530";
 import * as run254BackroomVisitorsModule from "./character-biographies-run254-backroom-visitors";
 import * as photoCrystaliaModule from "./character-biographies-run257-photo-crystalia";
 import * as photoLenaTamikaModule from "./character-biographies-photo-submissions-lena-tamika";
+import * as bishopModule from "./character-biographies-bishopthaguru";
 import { photoLenaTamikaBios } from "./character-bios-photo-submissions-lena-tamika";
 
 // Existing deep archive-backed bios remain valuable. If a finished long-form narrative
@@ -177,6 +178,7 @@ const finishedNarrativeModules = [
   run254BackroomVisitorsModule,
   photoCrystaliaModule,
   photoLenaTamikaModule,
+  bishopModule,
 ] as const;
 
 const richBioSources: Array<Record<string, CharacterBio>> = [
