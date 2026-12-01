@@ -7971,6 +7971,31 @@
     "note": "MAIN already carries the same sequence in Anthos's and Ren's person-first biographies. The WIKI dossier already held the structured claim, but the visible Anthos Cast paragraph omitted the repeat setup and later launch details. Folded those details into the existing Photo Submissions paragraph; no new Episode, formal Photoshoot title, image description, or MADE BY / CAPTURED BY / FEATURING credit.",
     "files": [
       "src/data/character-biographies-anthos.ts"
-    ]
+    ],
+    "publicRoutes": [
+      "/characters/anthos"
+    ],
+    "wikiFinalMetadataCommit": "383b5b25c4e06f4e27b1c7e0656254a87b6698ef",
+    "wikiInitialMetadataCommit": "1ae47d405390fd0d2b512c3a900f9c4fa76593cc",
+    "wikiInitialMetadataBuildRun": 46713203675,
+    "wikiInitialMetadataBuildConclusion": "failure",
+    "wikiInitialMetadataFailure": "Integration ledger entry is missing id, status, or files.",
+    "wikiLedgerFixCommit": "383b5b25c4e06f4e27b1c7e0656254a87b6698ef",
+    "wikiFinalMetadataBuildRun": 46713453681,
+    "wikiFinalMetadataBuildJob": 142878985261,
+    "wikiFinalMetadataBuildStatus": "success",
+    "wikiFinalMetadataPagesRun": 46713453778,
+    "wikiFinalMetadataPagesBuildJob": 142878984039,
+    "wikiFinalMetadataPagesDeployJob": 142879325545,
+    "wikiFinalMetadataPagesReportJob": 142879481594,
+    "wikiFinalMetadataPagesBuildVersion": "383b5b25c4e06f4e27b1c7e0656254a87b6698ef",
+    "wikiFinalMetadataArtifactId": 15521813679,
+    "wikiFinalMetadataArtifactSha256": "22c863ac4f01957e850c0fd57ecc4baf22c6bc239bf9f11bc71ac3c21897c2f7",
+    "wikiFinalMetadataPagesPreview": false,
+    "wikiFinalMetadataBuiltOutputVerified": true,
+    "wikiFinalMetadataBuiltOutputPaths": [
+      "characters/anthos/index.html"
+    ],
+    "wikiFinalMetadataVerifiedAt": "2026-12-01T18:20:43Z"
   }
 ]

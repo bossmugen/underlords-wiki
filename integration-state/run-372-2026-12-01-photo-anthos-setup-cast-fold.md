@@ -31,3 +31,8 @@ Expanded the existing Photo Submissions paragraph in `src/data/character-biograp
 - Photo Submissions remains open: 28/28 named candidate files classified; 34/34 headings dispositioned (14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero.
 - Held: winner→poster bridge; missing parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; absent rules/tips exports; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported media credits.
 - No consumed SHA advanced. The Photo branch was already consumed through HEAD; the other reviewed branches retain their existing cursors.
+
+
+## Metadata guard repair and final Pages verification
+
+The first WIKI metadata commit 1ae47d405390fd0d2b512c3a900f9c4fa76593cc failed its integration-ledger guard (Build 46713203675 / Pages 46713203742). Exact error: “Integration ledger entry is missing id, status, or files.” Astro compilation itself had succeeded; the new row omitted the required files array. The ledger-fix descendant 383b5b25c4e06f4e27b1c7e0656254a87b6698ef added files=[src/data/character-biographies-anthos.ts] and the Cast route. Build 46713453681 / job 142878985261 and Pages 46713453778 (jobs 142878984039, 142879325545, 142879481594) all succeeded. Final artifact 15521813679, SHA-256 22c863ac4f01957e850c0fd57ecc4baf22c6bc239bf9f11bc71ac3c21897c2f7; 670 HTML pages. Re-inspected characters/anthos/index.html; all five narrative markers are present. The candidate is marked integrated_verified only after this repair and deployment.
