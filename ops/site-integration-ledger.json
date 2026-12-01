@@ -7968,6 +7968,9 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-01T18:13:05Z",
     "familyRemainsOpen": true,
-    "note": "MAIN already carries the same sequence in Anthos's and Ren's person-first biographies. The WIKI dossier already held the structured claim, but the visible Anthos Cast paragraph omitted the repeat setup and later launch details. Folded those details into the existing Photo Submissions paragraph; no new Episode, formal Photoshoot title, image description, or MADE BY / CAPTURED BY / FEATURING credit."
+    "note": "MAIN already carries the same sequence in Anthos's and Ren's person-first biographies. The WIKI dossier already held the structured claim, but the visible Anthos Cast paragraph omitted the repeat setup and later launch details. Folded those details into the existing Photo Submissions paragraph; no new Episode, formal Photoshoot title, image description, or MADE BY / CAPTURED BY / FEATURING credit.",
+    "files": [
+      "src/data/character-biographies-anthos.ts"
+    ]
   }
 ]
