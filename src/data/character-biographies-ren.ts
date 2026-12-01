@@ -34,6 +34,7 @@ export const renNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         paragraphs: [
           "Ren's caring style is unusually practical for somebody whose delivery system is often a threat. Her 2021 weather and safety posts tell people what to do: seek shelter, call 911 when it is actually urgent, drink water, rest, eat, finish homework, keep the grades up. She can tell the room `if you don't feel like smiling that's ok too` and, elsewhere, threaten to eat somebody's bone marrow if hydration remains optional.",
           "The joke never replaces the instruction. That is the whole mechanism. `Ren will find you` lands because the underlying demand is basically *please sleep like a functioning mammal*. The all-caps and mock violence keep the message in her voice; the useful verb is still sitting right there underneath it.",
+          "The October 6, 2021 lunch bulletin is almost a mission statement: `Do eat lunch, comit trouble, cause chaos`. Ren does not follow the food order with a demand to behave. The room is meant to be fed and then released back into the world as itself, which is apparently a public-safety concern.",
           "This carries into moderation and access work too. Ren is often at her best when something vague needs to become actionable. Which room? Which person? Which account? Which rule did Sye already explain? The answer usually arrives in ordinary chat language rather than a staff memo. She can carry procedure without turning into Procedure Woman."
         ]
       },
