@@ -8041,5 +8041,58 @@
       "1055733525350994010"
     ],
     "notes": "Gabu is POSTED BY for the GIF only; do not infer MADE BY, CAPTURED BY, or FEATURING. Preserve Nobu's lowercase 'namo' wording without mapping it to another account. The upstream parent 1055607409378336778 remains uninspected. No image or visual description is published."
+  },
+  {
+    "id": "backroom-pass49-mugen-cast-corpse-inc-run374",
+    "status": "pending_verification",
+    "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
+    "finding": "Mugen's WIKI Cast story now connects her intimidating Boss reputation to the room's familiar lost-corpse joke: Gabu remembers the day, Ren names it Corpse.Inc, and Mugen is allowed to be both Boss and missing item. The full episode remains the canonical scene owner.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-49.md#Corpse.Inc",
+    "sourceFiles": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-49.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-49.md",
+      "archive-intake/INTEGRATION_RUN_223_2026-11-29_BACKROOM_CORPSE_INC.md"
+    ],
+    "receiptIds": [
+      "858064680127037481",
+      "858064810973724702",
+      "858064887895687178",
+      "858065134545928192"
+    ],
+    "sourceBranch": "archive-miner/backroom-deals-2026-08-24",
+    "sourceHead": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "clearance": "PUBLIC",
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/mugen.md",
+      "src/content/records-tropes.json#tropes.corpse-inc"
+    ],
+    "mainCurrentMasterHead": "2b3b4570435822921bcf73420c0b8819e46e6579",
+    "mainLiveReaderCommit": "2b3b4570435822921bcf73420c0b8819e46e6579",
+    "mainLiveProductionRun": 46718851049,
+    "mainLiveProductionJob": 142898376777,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-run413.ts",
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "wikiBuildStatus": "pending",
+    "publicRoutes": [
+      "/characters/mugen/",
+      "/episodes/corpse-inc-mugs-lost-body-2021/"
+    ],
+    "familyRemainsOpen": true,
+    "remainingSiteCandidateFiles": 60,
+    "fileLevelHandoffsDispositioned": "57/60",
+    "exactMediaHoldsRemaining": 3,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "files": [
+      "src/data/character-biographies-run413.ts",
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "note": "MAIN already carries the person-first Mugen callback and Corpse.Inc lore owner; WIKI already has the structured Corpse.Inc Episode. This repairs the missing active Cast paragraph and adds a structured dossier pointer to the existing Episode. No new Episode, no second full event retelling, no claim about the original incident date or exact game mechanic. Pride's separately remembered lost-body story remains distinct. BACKROOM stays open: 57/60 file-level handoffs are dispositioned, three exact-media holds remain, and the distinct accepted A/B remainder is not certified as zero."
   }
 ]

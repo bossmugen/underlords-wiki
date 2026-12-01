@@ -113,6 +113,13 @@ claims:
       - label: "Photo Submissions · MAFIA closing day · 836093321813164052"
         href: "/events/photo-submissions"
     note: "The wrong image is not identified; do not connect it to the nearby crop or outside-editor corrections."
+  - text: "Gabu's June 25, 2021 Club Only callback remembers Ansun and RV losing Mugs' in-game corpse; Ren calls it `the first day of corpse.Inc` and follows with `Amber alert LOSE CORPSE`."
+    evidence: "archive-confirmed"
+    date: "2021-06-25"
+    sources:
+      - label: "Corpse.Inc — Mugs lost-body Episode"
+        href: "/episodes/corpse-inc-mugs-lost-body-2021"
+    note: "Retrospective callback; the original incident date and game mechanic remain unresolved. Keep Mugen's loss distinct from Pride's separate lost-body episode."
   - text: "On October 4, 2021, Mugen opened the NightLife Magazine Photoshoot at 09:09. An official entry was already posted by 16:08; the launch message was edited at 16:51:09, and at 16:58:55 she announced that submissions could use any location instead of the suggested Tokyo/Zelan settings. The room watched a live rule revision after submissions had begun."
     evidence: "archive-confirmed"
     date: "2021-10-04"

@@ -99,7 +99,13 @@ const mugenConsent: NarrativeSection = {
   ]
 };
 
-const mugenSections = [...mugenBase.sections];
+const mugenCorpseIncParagraph = "That first impression did not make her untouchable. In June 2021, Gabu was still saying she could not forget the day Ansun and RV lost Mugs' corpse. She remembers Mugs on her team while Ansun and RV panicked; Ren calls it `the first day of corpse.Inc`, then sends the emergency broadcast: `Amber alert LOSE CORPSE`. Gabu's verdict is `that was amazing day lol`. Mugen could be the Boss and the missing item in the same story. Nobody had to pretend the title made her immune to being the punchline.";
+const mugenSections = mugenBase.sections.map((section) =>
+  section.title === "Apparently she was scary" &&
+  !section.paragraphs.some((paragraph) => paragraph.includes("the first day of corpse.Inc"))
+    ? { ...section, paragraphs: [...section.paragraphs, mugenCorpseIncParagraph] }
+    : section,
+);
 
 if (!mugenSections.some((section) => section.title === wolfWatchedFirst.title)) {
   const controlIndex = mugenSections.findIndex((section) => section.title === "Control freak, not oracle");
