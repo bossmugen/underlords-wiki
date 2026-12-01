@@ -5717,5 +5717,21 @@
     "verifiedAt": "2026-12-01T10:48:37.726Z",
     "candidate_hold": "The two uncaptioned NightLife and Scary attachments remain visually uninspected. Text-only participation is retained; no image contents or MADE BY / CAPTURED BY / FEATURING attribution is inferred.",
     "notes": "WIKI-only Cast-narrative repair. MAIN Gabu/Ceen biographies already carried the scene; WIKI already had the structured Ceen dossier and Episode cen-gabu-lobby-nightlife-scary-2021. The missing layer was Gabu's own visible Cast story. Rewrote the active September 2021 section in person-first voice; no duplicate Episode, no second Ceen dossier, no invented role title or in-game admission chronology. The first lower-priority run39 edit did not render in the built page; it was removed, and the active run406 module was corrected before final build/deploy. BACKROOM remains open: 57/60 file handoffs dispositioned, three exact-media holds, accepted A/B remainder unknown_not_certified_not_zero, and source branch last_consumed_sha remains null."
+  },
+  {
+    "id": "photo-wolfphenix-person-first-cast-bio-run347",
+    "status": "integrated_verified",
+    "files": [
+      "src/data/character-bios.ts"
+    ],
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md#WolfPhenix — Stalker turns named people into the prompt · receipt 857726839391518722",
+    "readerPaths": [
+      "/characters/wolfphenix"
+    ],
+    "wikiBuildRun": 46635636708,
+    "wikiBuildJob": 142601263363,
+    "wikiPreviewStatus": "success",
+    "verifiedAt": "2026-12-01T11:21:46Z",
+    "notes": "WIKI-only Cast repair. MAIN src/content/people/wolfphenix.md already carries the fuller person-first story and Petty Crimes, so no duplicate MAIN prose was added. The rendered WIKI rich biography had a year-by-year history scaffold and visible archive/canon caveats. Reworked it around Wolf's visual work and practical planning, Wolfie shorthand, the nineteen-person anniversary portrait and Kaede's response, her collaboration with Sye, planner upkeep, screenshot retrieval, and Mugen's reunion-era shorthand. Folded the STALKER `Ansun uwu` beat into the person story and kept the Tumbleweed tag under the rendered Petty Crimes section. Existing WIKI dossier and Episode `wolfphenix-ansun-uwu-stalker-entry-2021` retained; no duplicate Episode, image description, maker/capturer/featured-person credit, or new factual claim. Astro build 46635636708/job 142601263363 succeeded: 667 HTML pages and built-site audit 27,031 internal references. The `wiki-preview` status on the exact reader commit succeeded and targets the public Pages root. The available workflow response exposed no downloadable artifact or exact Pages build-version field, so no artifact-level HTML inspection is claimed."
   }
 ]
