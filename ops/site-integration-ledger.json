@@ -217,7 +217,7 @@
   },
   {
     "id": "photo-lexi-early-repeat-copy-repair-run196",
-    "finding": "LEXI's January LoliParadise/S8 entry context and LOVE→Lonely→Flowers return pattern are now narrated without defensive visible caveats; the WIKI Cast dossier is separately structured around relationships, episodes, and quotes.",
+    "finding": "LEXI's January 11 Okaa-san / LoliParadise / S8 self-report is now in the visible Cast story as well as the structured dossier; the LOVE→Lonely→Flowers returns remain folded into her person-first narrative.",
     "source": "archive-miner-photo-submissions-2021 · site-candidate-2026-08-27-0010-early-repeat-entry-context.md + site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
     "source_receipt_ids": [
       "798420339910377504",
@@ -238,10 +238,14 @@
       "800632487029112863",
       "800632681950871552",
       "800632847504769055",
-      "819966871330750494"
+      "819966871330750494",
+      "798420116374552596",
+      "798420201569517598",
+      "798420225716518932",
+      "798420570072416277"
     ],
-    "status": "integrated",
-    "integratedDate": "2026-11-29",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/lexi",
@@ -250,7 +254,8 @@
       "/characters/hamittey"
     ],
     "files": [
-      "src/data/dossier-snapshots/lexi.md"
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/character-biographies-lexi.ts"
     ],
     "main_reader_status": "integrated_verified_copy_repair_and_file_level_candidate_verification",
     "main_reader_paths": [
@@ -268,26 +273,45 @@
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
     "main_live_commit": "2ddaea4b52a5ba1c5bfa20791453de466dbe9269",
     "main_live_url": "https://underlords.pages.dev/",
-    "wiki_reader_status": "integrated_verified_copy_repair_and_file_level_candidate_verification",
+    "wiki_reader_status": "integrated_verified_cast_narrative_status_detail",
     "wiki_reader_paths": [
       "src/data/dossier-snapshots/hamittey.md",
       "src/data/dossier-snapshots/lexi.md",
       "src/data/dossier-snapshots/laila.md",
-      "src/data/dossier-snapshots/miihi.md"
+      "src/data/dossier-snapshots/miihi.md",
+      "src/data/character-biographies-lexi.ts"
     ],
     "wiki_reader_paths_changed": [
-      "src/data/dossier-snapshots/lexi.md"
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/character-biographies-lexi.ts"
     ],
-    "wiki_reader_commit": "f4944d8e524901f41797dd89042023d7ab0bf569",
-    "wiki_build_run": 46250760027,
-    "wiki_build_job": 141308229104,
-    "wiki_pages_run": 46250760049,
-    "wiki_pages_build_job": 141308361288,
-    "wiki_pages_report_job": 141308447922,
-    "wiki_pages_build_version": "f4944d8e524901f41797dd89042023d7ab0bf569",
+    "wiki_reader_commit": "14f6c04bd0d9ad22837e4dd7d47a7380ff81b0fc",
+    "wiki_build_run": 46595838168,
+    "wiki_build_job": 142464602885,
+    "wiki_pages_run": 46595838174,
+    "wiki_pages_build_job": 142464603219,
+    "wiki_pages_report_job": 142464892209,
+    "wiki_pages_build_version": "14f6c04bd0d9ad22837e4dd7d47a7380ff81b0fc",
     "live_url": "https://bossmugen.github.io/underlords-wiki/characters/lexi/",
-    "verifiedAt": "2026-11-29T10:08:30Z",
-    "note": "The two named candidate files were already represented in reader copy; this run closes their current build/deploy verification and repairs LEXI's visible voice. MAIN remains the fuller biography; WIKI is structured reference. No new factual claim, Episode, role, relationship label, or image attribution. Age remains withheld; LEXI's Jan 11 club/server self-report is not projected into a later membership transition; Laila/Miihi self-ID remains unresolved; affection is not upgraded to romance."
+    "verifiedAt": "2026-12-01T07:11:39.684Z",
+    "note": "The two named candidate files were already represented in reader copy; this run closes their current build/deploy verification and repairs LEXI's visible voice. MAIN remains the fuller biography; WIKI is structured reference. No new factual claim, Episode, role, relationship label, or image attribution. Age remains withheld; LEXI's Jan 11 club/server self-report is not projected into a later membership transition; Laila/Miihi self-ID remains unresolved; affection is not upgraded to romance. Run336: the prior Cast paragraph called LoliParadise only 'another club label'; the January 11 self-report is now stated in the visible narrative as `Okaa-san, LoliParadise, S8`, while the dossier keeps its structured claim. Reader commit 14f6c04bd0d9ad22837e4dd7d47a7380ff81b0fc passed Build 46595838168 and Pages 46595838174; current deployed descendant d084bd03f065a8d49afdaba40ef35afbccf7042a passed Build 46596184702 and Pages 46596184688. Artifact 15461536997 was inspected; characters/lexi/index.html contains the exact paragraph. No new A/B, Episode, age, later club transition, image description, or media credit.",
+    "wiki_pages_deploy_job": 142464785923,
+    "wiki_pages_artifact_id": 15461367355,
+    "wiki_pages_artifact_sha256": "a550d1a360555aaf4659edd976d7cda0bda7b0b0411fc1ff0a53a1f10e54ce73",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_final_deployed_descendant": "d084bd03f065a8d49afdaba40ef35afbccf7042a",
+    "wiki_final_build_run": 46596184702,
+    "wiki_final_build_job": 142465774927,
+    "wiki_final_pages_run": 46596184688,
+    "wiki_final_pages_deploy_job": 142466072014,
+    "wiki_final_pages_report_job": 142466199773,
+    "wiki_final_pages_build_version": "d084bd03f065a8d49afdaba40ef35afbccf7042a",
+    "wiki_final_pages_artifact_id": 15461536997,
+    "wiki_final_pages_artifact_sha256": "0d06e931f3f559b004e8885f728a9de31ce3992d2e39f7d6171d31c45233d564",
+    "wiki_final_pages_preview": false,
+    "wiki_final_built_output_verified": true,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/lexi/"
   },
   {
     "id": "photo-ansun-nightlife-prelaunch-run197",
