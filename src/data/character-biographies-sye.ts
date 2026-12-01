@@ -62,15 +62,6 @@ export const syeNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "Mugen remembers Sye and Nelph as becoming Officers together in 2021. Sye answers a minute later, exactly as typed: `I was t here in 2021`. She lets the room reminisce, but does not let a neat version pass just because it sounds good."
         ]
       },
-      {
-        period: "Loose change",
-        title: "Petty Crimes",
-        paragraphs: [
-          "Sye has called herself a `silent goth cat girl loner`, with tastes running Gothic, Romantic and Pastel-Goth. Her interests wander through creature design, animal anatomy, organic chemistry, anatomy and physics. The quiet label sits beside a person who can become very talkative when somebody asks the right question.",
-          "She can complain that the pizza bot needs to `At least put more pineapples`, say Snow lays eggs filled with bunnies, or reduce an entire Rummy situation to `rumi what`. The same person who writes a precise Saber schedule is willing to let a doodle die with `RIP my doodle`.",
-          "Her care preferences are practical too: Acts of Service and food going out; presence, listening and a welcome coming back. When she is not drained, she wants people to be there with her rather than turn care into a production."
-        ]
-      }
     ],
     closing: [
       "Sye's Caporegime / Secretary and Game Officer responsibilities make sense once you know the person underneath them. She is dry without being cold, detailed without being uniformly talkative, practical without being humorless, affectionate without ceremony, and comfortable enough with competence to laugh when it expires. People use her for the useful sentence — the room boundary, the bot edit, the visual criterion, the cooking adjustment — and still get pineapple complaints, missing-doodle funerals and `rumi what`.",
