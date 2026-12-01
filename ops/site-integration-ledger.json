@@ -70,18 +70,62 @@
   {
     "id": "backroom-phantom-tutoring-2026-11-29",
     "finding": "Mugen and Ansun's Phantom tutoring — WIKI Episode plus Ansun-side relationship detail; MAIN person stories already covered",
-    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md, findings.md, receipts.md",
-    "status": "integrated",
-    "integratedDate": "2026-11-29",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Mugen Gets Tutored in Phantom; findings.md; receipts.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-01",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/episodes/mugen-ansun-phantom-tutoring-2021",
-      "/characters/ansun"
+      "/characters/mugen/",
+      "/characters/ansun/"
     ],
     "files": [
       "src/data/integrator-episodes.ts",
-      "src/data/dossier-snapshots/ansun.md"
-    ]
+      "src/data/dossier-snapshots/ansun.md",
+      "src/data/character-biographies-mugen.ts",
+      "src/data/character-biographies-ansun.ts"
+    ],
+    "receiptIds": [
+      "799351580167766064",
+      "799569136853975040",
+      "799576366256226311",
+      "799578319946252288",
+      "799579695254601778",
+      "799576291744415744",
+      "799576321679949824",
+      "799697262925840385"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/mugen.md",
+      "src/content/people/ansun.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "mainLiveCommit": "b4b8884ad10ee6050766a4e31242cc97fa944c9d",
+    "mainProductionRun": 46601066653,
+    "wikiReaderPaths": [
+      "src/data/character-biographies-mugen.ts",
+      "src/data/character-biographies-ansun.ts"
+    ],
+    "wikiReaderCommit": "ea61c72bd06038ba319dd904583e5d33325c6ca3",
+    "wikiBuildRun": 46604080971,
+    "wikiBuildJob": 142492302354,
+    "wikiPagesRun": 46604081087,
+    "wikiPagesDeployJob": 142492586503,
+    "wikiPagesReportJob": 142492707353,
+    "wikiPagesBuildVersion": "ea61c72bd06038ba319dd904583e5d33325c6ca3",
+    "wikiPagesArtifactId": 15464189027,
+    "wikiPagesArtifactDigest": "sha256:d8ce3af34aac2177889b271568d228e1aaea60e919d03adab666ac4b0b1d92a6",
+    "wikiPagesPreview": false,
+    "wikiBuiltPages": 666,
+    "wikiBuiltInternalReferences": 26996,
+    "wikiBuiltOutputVerified": true,
+    "failedAttemptCommit": "f1739021e20da6674ebe54eaed15a778b420e0e2",
+    "failedBuildRun": 46603856428,
+    "failedBuildJob": 142491528693,
+    "failedPreviewRun": 46603856465,
+    "failedReason": "Initial reader attempt failed on an unterminated string in both edited TypeScript files; corrected separators in ea61c72 and reran the full build/deploy successfully.",
+    "verifiedAt": "2026-12-01T08:08:12Z",
+    "notes": "WIKI Cast narratives now fold the tutoring into each person's story: Mugen is willing to be the student and do the homework; Ansun explains patiently, then turns the absurdity into a group joke. Existing Phantom Episode and Ansun dossier remain the structured scene/provenance owners; no duplicate Episode or dossier. MAIN person pages already carried the scene, so MAIN reader files were not changed. Built artifact inspection confirmed the new paragraphs in characters/mugen/index.html and characters/ansun/index.html."
   },
   {
     "id": "backroom-popstar-deadline-moved-2021",
