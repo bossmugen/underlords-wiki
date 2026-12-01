@@ -3168,3 +3168,13 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 **Held:** Main HQ 03:45 Mean Tree image `Screenshot_20201223-064941_Discord.jpg` / attachment `791286428838658048` remains source-blocked pending accessible, inspected bytes; Nelph's local-business fragment remains context-insufficient. The claimed Snow picture was not available or inspected; only the text callback was used. No visual descriptions were published.
 
 **Backlog remains open:** August remains 25/27 central vs 26/27 branch-note; Main HQ remains 17/47 file-level handoffs. The 03:45 Main HQ file is only partially dispositioned; no family-level closure and no miner consumption SHA advancement. The full branch census and Club-Only 2021/2020 checkpoint continuations are recorded in MAIN's branch-state/inventory commit.
+
+## Run 308 — 2026-12-01 — BACKROOM Pass42: Gilli's Wall reputation
+
+- **Source:** `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; root checkpoint and Pass61 checkpoint were read first, then Pass42 `checkpoint-pass-42.md`, `findings-pass-42.md`, `receipts-pass-42.md`, and `site-candidates-pass-42.md` directly from the miner branch.
+- **Candidate:** Key's February 24, 2022 Wall self-audit (`946484073768054815`) and Gilli's direct reply `OG wall of shamer here uwu` (`946563974328119307`). The room already had a joke history around the Wall; this is Gilli claiming old-hand status, not proof she founded it or posted first.
+- **MAIN:** `src/content/people/gilli.md` already carries the person-first scene. No MAIN reader edit was needed.
+- **WIKI:** `src/data/character-biographies-gilli.ts` now folds Gilli's reply into the existing Petty Crimes/camera-roll passage. Key's Cast narrative, Gilli's structured dossier claim, and the existing Wall-history Episode were already present; no duplicate Episode or mirrored MAIN prose.
+- **WIKI reader commit:** `20779f0107955ed2a375258a4cf324d3989de246`. Astro build run `46546745317` / job `142299374511` SUCCESS. Pages run `46546745372`: build `142299420349`, deploy `142299668078`, report `142299827365` all SUCCESS; `preview=false`; exact `pages_build_version` equals the reader commit. Artifact `15438922316` (SHA-256 `5d19ec89615b997f5ac2a57037ec330dcb31c4634b78b2468d448aba1400ddd0`) was downloaded and inspected; `characters/gilli/index.html` contains the new paragraph and direct quote.
+- **Live route:** https://bossmugen.github.io/underlords-wiki/characters/gilli/
+- **BACKROOM remains open:** 57/60 file-level handoffs dispositioned; 3 exact-media holds remain; distinct accepted A/B candidate remainder is still unknown / not certified / not zero. The WIKI Cast repair does not consume the miner branch; `last_consumed_sha` stays null.
