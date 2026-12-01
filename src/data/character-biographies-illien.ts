@@ -37,13 +37,14 @@ export const illienNarrativeCharacterBios: Record<string, CharacterNarrative> = 
         ]
       },
       {
-        period: "August 13, 2020",
-        title: "Welcome to the house. The guide also needs a guide.",
+        period: "August 13–15, 2020",
+        title: "The guide also needs a guide — and he remembers whose line it was",
         paragraphs: [
           "By August, the social geometry has changed. Illien is no longer only the person being given access. In the Lobby he tells Allenne **`Welcome!! 😄`**. Forty-seven seconds later he tags Ansun and Anthos and asks whether they can help with the tour because **`I still get a bit lost here LMAO XD`**.",
           "That forty-seven-second gap contains almost the entire development arc in miniature. He has become comfortable enough to receive somebody else, but not so invested in looking competent that he pretends he knows every hallway. The welcome comes first. The admission comes second. He can help without needing to perform mastery. That is a much better human prequel to later authority than a fantasy in which future Officers were born knowing the server map.",
           "The `LMAO XD` matters too. Getting lost is not presented as a confession requiring rescue from embarrassment. Illien turns it into part of the tour request. Ansun and Anthos are not summoned as subordinates; they are people he asks to help cover a gap he openly names. The room begins to show a version of Illien who is less worried about minimizing himself and more willing to participate imperfectly.",
-          "This is also where responsibility first becomes useful as character evidence. The point is not that he performed onboarding labor. The point is *how*: welcome the newcomer, notice what you cannot safely do alone, ask other people, keep the process moving. Helpfulness arrives before expertise, and he seems perfectly capable of surviving that contradiction."
+          "This is also where responsibility first becomes useful as character evidence. The point is not that he performed onboarding labor. The point is *how*: welcome the newcomer, notice what you cannot safely do alone, ask other people, keep the process moving. Helpfulness arrives before expertise, and he seems perfectly capable of surviving that contradiction.",
+          "Two days later, Illien gives Mugen's words back with the name attached: **`\"we dum, but not stupid\" - LadyMugen`**. Mugen answers thirteen seconds later, **`ty for credit good sir uwu`**. He makes sure the line goes back to its author; she notices the courtesy almost immediately. It is not a house motto or a grand declaration, just a small piece of Illien being exact about whose words are whose."
         ]
       },
       {
@@ -63,9 +64,10 @@ export const illienNarrativeCharacterBios: Record<string, CharacterNarrative> = 
         paragraphs: [
           "October 1 catches several versions of Illien at once. He tells Anthos **`I was in a rush to hug anthos uwu`**; Anthos answers with `>//<`. The affection is casual enough to arrive in the middle of ordinary chat, and `uwu` sits in the sentence like it has always lived there. By now, Illien no longer sounds like a newcomer translating himself for the room.",
           "Later, Rooks tells him **`eli sleep @Euros`**. Illien answers that he cannot sleep because people are still **`BREAKING MY FREAKING BATHROOM`**. Anthos replies **`still???`**. The `still` on both sides gives the complaint social history. This is not a pristine autobiographical disclosure; it is real-life inconvenience leaking into the group chat strongly enough that other people already know the renovation saga. Illien's private domestic frustration becomes part of the room's continuity because he is comfortable enough to bring it there.",
-          "Elsewhere the same morning, he looks at a bot interaction and says **`Though that looks more like a bite than a nom`**. Twelve seconds later: **`eli bite @Mugen`**. Sir. You were reviewing nomenclature. Why is management now the test environment.",
-          "The sequence is funny because the correction does not stay theoretical. Illien notices a distinction, names it, then immediately tests the new wording on Mugen. He takes a stupid premise seriously enough to improve its terminology, then uses the corrected version before anyone can object.",
-          "Taken together, the day answers several person-first questions. How does he show affection? At least here, directly and with `uwu`, without a speech. What does he do when annoyed? He can escalate into all-caps over a very real bathroom problem. What makes him join the absurdity? Apparently a poorly classified bot action is enough. What has changed since June? He is no longer solving social friction mainly by disappearing from the conversation. He is inside it, sometimes warmly, sometimes loudly, sometimes as quality assurance for nonsense nobody needed certified."
+          "Mugen remembers the house's action commands as **`ul greetings`** and starts sending Eli greetings: **`eli kiss @Euros`**. The room takes the prompt and runs with it, turning the bot into a second set of hands — hugs, pats, slaps, bites, chases, and other fake contact. Illien joins in rather than standing outside the bit.",
+          "When Mugen sends **`eli nom @Euros`**, Illien stops to correct the label: **`Though that looks more like a bite than a nom`**. Twelve seconds later he issues **`eli bite @Mugen`**. He does not step out of the joke to fix it; he edits the joke from inside and immediately tests the new version on the person who started the greetings.",
+          "Later, as Mugen is going to sleep, Illien calls for **`group hug to mugs as she goes to sleep`**. The same man who is proofreading the bot's action labels is also the one turning the room's noise into a goodnight. He can be exacting and soft in the same breath.",
+          "The day holds his contradictions without making them a problem. Illien can be warm in plain language, loud about his bathroom, and precise about a ridiculous bot action without changing rooms or voices. The precision is not a refusal to play; it is part of how he plays."
         ]
       },
       {
