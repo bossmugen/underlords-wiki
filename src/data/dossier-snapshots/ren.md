@@ -36,13 +36,13 @@ claims:
       - label: "Wall · Zoshaa's `my orb` line · 844051938638692403 / 844051976953004042"
         href: "/channels/wall"
     note: "The exact origin and meaning of the word remain unresolved; this is playful shared language, not literal kinship, romance, guardianship, or a formal role."
-  - text: "Ren's July 14, 2021 WALTZ Photoshoot submission called Eos `the bestie` and tagged Eos directly."
+  - text: "Ren's July 14, 2021 WALTZ Photoshoot submission called Tae `the bestie` and tagged Tae directly."
     evidence: "archive-confirmed"
     date: "2021-07-14"
     sources:
       - label: "Photo Submissions · WALTZ · 865078249850929162"
         href: "/events/photo-submissions"
-    note: "The Eos account bridge is explicit in BACKROOM receipts-pass-32.md. Ren posted the entry; photograph maker/capturer and the seven-second pre-edit wording are not established. The image remains uninspected."
+    note: "The Photo Submissions mention resolves to Tae's stable account. Ren posted the entry and supplied the friendship wording; photograph maker/capturer and the seven-second pre-edit wording are not established. The image remains uninspected."
   - text: "On August 7–8, 2021, Ren opened a spelling-themed Kahoot, issued a corrected poster code with `Cause I’m ✨ dumb ✨` and `@Staff forgive me`, then acknowledged that the code was still wrong and asked participants to redo the challenge."
     evidence: "archive-confirmed"
     date: "2021-08-07 → 2021-08-08"
@@ -424,17 +424,13 @@ The September 29, 2020 Organisation index filed **\`RV - Zoshaa (orb) - child sh
 
 **Receipts:** Club Only \`760519758914256926\`, \`760564322182103111\`; Wall \`844051938638692403\`, \`844051976953004042\`.
 
-### Eos — WALTZ with the bestie
+### Tae — the bestie who got a dance card and a dare
 
-On July 14, 2021, Ren posted a WALTZ entry captioned **\`With the bestie\`** and tagged Eos. Ren supplied the friendship language herself; the prompt gave them another excuse to stage a two-person picture.
+On July 14, 2021, Ren posted a WALTZ entry captioned **\\`With the bestie\\`** and tagged Tae. Five days later, Ren introduced a Wall post as **\\`Best pick up lines provided by ma bestie tae\\`**. Tae answered **\\`POST ALL IT YOU WONT\\`**; Ren replied **\\`I’ll post something better\\`**. The label did not need explaining, and the dare did not need a peace treaty. Ren could put Tae in the frame, then put her words on the Wall; Tae answered by inviting the next exhibit.
 
-**Receipt:** Photo Submissions \`865078249850929162\`.
+Tae was not just somebody else's WALTZ partner. On October 21, she posted her own SCARY entry. The same person Ren chose for one prompt was also entering the contest in her own right. The friendship wording belongs to Ren; it does not establish romance, photo authorship, or who captured either image.
 
-### Tae — the bestie who dared the Wall
-
-Ren introduced a Wall post as **\`Best pick up lines provided by ma bestie tae\`**. Eight seconds later, Tae answered **\`POST ALL IT YOU WONT\`**; Ren replied **\`I’ll post something better\`**. Tae treats being posted as an invitation to escalate, and Ren knows she can answer the dare without turning it into a fight.
-
-**Receipts:** \`866784597924904995\`, \`866784631663099914\`, \`866784675677732864\`.
+**Receipts:** Photo Submissions \\`865078249850929162\\`, \\`900770811525361705\\`; Wall \\`866784597924904995\\`, \\`866784631663099914\\`, \\`866784675677732864\\`.
 
 ### Syv — the conversation kept going
 

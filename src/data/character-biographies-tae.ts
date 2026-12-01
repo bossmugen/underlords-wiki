@@ -30,6 +30,14 @@ export const taeNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+      {
+        period: "Relationships — Ren",
+        title: "Ren can call her bestie and still file the evidence",
+        paragraphs: [
+          "Ren's friendship label shows up in two different public bits. On July 14, 2021, she put Tae in a WALTZ entry as `With the bestie`; five days later she introduced a Wall post as `Best pick up lines provided by ma bestie tae`. Tae answered `POST ALL IT YOU WONT`, and Ren replied `I’ll post something better`. Nobody pauses to define the relationship or negotiate the joke. Tae's answer is a dare, and Ren knows she can answer it without turning the exchange into a fight.",
+          "Tae was not only somebody else's WALTZ partner. On October 21, she posted her own SCARY entry. Ren could choose her for one prompt and Tae could enter the next round herself. The captions tell us who posted and who was named, not who took either picture."
+        ]
+      },
         period: "Relationships — Yaza",
         title: "Pushy care is probable; the friendship rank stays somebody else's wording",
         paragraphs: [
