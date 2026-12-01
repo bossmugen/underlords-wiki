@@ -151,9 +151,11 @@ claims:
     note: "Receipts 816127767971102730, 831258088115535933, 834874392847712316, 862382300963799060. Role creation date unknown; the reminders were multi-author."
   - text: "During 2021 Photo Submissions cycles, Ren repeatedly posted `Example Photos` packages. On January 6 and February 15, Anthos followed Ren's posts with the official-submissions divider eight minutes and 53 seconds later, respectively; Anthos had also posted her own Example Photos block earlier on January 6. By June, example-photo posting was shared with other contributors, so this is recurring participation rather than an exclusive visual job."
     evidence: "archive-confirmed"
-    date: "2021-04-18 – 2021-05-10"
+    date: "2021-01-06 – 2021-08-15"
     sources:
-      - label: "Photo Submissions · Ren/Anthos setup handoff and recurring visual cycles · 796489628907208704 / 796493388856688670 / 796495347044057098 / 810917283755982878 / 810917505274347530"
+      - label: "Photo Submissions · Ren Example Photos dates · 796493388856688670 / 810917283755982878 / 833465934517501963 / 841462092493881364 / 861301163228135434 / 871516826079731712 / 876519248116219915"
+        href: "/events/photo-submissions"
+      - label: "Photo Submissions · shared reference lane · 849376960701792276 / 849377891698606110 / 849378136923832320 / 854028993870954508"
         href: "/events/photo-submissions"
     note: "Anthos also posted an earlier Example Photos block on January 6; the later Ren-to-Anthos sequence is chronological adjacency, not Discord reply linkage. No formal office or image-creator credit inferred."
   - text: "On August 4, 2021, Ren gently corrected dora/Forsaken’s Photoshoot submission for outside editing of a sentence, then offered a practical fix: repost the original picture without the sentence."
