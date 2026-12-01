@@ -283,7 +283,6 @@ claims:
     note: "Ren's 2021 answer is the direct scene; later messages show related house use, not proven direct derivation. Do not claim UL invented shared-braincell humor or that the Moo exchange is its origin."
 
 antiFanon:
-antiFanon:
   - "Quote collecting is archive-observable behavior; it does not make Ren the formal Wall archivist unless a dated appointment is recovered."
   - "Social Ctrl+F / house index / identity-repair language is character interpretation, not a formal UL appointment."
   - "The `orb` / `child shield` wording is playful Tumbleweed language, not literal kinship, romance, guardianship, or a formal role."
@@ -474,8 +473,6 @@ In May 2022, Ren put Mugen's **\`hope everyone has eaten their breaststroke\`** 
 Baby Lyssa asks `what is` in the August 31, 2021 Moo thread; Ren answers with `Collective Moo braincell`. The house later keeps playing with the shared-braincell register: Mugs thanks the Officers for their `braincell(s?)` in March 2023, and Marian calls it `the ul shared braincell strikes again` in June. Ren's line is a tidy name for the room's current condition — no explanation, just a label.
 
 **Receipts:** Wall `882377528977805323`, `882378727248506901`; Announcements `1080596156784054352`; Wall `1120885020354162788`.
-
-### Noodle
 
 ### Noodle
 
