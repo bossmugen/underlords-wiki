@@ -3976,3 +3976,19 @@ State recorded: 2026-12-01T13:49:16.745Z
 - **Census:** 138 repository branches; 30 active miner refs (26 `archive-miner/`, 4 `archive-miner-`); 0 newly discovered, 0 advanced, 0 missing tracked identities. Statuses: 9 review-overdue, 11 pending-publication-delegated, 9 recovery-reviewed-current, 1 source-blocked-reviewed-current. The Photo family remains `pending_publication` / `review_overdue`.
 - **Consumption:** Photo `last_consumed_sha` unchanged at `d45d441feca0110e9495f49b13df9666982bb45c`; All-Characters HR remains null; no miner consumed cursor advanced.
 
+
+
+## Run358 — 2026-12-01 — BACKROOM Pass25/27 cross-surface repair
+
+### Reconciled reader work
+- **Pass25 Tofu / STALKER:** receipt `858525835572281363`, attachment `858525835145510912`. MAIN `src/content/people/tofu.md` already carried the visible caption. WIKI's structured `src/data/dossier-snapshots/tofu.md` also carried it, but the active Cast narrative did not; it was folded into `src/data/character-biographies-tofu.ts` in the existing June–July 2021 section. No new Episode or duplicate dossier. The image attachment remains uninspected; no visual description or maker/capturer/featured-person credit.
+- **Pass27 Wall self-filing midpoint:** receipt `862450501617582110`. WIKI already had Mugen's July 7 line in the existing `kitchen-evidence-room` Episode in `src/data/integrator-episodes-wall-20260828.ts`; no WIKI reader edit. MAIN was missing the bridge, so it was added to the Wall channel record and folded into Baby Lyssa's existing September self-filing paragraph. The same source serves different purposes: channel process history on MAIN, person arc on Baby Lyssa's page, structured Episode on WIKI.
+- Pass22 Cele/Snow, Pass23 Korea/Woohyuk, Pass24 DarkAsrai/Shiya, Pass25 Syveon/Ghost, Pass26 Nhou/Yoza, and Pass27 Ghoulie/Panda/Illien were checked against current readers and existing ledgers; no duplicate prose was added where the material was already covered. Pass26 Yoza/Akariel is already represented by the Qin-Mu Cast/dossier entry; Nhou's exact caption is already on MAIN and in WIKI Cast/dossier. Pass27 direct self-filing was the genuinely missing process bridge on MAIN.
+
+### Verification
+- **MAIN:** commit `9043848eca03ca0c1782d09b4af79d52f8b76c00`; Cloudflare run `46672879214` / job `142732637804` SUCCESS; live marker matched exact commit; deployment `https://9303a437.underlords.pages.dev`. The build verified 132 public person Markdown bodies and 10,548 internal hrefs across 307 generated HTML pages.
+- **WIKI:** Tofu Cast reader commit `d3c3ab887b9a17338f88315832ba1c084305836f`; current production commit `c607288a91038557e6d4d778250addf34a56864e`. Build `46671562737` / job `142728018042` SUCCESS; Pages `46671562877`, deploy job `142728377956`, report job `142728574771` SUCCESS; `preview=false`; exact `pages_build_version` `c607288a91038557e6d4d778250addf34a56864e`. Artifact `15499634490`, digest `sha256:4fe3916926b566a72f8e50e3e98ed58e567858380d46894566ed3e5ffd8af5ec`, inspected: `characters/tofu/index.html` contains the Tofu caption and `episodes/kitchen-evidence-room/index.html` contains Mugen's July 7 quote.
+
+### Backlog and consumption
+- BACKROOM remains **57/60** file-level handoffs dispositioned; **3 exact-media holds** remain; distinct accepted A/B remainder remains **unknown / not certified / not zero**. Pass25 Moments mechanism and Pass26 image/identity holds remain unresolved; attachment `858525835145510912` remains uninspected.
+- BACKROOM `last_consumed_sha` remains `null`; the one-time merge-base baseline is incomplete. No family closure and no miner branch merge.

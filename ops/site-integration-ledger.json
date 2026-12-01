@@ -6446,5 +6446,124 @@
       "/characters/sye"
     ],
     "notes": "WIKI-only Cast voice repair to an already accepted Photo Submissions scene, not a new A/B finding. The visible biography now treats Sye as a person first: dry delivery, exact standards, shared Saber work, room-routing that Ren carries forward, practical care, cooking, the communal doodle, Rummy surprise, and the 2026 reunion correction. The separate structured dossier now uses thematic reference beats and a real Petty Crimes list; the rendered route has exactly one Petty Crimes heading. Removed visible archive-narrator / anti-fanon prose from the Cast bio. MAIN /people/sye already carried the accepted New Year Photoshoot and Example Photos story and Petty Crimes; no MAIN reader prose was duplicated. Existing WIKI dossier claims/antiFanon and Episode/quote structures remain the reference layer. No new Episode, no image description, and no MADE BY / CAPTURED BY / FEATURING credit. Reader commits: 2aad2c6bb4c27414670e7baf00fda434b5854c0d (narrative), 3464f0f8f5820922714ca91d100e63472767dda6 (avoid duplicate Petty Crimes heading), 5abdd1f93666d6304aad321a49a1c905046e3618 (structured Cast dossier repair). Final current WIKI main 5116e3ecc1040198cea57f88df551e00c201a5fa includes the concurrent Anayss/Rummy Cast commit without losing these changes. Astro build 46671003348/job 142725877650 SUCCESS: 668 HTML pages and 27,074 internal references; three pre-existing orphan warnings remain for /characters/cen, /characters/key, /characters/torr. GitHub Pages run 46671003401, deploy job 142726351700, report job 142726557605 SUCCESS; preview=false; exact pages_build_version 5116e3ecc1040198cea57f88df551e00c201a5fa. Artifact 15500292259 (sha256 2e8872b7f62d804bba93e5b92eeed758235d4b91015ff18809787f2f94098476) inspected: /characters/sye contains the new person-first narrative, one Petty Crimes section, and none of the old visible archive-caveat phrases."
+  },
+  {
+    "id": "backroom-pass25-tofu-stalker-cast-fold-run358",
+    "family": "BACKROOM",
+    "finding": "Tofu's June 26, 2021 STALKER caption, “Breaking Raja logic for this pic,” is folded into her existing Cast biography. MAIN already carried the person-level scene; WIKI's structured dossier already had it, but the visible Cast narrative did not.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-25.md#STALKER / Tofu — Breaking Raja logic for this pic",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-24.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-25.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-25.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-25.md"
+    ],
+    "source_receipt_ids": [
+      "858525835572281363"
+    ],
+    "source_attachment_ids": [
+      "858525835145510912"
+    ],
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "public_routes": [
+      "/characters/tofu/"
+    ],
+    "main_reader_paths": [
+      "src/content/people/tofu.md"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_live_commit": "9043848eca03ca0c1782d09b4af79d52f8b76c00",
+    "main_production_run": 46672879214,
+    "main_production_job": 142732637804,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/tofu.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-tofu.ts"
+    ],
+    "wiki_reader_commit": "d3c3ab887b9a17338f88315832ba1c084305836f",
+    "wiki_first_verified_deployed_commit": "7847828ff33c2f245e161b4908564370fa670a97",
+    "wiki_first_build_run": 46670133136,
+    "wiki_first_pages_run": 46670133156,
+    "wiki_first_artifact_id": 15498949001,
+    "wiki_first_artifact_digest": "sha256:633ee92da7187126690ee9dcac6a2b5721302a4bcc1216ecf47e347feac3cb93",
+    "wiki_current_deployed_commit": "c607288a91038557e6d4d778250addf34a56864e",
+    "wiki_current_build_run": 46671562737,
+    "wiki_current_build_job": 142728018042,
+    "wiki_current_pages_run": 46671562877,
+    "wiki_current_deploy_job": 142728377956,
+    "wiki_current_report_job": 142728574771,
+    "wiki_current_pages_build_version": "c607288a91038557e6d4d778250addf34a56864e",
+    "wiki_current_artifact_id": 15499634490,
+    "wiki_current_artifact_digest": "sha256:4fe3916926b566a72f8e50e3e98ed58e567858380d46894566ed3e5ffd8af5ec",
+    "wiki_pages_preview": false,
+    "wiki_built_output_paths": [
+      "characters/tofu/index.html"
+    ],
+    "wiki_built_output_verified": true,
+    "media_status": "source_blocked_uninspected",
+    "verified_at": "2026-12-01T14:56:00Z",
+    "note": "WIKI-only Cast narrative-completeness repair. The MAIN person page and WIKI structured dossier already contained the caption; the active Cast narrative did not. Folded into the existing June–July 2021 section before the WALTZ callback. Current production artifact c607 includes the paragraph. Attachment 858525835145510912 remains uninspected; no visual description or maker/capturer/featured-person credit. No new Episode or duplicate dossier."
+  },
+  {
+    "id": "backroom-pass27-wall-self-filing-bridge-run358",
+    "family": "BACKROOM",
+    "finding": "Mugen's July 7, 2021 line, `Yall can just talk here and we won't even need ss`, is the missing midpoint between screenshot-based Wall intake and Ghoulie/Panda posting their own conversation directly in the room.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-27.md#Wall process — direct self-filing moves earlier",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-27.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-27.md"
+    ],
+    "source_receipt_ids": [
+      "862450501617582110"
+    ],
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "public_routes": [
+      "/episodes/kitchen-evidence-room/"
+    ],
+    "main_reader_paths": [
+      "src/content/records-channels.json",
+      "src/content/people/baby-lyssa.md"
+    ],
+    "main_reader_commit": "9043848eca03ca0c1782d09b4af79d52f8b76c00",
+    "main_live_commit": "9043848eca03ca0c1782d09b4af79d52f8b76c00",
+    "main_production_run": 46672879214,
+    "main_production_job": 142732637804,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_url": "https://9303a437.underlords.pages.dev",
+    "wiki_reader_status": "already_integrated_verified",
+    "wiki_existing_reader_paths": [
+      "src/data/integrator-episodes-wall-20260828.ts"
+    ],
+    "wiki_existing_episode_slug": "kitchen-evidence-room",
+    "wiki_deployed_commit": "c607288a91038557e6d4d778250addf34a56864e",
+    "wiki_build_run": 46671562737,
+    "wiki_build_job": 142728018042,
+    "wiki_pages_run": 46671562877,
+    "wiki_deploy_job": 142728377956,
+    "wiki_report_job": 142728574771,
+    "wiki_pages_build_version": "c607288a91038557e6d4d778250addf34a56864e",
+    "wiki_pages_preview": false,
+    "wiki_artifact_id": 15499634490,
+    "wiki_artifact_digest": "sha256:4fe3916926b566a72f8e50e3e98ed58e567858380d46894566ed3e5ffd8af5ec",
+    "wiki_built_output_paths": [
+      "episodes/kitchen-evidence-room/index.html"
+    ],
+    "wiki_built_output_verified": true,
+    "verified_at": "2026-12-01T14:56:00Z",
+    "note": "No WIKI reader edit: the existing kitchen-evidence-room Episode already contains Mugen's July 7 quote, and the c607 Pages artifact contains it. MAIN now uses the same source differently: channel history explains the process shift, while Baby Lyssa's bio folds it into the later self-filing arc. No image, relationship, or joke-role inference."
   }
 ]
