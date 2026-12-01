@@ -25,6 +25,7 @@ export function applyRun1618PhotoSubmissionsYochan9(
       "On 2021-10-19, stable account 835022648157143090 (foxkanojo / YｏＣｈａｎ9) posted the Scary entry with the entire caption 👀 (message 900196282289774612; attachment 900196281803231272).",
       "The Scary entry carried eleven GhostDance reactions; Gabu's opening prompt was message 900068070364684408.",
     ],
+    quotes: ["👀"],
     antiFanon: [
       "One emoji-caption scene does not establish a permanent personality trait or habitual caption style.",
       "POSTED BY YｏＣｈａｎ9 only; image creator, photographer, and depicted subjects remain unresolved.",
@@ -43,6 +44,7 @@ export function applyRun1618PhotoSubmissionsYochan9(
       tags: [...new Set([...(current.tags ?? []), ...(addition.tags ?? [])])],
       claims: [...new Set([...(current.claims ?? []), ...(addition.claims ?? [])])],
       antiFanon: [...new Set([...(current.antiFanon ?? []), ...(addition.antiFanon ?? [])])],
+      quotes: [...new Set([...(current.quotes ?? []), ...(addition.quotes ?? [])])],
     };
   } else {
     characters.push(addition);
