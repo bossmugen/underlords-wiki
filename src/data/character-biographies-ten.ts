@@ -65,10 +65,10 @@ export const tenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-        period: "April 2021",
+        period: "February–April 2021",
         title: "HE COMES BACK AND THE ROOM DOES THE EXPLAINING FOR HIM",
         paragraphs: [
-          "The clean little 2021 return beat barely requires Ten to speak. He posts to the Wall; Janghoon / CA immediately asks whether everybody just `portal`ed back to 2020, calls Ten `an oldie`, drops the Ten emoji, and says `welcome back`. Ten's entire answer is `😭`.",
+          "The clean little 2021 return beat barely requires Ten to speak. He has already put an uncaptioned entry into the February Lonely Photoshoot round; then, when he posts to the Wall in April, Janghoon / CA immediately asks whether everybody just `portal`ed back to 2020, calls Ten `an oldie`, drops the Ten emoji, and says `welcome back`. Ten's entire answer is `😭`.",
           "That is a very Ten reunion. The room recognizes him loudly; he answers compactly. Nobody makes him reintroduce himself. Nobody asks for a speech about where he has been. The recognition itself does the social work. Janghoon's response says the old version of Ten is still readable on sight, and Ten's crying emoji is enough to accept the whole ridiculous welcome package.",
           "Current roster canon files Ten under Staff, but the surviving person-shaped scenes do not turn that into a neat promotion story. The title can sit on the card. The character is clearer elsewhere: response speed, shared dialect, low-ceremony affection, mock dread of Screenshot Court, and the recurring willingness to help the joke that is currently incriminating him."
         ]
