@@ -8861,6 +8861,17 @@
     ],
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/ricochet/",
     "verified_at": "2026-12-01T23:03:02Z",
-    "notes": "MAIN src/content/people/ricochet.md already carried the scene and its exact blob matches current Cloudflare production commit 2c6ecda (run 46764203298/job 143060420198); no MAIN reader edit. WIKI dossier-snapshots/ricochet.md already held the structured claim/receipts, but the visible Cast narrative omitted it. Folded into the existing room-grammar section of character-biographies-ricochet.ts; no duplicate Episode or dossier. Built artifact 15549596932 was extracted and characters/ricochet/index.html inspected; the paragraph and all three phrases are present. `Rich privileges` remains joke-language; the exact access referent is unresolved and no formal permission/rank is inferred. Preserve Ricochet ≠ Rich / DragonRich."
+    "notes": "MAIN src/content/people/ricochet.md already carried the scene and its exact blob matches current Cloudflare production commit 2c6ecda (run 46764203298/job 143060420198); no MAIN reader edit. WIKI dossier-snapshots/ricochet.md already held the structured claim/receipts, but the visible Cast narrative omitted it. Folded into the existing room-grammar section of character-biographies-ricochet.ts; no duplicate Episode or dossier. Built artifact 15549596932 was extracted and characters/ricochet/index.html inspected; the paragraph and all three phrases are present. `Rich privileges` remains joke-language; the exact access referent is unresolved and no formal permission/rank is inferred. Preserve Ricochet ≠ Rich / DragonRich.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md#Rich — dw he legal / Rich privileges",
+    "integratedDate": "2026-12-01",
+    "publicRoutes": [
+      "/characters/ricochet/"
+    ],
+    "files": [
+      "src/data/character-biographies-ricochet.ts"
+    ],
+    "readerPaths": [
+      "src/data/character-biographies-ricochet.ts"
+    ]
   }
 ]
