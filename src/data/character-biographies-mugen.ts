@@ -130,6 +130,7 @@ export const mugenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Menace with glitter on it",
         paragraphs: [
           "Mugen has taste, and the taste is not clean prestige. She says she dressed Decora in high school. Dragon Raja gives us LadyMugen, an older self-presentation that can later become cringe material once enough years pass. Photo Submissions gives her official Mafia and Popstar personas. UL iconography leans into neon, kisses, `xoxo`, animated affection, camp figures blowing kisses, mafia language, and `neighborhood-friendly mafia`.",
+          "The Mafia persona did not exempt her from the submission desk. At 9:16 p.m. on closing day she admitted, `i posted the wrong photo ;w;`. The little `;w;` makes it sound like an embarrassed hand-raise, not a management announcement. The Boss was in the same error pile as everybody else.",
           "It is menace with glitter on it. Boss, but make it a nightclub flyer. Mafia, but everybody is blowing kisses. Affection, but sign it from Pluto. Self-mythology, but leave enough stupidity in the frame that nobody can mistake it for worship. She seems to enjoy making a version of herself and then surviving long enough to be embarrassed by it."
         ]
       },
