@@ -3264,3 +3264,49 @@ Anti-starvation continuation: Daycare checkpoint-first review confirms the quarr
 - Updated `src/data/character-biographies-anthos.ts` again at `f60793bf6a3ad2f5fefa957e73661f13ee2db726`: removed the remaining public-facing archive-report/caveat formulations from the Anthos Cast narrative, rewrote the intro, social habits, Tumbleweed, voice-twin, schedule-keeper, and relationship passages as person-first biography. The May 2022 Tumbleweed lookup remains folded into the Cast story; the structured Episode remains the searchable event record. This is the same Pass40 evidence family, not a new finding.
 - `wiki-build` run `46559476937` / job `142342934366` SUCCESS; Astro built 664 pages and the site audit passed with two existing orphan warnings (`/characters/key`, `/characters/torr`) plus existing dynamic-route conflict warnings. Pages run `46559476932` / deploy job `142343157850` / report job `142343285095` SUCCESS; artifact `15444362904`; exact `pages_build_version` equals the commit; `preview=false`. Built artifact inspected: `characters/anthos/index.html` contains the Tumbleweed heading/scene and the former archive-report phrasing is absent.
 - No source-candidate count or BACKROOM consumed SHA changes. BACKROOM remains 57/60 handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero.
+
+
+## Run317 — BACKROOM / Wall review (2026-12-01T02:37:37.413Z)
+
+### Branch census and review scope
+
+The publishing integration re-enumerated all repository branches: 138 total branches, 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`), 0 newly discovered and 0 advanced since the preceding census. No miner branch was merged. Branches reviewed directly from their miner refs: `archive-miner/backroom-deals-2026-08-24`, `archive-miner-wall-hourly-20260824`, `archive-miner/club-only-2021-2026-hourly`, and `archive-miner-clubonly-2020-hourly`.
+
+### BACKROOM — structured Cast / Episode cross-check
+
+Reviewed the Backroom root checkpoint and Pass61 checkpoint, then Pass43, Pass51/52 and Pass59 checkpoint/findings/receipts/site-candidate handoffs directly on `archive-miner/backroom-deals-2026-08-24`. The actual current WIKI Cast/dossier/Episode owners were checked; no reader change was justified because the text-safe candidates in this slice were already present.
+
+- **Pass43 Suzi voice expectation** — receipts `699857072178724867`, `699858741901656085`, `699864648538914858`, `699867692932268072`. Existing WIKI owner: `src/data/integrator-episodes.ts#suzi-voice-expectation-2020`; MAIN owner: `src/content/people/suzimasu.md`.
+- **Pass43 Torr / Table-kun** — receipt `1113019535117787166`. Existing WIKI Cast owner: `src/data/character-biographies-torr.ts`; MAIN owner: `src/content/people/torr.md`.
+- **Pass43 Kiro memorial / “so unserious”** — receipts `1038295423053467678`, `1092195111401697411`, `1092939466261397607`. Existing WIKI Cast/dossier owners: `src/data/character-biographies-kiro.ts`, `src/data/dossier-snapshots/kiro.md`; MAIN owner: `src/content/people/kiro.md`. The miner's negative Hic=Kiro bridge is rejected by the user-confirmed Kiro=Gum/HicUUOOOOGH canon; it is a mock-denial bit, not an identity separation.
+- **Pass51/52 Ceen/Cen + Gabu** — text receipts `885628376805691412`, `885628704556982332`, `885628789193838613`, `885629306565443674`. Existing WIKI dossier: `src/data/dossier-snapshots/ceen.md`; MAIN owners: `src/content/people/ceen.md`, `src/content/people/gabu.md`. The two Cen Photo Submissions images (receipts `896927530597097533` / `900473087999496212`) remain uninspected and are source-blocked only.
+- **Pass59 Nelph / Win or Lose / Kahoot** — receipt `901635188013035520`, plus Kahoot program receipts `864921845160214528`, `873628678809088010`, `873686056938123284`, `874033999436189746`. Existing WIKI owners: `src/data/dossier-snapshots/nelph.md` and `src/data/integrator-episodes.ts`; MAIN owners: `src/content/people/nelph.md` and `src/content/records-events.json`.
+
+**WIKI Backroom ledger snapshot:** 35 family entries = 29 integrated/integrated_verified and 6 source_blocked; 0 pending. No duplicate Episode or copied MAIN prose was added.
+
+### Remaining BACKROOM publication debt
+
+- 57/60 file-level handoffs are dispositioned; 3 exact-media handoffs remain: Cen NightLife/Scary (receipts `896927530597097533` / `900473087999496212`), Celeana trigger image (`850499110141558814` / `850498788299636747`), and Tae roach-casualty screenshot (`870839877246275625` / `870839877002993684`).
+- Separate Pass36 `IMG_8410.png` visual hold: receipt `973675315169738804`.
+- Pass40 Rich dead-account image set remains uninspected: Xuseio post `1089078883174862900`, Mugen reply `1089207785553661986`, attachments `1089078882428276846` / `1089078882742833172` / `1089078883019665468`.
+- War Room 2022–2023 raw `6 war room.zip` backing bytes remain unavailable.
+- Pass53/55/56 Officers Only material remains withheld.
+
+The exact remaining *file-level* count is 3. The distinct accepted A/B candidate remainder remains `unknown_not_certified_not_zero`; do not mark BACKROOM exhausted or advance its `last_consumed_sha`. It remains `pending_publication` / `review_overdue` because the one-time merge-base baseline is incomplete (396 commits ahead / 9,905 behind; compare response capped at 300 changed files).
+
+### Wall anti-starvation handoff
+
+Reviewed `archive-miner-wall-hourly-20260824` through HEAD `bbc22bedc7f47815c0df14fae1415776c51f580e`: checkpoint through rail 16879 plus latest character findings, receipts, site candidates, rabbit-hole/reopen triggers, people-index, saturation audit, run log, integration state and manifest. Category 1 = none; Category 2 = none; the Wall quarry is exhausted at the current archive boundary. Its final A-level profile candidate is Nobu/Xuseio (stable ID `864346521351880714`): 77 authored Wall messages / 76 attachments across 2022-08-23 to 2024-04-13; deadpan/low-caption receipt curator versus high-throughput filer, including the “children” misread explanation and recurring Rummy-directed teasing. No Rummy=Marian alias bridge or romance inference; direct attachments are POSTED BY Nobu only. Raw media bytes remain non-materializable, so visual-only claims stay source-blocked. This cumulative profile belongs to the separate Wall publication owner, not this BACKROOM integration. Wall `last_consumed_sha` advanced to its current HEAD; both Wall miner automations were already disabled.
+
+### Club-Only recovery checks
+
+- `archive-miner/club-only-2021-2026-hourly`: HEAD remains `e45fb11c9239e236231bb65645dfd0285bc0078b` = consumed SHA; eleven locked A/B findings and RH-001–010 unchanged; target-room retrieval remains source-locality blocked.
+- `archive-miner-clubonly-2020-hourly`: HEAD remains `ed66714f8d2c18f23bbb2b951bf305f0fa913f21` = consumed SHA; Danny/Carlene/B-chan remain with the separate 2020 owner; Feli↔Mugs still needs item-level/pinned-artifact evidence and split pieces `.z02–.z07` remain unavailable.
+
+### Build / deployment verification and reader changes
+
+- **WIKI:** current main head at this review was `5b1ce3933927eb3172d96f90b030bd7b16c44a0b`. Build run `46560582472` succeeded; Pages deploy run `46560582441` / job `142347064604` succeeded with `preview=false`, exact `pages_build_version=5b1ce3933927eb3172d96f90b030bd7b16c44a0b`, artifact `15445197944`.
+- **MAIN:** current production reader commit `b7a33e2cfe6b858a457ce1c0a0c2e21919239364` passed production run `46559747057` / job `142343851011`, exact live marker success, 306 generated HTML pages and 10,512 internal hrefs. Current MAIN master was two metadata-only commits ahead; only `archive-intake/INTEGRATOR_BRANCH_STATE.json` differed from the verified reader commit.
+- No MAIN or WIKI reader paths changed in Run317. The only WIKI publication action was this integration-state record; no duplicate Cast prose or Episode was created.
+
+**Run317 outcome:** BACKROOM remains open with 3 file-level media handoffs and an uncertified accepted-A/B remainder; Wall was reviewed through HEAD and delegated; Club-Only 2021/2020 remain current. After Wall rotation, 9 branches remain `review_overdue`: all-characters HR, Aug-2026 living ensemble, BACKROOM, birthdays PR/VC deep, Daycare, Louvre, Main HQ, Whiskey, and Photo Submissions.
