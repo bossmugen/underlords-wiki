@@ -3852,3 +3852,11 @@ The miner branch HEAD equals its consumed SHA; no cursor was advanced. Do not ma
 - **Anti-starvation:** `archive-miner/whiskey-longitudinal-hourly` at HEAD `590142954991a8ee352a6451942e40cf1d546275` was checkpoint-reviewed first, then its cumulative findings/site candidates/rabbit holes and the latest Aug. 30 checkpoint delta. Its null-baseline review remains incomplete; no public change or consumed SHA advance.
 - **BACKROOM remains open:** 57/60 file-level handoffs remain dispositioned; three exact-media holds remain (Cen NightLife/SCARY, Celeana trigger image, Tae roach-casualty screenshot). Separate Pass36/40 visual holds, unavailable `6 war room.zip`, and restricted Officers Only material remain blocked/withheld. Accepted A/B remainder remains unknown/not certified/not zero. `last_consumed_sha` remains null.
 - No miner branch was merged or cherry-picked.
+
+
+### Run351 WIKI build failure and schema repair
+
+- The first WIKI build on the preceding `7e04fcffe4408a878ce255f34b21873df18f83e1` commit already failed in `npm run audit:site`: four pre-existing ledger rows lacked the required `files` array. The Astro compilation step itself passed, but the audit exited 1, so no Pages artifact was uploaded.
+- The Run351 reader commit `f5022530c4cd1b8006e228c3cfebf1e8cd27f7ef` then inherited those four errors and added a fifth because the new Ghoulie row used `reader_paths` without the audit-required `files` key.
+- Repair: added explicit empty `files: []` arrays to the four no-WIKI-reader-change / source-blocked rows, and exact Cast/dossier paths to the Ghoulie row. No source-blocked media was reclassified or exposed.
+- Current verification remains pending a fresh Astro + audit + Pages run on the schema-repair commit. The candidate stays `pending_verification` until that succeeds.

@@ -5892,7 +5892,8 @@
     "wiki_pages_run_id": 46649116513,
     "wiki_pages_build_version": "236212483caa56ff7ddee16f07c657373a8e4531",
     "wiki_artifact_id": 15489166552,
-    "notes": "The Main history chronicle had stale wording that made the QOTD retrieval burst sound like the cause of Xephy's return. It now says Xephy had already reached Mugen before the burst; QOTD is the room hearing the news, not the cause. Main Mugen and Xephy bios already had the correct chronology. WIKI Cast/dossier already had the correct spontaneous-return read, so no duplicate WIKI prose was added. The private DM screenshot remains backstage; no private DM text or image was published."
+    "notes": "The Main history chronicle had stale wording that made the QOTD retrieval burst sound like the cause of Xephy's return. It now says Xephy had already reached Mugen before the burst; QOTD is the room hearing the news, not the cause. Main Mugen and Xephy bios already had the correct chronology. WIKI Cast/dossier already had the correct spontaneous-return read, so no duplicate WIKI prose was added. The private DM screenshot remains backstage; no private DM text or image was published.",
+    "files": []
   },
   {
     "id": "main-hq-nhou-snow-stripper-knowledge-image-2021",
@@ -5925,7 +5926,8 @@
     ],
     "main_reader_status": "text_already_present_visual_blocked",
     "wiki_reader_status": "text_already_present_visual_blocked",
-    "notes": "The text/tagging is already present on both surfaces. The exact attachment binary is absent from the accessible miner-branch intake; no image description, subject inference, or MADE BY/CAPTURED BY/FEATURING credit is permitted. Hold only the image; this does not block the text-safe candidate."
+    "notes": "The text/tagging is already present on both surfaces. The exact attachment binary is absent from the accessible miner-branch intake; no image description, subject inference, or MADE BY/CAPTURED BY/FEATURING credit is permitted. Hold only the image; this does not block the text-safe candidate.",
+    "files": []
   },
   {
     "id": "aug-2026-nobu-slide-into-dms-visual-run08",
@@ -5946,7 +5948,8 @@
     "media_filename": "Screenshot_20260814_114402_Discord-3d82a402ab680c77.jpg",
     "main_reader_status": "text_context_already_present_visual_blocked",
     "wiki_reader_status": "text_context_already_present_visual_blocked",
-    "notes": "Miner visually inspected the direct-message screenshot; the exact binary is not present in the accessible branch. Existing text context already carries the “slide to their DMs” reunion bit. Do not identify the featured person or infer maker/capturer; keep only the visual asset blocked."
+    "notes": "Miner visually inspected the direct-message screenshot; the exact binary is not present in the accessible branch. Existing text context already carries the “slide to their DMs” reunion bit. Do not identify the featured person or infer maker/capturer; keep only the visual asset blocked.",
+    "files": []
   },
   {
     "id": "aug-2026-anthos-clown-summons-visual-run03",
@@ -5965,7 +5968,8 @@
     "media_filename": "Screenshot_20260814_122309_Discord-639427c8d08d83f6.jpg",
     "main_reader_status": "text_already_present_visual_blocked",
     "wiki_reader_status": "text_already_present_visual_blocked",
-    "notes": "The miner inspected the screenshot, but the binary is absent from the accessible branch and no stable Discord message ID is visible. The text summons already appears in existing Mugen/WIKI material. The featured person is unidentified; do not infer maker, capturer, or featured identity. Keep only the visual asset blocked."
+    "notes": "The miner inspected the screenshot, but the binary is absent from the accessible branch and no stable Discord message ID is visible. The text summons already appears in existing Mugen/WIKI material. The featured person is unidentified; do not infer maker, capturer, or featured identity. Keep only the visual asset blocked.",
+    "files": []
   },
   {
     "id": "backroom-pass21-ghoulie-watermelon-mustard-cast-fold-run351",
@@ -5983,6 +5987,10 @@
     ],
     "clearance": "PUBLIC",
     "classification": "reader_completeness_repair",
-    "integratedOn": "2026-12-01"
+    "integratedOn": "2026-12-01",
+    "files": [
+      "src/data/character-biographies-baby-lyssa.ts",
+      "src/data/dossier-snapshots/baby-lyssa.md"
+    ]
   }
 ]
