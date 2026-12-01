@@ -4415,9 +4415,10 @@
     "files": [
       "src/data/character-biographies-snow.ts"
     ],
-    "main_reader_status": "already_reader_covered",
+    "main_reader_status": "integrated_verified",
     "main_reader_paths": [
-      "src/content/people/snow.md"
+      "src/lib/archive-receipts-extra.ts",
+      "src/pages/lore/old-man-snow.astro"
     ],
     "wikiExistingReaderPaths": [
       "src/data/dossier-snapshots/snow.md"
@@ -4427,7 +4428,31 @@
     ],
     "wikiArtifactPath": "characters/snow/index.html",
     "wikiArtifactAudit": "pass: built HTML contains `raining nude bush hours`",
-    "notes": "MAIN and WIKI dossier already held the text claim; the Cast narrative did not. Gilli's recollection is attributed as recollection; the later `i have picture` remains a text claim only. No visual inspection, photo description, or original-incident date claim."
+    "notes": "WIKI Cast and dossier already contain the Snow bushes story. MAIN's Snow profile remained publication: review and was not promoted; Run355 instead publishes the text-only callback on the existing /lore/old-man-snow/ page. The `i have picture` line remains a text claim only; no image, visual description, maker/capturer/featured-person credit, or original-incident date claim is added. The `raining` and `emo` wording remains unexplained.",
+    "main_reader_route": "/lore/old-man-snow/",
+    "main_reader_commit": "d5df739adfb530eeb8f9780cd0db6dff6fbc21dc",
+    "main_build_run": 46659285284,
+    "main_build_job": 142684116283,
+    "main_production_commit": "801bb3068aa6338295916ca1dd297b565e0e50d4",
+    "main_production_run": 46659285284,
+    "main_production_job": 142684116283,
+    "main_live_verification": "success_exact_live_marker_after_final_record_commit",
+    "main_build_result": "Astro build succeeded; 306 pages; verify:dist passed; 132 public person Markdown bodies; 10,546 internal hrefs across 307 generated pages; /lore/old-man-snow/index.html generated.",
+    "main_current_master_head": "801bb3068aa6338295916ca1dd297b565e0e50d4",
+    "main_verified_at": "2026-12-01T13:44:31.420Z",
+    "main_public_routes": [
+      "/lore/old-man-snow/"
+    ],
+    "wikiCurrentMainHead": "1aa0144151eacbc3ab44f8e9b4e9d9d4617ebf13",
+    "wikiCurrentBuildRun": 46659222790,
+    "wikiCurrentBuildJob": 142683971653,
+    "wikiCurrentPagesRun": 46659222893,
+    "wikiCurrentPagesDeployJob": 142684266029,
+    "wikiCurrentPagesReportJob": 142684427095,
+    "wikiCurrentPagesBuildVersion": "1aa0144151eacbc3ab44f8e9b4e9d9d4617ebf13",
+    "wikiCurrentPagesArtifactId": 15493492474,
+    "wikiCurrentPagesPreview": false,
+    "wikiCurrentVerification": "current WIKI main build and Pages deployment succeeded; preview=false; pages_build_version exactly matches current main head; existing Snow Cast and dossier both contain the scene."
   },
   {
     "status": "integrated_verified",
