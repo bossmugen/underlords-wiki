@@ -1,21 +1,38 @@
 import type { CharacterNarrative } from "./character-biographies-narrative";
 
 export const cenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
-  cen: {
+  ceen: {
     intro: [
-      "Cen's UL story has a short, clear route: a Lobby introduction in September 2021, then two consecutive public Photoshoot rounds the next month. Gabu handled the human welcome; Cen found the contest room and came back for the next theme.",
+      "Ceen is current Staff, but the scenes that make this little corner of the story stick are small: Gabu's warm front-door handoff, two Photoshoot entries without captions, and a Wall verdict that gets a frog from Han.",
     ],
     sections: [
       {
-        period: "2021",
-        title: "TWO ROUNDS, NO CAPTIONS",
+        title: "Gabu made the front door easy",
         paragraphs: [
-          "NightLife got an image-only post from Cen on October 10. Scary got another on October 20. No captions, no explanation, just the same account turning up for the next round. The second post gives the first a little sequel: Cen found the event circuit and returned for the next theme.",
+          "Ceen first appears under the display name Cen. Gabu takes the human part of the Lobby handoff herself: repeats the intake prompt, confirms the Discord role assignment, and sends the server map. The line that makes the whole exchange sound like Gabu is plsss tks!; the job gets done, but nobody is being processed by a kiosk.",
+        ],
+      },
+      {
+        title: "Two rounds, no captions",
+        paragraphs: [
+          "On October 10, Ceen posts an image-only NightLife entry. Ten days later, Ceen posts another for Scary. No caption either time. Both posts draw nine reactions; the room supplies the noise while the entries do the talking.",
+        ],
+      },
+      {
+        title: "Ron got a frog",
+        paragraphs: [
+          "On the Wall, Ceen drops Ron the best boy :emoji_29:. Han answers with a single frognod. It is a tiny exchange, but it lands like a familiar nod rather than a formal conversation.",
+        ],
+      },
+      {
+        title: "Petty Crimes",
+        paragraphs: [
+          "Two consecutive Photoshoot rounds. Two images. Zero captions. Ceen does not provide a press release for either entry; the room supplies the reaction pile.",
         ],
       },
     ],
     closing: [
-      "Some people left a whole UL legend. Cen left a clean little line through the front door and into the Photoshoot circuit. That is enough to give the name a place in the cast.",
+      "Ceen does not need a grand speech to leave a mark: Gabu makes the door easy, Ceen returns for the next theme, and Han gives one little Wall verdict a frog.",
     ],
   },
 };
