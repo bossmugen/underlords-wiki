@@ -3780,3 +3780,15 @@ The miner branch HEAD equals its consumed SHA; no cursor was advanced. Do not ma
 - Initial WIKI attempt failed TypeScript parsing at `character-biographies-tae.ts:33` due an extra brace; corrected before final successful build/deploy.
 - Concurrent WIKI main update added Shimoko after the Run344 reader commit; it was preserved. This Run344 ledger/state update is based on current WIKI main and does not overwrite that Cast addition.
 - Photo family remains `pending_publication`: 28/28 named files and 34/34 headings dispositioned; 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. No miner consumed SHA advanced.
+
+---
+
+## Run346 — 2026-12-01 — BACKROOM Pass53–61 cross-surface recheck
+
+- No WIKI reader path changed. Pass54 Amexistir's public Lobby chronology is already in `src/data/dossier-snapshots/amexistir.md`; Pass55 Shimoko is already in `src/data/dossier-snapshots/shimoko.md`. Their MAIN person-first owners were also checked. Public receipt IDs and exact candidate filenames are in `ops/INTEGRATION_REPORT_RUN346_BACKROOM_RECHECK.md`.
+- Pass53/54/55/56 Officers Only material remains withheld; no private officer-room, JAG, onboarding, or decommissioning content is copied into public Cast, Episodes, or relationship records. Yassr's public WIKI dossier remains clean.
+- Pass57–61 and Run345 Pass52 are already integrated/corrected; no duplicate Cast prose or Episode.
+- BACKROOM remains 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero. Separate Pass36/40 visual holds and unavailable `6 war room.zip` remain blocked.
+- Additional checkpoint-first anti-starvation review: `archive-miner/whiskey-longitudinal-hourly`; Kiro's 2022-10-01 full Officer promotion is resolved in its root checkpoint, ACORYUIE/Ephxs remain delegated, and its null-baseline remains incomplete.
+- Current WIKI main `ec761f1ca22716a77539bad943f55983f2652527` passed build **46631055694** and Pages workflow **46631055792** (all build/deploy/report jobs SUCCESS). The connector did not expose the exact Pages build-version field. MAIN exact live reader commit `dc6b0583ca913dbd94099e40ce42c4e6a1bcc049` passed production run **46630603847** / job **142583914840**.
+- No reader paths changed on either surface. BACKROOM and Whiskey `last_consumed_sha` remain null; no consumed SHA advanced.
