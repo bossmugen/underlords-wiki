@@ -263,7 +263,7 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
       }
     ],
     closing: [
-      "The profile stays compact, but the answers are Seth's: a code-error handle and two large cats."
+      "Code-error at the front door, lynx and Siberian tiger at the other end: Seth keeps his answers short and extremely specific."
     ]
   }
 };
