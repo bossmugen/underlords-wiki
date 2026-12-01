@@ -270,6 +270,19 @@ claims:
       - label: "Wall · 2022-01-01 · 927030617122701352"
         href: "/archive/wall"
     note: "Ren’s own framing of the Wall; this does not make her its sole creator or owner."
+  - text: "On August 31, 2021, Ren answered Baby Lyssa's `what is` in the Moo thread with `Collective Moo braincell`; later UL messages used related shared-braincell language in Officer praise and explicit UL-wide wording."
+    evidence: "archive-confirmed"
+    date: "2021-08-31 – 2023-06-20"
+    sources:
+      - label: "Wall · 882377528977805323 / 882378727248506901"
+        href: "/channels/wall"
+      - label: "Announcements · 1080596156784054352"
+        href: "/channels/announcements"
+      - label: "Wall · 1120885020354162788"
+        href: "/channels/wall"
+    note: "Ren's 2021 answer is the direct scene; later messages show related house use, not proven direct derivation. Do not claim UL invented shared-braincell humor or that the Moo exchange is its origin."
+
+antiFanon:
 antiFanon:
   - "Quote collecting is archive-observable behavior; it does not make Ren the formal Wall archivist unless a dated appointment is recovered."
   - "Social Ctrl+F / house index / identity-repair language is character interpretation, not a formal UL appointment."
@@ -455,6 +468,14 @@ In an April 2023 Wall exchange, Nobu called Ren a child, Kiro promoted RV to the
 In May 2022, Ren put Mugen's **\`hope everyone has eaten their breaststroke\`** on the Wall. Rich called it a shame war; Rummy was already repeating the mangled word. In August 2026 Ren brought the same visible crop back. A typo survived long enough to become a return engagement, and Ren was exactly the person to keep its paperwork.
 
 **Receipts:** Wall \`973675315169738804\`, \`973676738573918298\`, \`1537087561283928194\`.
+
+### Collective Moo braincell
+
+Baby Lyssa asks `what is` in the August 31, 2021 Moo thread; Ren answers with `Collective Moo braincell`. The house later keeps playing with the shared-braincell register: Mugs thanks the Officers for their `braincell(s?)` in March 2023, and Marian calls it `the ul shared braincell strikes again` in June. Ren's line is a tidy name for the room's current condition — no explanation, just a label.
+
+**Receipts:** Wall `882377528977805323`, `882378727248506901`; Announcements `1080596156784054352`; Wall `1120885020354162788`.
+
+### Noodle
 
 ### Noodle
 

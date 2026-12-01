@@ -47,6 +47,15 @@ export const snowNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        period: "2020–2026",
+        title: "THE ROOM HAS A VERY LONG MEMORY AND A TERRIBLE SENSE OF DIGNITY",
+        paragraphs: [
+          "The old-man case did not stay in one year. In October 2020, Rooks had Grandpa stranded on MySpace, unable to work modern apps; Snow's entire defense was `shush`. By April 2022, Rich was accusing him of `misplacing things again`, and by November the room was joking that even Snow's own IGNs were escaping his memory. At the 2026 reunion, ordinary age math had been abandoned: ancient, dinosaur, Mesozoic buddy, reader of Babylonian tablets. The fake fiftieth had grown into an alternate biography, and Snow kept giving the room enough material to keep the case open.",
+          "The room's memory of Snow was not all geology. In a November 4, 2020 Wall throwback, Gilli remembered Anayss leaving Snow naked in the bushes. Eight seconds later another voice said `i have picture`; Zoshaa filed the whole thing as `Throwback to snows emo, raining nude bush hours`. Nobody paused to explain the mechanics. The title was already doing the work."
+        ]
+      },
+      {
+        period: "2022–2023",      {
         period: "2022–2023",
         title: "The old-man allegation becomes a role he performs back — without losing the technical self-correction",
         paragraphs: [

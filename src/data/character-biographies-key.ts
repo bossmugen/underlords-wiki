@@ -36,6 +36,15 @@ export const keyNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        period: "2021",
+        title: "THE ONLY THING KEY TRIED TO HIDE WAS WHO WOULD SEE IT",
+        paragraphs: [
+          "Wolf brought an old Dragon Raja exchange back to the Wall in August 2026. Key opened with `@Woohyuk step on me`, then clarified `not seckshooly...im jus tiny`. The clarification did not end the bit; it gave Woohyuk a vehicle project. Key asked to be crushed like a bug, requested reverse, and eventually upgraded the proposal to tire donuts. After correcting `dicc` to `pp`, Key's final risk assessment was `...dont tell mugs`; Woohyuk predicted Mugs would find out, and Key answered `shhhh`.",
+          "That is a compact Key portrait: literal first, escalation second, secrecy clause last. Key was not trying to stop the joke; the only thing worth protecting was who got to see it."
+        ]
+      },
+      {
+        period: "February 24, 2022",      {
         period: "February 24, 2022",
         title: "He comes back to audit his own case file",
         paragraphs: [
