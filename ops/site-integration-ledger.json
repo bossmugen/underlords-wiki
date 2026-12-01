@@ -8624,5 +8624,44 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-01T20:48:16.423Z",
     "notes": "The existing MAIN biography already connected Sara's 2021 Discord arrival to her 2026 return, but summarized Mugen's welcome as generic role/map processing. The exact welcome is now folded into that existing paragraph; WIKI records it in Cast, Relationships and the existing 2021 Episode row. Built artifact characters/sarabunny/index.html was inspected and contains the exact line. This is a Discord-side welcome, not proof of first in-game admission; no age or relationship rank was added. The same source receipts appear in a separate Backroom Beach-round row for the distinct Photoshoot claim; this row covers the welcome wording only."
+  },
+  {
+    "id": "main-hq-daya-mugen-peer-rhythm-run397",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "status": "pending_verification",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2110.md#Daya describes the Mugen operating cycle",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2110.md"
+    ],
+    "source_receipt_ids": [
+      "1034897408489947157",
+      "1034897442522546276",
+      "1034897502824050749",
+      "1034897586622058556",
+      "1034889065868316742",
+      "1034897271290081411",
+      "1034897353708154921"
+    ],
+    "main_reader_status": "already_reader_covered",
+    "main_reader_paths": [
+      "src/content/people/mugen.md"
+    ],
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "wiki_reader_commit": "4102fc3489801f7a9986f9ef1c44eb173cffd8ea",
+    "wiki_reader_blob_sha": "f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4",
+    "wiki_build_status": "no_status_checks_reported",
+    "wiki_deployment_status": "not_verified",
+    "verified_at": null,
+    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. Combined status returned no checks, no workflow run/artifact was available, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected."
   }
 ]
