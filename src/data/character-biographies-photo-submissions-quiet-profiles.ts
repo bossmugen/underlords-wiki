@@ -50,54 +50,54 @@ export const photoQuietProfilesNarrative: Record<string, CharacterNarrative> = {
   ten: {
     intro: [
       "Ten has a talent for catching whatever language the room offers and returning it before the bit cools down. A bark gets a bark back. A screenshot embarrassment becomes a legacy plan. A request for Tumbleweed paperwork gets head empty rn and a preference for Anthos apprenticeship like in the game. The recurring trait is not a specific joke; it is how quickly Ten can make somebody else's premise feel like his own.",
-      "The current Staff label belongs in the roster. Ten's character lives in the response: self-deprecating without going quiet, happy to borrow a role or a phrase, and willing to turn a receipt into a family estate plan if the room is going to keep saving screenshots anyway."
+      "Ten's character lives in the response: self-deprecating without going quiet, happy to borrow a role or a phrase, and willing to turn a screenshot into a family estate plan if the room is going to keep saving them anyway."
     ],
     sections: [
       {
         title: "THE LOBBY GOT A BARK; THE ROOM BARKED BACK",
         paragraphs: [
           "Ten's August 2020 Lobby entrance begins with *barks*. Gilli answers HI BB and handles the welcome; Mugen supplies Woof; Anayss adds the conventional Welcome!! Gilli later sends Ten @Ten! owO, and Ten returns owo; almost immediately. Gilli uses that register with other people too, so this is not a secret Ten/Gilli dialect. The useful part is Ten's ease with the room's offered language.",
-          "The welcome is not a personality diagnosis. It is a tiny demonstration of social uptake: somebody throws a sound across the Lobby, and Ten is already answering in kind."
+          "Ten catches the offered language immediately. Somebody throws a sound across the Lobby, and Ten is already answering in kind."
         ]
       },
       {
         title: "SCREENSHOT COURT HAS A SUCCESSION PLAN",
         paragraphs: [
           "On August 27, Ten admits, i keep forgetting y'all record these. About thirty-five seconds later, the embarrassment has already been converted into posterity: at least i'll leave some kind of legacy i guess. Two weeks later the same metaphor returns, now with an imaginary heir who has to live up to the record.",
-          "The timing is the joke. Ten notices the screenshot machinery, gives the indignity half a minute, then decides the evidence is now a historical estate. At least and i guess keep puncturing the grandeur even while Ten is building it. Mugen and Anthos answer the second performance with Hehe; nobody needs to explain why the room is laughing.",
-          "This is not succession, office inheritance, or literal family. It is Ten's recurring way of dealing with being recorded: if the receipt exists, might as well make it worth keeping."
+          "The timing is the joke. Ten notices the screenshot habit, gives the indignity half a minute, then decides the screenshot is now a historical estate. At least and i guess keep puncturing the grandeur even while Ten is building it. Mugen and Anthos answer the second performance with Hehe; nobody needs to explain why the room is laughing.",
+          "Ten's recurring way of dealing with being recorded is to make the screenshot worth keeping. If it exists, it might as well become a historical estate."
         ]
       },
       {
         title: "HEAD EMPTY, ANTHOS APPRENTICE, PLEASE",
         paragraphs: [
-          "When Anthos asks what role Ten wants in Tumbleweed, Ten offers can i just go with anthos apprentice like in game, then cos head empty rn, or whatever rooks said, and finally an anomaly vibe. The request is deliberately low on paperwork and high on borrowed context. Ten is not asking for a formal UL appointment; the phrase itself says like in game.",
-          "Rooks offers joking adoption, with an immediate disclaimer about looking like a child. Ten accepts with that's fine tbh lol. The exchange works because nobody has to turn the joke into a family tree. Ten is comfortable enough to let somebody else name the bit, then step into it."
+          "When Anthos asks what role Ten wants in Tumbleweed, Ten offers can i just go with anthos apprentice like in game, then cos head empty rn, or whatever rooks said, and finally an anomaly vibe. The request is deliberately low on paperwork and high on borrowed context. Like in game is doing the work: Ten borrows a familiar title, then punctures it with head empty rn and anomaly vibe.",
+          "Rooks offers joking adoption, then immediately adds a disclaimer about looking like a child. Ten accepts with that's fine tbh lol. The bit has a new branch before anybody can overthink it, and Ten is comfortable enough to let somebody else name it before stepping in."
         ]
       },
       {
         title: "THE HAMMER IS A PROP; THE EXIT IS THE PUNCHLINE",
         paragraphs: [
-          "A mock-snitch premise gets a snitch u say and gets hammer. Later Ten supplies if they die they die, then the burst folds back into owo. The hammer is chat theater, not a threat or an enforcement job. What makes the exchange recognizable is the fast escalation followed by an equally fast return to nonsense."
+          "A mock-snitch premise gets a snitch u say and gets hammer. Later Ten supplies if they die they die, then the burst folds back into owo. The hammer is a cartoon prop; the fast escalation followed by an equally fast return to nonsense is the whole joke."
         ]
       },
       {
         title: "THE ROOM NOTICES WHEN TEN TURNS UP AGAIN",
         paragraphs: [
-          "Ten also posted an uncaptioned entry in the Lonely Photo Submissions round in February 2021. The image is not described here, and posting is not authorship. It is another small example of Ten contributing to something the room would keep.",
-          "In April, after Ten posts on the Wall, Janghoon asks whether everybody has portal-ed to 2020, calls Ten an oldie, and says welcome back. Ten answers with a crying emoji. The room does the recognition out loud; Ten does not need to deliver a speech about where he has been. The exchange establishes a welcome-back moment, not the length of an absence."
+          "Ten also posted an uncaptioned entry in the Lonely Photo Submissions round in February 2021, another contribution to something the room would keep.",
+          "In April, after Ten posts on the Wall, Janghoon asks whether everybody has portal-ed to 2020, calls Ten an oldie, and says welcome back. Ten answers with a crying emoji. The room does the recognition out loud; Ten answers with one crying emoji and lets the room carry the rest."
         ]
       },
       {
         title: "PETTY CRIMES",
         paragraphs: [
           "Head empty rn as a complete answer to an administrative question; an imaginary heir tasked with maintaining screenshot standards; a hammer fetched for a mock snitch; and an owo exit after the conversation has reached maximum cartoon violence.",
-          "Mugen sends eli kiss @Ten!; Ten returns eli kiss @Mugen in the same bot-command syntax. The affection is reciprocal and immediate, but it stays inside the house's play-language. A later cuddle puddle line is not assigned to Mugen just because it appears in the same burst."
+          "Mugen sends eli kiss @Ten!; Ten returns eli kiss @Mugen in the same bot-command syntax. The affection is reciprocal and immediate, delivered in the house's bot-command play-language."
         ]
       }
     ],
     closing: [
-      "Ten is not the person who keeps the room's language tidy. Ten is the person who catches it, bends it into a new joke, and hands it back while everybody is still laughing. The receipts keep him; the room keeps recognizing him; the imaginary heir can sort out the paperwork."
+      "Ten is not the person who keeps the room's language tidy. Ten is the person who catches it, bends it into a new joke, and hands it back while everybody is still laughing. The room keeps recognizing Ten, and Ten keeps handing it one more joke to remember."
     ]
   }
 };
