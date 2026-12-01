@@ -80,7 +80,7 @@ export const mugenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "The rule is not sacred",
         paragraphs: [
           "NightLife is the cleanest example of Mugen patching a rule in public. The contest opened at 09:09 on October 4; by 16:08, an entry had already landed. The launch post was edited at 16:51:09, and at 16:58:55 Mugen announced that the guideline was changing: shoots could happen anywhere, not only at the suggested Tokyo/Zelan spots. The first wording is gone; the live correction is what remains.",
-          "She did not make the change sound like a defeat. The next instructions are JoJo poses and `LEGGO STRIPPEEEERS`. The event kept moving, and the rule was no longer the thing everybody had to work around."
+          "She did not make the change sound like a defeat. The next instructions are JoJo poses and `LEGGO STRIPPEEEERS`. The event kept moving, and the rule was no longer the thing everybody had to work around.",
           "A few months later, Snow was talking about Staff knowledge of pasties and their `applicationly use` when Mugen invented another standard on the spot: `Yall didn't have to take the entrance exam but that is standard knowledge among our staff`. Anayss immediately saw quiz material: `boss, that's totally giving us kahoot ideas`. Mugen could invent a qualification in one sentence; Anayss was already trying to turn it into quiz night."
         ]
       },
