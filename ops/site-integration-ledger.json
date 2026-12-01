@@ -8793,5 +8793,74 @@
       "src/data/character-biographies-panda.ts"
     ],
     "notes": "MAIN src/content/people/panda.md already carries the text-level scene and its blob matches the exact live MAIN commit. WIKI dossier-snapshots/panda.md already carries the structured claim; the rendered Cast biography was missing it. Folded into the existing Petty Crimes section, not a new Episode. Text-only: attachment 1123726715248705626 remains uninspected; do not describe the image or claim what Panda made/did. Run399 verified the exact WIKI Pages artifact and production build."
+  },
+  {
+    "id": "backroom-pass40-ricochet-cross-club-cast-fold-run400",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-01",
+    "clearance": "PUBLIC",
+    "finding": "Ricochet's May 2020 cross-club roaming and Mugen's immediate `dw he legal` / next-night `Rich privileges` response now sit in his visible Cast story as low-ceremony familiarity. The speaker is Ricochet / dragonrichard, not Rich / DragonRich.",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md#Rich — dw he legal / Rich privileges",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-40.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md"
+    ],
+    "source_receipt_ids": [
+      "710729317109465090",
+      "710729332477395024",
+      "711055892719599636",
+      "711057870015599584"
+    ],
+    "public_routes": [
+      "/characters/ricochet/"
+    ],
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_reader_paths": [
+      "src/content/people/ricochet.md"
+    ],
+    "main_live_commit": "2c6ecda562b72e46efa55e2ce54ebec7e37bb51c",
+    "main_production_run": 46764203298,
+    "main_production_job": 143060420198,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_existing_reader_paths": [
+      "src/data/dossier-snapshots/ricochet.md"
+    ],
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-ricochet.ts"
+    ],
+    "wiki_reader_commit": "ff2e9ea7647bb47b1c7654d4e64b54ac47a33de8",
+    "wiki_build_run": 46765839191,
+    "wiki_build_job": 143066153954,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 671,
+    "wiki_built_internal_references": 27335,
+    "wiki_pages_run": 46765839152,
+    "wiki_pages_build_job": 143066154661,
+    "wiki_pages_deploy_job": 143066407875,
+    "wiki_pages_report_job": 143066569766,
+    "wiki_pages_build_version": "ff2e9ea7647bb47b1c7654d4e64b54ac47a33de8",
+    "wiki_pages_artifact_id": 15549596932,
+    "wiki_pages_artifact_sha256": "sha256:1b5799706173c7c2bb1c014f209e861ac4beb328d9fdd1fdec1f77cc6a151201",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/ricochet/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "That ease with the map predates the later redirect routine.",
+      "just in every club's discord for some reason",
+      "dw he legal",
+      "Rich privileges"
+    ],
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/ricochet/",
+    "verified_at": "2026-12-01T23:03:02Z",
+    "notes": "MAIN src/content/people/ricochet.md already carried the scene and its exact blob matches current Cloudflare production commit 2c6ecda (run 46764203298/job 143060420198); no MAIN reader edit. WIKI dossier-snapshots/ricochet.md already held the structured claim/receipts, but the visible Cast narrative omitted it. Folded into the existing room-grammar section of character-biographies-ricochet.ts; no duplicate Episode or dossier. Built artifact 15549596932 was extracted and characters/ricochet/index.html inspected; the paragraph and all three phrases are present. `Rich privileges` remains joke-language; the exact access referent is unresolved and no formal permission/rank is inferred. Preserve Ricochet ≠ Rich / DragonRich."
   }
 ]
