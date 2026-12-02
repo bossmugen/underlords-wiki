@@ -12101,5 +12101,60 @@
     "consumed_sha_advanced": false,
     "family_remains_open": true,
     "notes": "The WIKI Episode already owns the full dated maintenance sequence and remains the structured reference; the current Snow page includes the Episode summary. MAIN now folds the handoff into Snow's person-first story rather than copying the Episode prose. The 2025 announcement is title-only and is not used as proof of the same event ID. No duplicate Episode, no literalized joke, no continuous-maintenance claim."
+  },
+  {
+    "id": "main-hq-rooks-disney-store-pooh-cast-run459",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1245.md#Rooks Disney Store / Pooh",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1245.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1245.md"
+    ],
+    "source_receipt_ids": [
+      "756618568518598662",
+      "756618592627326997",
+      "756618598138642472",
+      "756618633412870176"
+    ],
+    "attachment_ids": [],
+    "finding": "On 2020-09-18, Rooks checked in from the Disney Store; Ansun immediately called it `rooks buying pooh`, and Mugs went from `why is there pooh` to `aww` in fifteen seconds. Whether Rooks actually bought anything remains unknown.",
+    "reader_paths": [
+      "src/data/character-biographies-rooks.ts"
+    ],
+    "public_routes": [
+      "/characters/rooks/"
+    ],
+    "status": "pending_publication",
+    "publicationState": "pending_verification",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/character-biographies-rooks.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/rooks.md"
+    ],
+    "main_reader_status": "existing_person_first_petty_crimes_story_already_present_no_change",
+    "main_reader_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c",
+    "main_live_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c",
+    "main_live_url": "https://7dc8afaf.underlords.pages.dev",
+    "main_live_marker_verified": "previous_run_only_not_rechecked",
+    "wiki_reader_paths": [
+      "src/data/character-biographies-rooks.ts"
+    ],
+    "wiki_reader_commit": "b27f32725817d2ca222606cc203323063e1f0d3f",
+    "wiki_build_run": null,
+    "wiki_pages_run": null,
+    "wiki_pages_build_version": null,
+    "wiki_pages_preview": null,
+    "wiki_built_output_verified": false,
+    "verified_at": null,
+    "family_remains_open": true,
+    "remaining_file_handoffs": "14/47",
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "consumed_sha_advanced": false,
+    "notes": "The MAIN Rooks page already folds the scene into Petty Crimes; WIKI dossier already carried the structured claim, but the visible Cast narrative did not. Added the scene to the existing WIKI Petty Crimes paragraph; no duplicate Episode or dossier claim. Reader commit b27f32725817d2ca222606cc203323063e1f0d3f is on main. As of this report no GitHub Actions Build or Pages run/status is available for that commit, so this row remains pending_verification and must not be marked integrated until the current reader build and deployed artifact are verified."
   }
 ]
