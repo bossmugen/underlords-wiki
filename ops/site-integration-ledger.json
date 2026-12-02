@@ -11376,5 +11376,71 @@
     "files": [
       "src/data/character-biographies-noether.ts"
     ]
+  },
+  {
+    "id": "main-hq-ren-officer-country-kaede-cast-fold-run445",
+    "family": "MAIN_HQ",
+    "status": "integrated_verified",
+    "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
+    "finding": "Ren's Officer Country joke and Kaede return greeting are folded into her existing WIKI Cast biography, deepening the Wall-keeper and welcoming-returners read. MAIN already had both in the person-first Ren page; the WIKI dossier already held the structured claims.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md#Main HQ + Wall — Officer Country; #Kaede + Ren — kaede linda return",
+    "sourceBranch": "archive-miner/main-hq-hourly",
+    "sourceHead": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "sourceCandidateFile": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md#Main HQ + Wall — Officer Country; #Kaede + Ren — kaede linda return",
+    "sourceFiles": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md"
+    ],
+    "sourceReceiptIds": [
+      "957947080104611840",
+      "957947523253800970",
+      "957969068550397992",
+      "1005263354853589032",
+      "1041439204720255017",
+      "1041439492512415764",
+      "1065813484853530644",
+      "1065821635485118594"
+    ],
+    "blockedAttachmentIds": [
+      "1005263519157059614",
+      "1041439204514725968"
+    ],
+    "sourceChannel": "Wall; Lobby",
+    "mainReaderPaths": [
+      "src/content/people/ren.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_in_current_master",
+    "mainCurrentCommit": "15f67fe0a2425652eb6a13f177ff849855949cfb",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "wikiReaderCommit": "719fde6b0ccbc4cb41ca4dde425f684d5d489ff9",
+    "wikiBuildRun": 46905149953,
+    "wikiBuildJob": 143545191552,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46905150043,
+    "wikiPagesBuildJob": 143545191552,
+    "wikiPagesDeployJob": 143545557255,
+    "wikiPagesReportJob": 143545830494,
+    "wikiPagesBuildVersion": "719fde6b0ccbc4cb41ca4dde425f684d5d489ff9",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15617632162,
+    "wikiPagesArtifactSha256": "sha256:caa720f54d4d56e289727a7a9db97ac86f6f24c49e980b5ae601664986bc7f51",
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/ren/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "kaede linda eres tuuuu?",
+      "bienvenida de regreso kaede linda",
+      "Officer Country",
+      "very professional workplace"
+    ],
+    "wikiBuiltOutputHtmlSha256": "8d8289e94eaba6f4863b79176c5cb560d1e2a2efbbca2702ed45360cbaca7474",
+    "wikiBuiltOutputPages": 669,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "wikiLiveVerification": "success_exact_pages_build_version_and_built_artifact_content",
+    "verifiedAt": "2026-12-02T14:40:32Z",
+    "notes": "No new Episode or duplicate dossier. The visible Cast layer was the gap. Only public Wall captions and Ren's own reply are used; the private-room attachments remain uninspected and are not published. Kaede's return is affectionate recognition only; no romance or rank inference."
   }
 ]
