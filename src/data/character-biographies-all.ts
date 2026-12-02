@@ -12,6 +12,7 @@ import * as akaminModule from "./character-biographies-akamin";
 import * as alkeyModule from "./character-biographies-alkey";
 import * as ansunModule from "./character-biographies-ansun";
 import * as ameModule from "./character-biographies-ame";
+import * as amexistirModule from "./character-biographies-amexistir";
 import * as anthosModule from "./character-biographies-anthos";
 import * as babyLyssaModule from "./character-biographies-baby-lyssa";
 import * as beaederModule from "./character-biographies-beaeder";
@@ -303,6 +304,8 @@ mergeNarrativeModule(allNarrativeCharacterBios, ansunModule);
 // Apply their dedicated biographies last so historical overlays cannot reattach the Lobby account
 // or restricted officers-only material to the canonical Game Officer.
 mergeNarrativeModule(allNarrativeCharacterBios, ameModule);
+// Keep Amexistir's public Lobby story separate from the canonical Game Officer Ame.
+mergeNarrativeModule(allNarrativeCharacterBios, amexistirModule);
 
 // Universal rule: every public character route resolves to a biography-shaped story.
 // Finished narratives win; deeper legacy profiles are folded into a person-shaped page;
