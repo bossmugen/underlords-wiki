@@ -157,7 +157,7 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "GABU AND THE ART OF BEING EQUALLY LOST",
         paragraphs: [
           "Anayss and Gabu were already managing to be mutually confused in September 2020. Anayss retold a DM exchange where each of them was asking the other what was happening; Mugen nearly choked on gum, and Gabu answered with laughter. Later Gabu can answer Anayss's coffee GIF with \`maam drink water too\`. They can be equally lost in the plot and still look out for each other.",
-          "Tumbleweed once filed Anayss under Gabu's \`boyfriend\`, which is the sort of house-map joke that could survive without anybody turning it into a literal relationship label."
+          "Tumbleweed once filed Anayss under Gabu's \`boyfriend\`, one more attempt to make the family tree do the work of a group chat. By May 2022, Anayss was still carrying the family-map joke onto the Wall, posting two images under \`OWO UL reuniting families since 2020\`."
         ]
       },
       {
