@@ -12182,5 +12182,37 @@
     "main_internal_hrefs": 10563,
     "main_public_bios": 133,
     "main_build_deploy_verified": true
+  },
+  {
+    "id": "backroom-pass61-no-gap-run463",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-61.md"
+    ],
+    "source_receipt_ids": [
+      "864701966230880266",
+      "834467359061311498",
+      "919512145027301406"
+    ],
+    "finding": "Pass 61 Panda/Eos WALTZ and Candy Lobby-to-WINTER material is already represented by the existing reader owners; no new WIKI Episode or Cast/Dossier change is warranted. Candy→Luna chronology remains unsupported; both images remain uninspected.",
+    "reader_paths": [],
+    "public_routes": [],
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_publication",
+    "clearance": "PUBLIC_TEXT_ONLY",
+    "files": [],
+    "wiki_reader_paths": [],
+    "wiki_reader_status": "existing_reader_coverage_or_no_distinct_wiki_structure",
+    "verified_at": "2026-12-02T20:27:00Z",
+    "family_remains_open": true,
+    "remaining_file_handoffs": "57/60 previously dispositioned; candidate-level remainder unknown",
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "consumed_sha_advanced": false,
+    "notes": "Run463 checkpoint-first review found no next text-safe A/B gap in Pass61. Existing WIKI treatment is not duplicated; no Episode or Cast prose changed. Exact-media holds remain individually blocked; War Room ZIP backing is unavailable; Officers Only material remains withheld. BACKROOM full one-time baseline remains incomplete and the family is not consumed."
   }
 ]
