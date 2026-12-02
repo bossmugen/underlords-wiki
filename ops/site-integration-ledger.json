@@ -10349,5 +10349,60 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-02T03:46:19Z",
     "notes": "MAIN History/Sye and the WIKI Episode/dossier already carried the correct public July 1, 2025 announcement; no duplicate Episode or dossier was added. The Cast paragraph was the only WIKI reader copy corrected. The separate Main HQ backstage prelude was withheld as officers-only material; no private HQ text was copied. Build and Pages deployment succeeded with preview=false; the built artifact was extracted and characters/sye/index.html checked for the corrected date and boundary line. Non-fatal site-audit warnings remain: 3 orphan-page warnings and 7 route-collision warnings."
+  },
+  {
+    "id": "main-hq-snow-jag-person-first-bio-fold-run417",
+    "finding": "Deepen Snow's active Cast biography with the 2020 JAG Public records charge and Charge 14's Dragon Raja self-repeal. Keep the structured dossier as the claims/receipt owner; do not create a duplicate Episode.",
+    "source": "archive-miner/main-hq-hourly @ e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c · archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md · site-candidates-2026-08-25-1545.md · hourly-findings-2026-08-25-1545.md · receipt-delta-2026-08-25-1545.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "files": [
+      "src/data/character-biographies-run75-000-run354-snow.ts"
+    ],
+    "receiptIds": [
+      "741453146529857618",
+      "741476655830401114"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/snow.md"
+    ],
+    "mainReaderStatus": "integrated_verified",
+    "mainLiveCommit": "db04771e622f8593b7a10c80603bbbe0fb57bea7",
+    "mainProductionRun": 46807650481,
+    "mainProductionJob": 143209600459,
+    "mainLiveUrl": "https://aa62b843.underlords.pages.dev",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-run75-000-run354-snow.ts"
+    ],
+    "wikiReaderCommit": "8484da3d2e7580b782c4893422faa8711c60dee8",
+    "wikiBuildRun": 46807312124,
+    "wikiBuildJob": 143208467846,
+    "wikiPagesRun": 46807312131,
+    "wikiPagesDeployJob": 143208654489,
+    "wikiPagesReportJob": 143208768411,
+    "wikiPagesBuildVersion": "8484da3d2e7580b782c4893422faa8711c60dee8",
+    "wikiPagesArtifactId": 15568929473,
+    "wikiPagesArtifactDigest": "sha256:8382572c9bf3630a733bba1cd327a6873b63dedca12b06077126684e8e4ca8a7",
+    "wikiPagesPreview": false,
+    "wikiBuiltPages": 670,
+    "wikiBuiltInternalReferences": 27305,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/snow/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "Public records offenses",
+      "Discord Chat, World Chat, Club Chat",
+      "NEVERMIND thank you Dragon Raja for letting us endanger our kids and giving them guns.",
+      "one-message acquittal",
+      "Be a decent human being"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-02T04:08:48Z",
+    "notes": "MAIN uses a shorter person-level angle inside Snow's existing access/privacy section; the full charge list remains on the canonical JAG lore page. WIKI Cast uses the same source differently by spelling out Charge 8's prohibition list and the exact Charge 14 wording. The active WIKI resolver maps snow to run354SnowNarrative; the legacy character-biographies-snow.ts was not edited. The structured Snow dossier already contains the claims, so no dossier or Episode was added. Nemo/Kirk Franklin and Cele/Marie Kondo from the same handoff were already reader-covered and not duplicated. Namo comedy-duo trigger, Mia/Momo parent, and Anayss family screenshots remain unresolved/source-blocked; the 15:45 handoff stays open at file level."
   }
 ]
