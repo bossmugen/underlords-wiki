@@ -137,7 +137,7 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "THE MAP LOSES; THE ROOM GETS DIRECTIONS",
         paragraphs: [
           "In September 2020, Anayss admitted the Dragon Raja map made her lag because she got lost so often. A few months later she was pointing newcomers toward the UL Discord Tour, then repeating the practical handoff across Lobby: missing intake details, role checks, Rules, Biodata, Whiskey, Club Only. The maps are different; the instinct is the same. She may not know which in-game turn is correct, but she can get somebody else to the right Discord room.",
-          "Her welcomes rarely sound like a form letter. \`Haiii\`, \`wb\`, \`You made it!!\`, a heart, a face, then the next step. When the bot treats Noether like a new arrival, Anayss answers \`@Noether wb ❤️\`. The machine has the paperwork; Anayss remembers the person."
+          "Her welcomes rarely sound like a form letter. \`Haiii\`, \`wb\`, \`You made it!!\`, a heart, a face, then the next step. When the bot treats Noether like a new arrival, Anayss answers \`@Noether wb ❤️\`. The machine has the paperwork; Anayss remembers the person. By May 2024, the directions carry the safety rules too: light-pink names are Platelets/minors, sensitive topics stay out of the server, and problems go to DMs before she points people toward Biodata, the server index and Whiskey. She is not just showing somebody where the rooms are; she is making sure they know how to move through them without leaving anybody unprotected."
         ]
       },
       {
@@ -150,7 +150,7 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "A DEPUTY WHO WATCHES THE CLOCK",
         paragraphs: [
-          "Battle Sim has ten minutes left; Dragon Breath is up; Clash starts in ten. Anayss doesn't just repeat the alert, she adds the useful detail or tells Staff where to go. Star of Cassell becomes a running dispatch: vote, get your diamonds, move. Sometimes the dispatch arrives as \`STAR OR CASSELL IS UPPOPOO\`, which is not the spelling of an official notice but does get the room's attention. The typos do not cancel the job; they are part of the delivery."
+          "Battle Sim has ten minutes left; Dragon Breath is up; Clash starts in ten. Anayss doesn't just repeat the alert, she adds the useful detail or tells Staff where to go. Star of Cassell becomes a running dispatch: vote, get your diamonds, move. By 2024 she is still doing it at full volume: \`CLAIM DRAGONBREATH GUYS\`, then \`DB NOW GUYS LETS GO!!!!!!\`. Sometimes the dispatch arrives as \`STAR OR CASSELL IS UPPOPOO\`, which is not the spelling of an official notice but does get the room's attention. The typos do not cancel the job; they are part of the delivery."
         ]
       },
       {
