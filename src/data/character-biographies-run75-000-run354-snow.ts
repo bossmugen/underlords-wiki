@@ -1,45 +1,75 @@
-import { run336SnowNarrative } from "./character-biographies-000-run336-snow";
+import type { CharacterNarrative } from "./character-biographies-narrative";
 
-const current = run336SnowNarrative.snow;
-
-const saberControlIndex = current.sections.findIndex(
-  (section) => section.title === "FIVE MINUTES EARLY, NOT FIVE REMINDERS FOREVER",
-);
-const jagIndex = current.sections.findIndex(
-  (section) => section.title === "The boundary instinct gets legal cosplay, while the room starts calling him ancient",
-);
-
-const sections = current.sections.map((section, index) => {
-  if (index === saberControlIndex) {
-    return {
-      ...section,
-      paragraphs: [
-        ...section.paragraphs,
-        "The useful part is that this was not only Snow narrating his own design logic after the fact. By January 2021, other people remembered the early-start habit as deliberate arrival slack too: Anthos remembered Snow putting an event a little early so people had time to get online, while Sye/Life remembered a larger original buffer and that automatic reminders had eventually made it unnecessary. The remembered minute count wanders; the motive does not. People needed time to actually arrive, so the schedule bent around people.",
-        "That makes the very next day funnier. When the event tooling needs a reset, the same Snow whose timing logic other people remembered says `I just dont recall how lol`, then asks Gabu to `fix stupid bot?`. Competence does not require him to cosplay as a man who remembers every lever forever. He can help build the system, forget the procedure, ask somebody who knows, and keep moving. The structure matters; protecting a technical-authority persona apparently does not.",
-      ],
-    };
+export const run354SnowNarrative: Record<string, CharacterNarrative> = {
+  "snow": {
+    "intro": [
+      "Snow is an older Cantonese man, a former U.S. Air Force member, and a cybersecurity professional whose work touches hospital electronic medical-record systems. In Underlords, that background shows up as a practical interest in permissions, access, timing, and what a system actually lets people do. It does not make him a solemn technical elder. He can be exact about a rule, then blame Discord gnomes, threaten fish with jail, and let the room turn him into a geological era.",
+      "His UL roles put him near the machinery, but his character is in the way he handles it: test the setting, fix the door, explain the boundary, thank the person who helped, and admit when he has forgotten the command. Mugen can hand him a permissions problem; Sye can catch a duplicate schedule; Gabu can take over a bot repair. Snow does not need to pretend he is the only person who knows where the screwdriver goes."
+    ],
+    "sections": [
+      {
+        "title": "He makes a room usable without making it compulsory",
+        "paragraphs": [
+          "When Mugen reports that member-role assignment has stopped working, Snow takes the problem and starts investigating. The explanation immediately becomes a bit about `discord gnomes`, a wrench, a burlap bag, and duct tape; Mugen later thanks him for fixing it. The practical work and the joke arrive together.",
+          "His April 2020 Slice invitation shows the other side of the same instinct. He wants members to post pictures, keep one another updated, and `get to know each other outside of game`. In the same breath he says not to share location or personal information, makes photo sharing optional with `only if you want`, and adds `we dont pressure here`. He is inviting people into a social room while keeping control of their own information in their hands.",
+          "That is the useful contradiction in Snow's style: he can call the Lobby his, then argue that the Lobby is for everyone when access is the question. He likes a working door; he does not confuse having a key with owning everybody on the other side."
+        ]
+      },
+      {
+        "title": "The rulebook wears a uniform; the point is ordinary",
+        "paragraphs": [
+          "Snow's JAG and Club Conduct drafts borrow military-law styling, including the twenty-four `Yeeting charges`, while he explicitly says Underlords is `in no way a military organization`. The form is elaborate; the house problems underneath it are familiar: responsibility, privacy, records, and what people with special access are allowed to do.",
+          "The drafts protect personal information and private spaces, address nonconsensual viewing or recording, and turn back toward Officers who abuse trust, retaliate against reporters, interfere with proceedings, or obstruct them. One clause calls Discord Chat, World Chat, and Club Chat public records. Charge 14 opens with `Child endangerment` before Snow remembers that Dragon Raja already gives its game children guns. Charge 24 drops the courtroom voice and says `Be a decent human being`.",
+          "The funny part is not that Snow wants a military hierarchy. He says the opposite. He likes a rule that can be applied to the person holding the keys as well as the person asking to enter."
+        ]
+      },
+      {
+        "title": "He will build a machine for the bit—and let somebody else fix it",
+        "paragraphs": [
+          "Snow's Saber work is patient rather than glamorous. He tests event commands, checks timing, adjusts repeat days, and sets an event five minutes early `just so people can get on`. When reminders begin stacking up, he calls the result `like the never ending snooze button`. Sye spots a duplicate schedule, works through the errors, and closes the loop herself; Snow thanks her and admits the fight with the bot was partly his fault.",
+          "The same work produces the weekly Saturday event `Spank Mugs Booty`, complete with event ID `m1k2w9`. Precision is not the opposite of clownery here. Precision is how the clownery gets a recurring slot.",
+          "Snow later says he no longer remembers how to fix Saber and asks Gabu whether she wants to take a pass at the stupid bot. Gabu says she can do it one item at a time. When the command surface changes again, Snow tries `/help` and says `Forgot all the commands 😱`. He can be the person who built the routine and the person who has to ask where the controls moved.",
+          "His permissions work has the same comic failure mode. Snow locks the joke `Pervert` role, moves it above Mugen's role, and discovers that she can no longer remove it. He laughs, fixes the hierarchy, and then forgets Rooks already has the role when `Team Pervert` appears. Gabu supplies the reminder; the room supplies the old-man charge.",
+          "When the previous UL Discord has to be left quickly, Snow's pre-existing test server becomes the refuge. He remembers roughly `30 mins of panic` retrieving records and moving people, then calls the current server a test server anyway. A joke room has just become useful infrastructure, without losing its joke."
+        ]
+      },
+      {
+        "title": "The Wall is both prosecution and playground",
+        "paragraphs": [
+          "Snow understands the Wall's social machinery well enough to feed it. He says he had meant to give Sycee, Kuki, or Anayss something to post. Anayss tells him she is used to his remarks; Snow says she is numb from his posts while Ansun is always waiting in the wings. Juicy Cookie's answer is `both`.",
+          "He later tries to file his own shame before anybody else can: `you cant wall of shame me in the wall of shame room if I shamed myself first 😛`. In September 2021 he announces that he will post his own material before Ana and Hami do, then sends an attachment about 1.6 seconds later. HamitteY answers that he is fast. Snow has turned the evidence desk into a race and entered himself.",
+          "When asked to type so he can be screenshotted, he says his best material stays in voice chat. The Wall still gets the story: Anthos says all he does in VC is `monch`, and Zoshaa reminds him that he criticized her for eating `ONE(1) FREEZIE`. The supposedly exclusive feed is apparently mostly chewing.",
+          "A Wall throwback also preserves Gilli's memory of Ana leaving Snow naked in the bushes; Pride says `i have picture`, and Zoshaa names the episode `snows emo, raining nude bush hours`. Nobody pauses to turn it into a formal incident report. The title is the joke."
+        ]
+      },
+      {
+        "title": "Old Man Snow is a shared hobby, and he knows it",
+        "paragraphs": [
+          "Ansun's proposed `happy 50th birthday` for `our beloved old man Snow` meets Shiki's `I thought snow was 26`. The numbers keep changing because the room is not trying to calculate an age; it is trying to see how far the bit can travel. Rooks strands Grandpa on MySpace, Snow answers `shush`, and Gabu, Mugen, Sye, and Ansun keep expanding the case from soft bones to Big Bang chronology and ocean-creation seniority.",
+          "Snow eventually writes for the prosecution himself: `get off my lawn`, `Whipper snapper origin 1700`, and Methuselah. By the 2026 reunion, the room has reached ancient, dinosaur, Mesozoic, and Babylonian tablets. Ren gets promoted to the Fountain of Youth; Snow is blamed for handing it over.",
+          "The joke can absorb a reunion custody scene too. Snow says Mugs keeps him locked in the interrogation room; Oyasumi posts `#freesnow`; Moon tells him `Get back in there you!` and supplies more kidnapping GIFs. Snow is perfectly happy to open the complaint and let the room decide the sentence."
+        ]
+      },
+      {
+        "title": "When the interface changes, he still answers the question",
+        "paragraphs": [
+          "Snow keeps showing up around practical system questions after Dragon Raja stops being the centre of the room. He distinguishes phone viewing from a computer monitor when somebody asks about display quality, asks Mugen whether old chats are archived or removed, and listens while she explains the manual export process.",
+          "In the 2026 Safe House he warns people not to click links, jokes about needing a key to escape `the demented`, and asks whether a room requires security clearance. When the conversation turns to the server's bot history, he traces the path from DiscordBot through Saber to the later bespoke bot. Akariel calls it an astonishing display of knowledge. That can coexist with the forgotten-command moments: Snow remembers some systems very well and is comfortable admitting when another one has moved on."
+        ]
+      },
+      {
+        "title": "Petty Crimes",
+        "paragraphs": [
+          "Ansun once called his meme taste `parent's facebook humour and stock images`. Snow answered `FINE`.",
+          "During the SunFish outbreak, he threatened `fishjail`; Ren founded the `fish revolution`; Snow went back to his Chinese drama and told the fish to leave a message at the `fish pond`.",
+          "He proposed `pokeofficer` cards so members could catch Officers and trade them for prizes. The management team briefly became collectible loot.",
+          "He also appears in the Nhou tag asking Mugs whether she was proud of `the stripper's knowledge UL has`. Snow's name made the list; the qualifications were apparently very specific."
+        ]
+      }
+    ],
+    "closing": [
+      "Snow's signature contradiction is that he can be the most procedural person in the room and one of the people most willing to make the procedure ridiculous. He sets limits around access, builds systems for the joke, hands the work off when somebody else knows the command, and lets the room prosecute him for age, screenshots, fish, and weather.",
+      "The titles explain where he sits. The way he fixes things, takes a joke, and gives the room one more line to use against him explains why he is Snow."
+    ]
   }
-
-  if (index === jagIndex) {
-    return {
-      ...section,
-      paragraphs: [
-        "By August, Snow is drafting the Club Conduct rules and a twenty-four-count `Yeeting charges` code. He opens with the disclaimer that Underlords is `in no way a military organization`; his former Air Force background makes the borrowed register familiar, but the code quickly turns into a very UL problem. Charge 1 is `Malingering`, stretched to cover avoiding `responsiblity` for your own `actions, behaviors, verbal confrontations`. The legal noun is grand. The Discord problem is not: somebody did or said something and now wants to wriggle out of the fallout.",
-        "The plain Club Conduct text is less theatrical: real life first, be kind to new players, protect personal information, spend time with family and friends, get some sunshine. Charge 15 then puts privacy and consent into the code, covering nonconsensual private-area viewing, recording and distribution, plus obscene material dropped into DMs without consent. Charges 21–23 move through interference with proceedings, retaliation, and `Conduct unbecoming an officer and a gentleman`; Snow extends that last clause to `officer, Staff, or Intern`. The phrase arrives wearing its formal uniform, then catches the interns too. Charge 24 finally drops the wig: `Be a decent human being.`",
-        "The chargebook doesn't only point down at the membership. It turns back toward the people with access: abuse of special trust, retaliation against reporters, interference, obstruction. Snow has put the keyholders in the defendant's chair. For all the fake court's machinery, its final instruction is still the least complicated one.",
-        "Meanwhile, the room is building a second Snow dossier out of age jokes. In September, Ansun calls him `our beloved old man Snow` and proposes a `happy 50th birthday`; Shiki immediately answers `I thought snow was 26`. In October, Sye says he doesn't sound like an old man. The numbers keep changing because nobody is filing a birth certificate; they're seeing how long they can keep the bit alive. Snow is simultaneously the man drafting twenty-four charges and the server's resident archaeological finding. UL has range.",
-        ...section.paragraphs.slice(4),
-      ],
-    };
-  }
-
-  return section;
-});
-
-export const run354SnowNarrative = {
-  snow: {
-    ...current,
-    sections,
-  },
 };
