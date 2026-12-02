@@ -9857,5 +9857,52 @@
       "src/data/character-biographies-run75-000-run354-snow.ts"
     ],
     "notes": "Active Snow Cast override rewritten in person-first form; chronology is connective tissue, not the section spine. Petty Crimes is the catch-all heading. Structured dossier src/data/dossier-snapshots/snow.md and existing Snow Episodes remain separate owners; no new Episode or mirrored MAIN prose. Reader commit 78bcbdb14a6714f4df2eaae90232380f85198fa6; build run 46793858228 / job 143162896300 SUCCESS; Pages run 46793858252, deploy job 143163255912 and report job 143163352025 SUCCESS, preview=false, pages_build_version exactly 78bcbdb14a6714f4df2eaae90232380f85198fa6; artifact 15563016497."
+  },
+  {
+    "id": "backroom-pass61-candy-front-door-winter-cast-fold-run412",
+    "status": "integrated_verified",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md"
+    ],
+    "receipt_ids": [
+      "834467359061311498",
+      "834467816999616563",
+      "834467865012076604",
+      "919512145027301406"
+    ],
+    "attachment_id": "919512144494608424",
+    "media_status": "source_blocked_uninspected",
+    "main_reader_path": "src/content/people/candy.md",
+    "main_reader_status": "already_live_no_change",
+    "main_live_commit": "d9ba87a1c68f0315305f605ce35c3b59ad066040",
+    "main_production_run": 46796531080,
+    "main_production_job": 143171892274,
+    "main_live_marker_verified": true,
+    "wiki_reader_paths": [
+      "src/data/character-biographies-candy.ts",
+      "src/data/character-page-data.ts",
+      "src/data/character-bios-platelets.ts"
+    ],
+    "wiki_reader_commit": "b6df0f3c7fc6fe198c87b0ca94183c7516650634",
+    "wiki_build_run": 46797151331,
+    "wiki_build_job": 143173975822,
+    "wiki_pages_run": 46797151293,
+    "wiki_pages_deploy_job": 143174204692,
+    "wiki_pages_report_job": 143174322598,
+    "wiki_artifact_id": 15565235275,
+    "wiki_artifact_sha256": "sha256:e7545b06ec8c39de667a703a0d368b3b9f5c821ce4a721de863a11d42a26d2b5",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_production_url": "https://bossmugen.github.io/underlords-wiki/characters/candy/",
+    "consumed_sha_advanced": false,
+    "notes": "The MAIN biography and WIKI dossier already carried the Lobby-to-WINTER thread, but the visible WIKI Cast narrative did not. Folded the uncaptioned WINTER submission into Candy's existing person-first Cast biography, pinned that narrative as the active override, and updated the rich Cast profile. No image description, historical — Luna chronology, age field, or creator/captor/featured claim was added."
   }
 ]
