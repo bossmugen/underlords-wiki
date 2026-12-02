@@ -10559,7 +10559,12 @@
       "/episodes/tumbleweed-family-tree-returns-2026/"
     ],
     "verified_at": "2026-12-02T05:30:37.331Z",
-    "notes": "The same source is used differently: MAIN integrates the caption into Anayss's person-first bio; WIKI updates the structured Cast dossier, Anayss Cast narrative, and existing Tumbleweed Episode/cast. Only caption text is public; no image description or subject attribution."
+    "notes": "The same source is used differently: MAIN integrates the caption into Anayss's person-first bio; WIKI updates the structured Cast dossier, Anayss Cast narrative, and existing Tumbleweed Episode/cast. Only caption text is public; no image description or subject attribution.",
+    "files": [
+      "src/data/dossier-snapshots/anayss.md",
+      "src/data/character-biographies-narrative.ts",
+      "src/data/integrator-episodes.ts"
+    ]
   },
   {
     "id": "main-hq-anayss-family-map-images-run420",
@@ -10591,6 +10596,7 @@
       "src/data/integrator-episodes.ts"
     ],
     "publicRoutes": [],
-    "reason_blocked": "Exact image binaries remain uninspected; do not publish visual descriptions, subject identity, maker/capturer credit, or literal relationship claims."
+    "reason_blocked": "Exact image binaries remain uninspected; do not publish visual descriptions, subject identity, maker/capturer credit, or literal relationship claims.",
+    "files": []
   }
 ]
