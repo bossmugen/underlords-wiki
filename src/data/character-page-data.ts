@@ -1,6 +1,7 @@
 import type { Character } from "./wiki";
 import { getCharacterBio, type CharacterBio } from "./character-bios";
 import type { CharacterNarrative } from "./character-biographies-narrative";
+import { acoryuieNarrativeCharacterBios } from "./character-biographies-acoryuie";
 import { grimleeNarrativeCharacterBios } from "./character-biographies-grimlee";
 import { doraNarrativeCharacterBios } from "./character-biographies-dora";
 import { ansunNarrativeCharacterBios } from "./character-biographies-ansun";
@@ -31,6 +32,7 @@ type LooseModule = Record<string, unknown>;
 const richModules = import.meta.glob("./character-bios*.ts", { eager: true }) as Record<string, LooseModule>;
 const narrativeModules = import.meta.glob("./character-biographies*.ts", { eager: true }) as Record<string, LooseModule>;
 const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
+  ...acoryuieNarrativeCharacterBios,
   ...grimleeNarrativeCharacterBios,
   ...doraNarrativeCharacterBios,
   ...ansunNarrativeCharacterBios,
