@@ -11441,6 +11441,12 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "wikiLiveVerification": "success_exact_pages_build_version_and_built_artifact_content",
     "verifiedAt": "2026-12-02T14:40:32Z",
-    "notes": "No new Episode or duplicate dossier. The visible Cast layer was the gap. Only public Wall captions and Ren's own reply are used; the private-room attachments remain uninspected and are not published. Kaede's return is affectionate recognition only; no romance or rank inference."
+    "notes": "No new Episode or duplicate dossier. The visible Cast layer was the gap. Only public Wall captions and Ren's own reply are used; the private-room attachments remain uninspected and are not published. Kaede's return is affectionate recognition only; no romance or rank inference.",
+    "files": [
+      "src/data/character-biographies-ren.ts"
+    ],
+    "publicRoutes": [
+      "/characters/ren/"
+    ]
   }
 ]
