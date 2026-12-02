@@ -10679,5 +10679,54 @@
     "main_live_url": "https://underlords.pages.dev/people/anayss/",
     "verified_at": "2026-12-02T06:23:15Z",
     "note": "MAIN already carries the front-door story in Anayss's person-first biography, so no duplicate MAIN prose was added. WIKI's structured dossier already held the claim, but the visible Cast narrative was missing the safety/policy handoff and the later Dragonbreath dispatch. Those details are folded into existing person-shaped sections, not appended as an event report. No new Episode, no duplicate dossier, no media inspection, and no appointment chronology inferred."
+  },
+  {
+    "id": "backroom-pass03-ricochet-couch-care-cast-episode-run423",
+    "family": "BACKROOM",
+    "finding": "Ricochet's Fight Club couch callback now lives in his person-first Cast story, with Mugen's quieting response and his ramen-butt self-roast. The existing Fight Club lifecycle Episode now includes Mugen in its cast. Ricochet remains separate from Rich / DragonRich; the erroneous `Rich` alias was removed.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md"
+    ],
+    "receipt_ids": [
+      "696926320357277777",
+      "696926349499039764",
+      "697342774764372028",
+      "699798390858448969",
+      "707408767339331645",
+      "756650337028276244",
+      "756650372411687056",
+      "756650632152088629",
+      "1059017270162108416"
+    ],
+    "files": [
+      "src/data/character-biographies-ricochet.ts",
+      "src/data/dossier-snapshots/ricochet.md",
+      "src/data/integrator-episodes.ts",
+      "src/data/cast-run1594-core-ricochet.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "publicRoutes": [
+      "/characters/ricochet/",
+      "/characters/mugen/",
+      "/episodes/fight-club-to-ricochet-couch-2020-2022/"
+    ],
+    "main_reader_paths_checked": [
+      "src/content/people/ricochet.md"
+    ],
+    "main_reader_paths_changed": [],
+    "main_reader_status": "already_reader_covered",
+    "source_candidate_disposition": "reader_gap_found_WIKI_Cast_relationship_story_and_episode_cast",
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "remainingBackroomFileHandoffs": 3,
+    "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
+    "notes": "MAIN already has the couch callback and Mugen's response in src/content/people/ricochet.md. WIKI now folds the care beat into Ricochet's existing person-first narrative, records it in the structured dossier, and adds Mugen to the existing Fight Club Episode cast; no duplicate Episode. The exact media from the separate Stalker submission remains with the Photo Submissions owner and is not used here. No technical room-rename date or channel-ID continuity is asserted."
   }
 ]

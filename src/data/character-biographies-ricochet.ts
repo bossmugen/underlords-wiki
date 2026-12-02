@@ -17,11 +17,12 @@ export const ricochetNarrativeCharacterBios: Record<string, CharacterNarrative> 
         ]
       },
       {
-        period: "Syv / Ren / Gabu",
+        period: "Syv / Ren / Gabu / Mugen",
         title: "PEOPLE NOTICE WHEN HE LEAVES, THEN LET HIM COME BACK WITHOUT A SPEECH",
         paragraphs: [
           "January 2022 gives Ricochet one of his cleanest relationship scenes. He says it is his first time on the Wall in a while. Syv corrects the euphemism: `You disappeared for weeks`. Ricochet answers `I'm busy` and, about five seconds later, `Also syv send me ramen`. Syv says she is broke. The absence matters enough to be noticed; the return is comfortable enough to skip the reunion ceremony and go directly back to noodle procurement.",
-          "Ren gets the firmer version of the same low-friction familiarity. She can puncture Ricochet's redirect joke with `Rich I'm serious lol` instead of escalating around it. Gabu gets the game-avatar version: `rich's drac >_>` becomes Ricochet declaring himself the `best drac` because he can blind enemies by shaking his milkshakes. Different people, same social reflex — somebody gives him a handle and he tries to make the next line dumber."
+          "Across New Year’s Eve and New Year’s Day, Ricochet remembers Fight Club VC as `all the screaming and yelling` before it `got turned into my couch`. Mugen supplies the part he slept through: after he passed out on the couch, they stopped screaming so they would not wake him. Ricochet answers, `You know my ramen butt gonna sleep thru that shit`. He makes himself the punchline; Mugen keeps the care visible. Nobody announces a caretaking shift. The room just gets quieter around him.",
+      "Ren gets the firmer version of the same low-friction familiarity. She can puncture Ricochet's redirect joke with `Rich I'm serious lol` instead of escalating around it. Gabu gets the game-avatar version: `rich's drac >_>` becomes Ricochet declaring himself the `best drac` because he can blind enemies by shaking his milkshakes. Different people, same social reflex — somebody gives him a handle and he tries to make the next line dumber."
         ]
       },
       {

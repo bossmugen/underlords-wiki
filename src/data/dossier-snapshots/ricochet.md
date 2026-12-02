@@ -56,6 +56,13 @@ claims:
     evidence: "archive-confirmed"
     date: "2022-01-13"
     note: "The exchange supports a Wall-local return and comfortable low-friction familiarity between Ricochet and Syv. It does not establish why Ricochet was busy, a server-wide absence, a food-delivery obligation, completed ramen delivery, or a recurring ramen preference."
+  - text: "Across December 31, 2022 and January 1, 2023, Ricochet remembered Fight Club VC as the screaming room that became his couch. Mugen said they stopped screaming after he passed out there so they would not wake him; Ricochet answered that his ramen butt would have slept through it anyway."
+    evidence: "archive-confirmed"
+    date: "2022-12-31 → 2023-01-01"
+    sources:
+      - label: "Wall · Fight Club VC couch callback · 2022-12-31 / 2023-01-01"
+        href: "/channels/wall"
+    note: "Ricochet's opening line is message 1059017270162108416. This is a remembered social use of the room, not a dated technical rename; exact channel-ID continuity and the later title genealogy remain unresolved."
 antiFanon:
   - "May 16, 2020 is surfaced Whiskey presence, not Ricochet's proven entry, admission, or recruitment date."
   - "Ricochet / `dragonrichard` is not canonical Rich / DragonRich. Keep the identities separate unless a direct bridge is recovered. The September 2021 phrase `Funcle rich` is scene-level address/joke language attached to stable Ricochet account 459696170759880745, not an identity merge."

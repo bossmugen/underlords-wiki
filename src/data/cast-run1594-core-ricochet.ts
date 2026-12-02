@@ -68,7 +68,7 @@ export function applyRun1594CoreRicochetCast(
     ...(previous ?? {}),
     id: previous?.id ?? "ricochet",
     name: previous?.name ?? "Ricochet",
-    aliases: unique([...(previous?.aliases ?? []), "dragonrichard", "Rich"]),
+    aliases: unique([...(previous?.aliases ?? []).filter((alias) => !["rich", "dragonrich"].includes(alias.toLowerCase())), "dragonrichard"]),
     billing: previous?.billing ?? "guest",
     role: previous?.role ?? "VIP",
     era: previous?.era ?? "2020–2022+",
