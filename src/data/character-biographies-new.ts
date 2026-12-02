@@ -15,8 +15,9 @@ export const newNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-        title: "HE ASKS WHEN THE ALIAS MAP DOESN'T LOAD",
+        title: "HE ANSWERS THE HOUSE IN HIS OWN DIALECT",
         paragraphs: [
+          "His Lobby doorway on March 3, 2023 starts with the Stripclub Bouncer asking for IGN, club, and age. New supplies `Newmal` and `uhh the server name itself :P`; Mugen follows with the welcome, rules, server map, Biodata and Whiskey handoff. The tour is the usual careful one. New's answers are already in his own dialect.",
           "March 2023 catches New learning the room in real time. He can already joke from the Wall's Shame/Fame name — `touche, chat name is shame fame so 🤷🏻‍♂️` — and two weeks later still has to stop and ask `who mochi`.",
           "Cele translates: `It’s rummy`. New's response is basically a software update with no shame attached: `ohhh`, then `Now i know who that is in raja`. He does not fake recognition after the fact. He just asks the stupidly necessary question that every long-running online friend group eventually creates for itself: which of this person's seventeen names are we using today?",
           "The scene is useful precisely because New's old provenance and incomplete alias fluency coexist. Knowing people earlier does not mean knowing every identity label they collect later. He can understand the house before he has memorized the entire name registry."
@@ -46,8 +47,7 @@ export const newNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "Petty Crimes",
         paragraphs: [
-          "Asked for an age during his 2023 intake, New provides `old enuff`, which is technically an answer in the same way a locked door is technically a form of communication. His club answer is `uhh the server name itself :P`. Administrative cooperation has limits.",
-          "Additional charges: requiring live alias translation despite old social provenance; converting `volunteered as tribute` into the more dramatic `summoned to be used as tribute`; and apparently learning the Wall's operating system faster than the cast's accumulated nickname database."
+          "His age field reads `old enuff`: technically an answer, spiritually a locked door."
         ]
       }
     ],
