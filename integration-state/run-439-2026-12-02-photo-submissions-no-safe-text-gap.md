@@ -34,3 +34,11 @@ The next text-safe candidates from the cumulative Photo handoffs are already rep
 - Before this metadata update, WIKI main/live commit `03e562c950149513addfa2df95a34354976edab2` passed Build 46879696630 / job 143455141664 and Pages 46879696677 / deploy job 143455382601 / report job 143455518671; preview=false; exact Pages version matched; artifact 15602238908 contained 670 HTML pages / 27,297 internal references. This is the pre-Run439 verification baseline; the metadata commit itself must be checked separately.
 - MAIN live reader remains `9ab98d6dadb210518a10ba55e4316c815a23eed3`, production run 46865944020 / job 143407225367, exact marker matched; master changes since are intake/integration metadata only.
 - No WIKI or MAIN reader paths changed. No consumed SHA advanced. Photo remains open; do not mark the family exhausted.
+
+
+### Run439 metadata verification close
+
+- Final WIKI metadata commit `9b93349a53167e1c1d4b0bbbf7e35080b3b3bf6c` passed `wiki-build` run `46882346641` / job `143464435325` (Astro build success).
+- The Pages workflows for the intermediate report/ledger commits were cancelled as later metadata commits landed: run `46882298779` (report commit `d9004ec9588133dcf635b29be363c6824c3cb174`) and run `46882305039` (ledger commit `ab102f91bf42902d676fb3c02789f19582fb6e79`). These are concurrency cancellations, not Astro build failures. The final state-only commit has no Pages deployment status/run; no reader source path changed.
+- Current live Pages version therefore remains `03e562c950149513addfa2df95a34354976edab2`, verified by Build `46879696630` / job `143455141664` and Pages `46879696677` / deploy `143455382601` / report `143455518671`, `preview=false`, artifact `15602238908` (670 HTML pages / 27,297 internal references). The diff from the last reader commit `513f3cab3169de703280013306d5de140db66f67` to the Run439 metadata commit is limited to `INTEGRATION_STATE.md`, the integration-state report, and `ops/site-integration-ledger.json`; no production reader deployment was required.
+- MAIN remains on live reader commit `9ab98d6dadb210518a10ba55e4316c815a23eed3`, production run `46865944020` / job `143407225367`, exact live marker matched; all changes after it are archive-intake metadata.
