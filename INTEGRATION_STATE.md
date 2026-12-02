@@ -5170,3 +5170,39 @@ This correction supersedes only the older MAIN live-marker reference in the Run4
 - **WIKI-only by design:** MAIN already had the public person-first biography; WIKI needed the dedicated Cast narrative. No new Episode was added.
 - **BACKROOM remainder:** 57/60 file-level handoffs dispositioned; 3 exact-media holds remain. The accepted A/B candidate remainder is still `unknown_not_certified_not_zero`; do not declare the family exhausted. The separate raw `6 war room.zip` backing remains unavailable.
 - **Consumed SHAs:** none advanced. BACKROOM remains `last_consumed_sha: null` / `review_overdue` because the one-time intake-only merge-base baseline is incomplete. Daycare remains `last_consumed_sha: null` / `review_overdue` for the same incomplete-baseline reason. No miner branch was merged.
+
+
+# WIKI integration — Run442 — 2026-12-02 — BACKROOM Pass60/61 parity; no safe text gap
+
+## Branch census and selected intake
+
+- Complete MAIN-repository census: both REST branch pages exhausted (100 + 38 = 138 repository refs); 30 active miner branches (26 `archive-miner/*`, 4 `archive-miner-*`); 0 new, 0 advanced, 0 missing. All matching `last_seen_sha` values refreshed on MAIN before the long review.
+- Status counts: 9 `review_overdue`, 11 `pending_publication_delegated`, 9 `recovery_reviewed_current`, 1 `source_blocked_reviewed_current`.
+- Assigned BACKROOM source branch: `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read root `checkpoint.md` first; its content is currently Photo Submissions checkpoint material. Used Backroom-specific `checkpoint-pass-61.md`, then Pass61 candidates/findings/receipts/rabbit holes/people index/manifest and directly rechecked `site-candidates-pass-60.md) against both live reader owners.
+- Additional anti-starvation branch: `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325` at HEAD `e626131d172a6beaa297e68416403ae56abd20d8`, checkpoint-first. Its Gabu NIGHTLIFE scheduler correction remains with the separate Birthday/PR/VC owner; the Photo-specific subclaim is already integrated by the Photo owner. Execution parity is source-blocked because the target is preserved only as `#deleted-channel`.
+
+## BACKROOM candidate reconciliation
+
+- Pass60 BobaReii (`site-candidates-pass-60.md#Candidate person card: BobaReii`; receipts `895299124923080754`, `898155892124581929`, `898159542578319390`, `898159601067896893`) is already present on MAIN `src/content/people/bobareii.md` and WIKI Cast `src/data/cast-run1626-backroom-bobareii.ts` / `src/data/dossier-snapshots/bobareii.md`. The Cast entry and dossier already preserve the replacement-account boundary, Anayss welcome-back and the Moments entry. No second Episode or duplicate Cast narrative.
+- Pass61 Panda/Eos WALTZ (receipt `864701966230880266`, attachment `864701965925220382`) and Candy WINTER (receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`, attachment `919512144494608424`) are already represented on their canonical MAIN/WIKI owners.
+- Pass54 Amexistir, Pass55 Shimoko, Pass58 Akariel/Zyrcant hard-canon split and Pass59 Kahoot/Nelph are already represented. No new reader material cleared the publication gap.
+
+## Ledgers, source blockers, and candidate count
+
+- MAIN ledger: 61 BACKROOM rows — 58 INTEGRATED, 3 WITHHELD, 0 BACKROOM pending.
+- WIKI ledger: 75 BACKROOM rows — 64 `integrated_verified`, 5 `integrated` with exact prior build/Pages verification metadata, 5 `source_blocked_uninspected`, 1 `source_blocked_unavailable`, 0 BACKROOM pending. The single WIKI `pending_publication` aggregate belongs to Photo Submissions, not BACKROOM.
+- Three exact-media holds: Cen NightLife/SCARY (Pass51/52; receipts `896927530597097533`, `900473087999496212`); Celeana trigger (Pass35; `850499110141558814`, `850498788299636747`); Tae roach-casualty screenshot (Pass35; post `870839877246275625`, attachment `870839877002993684`). Their text-safe portions are already published.
+- Separate holds: Pass36 `IMG_8410.png` / `973675315169738804`; Pass40 Rich dead-account image set (posts `1089078883174862900`, `1089207785553661986`; attachments `1089078882428276846`, `1089078882742833172`, `1089078883019665468`); Pass41 Mugen image `824393215565365278` and Tofu From→To screenshots; unavailable original `6 war room.zip` backing bytes; Pass53/55/56 Officers Only material remains withheld.
+- **57/60 is file-level handoff disposition, not candidate count.** Accepted A/B remainder remains `unknown_not_certified_not_zero`. Keep BACKROOM `last_consumed_sha=null`; the one-time intake-only merge-base baseline is incomplete. No family closure.
+
+## WIKI reader paths and verification
+
+- WIKI reader paths changed: **none**. Existing Cast/dossier/Episode owners were retained; no MAIN biography prose was copied verbatim.
+- At review start, WIKI main/current production was `a79c451ed632388bbbc7f803455b35fa258c2e23`. Build run `46890170272` and Pages run `46890170688` / deploy job `143492199934` succeeded with `preview=false`, exact `pages_build_version`, artifact `15609245492`.
+- This Run442 report and state append are metadata-only. Their exact build/Pages result is checked after the state commit and recorded in the MAIN `INTEGRATOR_BRANCH_STATE.json`; no reader publication is claimed.
+
+## Consumption
+
+- BACKROOM `last_seen_sha=9c143a7c146af4fc90de4b258bee1c848a2818a0`; `last_consumed_sha=null`.
+- Birthdays/PR/VC `last_seen_sha=e626131d172a6beaa297e68416403ae56abd20d8`; `last_consumed_sha=null`.
+- Partial review timestamps/scopes were updated; no consumed SHA advanced. No miner branch was merged.
