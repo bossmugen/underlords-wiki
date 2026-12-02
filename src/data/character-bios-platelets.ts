@@ -130,25 +130,23 @@ export const plateletCharacterBios = {
   },
 
   candy: {
-    dek: "Permanent Platelet whose 2021 file moves from one careful fit-check at the Lobby door to speaking fluent Wall sound effects: `Wad00`, BOPs, possum scream, `Moo`, done.",
+    dek: "Permanent Platelet with a pocket-sized Wall vocabulary: Wad00, BOPs, possum scream, Moo — and an uncaptioned WINTER entry when the theme calls.",
     overview: [
-      "Candy is a permanent Platelet. The stable account is `harumasasgf`, shown in the 2021 Lobby as `~Candy~`; later the same account can display as `— Luna`, which is an archive identity trap rather than a reveal. Candy is not HyaLuna. The shared Luna name is exactly the kind of thing that turns a careless wiki into a haunted filing cabinet.",
-      "Her clean surviving progression begins April 21, 2021. After completing Lobby intake, Candy adds `Maybe I'm too younger`; eleven seconds later Anthos answers `no you're not XD`. The historical age field stays private. One question also stays one question: it records a moment where Candy checks whether she fits, not a permanent diagnosis of shyness, insecurity, or discomfort.",
-      "By summer the surviving voice needs much less explanation. Candy repeatedly uses variants of `Wad00`, follows one with paired BOP emotes, answers an `oink oink` ping with `Opossum_AAAHH`, and later drops `Moo` plus sparkly-cat emotes. The interesting change is not that Candy has become an Animal Noise Character™. It is that April's explicit fit-check has given way to frictionless participation. The room's shared reaction vocabulary is familiar enough that a tiny noise can carry the entire turn."
-    ],
-    history: [
-      { date: "April 21, 2021", title: "Is there space for me here?", text: "Candy voices one fit concern immediately after intake; Anthos answers within eleven seconds with casual reassurance. The scene is preserved without publishing the historical age field." },
-      { date: "July 4, 2021", title: "Oink gets possum scream", text: "YoChan pings Candy with `oink oink`; Candy answers through a custom possum-scream reaction. Full sentences are already becoming optional." },
-      { date: "July–August 2021", title: "Wad00 acquires recurrence", text: "`Wad00`, `Wad0.0`, then `Wad00` again across separate dates are enough to identify a recurring voice fingerprint without claiming every Candy message sounds the same." },
-      { date: "September 1, 2021", title: "Moo", text: "Candy posts `Moo` and two Cat_Sporkle emotes. It is immediate affective room-language, not a new species assignment from the Biodata department." }
+      "Candy has a quick, compact way of joining a room. At the Lobby door she asks, 'Maybe I'm too younger'; Anthos answers 'no you're not XD' eleven seconds later. By summer, her replies are 'Wad00', 'Wad0.0', paired BOP emotes, and an Opossum_AAAHH for YoChan's 'oink oink'.",
+      "She tends to answer the thing in front of her: Vanness loses five orange dracs, Candy sends 'Wad00' and a crying cat 4.7 seconds later; on September 1 she posts 'Moo' and two Cat_Sporkles, and Sou, Rummy, Ren, Gilli, SaraBunny, and Cookie carry the sound through the morning.",
+      "The Wall is not her only lane. In December, Candy sends an uncaptioned entry to the WINTER Photoshoot. The same compact presence turns up in a planned creative round as well as in live replies."
     ],
     characterNotes: [
-      { title: "From asking to sounding", text: "The clean change is communicative posture: Candy enters with an explicit fit question and later contributes without stopping to translate every reaction into prose." },
-      { title: "Wad00 is a fingerprint, not a cage", text: "Repetition earns the phrase as recurring voice texture; it does not flatten the rest of Candy's communication into one gimmick." }
+      { title: "Pocket vocabulary", text: "Wad00, Wad0.0, BOP2/BOP1, Opossum_AAAHH, and Moo with Cat_Sporkles. The spellings wobble; the timing is good." },
+      { title: "Quietly joins the theme", text: "Candy also sends an uncaptioned WINTER Photoshoot entry in December, away from the Wall's running jokes." }
     ],
-    roleNotes: ["Current primary shelf: Platelets.", "The later `— Luna` display is Candy and does not alter HyaLuna's identity or role history."],
-    canonNotes: ["Candy / `— Luna` is not HyaLuna.", "The historical age field is deliberately omitted from the public character read.", "Anthos's reassurance is one scene, not a closeness ranking.", "Animal sounds and emotes are communication evidence, not literal identity canon."]
-  },
+    canonNotes: [
+      "Candy / — Luna is not HyaLuna.",
+      "The historical age field is private.",
+      "Anthos's reassurance is one scene, not a closeness ranking.",
+      "Animal sounds and emotes are communication, not literal identity."
+    ]
+  }
 
   cele: {
     dek: "Permanent Platelet whose file gets better the moment the archive stops describing her through somebody else's joke and starts watching her own receipt-defense system collapse from `UR DONE` into keyboard smash and screaming cats.",
