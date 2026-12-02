@@ -10290,5 +10290,59 @@
       "src/data/integrator-episodes.ts"
     ],
     "notes": "No WIKI reader edit was needed. The current production Gags page contains the full Roach / Roachy / Roachable genealogy and the Gilli Cast page links the structured Episode. MAIN already has the person-first Gilli passage. No duplicate Cast paragraph or Episode was added. January 14 remains earliest surviving reviewed use, not a proven origin. This does not close BACKROOM; three exact-media holds and the uncertified A/B remainder remain."
+  },
+  {
+    "id": "main-hq-sye-cast-date-repair-run416",
+    "finding": "Corrected the WIKI Sye Cast biography's July 2026 date error to the July 1, 2025 public disbanding announcement. The public announcement and boundary were already represented in the WIKI Episode/dossier and MAIN History/Sye page; this is a Cast-copy accuracy repair, not a new Episode.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1910.md#The Full-On Disbanding Announcement · public receipts 1389671015268880404 and 1389671013374820455",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/sye/"
+    ],
+    "files": [
+      "src/data/character-biographies-sye.ts"
+    ],
+    "receiptIds": [
+      "1389671015268880404",
+      "1389671013374820455"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/sye.md",
+      "src/content/records-2025-2026.json"
+    ],
+    "mainReaderStatus": "already_reader_correct_live",
+    "mainLiveCommit": "8e7f9b9ea3306ed79454eb5ff8e2943e6d9f302f",
+    "mainProductionRun": 46805555590,
+    "mainProductionJob": 143202561377,
+    "mainLiveUrl": "https://d06226c6.underlords.pages.dev",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-sye.ts"
+    ],
+    "wikiReaderCommit": "f4bc4563809843fb3d909594c2ea9b884a5babbe",
+    "wikiBuildRun": 46804899737,
+    "wikiBuildJob": 143200328458,
+    "wikiPagesRun": 46804899747,
+    "wikiPagesDeployJob": 143200538626,
+    "wikiPagesReportJob": 143200650508,
+    "wikiPagesBuildVersion": "f4bc4563809843fb3d909594c2ea9b884a5babbe",
+    "wikiPagesArtifactId": 15568760413,
+    "wikiPagesArtifactDigest": "sha256:98267bd7c9c196c26984885f888cc978e1bbba8051d873f294b221c209fbe6de",
+    "wikiPagesPreview": false,
+    "wikiBuiltPages": 670,
+    "wikiBuiltInternalReferences": 27305,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/sye/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "July 1, 2025",
+      "through the end of July",
+      "Only the in-game club is shutting down."
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-02T03:46:19Z",
+    "notes": "MAIN History/Sye and the WIKI Episode/dossier already carried the correct public July 1, 2025 announcement; no duplicate Episode or dossier was added. The Cast paragraph was the only WIKI reader copy corrected. The separate Main HQ backstage prelude was withheld as officers-only material; no private HQ text was copied. Build and Pages deployment succeeded with preview=false; the built artifact was extracted and characters/sye/index.html checked for the corrected date and boundary line. Non-fatal site-audit warnings remain: 3 orphan-page warnings and 7 route-collision warnings."
   }
 ]
