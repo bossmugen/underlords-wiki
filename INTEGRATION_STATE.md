@@ -4555,3 +4555,11 @@ State recorded: 2026-12-01T13:49:16.745Z
 - The exact artifact was extracted. It contains the current Cast routes for Lena, Tamika, Crystalia, Persephone, and Grimlee; it also contains `/episodes/persephone-festival-apology/` and `/episodes/grimlee-four-rounds-no-caption-2021/`. Persephone's 17-second follow-up and the four-round Grimlee chronology were checked in built HTML. The WIKI ledger's Grimlee verification row was refreshed at commit `96bd15c14c1853dbe00d68e0b2db596e5cb83802`; no new reader prose or Episode was added.
 - MAIN current reader deployment remains exact live commit `35d7af584069969ffcdac75a63e1756127833fbc`, run **46775805278** / job `143100861465`; the only later MAIN commit is the non-public `archive-intake/INTEGRATOR_BRANCH_STATE.json` update.
 - No reader paths changed in this verification refresh. Photo aggregate remains pending; two handoffs open; no Photo consumed-SHA advance.
+
+
+### Run404 current deployed-state confirmation — 2026-12-02 00:12Z
+
+- Current WIKI main commit `7743bca58f02373283776497ba582e77c85793da` passed Build Underlords Wiki **46776565528** and Pages deploy **46776565576**; deployment used `preview=false`, exact `pages_build_version` matched, artifact `15553169439`, and live Pages URL reported success.
+- The exact artifact was extracted and inspected again. Current built HTML contains `/characters/lena/`, `/characters/tamika/`, `/characters/crystalia/`, `/characters/persephone/`, `/characters/grimlee/`, `/episodes/persephone-festival-apology/`, and `/episodes/grimlee-four-rounds-no-caption-2021/`. Persephone's apology/follow-up and Grimlee's four-round chronology are present; all three newcomer Cast routes are present.
+- The WIKI ledger remains at 148 rows; Photo Submissions has 36 `integrated_verified`, 3 `integrated`, 1 `pending_publication`, and 1 `source_blocked_uninspected`. The source-blocked item is only the unavailable original-media subcandidate; the text Cast/Episode is already integrated. The aggregate handoff remains pending.
+- No WIKI reader path changed in Run404. This is the final verification of the current state/ledger commit, not a new reader publication and not family exhaustion.
