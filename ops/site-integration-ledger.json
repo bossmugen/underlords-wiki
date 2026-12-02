@@ -9614,17 +9614,33 @@
     ],
     "files": [
       "src/data/character-biographies-run254-backroom-visitors.ts",
-      "src/data/character-page-data.ts"
+      "src/data/character-page-data.ts",
+      "src/data/cast-run1626-backroom-bobareii.ts",
+      "src/data/dossier-snapshots/bobareii.md"
     ],
     "publicRoutes": [
       "/characters/bobareii/"
     ],
-    "reader_commit": "af859763fdd9379cfdb75354a2f8a17c55b1e045",
-    "build_run_id": 46784688343,
-    "build_job_id": 143131514666,
+    "reader_commit": "503b964ef2002a7a474f56ee1e20a3fd2226a79b",
+    "build_run_id": 46786104457,
+    "build_job_id": 143136340669,
     "build_result": "success",
     "pages_status": "success",
     "pages_url": "https://bossmugen.github.io/underlords-wiki/characters/bobareii/",
-    "summary": "MAIN src/content/people/bobareii.md already carries the named NightLife entry and replacement-login return. WIKI already had the dossier snapshot, Cast entry, and shared Moments Submission Side Door Episode; the visible Cast narrative was missing and the route was not guarded as narrative-required. Added a distinct WIKI-only person-first Cast narrative with the Oct 6 entry, Oct 14 return, Anayss's Wb/Role assigned handoff, and a small Petty Crimes line. No new Episode, duplicate dossier/Cast entry, media description, or attribution upgrade. Original account ID and media maker/capturer/featured subjects remain unresolved. Astro build generated 671 pages and passed the built-site audit (671 HTML files, 27,335 internal references); wiki-build and wiki-preview statuses succeeded on the exact reader commit. No deploy-run ID or downloadable artifact was exposed, so no artifact-level HTML inspection is claimed."
+    "summary": "MAIN src/content/people/bobareii.md already carried the person-first NightLife entry and replacement-account return, and its current blob matches the exact live MAIN commit. WIKI already had the structured dossier, Cast entry, and Moments Submission Side Door Episode; the visible Cast narrative and narrativeRequired guard were missing. Added the person-first Cast narrative, then tightened the intro and relationship copy and removed public source-housekeeping/media-uninspected text from the dossier body. Anthos's visible relationship note now says Anthos put BobaReii's name on the NightLife Moments roll call; the transfer-route and maker/capturer/featured boundaries remain in backstage antiFanon/claims metadata. No new Episode, duplicate dossier/Cast entry, image description, or attribution upgrade. Original account ID remains unknown. Final reader commit 503b964ef2002a7a474f56ee1e20a3fd2226a79b passed Astro build 46786104457/job 143136340669 and wiki-preview status SUCCESS; 671 pages generated and built-site audit passed 671 HTML files / 27,335 internal references. The final Pages run ID/artifact was not exposed, so no final-artifact HTML inspection is claimed; earlier artifact 15557949450 from initial reader commit af859... confirmed the narrative before the final copy cleanup.",
+    "pages_run_id": null,
+    "pages_artifact_id": null,
+    "built_output_path": "characters/bobareii/index.html",
+    "built_output_generated": true,
+    "built_output_inspected": false,
+    "build_pages": 671,
+    "internal_references": 27335,
+    "verified_at": "2026-12-02T01:18:32Z",
+    "reader_paths": [
+      "src/data/character-biographies-run254-backroom-visitors.ts",
+      "src/data/character-page-data.ts",
+      "src/data/cast-run1626-backroom-bobareii.ts",
+      "src/data/dossier-snapshots/bobareii.md"
+    ]
   }
 ]
