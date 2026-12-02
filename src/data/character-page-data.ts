@@ -17,6 +17,7 @@ import { mariaMoonNarrativeCharacterBios } from "./character-biographies-mariamo
 import { run39NarrativeCharacterBios } from "./character-biographies-run39";
 import { run410NarrativeCharacterBios } from "./character-biographies-run410";
 import { run354SnowNarrative } from "./character-biographies-run75-000-run354-snow";
+import { candyNarrativeCharacterBios } from "./character-biographies-candy";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -45,6 +46,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   anayss: run39NarrativeCharacterBios.anayss,
   snow: run354SnowNarrative.snow,
   tae: run410NarrativeCharacterBios.tae,
+  candy: candyNarrativeCharacterBios.candy,
 };
 
 const richScore = (path: string): number => {
