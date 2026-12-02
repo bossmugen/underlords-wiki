@@ -5422,3 +5422,11 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - Checkpoint-first anti-starvation review of Whiskey at HEAD `590142954991a8ee352a6451942e40cf1d546275`: Kiro / ACORYUIE / Ephxs A/B remains with the separate Whiskey owner; baseline incomplete; null consumed cursor and review_overdue retained.
 - Club-Only 2021–2026 and 2020 checkpoints rechecked at already-consumed HEADs; no new delta or cursor movement.
 - This is a verification repair for already-integrated reader copy, not a new A/B finding, reader edit, or Photo-family closure. Exact source holds and candidate filenames/receipts are in `integration-state/run-453-2026-12-02-photo-submissions-live-verification.md`.
+
+## Run454 — Photo Submissions cross-surface revalidation (2026-12-02T17:22:50Z)
+
+- Full census: 138 repository branches / 30 miner refs; 0 new, advanced, or missing miner refs. Nine branches remain `review_overdue`; eleven publication families remain delegated to their owners.
+- Assigned Photo branch `archive-miner-photo-submissions-2021` remained at HEAD / consumed `d45d441feca0110e9495f49b13df9666982bb45c`. The 00:10 HamitteY, LEXI, Laila, and Miihi chronology is already present in the active Cast narratives and dossiers; no WIKI reader file changed.
+- WIKI Pages artifact `15630264387` (version `52b3c8459264004041e560f2c79ef0c761a94202`) was inspected at all four Cast routes. Build `46927521417` and Pages `46927521419` succeeded; current main metadata build `46931967349` and `wiki-preview` status also succeeded. MAIN live production marker `54bcc8595bd66fa90cd13153f7b3f6461e8e405c` matched on run `46925726381`.
+- Photo remains pending: 28/28 candidate files, 34/34 headings (16 reader-covered / 14 workflow-verified / 3 source/provenance-blocked / 1 superseded), 0 unrepresented text-safe file-level A/B, 2 aggregate handoffs open, accepted A/B remainder unknown_not_certified_not_zero. Exact source blockers are in [the Run454 report](`integration-state/run-454-2026-12-02-photo-submissions-cross-surface-audit.md`). No consumed SHA advanced.
+- Anti-starvation: All Characters HR 100 files vs current MAIN roster 101 non-Mugen entries (Torr absent); manifest 90 vs checkpoint/exhaustion 100/100; null cursor retained. Club-Only 2021/2020 checkpoints rechecked; no delta and no cursor movement.
