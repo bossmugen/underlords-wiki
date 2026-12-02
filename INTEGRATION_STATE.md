@@ -5411,3 +5411,14 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - Main HQ remains open at **14/47** file-level handoffs. Text/media dependencies still include the Namo comedy-duo parent/trigger and exact GIF, Gabu Health Mafia's exact speaker chain, Mugen/Sye Plutonian's exact January 2024 message ID, Anayss's family-map image binaries, and the unavailable raw HQ ZIP. The Mia/Momo attachment remains source-blocked even though its text attribution is verified.
 - August Reunion remains open at **25/27** central handoffs versus the **26/27** branch-note count; visual-only holds include the Run08 Mugen slide, Run12 website screenshot, and Run13 Tumbleweed binary lineage. Accepted A/B remainder is not certified zero.
 - No miner branch was merged. No consumed SHA advanced. The publication inventory remains waiting/blocked by item rather than being closed from a single verified candidate.
+
+
+## Run453 — Photo Submissions live-route revalidation (2026-12-02T16:55:16Z)
+
+- Full census was persisted on MAIN before deep review: 138 repository branches / 30 matching miner refs (26 slash-style, 4 hyphen-style); no new, advanced, or missing miner refs.
+- Photo branch `archive-miner-photo-submissions-2021` remained at HEAD/consumed `d45d441feca0110e9495f49b13df9666982bb45c`. The 00:10 HamitteY and early-repeat candidates were checked against both reader surfaces. MAIN person pages and WIKI Cast routes already contain the entry/Photoshoot chronology; no reader files changed.
+- WIKI artifact 15630264387 was inspected at the four rendered Cast routes; Build 46927521417 and Pages 46927521419 succeeded, preview=false, exact version `52b3c8459264004041e560f2c79ef0c761a94202`; 670 HTML files / 27,297 internal references. MAIN production run 46925726381/job 143619862848 confirmed exact live marker `54bcc8595bd66fa90cd13153f7b3f6461e8e405c`.
+- Photo remains open: 28/28 files, 34/34 headings, 16 reader-covered / 14 workflow-verified / 3 source/provenance-blocked / 1 superseded; 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. MAIN aggregate row stays WAITING; WIKI stays pending_publication. No Photo consumed SHA advance.
+- Checkpoint-first anti-starvation review of Whiskey at HEAD `590142954991a8ee352a6451942e40cf1d546275`: Kiro / ACORYUIE / Ephxs A/B remains with the separate Whiskey owner; baseline incomplete; null consumed cursor and review_overdue retained.
+- Club-Only 2021–2026 and 2020 checkpoints rechecked at already-consumed HEADs; no new delta or cursor movement.
+- This is a verification repair for already-integrated reader copy, not a new A/B finding, reader edit, or Photo-family closure. Exact source holds and candidate filenames/receipts are in `integration-state/run-453-2026-12-02-photo-submissions-live-verification.md`.
