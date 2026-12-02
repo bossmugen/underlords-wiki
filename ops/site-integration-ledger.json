@@ -490,16 +490,16 @@
     ],
     "wiki_original_pages_run": 46234840283,
     "wiki_original_pages_build_version": "82cc1eb880966814cf744ababe8e2b6be9084880",
-    "wiki_current_live_commit": "6168c768fbd58652bfe8853746963976115ef0d5",
-    "wiki_current_build_run": 46253400851,
+    "wiki_current_live_commit": "b3be5f90ae569119b28637ee29afc4d50da73875",
+    "wiki_current_build_run": 46776170181,
     "wiki_current_build_job": 141316514625,
-    "wiki_current_pages_run": 46253400884,
+    "wiki_current_pages_run": 46776169922,
     "wiki_current_pages_deploy_job": 141316662532,
     "wiki_current_pages_report_job": 141316725684,
-    "wiki_current_pages_build_version": "6168c768fbd58652bfe8853746963976115ef0d5",
+    "wiki_current_pages_build_version": "b3be5f90ae569119b28637ee29afc4d50da73875",
     "wiki_current_verification": "success_exact_pages_build_version",
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
-    "verifiedAt": "2026-11-29T10:40:24Z",
+    "verifiedAt": "2026-12-02T00:08:52Z",
     "note": "No new A/B. The current MAIN production deployment contains the earlier Grimlee biography; the current WIKI Pages build contains both the dossier and the four-round Episode. This closes the stale pending_verification inventory item without adding duplicate reader prose.",
     "main_reader_path": "src/content/people/grimlee.md",
     "metadata_validation_failure": {
@@ -508,7 +508,48 @@
       "pages_run": 46253780806,
       "error": "WIKI audit-site-graph rejected the cross-repository MAIN-only path src/content/people/grimlee.md in the WIKI files array."
     },
-    "metadata_validation_fix": "Moved src/content/people/grimlee.md to main_reader_path; WIKI files now list only files present in the WIKI repository."
+    "metadata_validation_fix": "Moved src/content/people/grimlee.md to main_reader_path; WIKI files now list only files present in the WIKI repository.",
+    "run404_current_verification": {
+      "verified_at": "2026-12-02T00:08:52Z",
+      "source_branch": "archive-miner-photo-submissions-2021",
+      "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+      "source_candidate": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Grimlee was quietly in this thing for months",
+      "receipts": [
+        "864030989507624960",
+        "872752786582937600",
+        "878410496716443678",
+        "917748209730875403"
+      ],
+      "main_reader_path": "src/content/people/grimlee.md",
+      "main_live_commit": "35d7af584069969ffcdac75a63e1756127833fbc",
+      "main_production_run": 46775805278,
+      "main_live_marker_matched": true,
+      "wiki_reader_files": [
+        "src/data/dossier-snapshots/grimlee.md",
+        "src/data/integrator-episodes.ts",
+        "src/data/character-biographies-grimlee.ts",
+        "src/data/character-page-data.ts"
+      ],
+      "wiki_current_commit": "b3be5f90ae569119b28637ee29afc4d50da73875",
+      "wiki_build_run": 46776170181,
+      "wiki_pages_run": 46776169922,
+      "wiki_pages_artifact_id": 15555301442,
+      "wiki_pages_build_version": "b3be5f90ae569119b28637ee29afc4d50da73875",
+      "built_output_verified": true,
+      "verified_routes": [
+        "/characters/grimlee/",
+        "/episodes/grimlee-four-rounds-no-caption-2021/"
+      ],
+      "rendered_checks": [
+        "WALTZ",
+        "DUSK TIL DAWN",
+        "POPSTAR",
+        "WINTER"
+      ],
+      "no_new_episode_or_duplicate_copy": true
+    },
+    "wiki_current_artifact_id": 15555301442,
+    "wiki_current_built_output_verified": true
   },
   {
     "id": "backroom-pass22-snow-wall-archivist-bait-2026-11-29",
