@@ -4547,3 +4547,11 @@ State recorded: 2026-12-01T13:49:16.745Z
 - The WIKI metadata/state commit `015684aad9ff67179071d93685f4ec3ec3954a06` itself passed Astro build **46775685847** (job `143100422230`) and Pages deployment **46775685923** (deploy job `143100871400`, report job `143100997746`); `preview=false`, exact `pages_build_version` matched `015684aad9ff67179071d93685f4ec3ec3954a06`, artifact `15554801226`.
 - Extracted the exact current artifact and rechecked `/characters/lena/`, `/characters/tamika/`, `/characters/crystalia/`, `/characters/persephone/`, and `/episodes/persephone-festival-apology/`. All relevant Cast headings and the seventeen-second apology scene are present. This confirms the existing candidate owners; it does not create new reader prose or close the aggregate Photo handoffs.
 - The WIKI ledger's Persephone candidate verification now points at this current deployed commit/artifact. Aggregate Photo status remains `pending_publication`; no consumed SHA advance.
+
+
+### Run404 verification refresh — 2026-12-02 00:08Z
+
+- WIKI commit `b3be5f90ae569119b28637ee29afc4d50da73875` passed Astro build **46776170181** and Pages deploy **46776169922**; deployment used `preview=false`, exact `pages_build_version` matched the commit, artifact `15555301442`, live URL `https://bossmugen.github.io/underlords-wiki/`.
+- The exact artifact was extracted. It contains the current Cast routes for Lena, Tamika, Crystalia, Persephone, and Grimlee; it also contains `/episodes/persephone-festival-apology/` and `/episodes/grimlee-four-rounds-no-caption-2021/`. Persephone's 17-second follow-up and the four-round Grimlee chronology were checked in built HTML. The WIKI ledger's Grimlee verification row was refreshed at commit `96bd15c14c1853dbe00d68e0b2db596e5cb83802`; no new reader prose or Episode was added.
+- MAIN current reader deployment remains exact live commit `35d7af584069969ffcdac75a63e1756127833fbc`, run **46775805278** / job `143100861465`; the only later MAIN commit is the non-public `archive-intake/INTEGRATOR_BRANCH_STATE.json` update.
+- No reader paths changed in this verification refresh. Photo aggregate remains pending; two handoffs open; no Photo consumed-SHA advance.
