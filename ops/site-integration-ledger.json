@@ -11033,5 +11033,74 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "notes": "MAIN already carried the person-first FAMILY live-edit passage and its current Gabu page blob matches the verified MAIN production commit. The WIKI Cast route lacked this specific stable-object edit even though the structured Gabu runbook Episode and dossier already carried the process. Added one paragraph to the existing 2021 calendar-maintenance section in the active Gabu Cast narrative; no new Episode, no duplicated dossier prose, and no media description. The later Nov.18 Saber value is printed in CST while public copy is SVT, so it is not promoted into a second public deadline extension. The Dec.6 anniversary / Dec.21 possible-endpoint chronology remains with the existing Episode. This is one candidate-level Cast repair, not BACKROOM family exhaustion. The 11/20 CST edit and extension motive remain unclaimed.",
     "verifiedAt": "2026-12-02T10:37:00Z"
+  },
+  {
+    "id": "backroom-pass54-amexistir-public-lobby-cast-narrative-run440",
+    "family": "BACKROOM",
+    "status": "integrated_verified",
+    "finding": "Amexistir's public Lobby thread now has a dedicated person-first Cast narrative. MAIN already had the person-first public Lobby biography and WIKI already had the structured dossier/Episode; the missing layer was the visible Cast story, which had been falling back to a generic auto-generated narrative. The new WIKI narrative folds Ren's Spanish onboarding, the later Club Dragon check-in, Anayss's recognition of a return, and the tiny bilingual 'Hola, ty' into one person-shaped read. No new Episode.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-54.md#Amexistir public Lobby subclaim",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-54.md#S/A Amexistir profile — public Lobby subclaim only",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-54.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-54.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-54.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-54.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/people-index-pass-54.md"
+    ],
+    "source_receipt_ids": [
+      "1045051570989039698",
+      "1045052906908430438",
+      "1116785599299465336",
+      "1116785908373540915",
+      "1175210259049086986",
+      "1175234531297595553"
+    ],
+    "blocked_attachment_ids": [],
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/amexistir/"
+    ],
+    "files": [
+      "src/data/character-biographies-amexistir.ts",
+      "src/data/character-biographies-all.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/amexistir.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_live",
+    "mainReaderCommit": "9ab98d6dadb210518a10ba55e4316c815a23eed3",
+    "mainReaderBlob": "92a9bb5dc8b18e42296e05838b1012076b36a3e0",
+    "mainLiveVerification": "success_exact_live_marker",
+    "mainProductionRun": 46865944020,
+    "mainProductionJob": 143407225367,
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-amexistir.ts",
+      "src/data/character-biographies-all.ts"
+    ],
+    "wikiReaderCommit": "8aeb0a07c0886be1c508eaf7b8fe786652c00708",
+    "wikiBuildRun": 46882680810,
+    "wikiBuildJob": 143465576209,
+    "wikiBuildStatus": "success",
+    "wikiPagesDeploymentStatus": "success",
+    "wikiPagesStatusContext": "wiki-preview",
+    "wikiPagesTargetUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputRoutes": [
+      "characters/amexistir/index.html"
+    ],
+    "wikiBuiltOutputPages": 670,
+    "wikiBuiltOutputInternalReferences": 27297,
+    "wikiCurrentProductionCommit": "94ed7e090c7e06766c11223840918acd2d7e451a",
+    "wikiCurrentProductionBuildRun": 46882924908,
+    "wikiCurrentProductionBuildJob": 143466441576,
+    "wikiCurrentProductionPagesStatus": "success",
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-02T12:36:12Z",
+    "source_candidate_disposition": "public Lobby subclaim integrated_verified; officer-room / leadership-rebuild continuation withheld as OFFICERS_ONLY",
+    "notes": "The new narrative uses only public Lobby material. The separate DR GAME HQ / Officers Only officer-room and JAG governance material from Pass53–54 was not used or published. The WIKI dossier's identity guard remains: Anayss's use of 'Ame' is a scene-local address, not an alias or identity bridge to the separate Game Officer Ame. Existing WIKI Episode amexistir-spanish-lobby-return-2022-2023 remains the structured scene owner; no duplicate Episode was added. The Pages workflow's wiki-preview status is success on the current main head; the Pages workflow run ID is not exposed by the available status payload."
   }
 ]
