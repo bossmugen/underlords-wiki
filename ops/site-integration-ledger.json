@@ -131,7 +131,7 @@
     "id": "backroom-popstar-deadline-moved-2021",
     "finding": "POPSTAR's Aug. 22 cutoff was revised to Aug. 23 before Anthos closed submissions; WIKI already owns the structured Episode",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-13.md, findings-pass-13.md, receipts-pass-13.md",
-    "status": "integrated",
+    "status": "integrated_verified",
     "integratedDate": "2026-11-29",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -149,7 +149,29 @@
     "main_workflow_run": 46227361405,
     "main_live_verification": "success_exact_master_build_deploy_live_marker",
     "main_live_url": "https://underlords.pages.dev/",
-    "verifiedAt": "2026-11-29T05:03:01Z"
+    "verifiedAt": "2026-11-29T05:03:01Z",
+    "latest_live_reverification": {
+      "checked_at": "2026-12-02T17:45:17Z",
+      "pages_build_version": "58a05835d16d0def42e6b9429b995de6140fb368",
+      "build_run": 46934135246,
+      "build_job": 143650994232,
+      "pages_run": 46934135304,
+      "pages_deploy_job": 143651117592,
+      "pages_report_job": 143651166407,
+      "artifact_id": 15636353445,
+      "artifact_sha256": "sha256:129114ffe5778c96311581d530cc3e59610bda22b79cc3cc3e1a2418f322962a",
+      "preview": false,
+      "built_output_inspected": true,
+      "route": "/episodes/popstar-deadline-moved-2021/",
+      "built_output_path": "episodes/popstar-deadline-moved-2021/index.html",
+      "checks": [
+        "August 20 warning and August 21 reminder both show August 22 cutoff",
+        "August 23 Gilli reminder revises the cutoff to August 23",
+        "Anthos closes the round that morning",
+        "Valantina's August 22 uncertainty and eight hug reactions are retained"
+      ]
+    },
+    "reverifiedAt": "2026-12-02T17:45:17Z"
   },
   {
     "id": "backroom-ansun-first-shame-cast-fold-2026-11-29",
@@ -11927,6 +11949,30 @@
       "src/data/character-biographies-gilli.ts",
       "src/data/dossier-snapshots/gilli.md"
     ],
-    "notes": "MAIN already carries the full person-first protection-racket / Rashta scene; its Gilli source blob matches the exact production commit and the later verified MAIN production head. WIKI's existing Episode rashta-hydration-escalation-2021 already preserves the incident chronology. This repair fills the missing Cast-level person read (Anthos's line and Ansun's guest-host callback) and adds a structured Gilli dossier claim. No duplicate Episode or Running Gag, no Rashta source/franchise identification, no romance inference, and no literal-threat reading. The other Pass05 text candidates—Gabu's pinned Photoshoot Event commands and Gilli/Anthos Mafia submission QC—are already represented on both surfaces and were not duplicated."
+    "notes": "MAIN already carries the full person-first protection-racket / Rashta scene; its Gilli source blob matches the exact production commit and the later verified MAIN production head. WIKI's existing Episode rashta-hydration-escalation-2021 already preserves the incident chronology. This repair fills the missing Cast-level person read (Anthos's line and Ansun's guest-host callback) and adds a structured Gilli dossier claim. No duplicate Episode or Running Gag, no Rashta source/franchise identification, no romance inference, and no literal-threat reading. The other Pass05 text candidates—Gabu's pinned Photoshoot Event commands and Gilli/Anthos Mafia submission QC—are already represented on both surfaces and were not duplicated.",
+    "latest_live_reverification": {
+      "checked_at": "2026-12-02T17:45:17Z",
+      "pages_build_version": "58a05835d16d0def42e6b9429b995de6140fb368",
+      "build_run": 46934135246,
+      "build_job": 143650994232,
+      "pages_run": 46934135304,
+      "pages_deploy_job": 143651117592,
+      "pages_report_job": 143651166407,
+      "artifact_id": 15636353445,
+      "artifact_sha256": "sha256:129114ffe5778c96311581d530cc3e59610bda22b79cc3cc3e1a2418f322962a",
+      "preview": false,
+      "built_output_inspected": true,
+      "route": "/characters/gilli/",
+      "built_output_path": "characters/gilli/index.html",
+      "checks": [
+        "Anthos says `that is crossing a line` after Gilli's Rashta punishment",
+        "Gilli continues the joke through `Rashta is your best friend` and `RASHTA WILL BE IN YOUR DREAMS!!`",
+        "Ansun's `YOU THOUGHT IT WAS GILLI BUT ITS ME ANSUN!!!` callback is present"
+      ],
+      "main_reader_blob_sha": "a656887e9bab4cea229d8444dcb04e0a9fe037ff",
+      "main_reader_blob_matches_live_commit": true,
+      "main_live_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c"
+    },
+    "reverifiedAt": "2026-12-02T17:45:17Z"
   }
 ]
