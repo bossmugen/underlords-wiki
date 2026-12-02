@@ -5327,3 +5327,13 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - Exact unresolved holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - An additional anti-starvation partial review covered `archive-miner/whiskey-longitudinal-hourly`: both checkpoint files first, then the 2026-08-27 01:05 site-candidate/findings/receipts/open-questions/manifest handoffs. No branch delta. Kiro's Oct. 1 full-Officer bridge is resolved; ACORYUIE/Ephxs Photo chronology is already delegated A/B. The null consumed cursor remains null because the merge-base baseline is incomplete (300-path compare cap; 2021 H2 raw z01–z21 absent; 2023 H1 transcript/central-directory chain stops at z22).
 - No new finding integrated; no duplicate Episode; no reader paths changed; no consumed SHA advanced. Keep aggregate handoffs open and do not mark Photo exhausted.
+
+
+
+## Run448 — 2026-12-02T15:48Z — BACKROOM Pass59 Kahoot boundary repair
+
+- WIKI reader paths changed: none. The existing Episode at /episodes/ul-kahoot-2021-three-rounds remains the structured owner for the June–August 2021 Kahoot series and spelling-code fiasco.
+- Verified current Pages build version 091e5b1d44f595e4c2ed6c665c104ef788735ba2: Build 46915072647 / job 143580697723; Pages 46915072651 / deploy 143581051689 / report 143581328335; preview=false; artifact 15624713270 (sha256:7f41caf63726cdc86e45f3a06c5ca1fdafc4b7ed07b6bc7402a486dd5bcbb60d). Built output contains the quiz/code sequence and explicitly says the spelling variant is separate from the earlier club-knowledge rounds and is not silently equated with Speeling Bee.
+- The MAIN site made the only reader correction: src/pages/lore/spelling-crimes.astro now treats the August spelling Kahoot as a separate quiz and links to /history/2021 and this Episode. MAIN Cloudflare commit 6c7a9a9b5f7681c65e57ed5fbf93b88760dff3c2 passed workflow 46918676296 / job 143593701459; exact live marker matched.
+- Pass53/55/56 Officers Only content remains withheld, including Chubi/Chuutan officer-room/Petty Crimes material and the officer-room visibility incident. No private room contents or access-control details were published.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero. No miner consumed SHA advanced. WIKI main after this metadata update is a metadata-only descendant of the verified Pages build.

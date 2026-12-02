@@ -11463,5 +11463,66 @@
     "publicRoutes": [
       "/characters/ren/"
     ]
+  },
+  {
+    "id": "backroom-pass59-kahoot-series-episode-verification-run448",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "finding": "The June–August 2021 Kahoot program and spelling-code fiasco already have a searchable WIKI Episode. The August spelling quiz is a separate program from the February Speeling Bee; the WIKI Episode preserves that distinction. No WIKI reader change was needed in Run448.",
+    "source": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-59.md#Kahoot program and spelling-Kahoot code incident",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-59.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-59.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-59.md"
+    ],
+    "source_receipt_ids": [
+      "850534904475418655",
+      "850918812748218368",
+      "850923612981559318",
+      "851168710680379422",
+      "864921845160214528",
+      "864984936268169246",
+      "865266452171718726",
+      "865313236172537866",
+      "873628678809088010",
+      "873686056938123284",
+      "873686072561926144",
+      "873686142720024686",
+      "874033999436189746",
+      "874034086434463774"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "publicRoutes": [
+      "/episodes/ul-kahoot-2021-three-rounds"
+    ],
+    "main_reader_path": "src/pages/lore/spelling-crimes.astro",
+    "main_reader_commit": "6c7a9a9b5f7681c65e57ed5fbf93b88760dff3c2",
+    "main_live_verification": "success_exact_live_marker",
+    "main_production_commit": "6c7a9a9b5f7681c65e57ed5fbf93b88760dff3c2",
+    "main_workflow_run": 46918676296,
+    "main_workflow_job": 143593701459,
+    "main_deployment_url": "https://29f3673f.underlords.pages.dev",
+    "wiki_reader_status": "existing_episode_present_no_reader_change",
+    "wiki_pages_build_version": "091e5b1d44f595e4c2ed6c665c104ef788735ba2",
+    "wiki_build_run": 46915072647,
+    "wiki_build_job": 143580697723,
+    "wiki_pages_run": 46915072651,
+    "wiki_pages_deploy_job": 143581051689,
+    "wiki_pages_report_job": 143581328335,
+    "wiki_pages_artifact_id": 15624713270,
+    "wiki_pages_artifact_sha256": "sha256:7f41caf63726cdc86e45f3a06c5ca1fdafc4b7ed07b6bc7402a486dd5bcbb60d",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_path": "episodes/ul-kahoot-2021-three-rounds/index.html",
+    "wiki_built_output_sha256": "38cdac0fce8b0c79881c1ea06cccd125607651cead2456328495abad0fffa296",
+    "verifiedAt": "2026-12-02T15:48:00Z",
+    "note": "No WIKI reader change; the existing Episode is verified in the current Pages artifact. The MAIN spelling-crimes page now links to this Episode and explicitly distinguishes the August spelling quiz from February's Speeling Bee. No duplicate episode or unsupported winner ordering/result was added."
   }
 ]
