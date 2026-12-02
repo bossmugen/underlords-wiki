@@ -4757,3 +4757,11 @@ The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c52
 - **Assigned family remainder:** Main HQ 14/47 file-level handoffs; accepted A/B remainder unknown/not certified/not zero. August central inventory 25/27 remaining while the branch note says 26/27; preserve the discrepancy and unknown A/B remainder. No family is marked exhausted.
 - **Additional anti-starvation review:** Whiskey checkpoint-first partial review completed; null cursor retained because the missing 2022 H2 split disk and 436-ahead/300-file comparison cap prevent a complete baseline; separate owner retains publication.
 - **Consumption:** no miner last_consumed_sha advanced. Main HQ and August remain consumed through current heads; Whiskey remains null.
+
+
+## Run415 final WIKI verification — 2026-12-02 03:59Z
+
+- Rechecked current WIKI main reader commit `549e0f944e873d7b953f709d1d4760af265e0d0c` after the Run416 Sye Cast correction. Build `46805763560` / job `143203266604` succeeded; Pages run `46805763570` succeeded with `preview=false`, exact `pages_build_version`, build job `143203323209`, deploy job `143203550764`, report job `143203642366`.
+- Current artifact `15567653475`, SHA-256 `4c58a3acf726d7175589d4d1555e18408e76c87c549f4fa778c5f6a9c7b0e140`, contains 670 HTML pages and 27,305 internal references. Persephone, Aizzy and Grimlee Cast/Episode routes were verified in the artifact; the other assigned Photo routes (Laila, Miihi, HamitteY, Sye, Ansun, Han, Cookie) were also present.
+- The three legacy Photo rows remain `integrated_verified`; the Confident Kitten original-media row remains `source_blocked_uninspected`; the aggregate Photo row remains `pending_publication`. No reader route changed in this verification pass.
+- MAIN live reader commit `0f3c5f9ee0de72d26a8f6cb7fd31d4ea06a49a80` passed Cloudflare run `46806334614` / job `143205188409`; exact live marker matched.
