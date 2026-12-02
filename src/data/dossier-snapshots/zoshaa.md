@@ -18,7 +18,7 @@ claims:
     evidence: "user-confirmed"
     sources:
       - label: "Mugs-confirmed living roster"
-  - text: "On April 25, 2020, Zoshaa introduced themself in the Lobby as Zoshaa and said `I also have no idea wot I’m doing`."
+  - text: "On April 25, 2020, Zoshaa introduced herself in the Lobby with `Hey, it’s Zoshaa, mug told me too introduce myself so I could get a role?`, then followed with `I also have no idea wot I’m doing`."
     evidence: "archive-confirmed"
     date: "2020-04-25"
     sources:
@@ -130,7 +130,7 @@ The identity bridge matters throughout: `NintendoShitcube` and `nintendoshitcube
 
 ## 2020 — arriving before the house itself knows what it is doing
 
-On April 25, 2020, Zoshaa introduces themself in the Lobby and says `I also have no idea wot I’m doing`.
+On April 25, 2020, Zoshaa introduces herself in the Lobby with `Hey, it’s Zoshaa, mug told me too introduce myself so I could get a role?`, then follows with `I also have no idea wot I’m doing`.
 
 Less than three weeks later the archive gives that disclaimer a tiny sequel. In Slice, Mugen tells NintendoShitcube `memes go under meme wars bb 😄`.
 
