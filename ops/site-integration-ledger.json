@@ -10404,5 +10404,38 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-02T04:08:48Z",
     "notes": "MAIN uses a shorter person-level angle inside Snow's existing access/privacy section; the full charge list remains on the canonical JAG lore page. WIKI Cast uses the same source differently by spelling out Charge 8's prohibition list and the exact Charge 14 wording. The active WIKI resolver maps snow to run354SnowNarrative; the legacy character-biographies-snow.ts was not edited. The structured Snow dossier already contains the claims, so no dossier or Episode was added. Nemo/Kirk Franklin and Cele/Marie Kondo from the same handoff were already reader-covered and not duplicated. Namo comedy-duo trigger, Mia/Momo parent, and Anayss family screenshots remain unresolved/source-blocked; the 15:45 handoff stays open at file level."
+  },
+  {
+    "id": "aug-reunion-run11-wolf-receipt-hunt-episode-run419",
+    "status": "integrated_verified",
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run11-site-candidates.md#WolfPhenix — I FOUND IIIT",
+    "sourceBranch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "sourceFiles": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run11-site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run11-findings.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run11-receipts.md"
+    ],
+    "receiptIds": [
+      "1536936223891922995"
+    ],
+    "readerPaths": [
+      "/episodes/key-woohyuk-vehicle-escalation-2021"
+    ],
+    "wikiReaderCommit": "78f7ab0f3a1552482566ca38d9651fbd31bd1dd2",
+    "wikiChangeCommit": "1d4908ce94a1ee1639b5cc865ded52766675442b",
+    "wikiBuildRun": 46813756154,
+    "wikiBuildJob": 143230155940,
+    "wikiPagesRun": 46813756138,
+    "wikiPagesBuildJob": 143230156156,
+    "wikiPagesDeployJob": 143230369838,
+    "wikiPagesReportJob": 143230478573,
+    "wikiPagesArtifactId": 15570989248,
+    "wikiPagesBuildVersion": "78f7ab0f3a1552482566ca38d9651fbd31bd1dd2",
+    "wikiPreviewStatus": "success",
+    "verifiedAt": "2026-12-02T05:00:03Z",
+    "notes": "WIKI Episode logline repair, not a new Episode. MAIN src/content/people/wolfphenix.md already carries the full person-first 17-minute screenshot hunt. The active WIKI Cast narrative /characters/wolfphenix and dossier snapshot already carry the scene; no duplicate Cast prose was added. The existing key-woohyuk-vehicle-escalation-2021 Episode now includes the August 11 2026 retrieval sequence. Source receipt 1536936223891922995 is the Wall parent message; the screenshot's internal lines have no separate Discord message IDs. No image description, original capture credit, or new 2021 day/channel claim. Final reader commit 78f7ab0f3a1552482566ca38d9651fbd31bd1dd2; Astro build 46813756154/job 143230155940 passed (npm run build includes audit:site and audit:built); GitHub Pages run 46813756138, build job 143230156156, deploy job 143230369838, report job 143230478573 all passed; artifact 15570989248 inspected and contains the updated Episode page."
   }
 ]
