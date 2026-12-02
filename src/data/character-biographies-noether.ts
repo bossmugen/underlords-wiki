@@ -9,12 +9,12 @@ export const noetherNarrativeCharacterBios: Record<string, CharacterNarrative> =
     ],
     sections: [
       {
-        period: "October 2021–January 2022",
+        period: "October 2021–April 2023",
         title: "The paperwork keeps introducing somebody the room already recognizes",
         paragraphs: [
-          "The first clean stable-account checkpoint is October 28, 2021. The Lobby's Stripclub Bouncer asks for the usual role-assignment fields and `noether88` answers with Noether and Underlords. Anayss assigns the role and points Noether toward rules, the Discord Tour and Biodata. The old intake also contained a historical age field; the public biography does not recycle it as a current demographic fact. More importantly, the archive itself soon warns us not to turn this card into an origin story.",
-          "On December 23 the Bouncer fires another generic `welcome` at Noether. Anayss answers `@Noether wb ❤️`. On January 13, 2022, the software does it again and Mugen responds `Welcome back noeee`. In both cases the machine is performing arrival while the humans are performing recognition. The difference is small but decisive. `wb` and `welcome back` carry history the form does not know about, while Mugen's stretched `noeee` drops the bureaucratic distance altogether. Whatever Noether's true first doorway was, these scenes tell us that by winter the person is not socially new.",
-          "Repeated Bouncer cards do not prove repeated departures and re-joins; a return greeting does not give us the missing membership timeline; and familiar nickname language does not create a closeness leaderboard. What it does give is a useful baseline before the Wall material gets louder: Noether is already somebody people recognize across recurring account procedure."
+          "On October 28, 2021, Noether answers the Lobby's Stripclub Bouncer as `Noether` / `Underlords`. Anayss assigns the role and points her toward club rules, the Discord Tour and Biodata. The form is doing its front-door routine; the human handoff is already warmer than the paperwork.",
+          "On December 23 the Bouncer fires another generic `welcome`; Anayss answers `@Noether wb ❤️`. On January 13, 2022, it tries again and Mugen replies `Welcome back noeee`. The bot is still filling in arrival forms; the people have already moved on to the nickname. Noether is not socially new just because the software keeps announcing her.",
+          "Then, on April 22, 2023, the same stable account is carded a fourth visible time. The Bouncer asks for IGN, club and age; no human `back` follows this time. The form never explains why it keeps starting over. Noether's first doorway and the reason for the repeat remain unresolved, but the room's recognition is not: Anayss and Mugen had already greeted her like somebody returning."
         ]
       },
       {
