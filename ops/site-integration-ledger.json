@@ -11974,5 +11974,86 @@
       "main_live_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c"
     },
     "reverifiedAt": "2026-12-02T17:45:17Z"
+  },
+  {
+    "id": "backroom-pass02-spank-mugs-booty-defend-boss",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Pass 2 — Spank Mugs Booty",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-02.md"
+    ],
+    "source_receipt_ids": [
+      "757993679255240704",
+      "757993679792111766",
+      "772903199639601152",
+      "837109365457682432",
+      "952194192162033685",
+      "1064690346036035695",
+      "1355719467455479971"
+    ],
+    "finding": "Snow created the weekly Saturday `Spank Mugs Booty` event in Saber as event m1k2w9; Life/Sye and Gabu later edited that same event object, and the title was still being announced in March 2025.",
+    "reader_paths": [
+      "src/data/integrator-episodes.ts#spank-mugs-booty-defend-boss-2020"
+    ],
+    "public_routes": [
+      "/characters/snow/",
+      "/episodes/spank-mugs-booty-defend-boss-2020/"
+    ],
+    "status": "integrated_verified",
+    "publicationState": "integrated_verified",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/snow.md"
+    ],
+    "main_reader_status": "integrated_verified_person_first_maintenance_fold",
+    "main_reader_commit": "e4fdcff39a1f1497fedefdff0d78496c0c8afa0e",
+    "main_live_commit": "e4fdcff39a1f1497fedefdff0d78496c0c8afa0e",
+    "main_workflow_run": 46935705767,
+    "main_workflow_job": 143656690739,
+    "main_live_verification": "success_exact_live_marker",
+    "main_live_url": "https://e146230b.underlords.pages.dev",
+    "main_built_pages": 307,
+    "main_internal_hrefs": 10563,
+    "main_public_person_bodies": 133,
+    "wiki_reader_paths": [
+      "src/data/integrator-episodes.ts#spank-mugs-booty-defend-boss-2020"
+    ],
+    "wiki_reader_status": "existing_episode_verified_no_change",
+    "wiki_current_main_commit": "12aba902956af5927362d18396672cf128a42858",
+    "wiki_build_run": 46937625010,
+    "wiki_build_job": 143663264428,
+    "wiki_pages_run": 46937625220,
+    "wiki_pages_deploy_job": 143663739850,
+    "wiki_pages_report_job": 143664250999,
+    "wiki_pages_build_version": "12aba902956af5927362d18396672cf128a42858",
+    "wiki_pages_artifact_id": 15637615927,
+    "wiki_pages_artifact_sha256": "sha256:9c8bbedbfe634d40549b0cf1c96f973084350446e9f3a4159e78ca14fd94ac8e",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/snow/index.html",
+      "episodes/spank-mugs-booty-defend-boss-2020/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Sye and Gabu later handled the same scheduled object",
+      "m1k2w9",
+      "Snow Scheduled Spank Mugs Booty"
+    ],
+    "wiki_built_html_count": 670,
+    "wiki_built_internal_references": 27297,
+    "verified_at": "2026-12-02T18:18:48.274Z",
+    "remaining_backroom_file_handoffs": 3,
+    "distinct_accepted_ab_remainder_status": "unknown_not_certified_not_zero",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "notes": "The WIKI Episode already owns the full dated maintenance sequence and remains the structured reference; the current Snow page includes the Episode summary. MAIN now folds the handoff into Snow's person-first story rather than copying the Episode prose. The 2025 announcement is title-only and is not used as proof of the same event ID. No duplicate Episode, no literalized joke, no continuous-maintenance claim."
   }
 ]
