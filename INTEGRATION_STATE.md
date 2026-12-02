@@ -5010,3 +5010,8 @@ This correction supersedes only the older MAIN live-marker reference in the Run4
 - MAIN aggregate ledger remains `WAITING`; WIKI aggregate ledger remains `pending_publication`; neither has a pending-verification item.
 - Exact dependencies remain: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Consumption cursors did not move: Photo, Club-Only 2021–2026, and the delegated chat branch were already reviewed through their current heads. No new A/B integrated, no duplicate prose/Episode, no conflict resolved, no one-surface-only publication.
+
+
+### Run423 recovery follow-up — Club-Only 2020
+- Continued `archive-miner-clubonly-2020-hourly` at HEAD / `last_consumed_sha` `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`. Read `checkpoint.md` first, then `site-candidates.md`, `open-questions.md`, `integration-state.md`, and `manifest.md`.
+- Danny, Carlene, and B-chan remain thin but valid person-level A/B candidates with the separate 2020 publication owner. Feli↔Mugs remains HOLD pending item-level/pinned-tree evidence; the `.z02–.z07` split disks remain unavailable. No raw archive re-mining, no public edit, and no consumed-SHA movement.
