@@ -9018,7 +9018,7 @@
     "family": "MAIN_HQ",
     "source_branch": "archive-miner/main-hq-hourly",
     "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "clearance": "PUBLIC",
     "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1345.md#ShiyaX — Jesus / Chaos callback",
     "source_files": [
@@ -9053,14 +9053,49 @@
       "src/data/character-biographies-shiyax.ts",
       "src/data/cast-run1531-wall-shiyax.ts"
     ],
-    "notes": "The December 21 Tenor true-reply is folded into the existing August Jesus/Chaos Cast beat and structured claim. No new Episode. Tenor is POSTED BY ShiyaX, not credited as creator; Mugen's attached screenshot is not described. Awaiting exact build/Pages verification."
+    "notes": "December 21 Tenor true-reply is folded into the existing August Jesus/Chaos Cast beat and structured claim. MAIN reader blob matches the exact live production commit b6e2532; WIKI Cast page is present in the exact Pages artifact cc05de2. No new Episode. Tenor is POSTED BY ShiyaX, not credited as creator; Mugen's attached screenshot remains undescribed.",
+    "mainLiveCommit": "b6e2532cb12a561e9a1ac3c2b08565457ab18c2b",
+    "mainProductionRun": 46780921259,
+    "mainProductionJob": 143118591000,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainLiveUrl": "https://6fa2cb99.underlords.pages.dev",
+    "wikiBuildRun": 46781069694,
+    "wikiBuildJob": 143119113986,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46781069662,
+    "wikiPagesBuildJob": 143119114176,
+    "wikiPagesDeployJob": 143119340726,
+    "wikiPagesReportJob": 143119449120,
+    "wikiPagesStatus": "success",
+    "wikiPagesBuildVersion": "cc05de2f9a49c480c0e0c491012e9ef7f471f1b9",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15556986860,
+    "wikiPagesArtifactDigest": "sha256:99082cc5af23340b405e7b814699964529e9f55a21f64c7939cb1d77dc8a8c0e",
+    "wikiBuiltHtmlCount": 671,
+    "wikiBuiltInternalReferences": 27335,
+    "wikiBuiltOutputVerified": true,
+    "verifiedAt": "2026-12-02T00:45:31.215Z",
+    "mainReaderStatus": "live_verified",
+    "mainReaderCommit": "5f274c63a4335a26c9e93858b00dfc9307893084",
+    "mainReaderBlobSha": "544169a0db50ba251156556aa97e4aa7aadc2b81",
+    "mainReaderBlobMatchesLive": true,
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderCommit": "6ad59cef0b3d11cd5695340fe47c89066523bc34",
+    "wikiBuiltOutputPaths": [
+      "characters/shiyax/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "Yall need jesus bad",
+      "All I want for christmaaaas is--"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/shiyax/"
   },
   {
     "id": "aug-run13-rummy-tumbleweed-wiki-cast-fold-run402",
     "family": "AUGUST_REUNION",
     "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
     "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "clearance": "PUBLIC",
     "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run13-site-candidates.md#Tumbleweed returns as an unusably huge memory tool",
     "source_files": [
@@ -9094,7 +9129,43 @@
     ],
     "media_status": "source_blocked_uninspected",
     "media_scope": "Only the IMG_3379 visual/revision identity remains blocked; text-safe Cast copy is integrated without image description or creator credit.",
-    "notes": "Folded the Tumbleweed retrieval into the existing 2026 reunion paragraph. MAIN already has the person-first scene and the WIKI dossier already has the structured claim. No new Episode. Do not claim that Rummy created or continuously edited the 2020 map; binary/revision identity remains unproven. Awaiting exact build/Pages verification."
+    "notes": "Rummy's 2026 Tumbleweed retrieval is in the existing person-first MAIN story and the WIKI Cast narrative; current Pages artifact cc05de2 contains the Cast line. No new Episode. Only the IMG_3379 visual/revision identity remains source-blocked; no image description or creator credit.",
+    "mainLiveCommit": "b6e2532cb12a561e9a1ac3c2b08565457ab18c2b",
+    "mainProductionRun": 46780921259,
+    "mainProductionJob": 143118591000,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainLiveUrl": "https://6fa2cb99.underlords.pages.dev",
+    "wikiBuildRun": 46781069694,
+    "wikiBuildJob": 143119113986,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46781069662,
+    "wikiPagesBuildJob": 143119114176,
+    "wikiPagesDeployJob": 143119340726,
+    "wikiPagesReportJob": 143119449120,
+    "wikiPagesStatus": "success",
+    "wikiPagesBuildVersion": "cc05de2f9a49c480c0e0c491012e9ef7f471f1b9",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15556986860,
+    "wikiPagesArtifactDigest": "sha256:99082cc5af23340b405e7b814699964529e9f55a21f64c7939cb1d77dc8a8c0e",
+    "wikiBuiltHtmlCount": 671,
+    "wikiBuiltInternalReferences": 27335,
+    "wikiBuiltOutputVerified": true,
+    "verifiedAt": "2026-12-02T00:45:31.215Z",
+    "mainReaderStatus": "already_reader_covered_live_no_change",
+    "mainReaderCommit": "210c15bbb2c3696fb66027f6006cc272ee251236",
+    "mainReaderBlobSha": "dbf250107911b6b6078733c98b94ffeef4bb146b",
+    "mainReaderBlobMatchesLive": true,
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderCommit": "6ad59cef0b3d11cd5695340fe47c89066523bc34",
+    "wikiBuiltOutputPaths": [
+      "characters/rummy/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "Tumbleweed",
+      "Ah yes the *trees*",
+      "U can’t even see the name"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/rummy/"
   },
   {
     "id": "main-hq-mugen-chicken-nugget-cast-repair-run405",
@@ -9168,5 +9239,94 @@
     "files": [
       "src/data/character-biographies-mugen.ts"
     ]
+  },
+  {
+    "id": "main-hq-feli-anjou-statue-scene-run406",
+    "family": "MAIN_HQ",
+    "classification": "person_first_bio_scene_enrichment",
+    "status": "integrated_verified",
+    "clearance": "PUBLIC",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_channel": "Wall",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1445.md#April 1, 2023 Anjou-statue scene",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/open-questions-2026-08-25-1445-delta.md"
+    ],
+    "receipt_ids": [
+      "1091849597434986586",
+      "1091849837399519274",
+      "1091905217571860490",
+      "1091905338191659118"
+    ],
+    "media_status": "source_blocked_uninspected",
+    "media_attachment_ids": [
+      "1091849596461928518",
+      "1091849596717760552",
+      "1091849596956844142",
+      "1091849597170765904"
+    ],
+    "media_scope": "The text-safe Anjou-statue / creativity sequence is published. The four screenshot binaries remain uninspected; no visual description and no MADE BY / CAPTURED BY / FEATURING attribution is published.",
+    "mainReaderStatus": "live_verified",
+    "mainReaderPathsChanged": [
+      "src/content/people/feli.md"
+    ],
+    "mainReaderCommit": "b6e2532cb12a561e9a1ac3c2b08565457ab18c2b",
+    "mainReaderBlobSha": "6948bb241efd8dc424007905a003130da7b53668",
+    "mainLiveCommit": "b6e2532cb12a561e9a1ac3c2b08565457ab18c2b",
+    "mainProductionRun": 46780921259,
+    "mainProductionJob": 143118591000,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainLiveUrl": "https://6fa2cb99.underlords.pages.dev",
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-feli.ts",
+      "src/data/dossier-snapshots/feli.md"
+    ],
+    "wikiReaderCommit": "cc05de2f9a49c480c0e0c491012e9ef7f471f1b9",
+    "wikiBuildRun": 46781069694,
+    "wikiBuildJob": 143119113986,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46781069662,
+    "wikiPagesBuildJob": 143119114176,
+    "wikiPagesDeployJob": 143119340726,
+    "wikiPagesReportJob": 143119449120,
+    "wikiPagesStatus": "success",
+    "wikiPagesBuildVersion": "cc05de2f9a49c480c0e0c491012e9ef7f471f1b9",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15556986860,
+    "wikiPagesArtifactDigest": "sha256:99082cc5af23340b405e7b814699964529e9f55a21f64c7939cb1d77dc8a8c0e",
+    "wikiBuiltHtmlCount": 671,
+    "wikiBuiltInternalReferences": 27335,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/feli/index.html",
+      "episodes/moo-eleven-minutes-to-the-wall/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "doing this to Anjou's statue",
+      "Tae, Yamiyo and Xin",
+      "I forgot feli was in this creativity too"
+    ],
+    "wikiExistingEpisodeRoute": "/episodes/moo-eleven-minutes-to-the-wall/",
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/feli/",
+    "publicRoutes": [
+      "/people/feli/",
+      "/characters/feli/",
+      "/episodes/moo-eleven-minutes-to-the-wall/"
+    ],
+    "familyRemainsOpen": true,
+    "remainingFileHandoffs": "14/47",
+    "acceptedABRemainder": "unknown_not_certified_not_zero",
+    "verifiedAt": "2026-12-02T00:45:31.215Z",
+    "files": [
+      "src/data/character-biographies-feli.ts",
+      "src/data/dossier-snapshots/feli.md"
+    ],
+    "notes": "The 14:45 handoff's Feli keyboard-defense, Baby Lyssa ONE SECOND double-Wall, and Torr table-kun material were already reader-covered on both surfaces; no duplicate. The missing Anjou-statue detail is now folded into Feli's MAIN biography and WIKI Cast/dossier, while the existing WIKI Episode remains the structured event owner. MAIN and WIKI use different prose. Moon's stable account ID remains unresolved in this Main HQ people-index, so no Moon profile edit was made; `Moon` is retained only as the Wall speaker label in Feli's story."
   }
 ]
