@@ -50,8 +50,3 @@ BobaReii's name made it into the Photoshoot room before the Discord account that
 
 **Anayss:** Recognized the return and handled the replacement account's access without fuss.
 
-## Gallery / media notes
-
-October 6 post `895299124923080754`, attachment `895299124684021810`. The image has not been visually inspected, so its creator, photographer, and subjects remain unassigned.
-
-Source handoff: Backroom `site-candidates-pass-60.md` / `receipts-pass-60.md`.
