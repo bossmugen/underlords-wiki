@@ -213,7 +213,8 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "THE ROOM THANKS HER FOR KEEPING IT MOVING",
         paragraphs: [
-          "After the Club Showcase, Gabu tells Anayss, \`Ty for leading us\`. It is short, but it names the work: she kept the event moving and gave people something to follow. The compliment lands without a job-title ceremony."
+          "After the Club Showcase, Gabu tells Anayss, \`Ty for leading us\`. It is short, but it names the work: she kept the event moving and gave people something to follow. The compliment lands without a job-title ceremony.",
+          "Beach shows the same practical streak in a more playful setting. On June 1, Anayss posted the round’s “Example Photos” divider and an attachment; forty-eight seconds later Gilli opened submissions. Four days later, Anayss posted her own Beach entry. She helped put the reference layer in place, then joined the people answering the prompt. Helping set the homework did not get her out of doing it."
         ]
       }
     ]
