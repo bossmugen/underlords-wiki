@@ -239,7 +239,15 @@ claims:
       - label: "BACKROOM Pass 2 · Photo Submissions deadline discussion · 874455187438325770"
         href: "/events/photo-submissions"
     note: "A joke in a deadline-and-fairness discussion; Gilli's line is not evidence that she operated or programmed Saber."
+  - text: "On July 11, 2022, Rich addressed Gilli in the Wall with `I think you may have to go tuck your pebble into bed better...`; Gilli replied `Lol @Ricochet`."
+    evidence: "archive-confirmed"
+    date: "2022-07-11"
+    sources:
+      - label: "Wall · 2022-07-11 · 996285023663685704 / 996303136178307083"
+        href: "/channels/wall"
+    note: "This is a standalone joke addressed to Gilli. It does not identify a person called Pebble or join the line to the separate screenshot crop or the later profile list."
 antiFanon:
+  - "The July 11, 2022 `your pebble` joke is not an identity bridge to the separate screenshot crop or the April 2023 profile's `Pebble` label."
   - "Photo Submissions rules enforcement and onboarding are archive-observable behavior, not evidence of separate unconfirmed job titles."
   - "Near-identical mature Lobby safety-packet wording appears under multiple members. Gilli delivering it proves onboarding work; it does not prove the wording, policy, or template was uniquely hers."
   - "Gilli's `bb` / `owO` vocabulary is broad house/front-desk register, not evidence of a private Ten/Gilli dialect or special relationship; comparator receipts show the same language used with Mugen, Nui, Rooks, and other newcomers."
@@ -339,3 +347,8 @@ The archive sees matching structures in other display names—**`Gilli's Pebble`
 That summer, Ren proposes a blank-canvas doodle, Mia makes the communal file, and Gilli immediately wants repetition: **`We need to do these more often`**, specifically **`With themes!`**. Mia later returns with banana doodles. It is the same maintenance instinct applied to culture: a successful one-off should become a house routine before everyone wanders away.
 
 Gilli's current Senior Advisor role does not need to impersonate a personality. The archive already supplies one. Across the years she keeps doing some version of the same thing: preserve the people, route the people, feed the people, make the good bit recur, and never let leaving the game become the same thing as leaving the family.
+
+
+## Petty Crimes
+
+In a separate Wall exchange on July 11, 2022, Rich wrote **`I think you may have to go tuck your pebble into bed better...`**. Gilli answered **`Lol @Ricochet`**. She offered the prosecution no further testimony.
