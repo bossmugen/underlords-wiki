@@ -5584,3 +5584,11 @@ The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` record
 - Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates, and open-questions re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings remain with its separate publication owner; no new delta or cross-family publication. Club-Only 2020 unchanged and not re-mined this pass.
 - Reader result: MAIN reader paths changed 0; WIKI reader paths changed 0. No new build/deploy claimed. Latest prior verified reader artifacts remain the ones recorded in Run462; current metadata heads are newer and have not been independently revalidated in this pass.
 - Consumption: no miner SHA advanced. BACKROOM baseline remains incomplete; Club-Only 2021–2026 remains at its already-consumed HEAD.
+
+
+## Run467 — 2026-12-02 — August Run16 + Main HQ parity / Rooks deployment reconciliation
+
+- Full MAIN branch census: 138 repository branches; 30 miner refs (26 slash-style / 4 hyphen-style), no new/advanced/missing refs. MAIN branch-state census persisted at master `7e5832b40ac93abaafa3eaee0ec474de8709524b`.
+- August Run16 Eos corpse thread (receipts 838649091336437800 / 838651365168775169 / 838658011504836621) already has a WIKI Episode owner: `pretty-corpses-return-2021-2026` in `src/data/integrator-episodes.ts`. MAIN Eos page already folds the same thread into “DEAD, DED, STILL HERE”; no duplicate Cast prose or separate episode.
+- Main HQ Rooks Disney Store / Pooh candidate is already represented in the WIKI Cast biography `src/data/character-biographies-rooks.ts` and dossier. Its reader commit `b27f32725817d2ca222606cc203323063e1f0d3f` is an ancestor of current WIKI main `69381473101203e0c408efd7874cb3db0a56166e`. Workflow `46975363708` on current main completed build `143801149219`, deploy `143801498541`, report `143801688641`, all SUCCESS. Run462 previously inspected the Pages artifact and `characters/rooks/index.html`; candidate remains `integrated_verified`, not pending.
+- Main HQ remains 14/47 file-level handoffs; accepted A/B remainder unknown_not_certified_not_zero. August remains 25/27 central vs 26/27 branch-note. No miner consumed SHA advanced. No reader paths changed; this is a metadata-only verification reconciliation.
