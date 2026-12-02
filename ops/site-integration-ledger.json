@@ -10598,5 +10598,70 @@
     "publicRoutes": [],
     "reason_blocked": "Exact image binaries remain uninspected; do not publish visual descriptions, subject identity, maker/capturer credit, or literal relationship claims.",
     "files": []
+  },
+  {
+    "id": "main-hq-anayss-front-door-continuity-run422",
+    "family": "MAIN_HQ",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-02",
+    "clearance": "PUBLIC",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2110.md#Anayss keeps the front door human across years",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2110.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-2110.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-2110.md"
+    ],
+    "source_receipt_ids": [
+      "973762584316612678",
+      "973762712649756703",
+      "973763035086864384",
+      "979705845598261309",
+      "1238458505384427581",
+      "1214766421045936148",
+      "1232514423550115891"
+    ],
+    "finding": "Anayss's front-door work combines warm recognition, safety/policy translation, and urgent game dispatches. The 2022 Zayvior return, 2024 Platelet/minor and sensitive-topic rules, and Dragonbreath calls are one continuing way of getting people where they need to go.",
+    "files": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "reader_paths": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "reader_commit": "a91848e1233250ce9d9a336115d09d4ef31f387b",
+    "wiki_build_run": 46824129466,
+    "wiki_build_job": 143264860794,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46824129472,
+    "wiki_pages_deploy_job": 143265072122,
+    "wiki_pages_report_job": 143265202462,
+    "wiki_pages_build_version": "a91848e1233250ce9d9a336115d09d4ef31f387b",
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15576991432,
+    "wiki_built_pages": 670,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/anayss/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "light-pink names are Platelets/minors",
+      "sensitive topics stay out of the server",
+      "CLAIM DRAGONBREATH GUYS",
+      "DB NOW GUYS LETS GO!!!!!!"
+    ],
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/characters/anayss/",
+    "main_reader_status": "existing_reader_coverage",
+    "main_reader_paths_checked": [
+      "src/content/people/anayss.md"
+    ],
+    "main_live_commit": "e23142c99db0455125872c7f344272f8529da1dc",
+    "main_production_run": 46820944705,
+    "main_production_job": 143254215161,
+    "main_live_verification": "success_exact_live_marker",
+    "main_live_url": "https://underlords.pages.dev/people/anayss/",
+    "verified_at": "2026-12-02T06:23:15Z",
+    "note": "MAIN already carries the front-door story in Anayss's person-first biography, so no duplicate MAIN prose was added. WIKI's structured dossier already held the claim, but the visible Cast narrative was missing the safety/policy handoff and the later Dragonbreath dispatch. Those details are folded into existing person-shaped sections, not appended as an event report. No new Episode, no duplicate dossier, no media inspection, and no appointment chronology inferred."
   }
 ]
