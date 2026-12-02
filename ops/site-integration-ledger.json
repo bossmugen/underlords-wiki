@@ -10925,5 +10925,86 @@
       "The attachment's visual contents are not described."
     ],
     "note": "Run431 subclaim-level reconciliation only; no WIKI reader edit. The current main-branch Pages artifact contains the Mërcy Cast route and Gabu runbook Episode. This row covers the displayed-name participation fact only; the separate identity/context dependency remains open. The Photo aggregate remains pending_publication and is not exhausted."
+  },
+  {
+    "id": "backroom-pass15-gabu-family-live-object-cast-run432",
+    "family": "BACKROOM",
+    "status": "integrated_verified",
+    "finding": "Gabu's November 2021 FAMILY deadline extension is now folded into her active person-first Cast story: she edited the existing Saber close object `g5oay` from November 15 to November 19 while Anthos's public schedule caught up. The existing Gabu Photoshoot/Saber Episode remains the structured scene; no duplicate Episode or unsupported second public extension.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-15.md; checkpoint-pass-15.md; findings-pass-15.md; receipts-pass-15.md",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-15.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-15.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-15.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-15.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-15.md"
+    ],
+    "source_receipt_ids": [
+      "907316247161614426",
+      "904886792212328449",
+      "904886793063792710",
+      "909510461127557131",
+      "909636737997881395",
+      "909636738912235530",
+      "910920971366588527",
+      "911022800175767633",
+      "911022801119490089"
+    ],
+    "blocked_attachment_ids": [],
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gabu/",
+      "/episodes/gabu-photoshoot-saber-runbook-2021/"
+    ],
+    "files": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/gabu.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_live",
+    "mainReaderCommit": "afecc6c050b05b4798990a86681108733560342d",
+    "mainReaderBlob": "5059619d9f70de802506367e99cac2dda4428a52",
+    "mainLiveVerification": "success_exact_live_marker_and_reader_blob_match",
+    "mainProductionRun": 46858788009,
+    "mainProductionJob": 143382228074,
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "wikiReaderCommit": "0618b7110ce1f849c5199f564555589a9ed4be10",
+    "wikiBuildRun": 46862808815,
+    "wikiBuildJob": 143396233436,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46862808875,
+    "wikiPagesBuildJob": 143396234289,
+    "wikiPagesDeployJob": 143396584570,
+    "wikiPagesReportJob": 143396732697,
+    "wikiPagesBuildVersion": "0618b7110ce1f849c5199f564555589a9ed4be10",
+    "wikiPagesArtifactId": 15594082249,
+    "wikiPagesArtifactDigest": "sha256:fc85967040f8f6e423615c7180f31e5fc0dcb2c6630e2bcfe8ec3ffca14d3acb",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputRoutes": [
+      "characters/gabu/index.html",
+      "episodes/gabu-photoshoot-saber-runbook-2021/index.html"
+    ],
+    "wikiBuiltOutputPages": 670,
+    "wikiBuiltOutputInternalReferences": 27298,
+    "wikiCurrentProductionCommit": "0618b7110ce1f849c5199f564555589a9ed4be10",
+    "wikiCurrentProductionBuildRun": 46862808815,
+    "wikiCurrentProductionBuildJob": 143396233436,
+    "wikiCurrentProductionPagesRun": 46862808875,
+    "wikiCurrentProductionDeployJob": 143396584570,
+    "wikiCurrentProductionReportJob": 143396732697,
+    "wikiCurrentProductionArtifactId": 15594082249,
+    "wikiCurrentProductionArtifactDigest": "sha256:fc85967040f8f6e423615c7180f31e5fc0dcb2c6630e2bcfe8ec3ffca14d3acb",
+    "wikiCurrentProductionPreview": false,
+    "wikiCurrentProductionBuiltOutputVerified": true,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "notes": "MAIN already carried the person-first FAMILY live-edit passage and its current Gabu page blob matches the verified MAIN production commit. The WIKI Cast route lacked this specific stable-object edit even though the structured Gabu runbook Episode and dossier already carried the process. Added one paragraph to the existing 2021 calendar-maintenance section in the active Gabu Cast narrative; no new Episode, no duplicated dossier prose, and no media description. The later Nov.18 Saber value is printed in CST while public copy is SVT, so it is not promoted into a second public deadline extension. The Dec.6 anniversary / Dec.21 possible-endpoint chronology remains with the existing Episode. This is one candidate-level Cast repair, not BACKROOM family exhaustion. The 11/20 CST edit and extension motive remain unclaimed.",
+    "verifiedAt": "2026-12-02T10:37:00Z"
   }
 ]
