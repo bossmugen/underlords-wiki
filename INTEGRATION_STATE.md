@@ -4832,3 +4832,35 @@ The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c52
 - Main HQ remains **14/47** in the central inventory; the previous WIKI snapshot says **15/47**. Preserve the discrepancy. Namo's trigger/parent, Mia/Momo's Apr. 9 parent, and Anayss's uninspected reunion images remain held; no file-level closure claimed.
 - Anti-starvation review: Club-Only 2021–2026 and Club-Only 2020 checkpoints/site-candidate handoffs rechecked at their already-consumed heads; their remaining candidate families stay with their separate owner. `archive-miner/whiskey-longitudinal-hourly` checkpoint, findings, receipts, rabbit holes, open questions, people/motifs, site candidates and manifest reviewed; its one-time merge-base baseline remains incomplete (436-commit / 300-path cap and additional intake path), so its null cursor stays null and status remains review-overdue.
 - No miner `last_consumed_sha` advanced. The only reader change this run is the WIKI Episode detail above; no miner branch was merged or cherry-picked.
+
+
+## Run420 — Photo Submissions / Gabu NIGHTLIFE scheduler retiming (2026-12-02)
+
+### Source and reconciliation
+
+- Cross-branch Photo-specific item from `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, intake `archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/`.
+- Exact source packet: `checkpoint-2026-09-22-1101-nightlife-scheduler-correction-saturation.md`; `finding-2026-09-22-1101-nightlife-scheduler-correction.md`; `receipt-2026-09-22-1101-nightlife-scheduler-correction.md`.
+- Receipts: 892841001322958898, 892841001784340630, 892842875480576001, 892849509380538428, 892849598220099645, 892849706047250492, 892849723952738314, 896928538203136000.
+- Gabu created the NIGHTLIFE closure/results event, first moved the same object to October 18, reopened it 26m21s later and moved the close to October 11, then posted and pinned the October 4–11 submissions / October 12–17 judging / October 18 winners schedule. Anayss repeated those dates publicly on October 10.
+- Safety boundary: the first October 18 setting is an event-control change, not proof entrants saw a wrong deadline. The event target remains `#deleted-channel`; no direct Saber execution or failure is claimed.
+
+### Reader integration
+
+- Cast: `src/data/character-biographies-narrative.ts` — folded the retiming into Gabu's existing calendar/runbook personality story.
+- Episode: `src/data/integrator-episodes.ts` — extended the existing `gabu-photoshoot-saber-runbook-2021` entry and widened its date range; no new Episode.
+- Dossier metadata: `src/data/dossier-snapshots/gabu.md` — added the claim and receipt provenance.
+- MAIN companion page: `src/content/people/gabu.md`.
+
+### Verification
+
+- MAIN reader commit `526021ba00e451b08af9631b079662bd72f89a49`; current verified live descendant `46c0c41c2f84eec3eb235004ad00ecfe83196994`; Cloudflare production run 46816701123/job 143240005988 succeeded with exact pinned commit and live-marker verification.
+- WIKI reader commit `a3020c0b8a26e48934d71ccbc33d2047a33ac643`; current verified live descendant `43c39c900f5750ddbb1118ef0ce7a404821190e4`; build run 46816715255/job 143240054269; Pages run 46816715251/deploy job 143240217831/report job 143240338308. All succeeded; `preview=false`; `pages_build_version` matches the live commit.
+- Artifact 15573397908, SHA-256 `adb5bc3ab2ed1ea9796b7467e3982b88d2de2c5b844d5f0749e8d8f69e0f1a4f`, extracted and inspected: 670 HTML pages and 27,309 internal-reference matches. Both `characters/gabu/index.html` and `episodes/gabu-photoshoot-saber-runbook-2021/index.html` contain the new scene.
+- The current live WIKI descendant also contains a separate Anayss integration from another owner. Gabu's Cast, Episode, and dossier source blobs were re-read and remain unchanged.
+
+### Photo family remains open
+
+- Assigned branch `archive-miner-photo-submissions-2021` remains at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; no new branch delta.
+- 28/28 named candidate files and 34/34 aggregate headings dispositioned: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs remain open; accepted A/B remainder is `unknown_not_certified_not_zero`.
+- Remaining holds: winner→poster receipt 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible original media 835598011547516950 / 850373606083919892; Type-X context 897041554089332737; Mërcy identity/context 907472763281887304; event visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- No consumed SHA advanced. The birthday/PR/VC branch retains `last_consumed_sha: null` pending its full merge-base baseline; other birthday/PR/VC candidates remain with their separate owner.

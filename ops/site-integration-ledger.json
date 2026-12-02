@@ -10437,5 +10437,72 @@
     "wikiPreviewStatus": "success",
     "verifiedAt": "2026-12-02T05:00:03Z",
     "notes": "WIKI Episode logline repair, not a new Episode. MAIN src/content/people/wolfphenix.md already carries the full person-first 17-minute screenshot hunt. The active WIKI Cast narrative /characters/wolfphenix and dossier snapshot already carry the scene; no duplicate Cast prose was added. The existing key-woohyuk-vehicle-escalation-2021 Episode now includes the August 11 2026 retrieval sequence. Source receipt 1536936223891922995 is the Wall parent message; the screenshot's internal lines have no separate Discord message IDs. No image description, original capture credit, or new 2021 day/channel claim. Final reader commit 78f7ab0f3a1552482566ca38d9651fbd31bd1dd2; Astro build 46813756154/job 143230155940 passed (npm run build includes audit:site and audit:built); GitHub Pages run 46813756138, build job 143230156156, deploy job 143230369838, report job 143230478573 all passed; artifact 15570989248 inspected and contains the updated Episode page."
+  },
+  {
+    "id": "photo-gabu-nightlife-scheduler-retiming-run420",
+    "finding": "Gabu retimed the NIGHTLIFE closure/results event from October 18 to October 11, then posted and pinned the full submission/judging/winners schedule; Anayss repeated the dates publicly on October 10.",
+    "source": "archive-miner/birthdays-pr-vc-deep-2026-08-24-2325 · archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/ · checkpoint-2026-09-22-1101-nightlife-scheduler-correction-saturation.md + finding-2026-09-22-1101-nightlife-scheduler-correction.md + receipt-2026-09-22-1101-nightlife-scheduler-correction.md",
+    "sourceFiles": [
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/checkpoint-2026-09-22-1101-nightlife-scheduler-correction-saturation.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/finding-2026-09-22-1101-nightlife-scheduler-correction.md",
+      "archive-intake/birthdays-pr-vc-concurrent-mining-2026-08-19/receipt-2026-09-22-1101-nightlife-scheduler-correction.md"
+    ],
+    "receiptIds": [
+      "892841001322958898",
+      "892841001784340630",
+      "892842875480576001",
+      "892849509380538428",
+      "892849598220099645",
+      "892849706047250492",
+      "892849723952738314",
+      "896928538203136000"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gabu/",
+      "/episodes/gabu-photoshoot-saber-runbook-2021/"
+    ],
+    "files": [
+      "src/data/character-biographies-narrative.ts",
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/gabu.md"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/gabu.md"
+    ],
+    "mainReaderStatus": "reader_change_live_verified",
+    "mainReaderCommit": "526021ba00e451b08af9631b079662bd72f89a49",
+    "mainLiveCommit": "46c0c41c2f84eec3eb235004ad00ecfe83196994",
+    "mainProductionRun": 46816701123,
+    "mainProductionJob": 143240005988,
+    "mainLiveMarkerVerified": true,
+    "wikiReaderPaths": [
+      "src/data/character-biographies-narrative.ts",
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/gabu.md"
+    ],
+    "wikiReaderCommit": "a3020c0b8a26e48934d71ccbc33d2047a33ac643",
+    "wikiCurrentLiveCommit": "43c39c900f5750ddbb1118ef0ce7a404821190e4",
+    "wikiBuildRun": 46816715255,
+    "wikiBuildJob": 143240054269,
+    "wikiPagesRun": 46816715251,
+    "wikiPagesDeployJob": 143240217831,
+    "wikiPagesReportJob": 143240338308,
+    "wikiPagesBuildVersion": "43c39c900f5750ddbb1118ef0ce7a404821190e4",
+    "wikiPagesArtifactId": 15573397908,
+    "wikiPagesArtifactDigest": "sha256:adb5bc3ab2ed1ea9796b7467e3982b88d2de2c5b844d5f0749e8d8f69e0f1a4f",
+    "wikiPagesPreview": false,
+    "wikiBuiltPages": 670,
+    "wikiBuiltInternalReferences": 27309,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/gabu/index.html",
+      "episodes/gabu-photoshoot-saber-runbook-2021/index.html"
+    ],
+    "wikiReaderBlobsMatchCurrentLive": true,
+    "verifiedAt": "2026-12-02T05:26:00Z",
+    "notes": "Cast narrative and existing runbook Episode use the source differently; no duplicate Episode or mirrored MAIN prose. The control export preserves the event target as #deleted-channel, so the first October 18 setting is not presented as a member-facing wrong deadline and no direct Saber execution/failure is claimed. The current WIKI live descendant includes a separate Anayss integration; the Gabu Cast, Episode, and dossier blobs were re-read and remain unchanged. Pages preview=false and pages_build_version matches the current live commit."
   }
 ]
