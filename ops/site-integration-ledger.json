@@ -9757,5 +9757,20 @@
     "builtOutputPath": "characters/hamittey/index.html",
     "builtOutputVerified": true,
     "note": "The duplicate `hamittey-forgot-this-vacation-return` entry in the earlier module was removed; the richer `hamittey-welcome-back-evidence` entry is retained. The built Cast route contains exactly one Aug 3 episode, the name-first phrasing, and no unsupported pronoun for HamitteY. This is a WIKI structure/copy repair, not a new episode discovery or Photo candidate."
+  },
+  {
+    "id": "main-hq-august-snow-person-first-cast-voice-repair-run410",
+    "finding": "Rewrite Snow's active WIKI Cast narrative as a person-first biography with lived roles, relationships, contradictions, and a Petty Crimes section. Keep the structured dossier and existing Episodes as their own reference owners.",
+    "source": "archive-miner/main-hq-hourly · site-candidates-2026-08-25-1545.md; site-candidates-2026-08-25-0645.md; site-candidates-2026-08-26-0345.md; site-candidates-2026-08-26-0045.md; archive-miner/aug-2026-living-ensemble-hourly · hourly-2026-08-26-run14-site-candidates.md; run15-site-candidates.md; run18-site-candidates.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "files": [
+      "src/data/character-biographies-run75-000-run354-snow.ts"
+    ],
+    "notes": "Active Snow Cast override rewritten in person-first form; chronology is connective tissue, not the section spine. Petty Crimes is the catch-all heading. Structured dossier src/data/dossier-snapshots/snow.md and existing Snow Episodes remain separate owners; no new Episode or mirrored MAIN prose. Reader commit 78bcbdb14a6714f4df2eaae90232380f85198fa6; build run 46793858228 / job 143162896300 SUCCESS; Pages run 46793858252, deploy job 143163255912 and report job 143163352025 SUCCESS, preview=false, pages_build_version exactly 78bcbdb14a6714f4df2eaae90232380f85198fa6; artifact 15563016497."
   }
 ]
