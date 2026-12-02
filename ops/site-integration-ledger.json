@@ -11595,5 +11595,70 @@
       "src/data/integrator-cast-run807-late-wall-momo-mimi.ts"
     ],
     "notes": "The original 13:45 handoff misattributed the April 7 posts to Mia; user-confirmed stable-account canon assigns that exchange to Mimi and Momo. The 18:52 addendum and receipt delta resolve the April 9 parent as Mia's post 1094649591879712910 (attachment 1094649591409954886); Momo's reply is 1094815586002939954 and Mia's later reaction is 1094820953277612114. IMG_2752.png remains uninspected; no subjects, maker, or capture credit inferred. The legacy WIKI rich-bio fallback had a stale Mia↔Momo `Twinsss` section; that was removed."
+  },
+  {
+    "id": "backroom-pass05-gilli-rashta-cast-completeness-run451",
+    "status": "integrated_verified",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-05.md#1. Gilli / Lore — HYDRATE OR GILLI WILL ESCALATE",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-05.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-05.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-05.md"
+    ],
+    "receipt_ids": [
+      "837792995280945212",
+      "839178611654393857",
+      "839317723020656690",
+      "842451326394564688",
+      "844262466363981874",
+      "845482022372769813",
+      "856639026085494854",
+      "858522557874831400",
+      "859187267020390451",
+      "859190571481300992",
+      "859191285823176777",
+      "863132466789220363",
+      "863888744805040138",
+      "872556887948808202",
+      "886692241685487627"
+    ],
+    "main_reader_path": "src/content/people/gilli.md",
+    "main_reader_status": "already_live_no_change",
+    "main_live_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c",
+    "main_production_run": 46925726381,
+    "main_production_job": 143619862848,
+    "main_live_marker_verified": true,
+    "wiki_reader_paths": [
+      "src/data/character-biographies-gilli.ts",
+      "src/data/dossier-snapshots/gilli.md"
+    ],
+    "wiki_reader_commit": "9eb6aed6d0f0aa8d161ac0a2b7eadfa32fbd4653",
+    "wiki_build_run": 46926761498,
+    "wiki_build_job": 143623699761,
+    "wiki_pages_run": 46926761518,
+    "wiki_pages_deploy_job": 143624071836,
+    "wiki_pages_report_job": 143624320976,
+    "wiki_pages_build_version": "9eb6aed6d0f0aa8d161ac0a2b7eadfa32fbd4653",
+    "wiki_artifact_id": 15630374241,
+    "wiki_artifact_sha256": "sha256:f48fd73179e4ef7d243217ce1029c1ccded357bffd2827bf01fceaf18453bca3",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_path": "characters/gilli/index.html",
+    "wiki_built_output_contains": [
+      "In that sequence, the one penalty that drew an immediate objection was Rashta.",
+      "Anthos answered `that is crossing a line`.",
+      "YOU THOUGHT IT WAS GILLI BUT ITS ME ANSUN!!!",
+      "In June–July 2021, Gilli made Rashta the punishment for not drinking water"
+    ],
+    "wiki_production_url": "https://bossmugen.github.io/underlords-wiki/characters/gilli/",
+    "consumed_sha_advanced": false,
+    "files": [
+      "src/data/character-biographies-gilli.ts",
+      "src/data/dossier-snapshots/gilli.md"
+    ],
+    "notes": "MAIN already carries the full person-first protection-racket / Rashta scene; its Gilli source blob matches the exact production commit and the later verified MAIN production head. WIKI's existing Episode rashta-hydration-escalation-2021 already preserves the incident chronology. This repair fills the missing Cast-level person read (Anthos's line and Ansun's guest-host callback) and adds a structured Gilli dossier claim. No duplicate Episode or Running Gag, no Rashta source/franchise identification, no romance inference, and no literal-threat reading. The other Pass05 text candidates—Gabu's pinned Photoshoot Event commands and Gilli/Anthos Mafia submission QC—are already represented on both surfaces and were not duplicated."
   }
 ]
