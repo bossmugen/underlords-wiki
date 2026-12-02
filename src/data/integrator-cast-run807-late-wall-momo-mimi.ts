@@ -51,12 +51,12 @@ allCharacters[momoIndex] = {
   claims: unique([
     ...(momo.claims ?? []),
     "Stable Momo account 687376846647853107 directly mirrors Mimi / opalite.honey's April 7, 2023 `twinsss` framing with `Mimi’s twin` and reciprocates `love u twinnn` with `Love ya 2`.",
-    "On April 9, 2023 Momo again uses Mimi/Momo doubling language while mentioning Mimi, but the referenced parent is unresolved, so the exact trigger is not reconstructed.",
+    "On April 9, 2023 Momo uses Discord Reply on a Wall post by Mia (message 1094649591879712910; attachment 1094649591409954886) with `you are both Mimi & Momo`; Mia later replies with `:Fat_Wheeze:` (1094820953277612114). The named pair remains Mimi and Momo; the image contents are uninspected.",
   ]),
   antiFanon: unique([
     ...(momo.antiFanon ?? []),
     "Momo's `twin` language with Mimi is reciprocal social/joke shorthand. It does not establish biological kinship, romance, exclusivity, or a ranked closeness claim.",
-    "The April 9 `you are both Mimi & Momo.` reply has an unresolved parent; preserve the line without inventing the missing referent or setup.",
+    "The April 9 parent is Mia's Wall post 1094649591879712910 with attachment 1094649591409954886; the image remains uninspected. Do not infer subjects, maker, or capture credit.",
   ]),
 } as ExtendedCharacter;
 

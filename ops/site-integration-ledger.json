@@ -11545,10 +11545,55 @@
     "build_run_id": 46920428476,
     "deploy_run_id": 46920428484,
     "verified_at": "2026-12-02T15:38:49Z",
-    "notes": "Mia (stable account 439628808545632256) is distinct from Mimi / Opalite Honey / ༯ (stable account 783389804079349800). The Apr 7/9 twin exchange belongs to Mimi and Momo, not Mia. WIKI Cast narrative rewritten person-first; Mimi aliases and twin scene removed from Mia. Main Mia/Momo reader pages and WIKI Momo Cast/dossier were already correct. GitHub Actions Build and Pages deployment succeeded; external HTML fetch was unavailable, so live verification is via the successful Pages run and green wiki-preview status target.",
+    "notes": "Mia (stable account 439628808545632256) is distinct from Mimi / Opalite Honey / ༯ (stable account 783389804079349800). The Apr 7 twin exchange is between Mimi and Momo. Run450 found a residual Apr 9 parent-uploader error: Momo's `you are both Mimi & Momo` reply is attached to a Wall post posted by Mia, not Mimi. The pair named in the reply remains Mimi/Momo; the image is uninspected. Run450 corrects the Main Momo page and the WIKI Momo Cast/dossier plus the legacy WIKI rich-bio fallback.",
     "files": [
       "src/data/character-biographies-mia.ts",
       "src/data/character-biographies-000-run336-mia.ts"
     ]
+  },
+  {
+    "id": "main-hq-mia-momo-apr9-parent-attribution-correction-run450",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1852-addendum.md",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1345.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1852-addendum.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1852-addendum.md"
+    ],
+    "source_receipt_ids": [
+      "1094032209037500456",
+      "1094032963731193886",
+      "1094033033599918110",
+      "1094033353327521854",
+      "1094649591879712910",
+      "1094815586002939954",
+      "1094820953277612114"
+    ],
+    "attachment_ids": [
+      "1094649591409954886"
+    ],
+    "finding": "The April 7 twin exchange is between Mimi and Momo. The April 9 follow-up is Momo's reply to a Wall post by Mia, with the line `you are both Mimi & Momo`; Mia is the parent-post uploader, not one of the pair named in the joke.",
+    "reader_paths": [
+      "src/data/character-bios.ts",
+      "src/data/character-biographies-momo.ts",
+      "src/data/dossier-snapshots/momo.md",
+      "src/data/integrator-cast-run807-late-wall-momo-mimi.ts"
+    ],
+    "public_routes": [
+      "/characters/momo/"
+    ],
+    "status": "pending_verification",
+    "publicationState": "pending_verification",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/character-bios.ts",
+      "src/data/character-biographies-momo.ts",
+      "src/data/dossier-snapshots/momo.md",
+      "src/data/integrator-cast-run807-late-wall-momo-mimi.ts"
+    ],
+    "notes": "The original 13:45 handoff misattributed the April 7 posts to Mia; user-confirmed stable-account canon assigns that exchange to Mimi and Momo. The 18:52 addendum and receipt delta resolve the April 9 parent as Mia's post 1094649591879712910 (attachment 1094649591409954886); Momo's reply is 1094815586002939954 and Mia's later reaction is 1094820953277612114. IMG_2752.png remains uninspected; no subjects, maker, or capture credit inferred. The legacy WIKI rich-bio fallback had a stale Mia↔Momo `Twinsss` section; that was removed."
   }
 ]

@@ -34,7 +34,7 @@ claims:
   - text: "On April 7, 2023, Mimi / Opalite Honey says `me and momo are twinsss`; Momo answers `Mimi’s twin`, Mimi says `love u twinnn`, and Momo replies `Love ya 2`."
     evidence: "archive-confirmed"
     date: "2023-04-07"
-  - text: "On April 9, 2023, Momo true-replies to Mimi's Wall post with `you are both Mimi & Momo`, extending the twin/identity-blur joke across multiple dated scenes."
+  - text: "On April 9, 2023, Momo true-replies to a Wall post by Mia (message `1094649591879712910`; attachment `1094649591409954886`) with `you are both Mimi & Momo`. Mia later replies to Momo with `:Fat_Wheeze:` (`1094820953277612114`). The words name Mimi and Momo; the image itself remains uninspected."
     evidence: "archive-confirmed"
     date: "2023-04-09"
   - text: "On October 30, 2024, in a VC sidecar text log, Momo says she fell asleep, hearing Rich startled her awake, and then immediately posts `ONE PIECE`, `YYEEEESSSSSSSSSSSSSSSS`, and `BLUE PYRO BIRD MAN`."
@@ -65,7 +65,7 @@ claims:
       - label: "QOTD · Momo self-description"
         href: "/channels/question-of-the-day"
 antiFanon:
-  - "Momo is not Mimi / Opalite Honey or Mia; Mimi and Mia are distinct accounts, and the twin language is a recurring joke between distinct people, not literal kinship or identity evidence."
+  - "Momo is not Mimi / Opalite Honey or Mia. The April 7 twin exchange is between Mimi and Momo; the April 9 follow-up reply is attached to a Wall post posted by Mia, but the text names Mimi and Momo. The image remains uninspected; do not infer its subjects or maker."
   - "Do not infer Momo's exact age from the 2020 `Age: N/A` intake scene."
   - "Lobby reaction presence does not make Momo a Gatekeeper, Recruiter, or formal welcome officer."
   - "The 2023 `sweet home Alabama` line describes UL's fake-family joke grammar; it is not evidence of literal incest, romance, sexuality, or biological relationships."
@@ -113,9 +113,9 @@ Later that evening, her usual compactness blows open. Momo writes **`WAIT WHATJF
 
 Moon then true-replies to Momo with **`Nunsa keeps you safe from the darkness uwu`**. Momo answers: **`I quite like the dark tyvm`**. Moon has offered a rescue premise. Momo does not fight the premise or ask what Nunsa is doing there. She simply declines the service because the threatening condition sounds fine actually. `tyvm` leaves a tiny customer-service bow on the refusal. One line, no goth biography required.
 
-Two days later Mimi / Opalite Honey opens a different premise: **`me and momo are twinsss`**. Momo accepts it with **`Mimi’s twin`**. Mimi answers `love u twinnn`; Momo returns **`Love ya 2`**. The affection is direct and the twin bit is real in the scene. The archive does not thereby merge Momo and Mimi into one person, make them biological sisters, or declare a romance. In fact, the joke only works cleanly if the wiki remembers they are distinct people.
+Two days later Mimi / Opalite Honey opens the premise with **`me and momo are twinsss`**. Momo answers **`Mimi’s twin`**; Mimi returns `love u twinnn`; Momo sends **`Love ya 2`**. The affection is immediate and reciprocal. They do not stop to define the joke; both know how to keep it moving.
 
-On April 9 the same bit survives long enough to mutate. Momo uses a true Discord Reply against Mimi's exact Wall post and writes: **`you are both Mimi & Momo.`** The underlying image remains uninspected, so the wiki refuses to explain what `you` is referring to. But it does not need the picture to see the callback: two days after the twin registry opens, Momo is already making the identity bookkeeping worse.
+On April 9, Momo carries the pair-name joke into a true reply on a Wall post Mia uploaded: **`you are both Mimi & Momo.`** Mia later answers with **`:Fat_Wheeze:`**. Mia supplied the post; the pair Momo names is Mimi and Momo.
 
 Then 2024 delivers the reboot sequence. In a voice-channel sidecar text log, Syv is trying to get Rich's attention. Momo eventually admits: **`I legit fell asleep 😭`** and **`It was nice but then I heard Rich and it startled me awake`**. The archive does not preserve Rich's full spoken contribution, so we do not invent the audio. What it does preserve is what Momo does immediately afterward:
 

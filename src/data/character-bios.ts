@@ -145,13 +145,13 @@ export const characterBios: Record<string, CharacterBio> = {
       {date:"2022–2023",title:"Screenshot court",text:"Repeated compressed reactions to Rummy and other Wall posts turn Mia into a recurring ratifier of the room's allegations without making her the author of the underlying evidence."},
       {date:"March 2023",title:"UL tenure gets birthday candles",text:"Mia marks her first UL anniversary as 'happy birthday to ul' and announces the start of year two. It supports her own anniversary framing, not a more precise formal join timestamp."},
       {date:"June–July 2023",title:"Somebody said make something; Mia already opened the file",text:"The communal doodle chain moves Ren idea → Mia canvas → Staff submissions → themed sequel. It is a scene about execution and participation, not proof of a standing creative department."},
-      {date:"April 2023",title:"Mimi & Momo",text:"Mia and Momo explicitly call each other twins, then repeat the identity joke two days later. It is house-language kinship, not biology or one person with two accounts."
+
       }
     ],
     characterNotes:[
       {title:"It funny",text:"Mia can reduce an entire Wall editorial policy to two words."},
       {title:"Participation surface",text:"Her production instinct is less 'make an art object alone' and more 'open the file and get everybody's fingerprints on it.'"},
-      {title:"Twinsss",text:"Mia ↔ Momo twin language is a recurring house joke with direct receipts."
+
       }
     ],
     roleNotes:["Current Pit Boss / Minister.","Primary wiki shelf: Directors / Specialists.","UL Interrogator · Game Officer · permanent Platelet."],
@@ -324,9 +324,9 @@ export const characterBios: Record<string, CharacterBio> = {
     dek:"Staff, couch-era domestic cast, and one half of the Mimi/Momo twin bit.",
     overview:[
       "Momo is Staff and belongs to the part of UL where the game stops being enough to describe what the server is doing. Sleep, couches, ordinary reactions, and domestic-room behavior are the useful scale.",
-      "The clearest named relationship bit is Mia: 'me and momo are twinsss' / 'Mimi's twin' / 'love u twinnn.' Two days later the Wall repeats the Mimi & Momo identity joke. It is house-language kinship, not biology or account conflation."
+      "The clearest named relationship bit is Mimi: 'me and momo are twinsss' / 'Mimi's twin' / 'love u twinnn.' Two days later Momo carries the pair-name joke into a reply on a Wall post Mia uploaded: 'you are both Mimi & Momo.' Mia later answers with a wheezing reaction; the pair named in the joke remains Mimi and Momo."
     ],
-    canonNotes:["Momo and Mia are distinct people; 'twins' is a recurring social joke."]
+    canonNotes:["Momo and Mimi are distinct people; their twin language is a recurring social joke. Mia posted the April 9 parent image and later reacted; she is not one of the pair named in the joke."]
   },
 
   ansun: {
