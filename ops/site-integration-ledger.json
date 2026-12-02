@@ -11540,11 +11540,15 @@
     "wiki_paths": [
       "/characters/mia/"
     ],
-    "status": "INTEGRATED",
+    "status": "integrated_verified",
     "commit": "6ffa9dbbc62d7216b6471aaf5a170986f1015922",
     "build_run_id": 46920428476,
     "deploy_run_id": 46920428484,
     "verified_at": "2026-12-02T15:38:49Z",
-    "notes": "Mia (stable account 439628808545632256) is distinct from Mimi / Opalite Honey / ༯ (stable account 783389804079349800). The Apr 7/9 twin exchange belongs to Mimi and Momo, not Mia. WIKI Cast narrative rewritten person-first; Mimi aliases and twin scene removed from Mia. Main Mia/Momo reader pages and WIKI Momo Cast/dossier were already correct. GitHub Actions Build and Pages deployment succeeded; external HTML fetch was unavailable, so live verification is via the successful Pages run and green wiki-preview status target."
+    "notes": "Mia (stable account 439628808545632256) is distinct from Mimi / Opalite Honey / ༯ (stable account 783389804079349800). The Apr 7/9 twin exchange belongs to Mimi and Momo, not Mia. WIKI Cast narrative rewritten person-first; Mimi aliases and twin scene removed from Mia. Main Mia/Momo reader pages and WIKI Momo Cast/dossier were already correct. GitHub Actions Build and Pages deployment succeeded; external HTML fetch was unavailable, so live verification is via the successful Pages run and green wiki-preview status target.",
+    "files": [
+      "src/data/character-biographies-mia.ts",
+      "src/data/character-biographies-000-run336-mia.ts"
+    ]
   }
 ]
