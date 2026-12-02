@@ -48,3 +48,14 @@ The initial WIKI state-only commit `7b39caf287690dbfa5699bd2e48e58fefea8a440` pa
 - Artifact `15602570850` (`github-pages.zip`, 3,076,965 bytes) uploaded successfully. The run's final report status is SUCCESS.
 
 This addendum records the completed verification for the initial state commit. The following documentation-only commit is separately build/deploy-checked; its final run IDs are retained in the MAIN BACKROOM inventory and the integrator run report.
+
+
+## Pass51/52 follow-up — Ceen text already published; visual subcandidate remains blocked
+
+A final check of `checkpoint-pass-51.md`, `checkpoint-pass-52.md`, `site-candidates-pass-51.md`, `site-candidates-pass-52.md`, `findings-pass-51.md`, `findings-pass-52.md`, `receipts-pass-51.md`, `receipts-pass-52.md`, and `corrections-pass-52.md` found no missing text-safe Ceen biography material.
+
+- Identity is explicitly bridged: stable Discord author `786342670695661599`, username `cen1129`, archive nickname `Cen`; current public name is **Ceen**. This is a stable-account match, not a similar-name guess.
+- Lobby handoff receipts: `885628704556982332`, `885628789193838613`, `885629306565443674`. Gabu, not Dean, performs the human follow-up: role assignment and server map.
+- Photo Submissions receipts: `896927530597097533` (`image0.png`, NightLife) and `900473087999496212` (`1634758743357.png`, Scary). Ceen posted both attachment-only entries; each has nine reactions. No maker/capture/featured-person attribution or visual description is inferred.
+- Current WIKI owners already contain the text: `src/data/dossier-snapshots/ceen.md`, active Cast overlay `src/data/cast-run1625-backroom-cen.ts` (applied by `src/data/cast.ts`), and person-first narrative module `src/data/character-biographies-cen.ts` (imported by `src/data/character-biographies-all.ts`). MAIN already has `src/content/people/ceen.md` and backstage `CEEN_PEOPLE_CATALOG.md`; Gabu's own biography also carries the onboarding behavior.
+- **No reader paths edited.** Only the two exact image binaries remain uninspected; the text-safe candidate is already published on both surfaces. The Ceen media subcandidate remains source-blocked, not the entire Ceen biography.
