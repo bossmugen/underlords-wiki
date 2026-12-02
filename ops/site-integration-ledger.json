@@ -7554,7 +7554,7 @@
     "id": "photo-yochan9-scary-episode-run362",
     "family": "PHOTO_SUBMISSIONS",
     "classification": "wiki_episode_and_cast_quote_completeness_repair",
-    "finding": "The accepted YｏＣｈａｎ9 Scary entry was already visible in MAIN's person-first biography and in the WIKI Cast record/dossier, but it had no searchable WIKI Episode and the Cast record did not index the one-emoji caption as a quote. Added a compact Scary Episode and the exact caption as a structured Cast quote. This is a WIKI-only reader-completeness repair, not a new A/B discovery or a family closure.",
+    "finding": "The accepted YｏＣｈａｎ9 Scary entry was already visible in MAIN and in the WIKI structured Episode/dossier, but the active WIKI Cast route fell back to generic compact-page copy. Added a person-first Cast narrative that folds the school-related exit / open-door wording and the later one-emoji SCARY return into the existing profile; no new Episode or A/B claim.",
     "source": "archive-miner-photo-submissions-2021:archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1245-yochan9-scary-eyes.md",
     "source_candidate_file": "site-candidate-2026-08-25-1245-yochan9-scary-eyes.md",
     "source_receipt_ids": [
@@ -7577,7 +7577,9 @@
     ],
     "files": [
       "src/data/cast-run1618-photo-submissions-yochan9.ts",
-      "src/data/integrator-episodes-run362-photo-yochan9.ts"
+      "src/data/integrator-episodes-run362-photo-yochan9.ts",
+      "src/data/character-biographies-photo-submissions-quiet-profiles.ts",
+      "src/data/character-page-data.ts"
     ],
     "main_status": "already_reader_covered_no_change",
     "main_reader_paths": [
@@ -7616,10 +7618,34 @@
     ],
     "wiki_live_verification": "success_wiki_build_and_pages_deploy_on_exact_main_head",
     "live_url": "https://bossmugen.github.io/underlords-wiki/characters/yochan9/",
-    "verifiedAt": "2026-12-01T15:39:25Z",
+    "verifiedAt": "2026-12-02T11:14:34Z",
     "runNumber": 362,
     "visible_route_delta": true,
-    "note": "The Scary prompt, caption, and reaction count are grounded in the candidate receipts. The image remains uninspected; no composition, lighting, subject, maker, photographer, or featured-person claim was added. Eleven GhostDance reactions are not a result or ranking. MAIN already carried the person-first scene; WIKI uses a structured Episode and quote rather than mirroring MAIN prose. The Photo family remains pending_publication: two aggregate handoffs are open and the accepted A/B remainder is unknown_not_certified_not_zero."
+    "note": "The Scary prompt, caption, and reaction count are grounded in the candidate receipts. The image remains uninspected; no composition, lighting, subject, maker, photographer, or featured-person claim was added. Eleven GhostDance reactions are not a result or ranking. MAIN already carried the person-first scene; WIKI uses a structured Episode and quote rather than mirroring MAIN prose. The Photo family remains pending_publication: two aggregate handoffs are open and the accepted A/B remainder is unknown_not_certified_not_zero.",
+    "readerPaths": [
+      "src/data/character-biographies-photo-submissions-quiet-profiles.ts#yochan9",
+      "src/data/character-page-data.ts#narrativeRequired",
+      "src/data/cast-run1618-photo-submissions-yochan9.ts"
+    ],
+    "wikiReaderCommit": "526ea365c9853c11d01ff2d52af65e79e1a80ee3",
+    "wikiBuildRun": 46869063710,
+    "wikiBuildJob": 143418085573,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46869063779,
+    "wikiPagesBuildJob": 143418085555,
+    "wikiPagesDeployJob": 143418405540,
+    "wikiPagesReportJob": 143418617738,
+    "wikiPagesArtifactId": 15596887989,
+    "wikiPagesArtifactDigest": "sha256:acfe0485c13228aabdd5ff1e9ca86fe3e82b74f80fd7d847220a487f718d0c93",
+    "wikiPagesBuildVersion": "526ea365c9853c11d01ff2d52af65e79e1a80ee3",
+    "wikiPagesPreview": false,
+    "wikiBuiltPages": 670,
+    "wikiBuiltInternalReferences": 27297,
+    "wikiBuiltOutputVerified": true,
+    "wikiVerifiedOutputPaths": [
+      "characters/yochan9/index.html"
+    ],
+    "notes": "\nRun433 2026-12-02T11:14Z: WIKI Cast route /characters/yochan9/ had only the generic `page is deliberately compact` fallback despite an existing structured Episode and source dossier. Added a person-first narrative in the active photoQuietProfiles module, required it in character-page-data.ts, and rewrote the Cast logline to foreground Mugen's `for now` / open-door wording and Yochan9's later SCARY return. MAIN /people/yochan9 already carried the person-first scene, so no MAIN prose was duplicated. Reader commit 526ea365c9853c11d01ff2d52af65e79e1a80ee3 passed Astro build 46869063710/job 143418085573 and GitHub Pages deploy 46869063779 (deploy job 143418405540, report job 143418617738; preview=false; exact pages_build_version). Artifact 15596887989 SHA-256 acfe0485c13228aabdd5ff1e9ca86fe3e82b74f80fd7d847220a487f718d0c93 was extracted: 670 HTML pages / 27,297 internal references; characters/yochan9/index.html contains THE DOOR STAYED OPEN and Petty Crimes, and no longer contains the generic short-version placeholder. First attempt 61e636b36c1203839178f2c310ee47a62ade28da failed at the Vite transform because of a missing comma after the preceding Ten entry; corrected in 526ea365c9853c11d01ff2d52af65e79e1a80ee3 before publication. This is a Cast-copy completion only; Photo aggregate remains pending_publication with two handoffs open and accepted A/B remainder unknown_not_certified_not_zero. No Photo consumed SHA advance."
   },
   {
     "family": "BACKROOM",
