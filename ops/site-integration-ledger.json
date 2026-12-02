@@ -10504,5 +10504,93 @@
     "wikiReaderBlobsMatchCurrentLive": true,
     "verifiedAt": "2026-12-02T05:26:00Z",
     "notes": "Cast narrative and existing runbook Episode use the source differently; no duplicate Episode or mirrored MAIN prose. The control export preserves the event target as #deleted-channel, so the first October 18 setting is not presented as a member-facing wrong deadline and no direct Saber execution/failure is claimed. The current WIKI live descendant includes a separate Anayss integration; the Gabu Cast, Episode, and dossier blobs were re-read and remain unchanged. Pages preview=false and pages_build_version matches the current live commit."
+  },
+  {
+    "id": "main-hq-anayss-family-map-caption-run420",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "status": "integrated_verified",
+    "integrated_date": "2026-12-02",
+    "clearance": "PUBLIC",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1545.md#Anayss `reuniting families since 2020`",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1545.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1545.md"
+    ],
+    "source_receipt_ids": [
+      "972870642527518720"
+    ],
+    "main_reader_status": "live_verified",
+    "main_reader_paths": [
+      "src/content/people/anayss.md"
+    ],
+    "main_reader_commit": "46c0c41c2f84eec3eb235004ad00ecfe83196994",
+    "wiki_reader_paths_changed": [
+      "src/data/dossier-snapshots/anayss.md",
+      "src/data/character-biographies-narrative.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_reader_commit": "43c39c900f5750ddbb1118ef0ce7a404821190e4",
+    "wiki_build_run": 46816715255,
+    "wiki_build_job": 143240054269,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 46816715251,
+    "wiki_pages_build_job": 143240054607,
+    "wiki_pages_deploy_job": 143240217831,
+    "wiki_pages_report_job": 143240338308,
+    "wiki_pages_build_version": "43c39c900f5750ddbb1118ef0ce7a404821190e4",
+    "wiki_pages_preview": false,
+    "wiki_artifact_id": 15573397908,
+    "wiki_artifact_digest": "sha256:adb5bc3ab2ed1ea9796b7467e3982b88d2de2c5b844d5f0749e8d8f69e0f1a4f",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/anayss/index.html",
+      "episodes/tumbleweed-family-tree-returns-2026/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "OWO UL reuniting families since 2020",
+      "Anayss was still carrying the family-map joke onto the Wall",
+      "Anayss posts two Wall images"
+    ],
+    "publicRoutes": [
+      "/characters/anayss/",
+      "/episodes/tumbleweed-family-tree-returns-2026/"
+    ],
+    "verified_at": "2026-12-02T05:30:37.331Z",
+    "notes": "The same source is used differently: MAIN integrates the caption into Anayss's person-first bio; WIKI updates the structured Cast dossier, Anayss Cast narrative, and existing Tumbleweed Episode/cast. Only caption text is public; no image description or subject attribution."
+  },
+  {
+    "id": "main-hq-anayss-family-map-images-run420",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "status": "source_blocked_uninspected",
+    "clearance": "BASEMENT",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1545.md#Anayss `reuniting families since 2020`",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1545.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1545.md"
+    ],
+    "source_receipt_ids": [
+      "972870642527518720"
+    ],
+    "media_attachment_ids": [
+      "972870641277599764",
+      "972870642028408882"
+    ],
+    "main_reader_status": "caption_integrated_media_blocked",
+    "main_reader_paths": [
+      "src/content/people/anayss.md"
+    ],
+    "wiki_reader_status": "caption_integrated_media_blocked",
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/anayss.md",
+      "src/data/character-biographies-narrative.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "publicRoutes": [],
+    "reason_blocked": "Exact image binaries remain uninspected; do not publish visual descriptions, subject identity, maker/capturer credit, or literal relationship claims."
   }
 ]
