@@ -1,51 +1,6 @@
 import type { CharacterNarrative } from "./character-biographies-narrative";
-import { ameNarrativeCharacterBios } from "./character-biographies-ame";
-
-const ameBase = ameNarrativeCharacterBios.ame;
-
-const ameSections = ameBase.sections.map((section) => {
-  if (section.title === "The current title is real; the missing appointment story stays missing") {
-    return {
-      period: "December 2023–January 2024",
-      title: "The work is visible before the title discussion",
-      paragraphs: [
-        "The missing bridge is no longer missing. On December 3, 2023, Snow raises Ame as somebody worth watching for officer potential while explicitly saying he does **not** want to pressure someone who has only recently returned. The public-safe part of the scene is the method: observe first, let other officers watch too, do not turn recognition into immediate pressure. Private background inside that recommendation stays downstairs.",
-        "On December 19 Snow comes back with behavior instead of vibes: **`I been seeing them help a lot in the club and they are very active`**. That is the useful role progression. Ame's help is already visible before the room starts talking about a title. Sye separately remembers that Chibiterasu may have declined before; Noether's answer is **`ask them if they want`**. The sequence does not make willingness automatic just because somebody is useful.",
-        "On December 21 Snow welcomes **Amexistir** into the officer room and Wolf welcomes Ame and Chibiterasu. The next morning Ame posts **`Tysm n.n`** there. The archive does not hand us a ceremonial acceptance speech or a direct reply object tying that thank-you to one welcome, so the wiki does not manufacture one. It does give a strong, ordinary picture of entry: discussion, room access, welcome, then Ame answering in the same compact informal register he uses elsewhere.",
-        "Current canon still files Ame as **Game Officer**. Officer-room access and generic promotion language are not used to invent a separate full-Officer rank or to backdate the current Game Officer appointment. What the direct sequence safely establishes is lived role: people notice help, think about pressure, discuss the person, and then bring him into the operating room."
-      ]
-    };
-  }
-
-  if (section.title === "Thin does not mean generic") {
-    return {
-      period: "January 2024 and the larger character read",
-      title: "Once inside, he is expected to have a view",
-      paragraphs: [
-        "On January 10, 2024, Snow tells Ame that he can post his thoughts about alliances there so the officers can discuss them. No Ame-authored answer survives in the assigned DR GAME HQ slice, so this does **not** become a story where Ame ran alliance policy. The useful fact is smaller: within weeks of the room entry, Snow treats Ame's thinking as something worth bringing into an operational discussion.",
-        "That makes the current Game Officer title feel lived without turning it into personality. The earlier Lobby scenes already show Ame solving the problem in front of him: say what he does not understand, give the useful identity answer, accept the language accommodation, keep moving. The later officer-room material scales the same pattern up. Other people describe him as helping before the title conversation, and once he is inside, he is invited to contribute rather than merely decorate the roster.",
-        "Ame is still not one of the archive's loudest self-documentarians. We do not suddenly know his whole offline life, taste profile, conflict style, or every friendship because a promotion discussion surfaced. What changed is narrower and more important: the public record can now explain **why the role conversation happened at all**. Help first. Observation second. Pressure deliberately kept low. Title discussion after that."
-      ]
-    };
-  }
-
-  return section;
-});
 
 export const run111CharacterBios: Record<string, CharacterNarrative> = {
-  ame: {
-    ...ameBase,
-    intro: [
-      "Ame — **Amexistir** in the stable account trail — is a current Game Officer, but the title still works best as the later part of the story. His earliest clean scenes are practical: he says when English is not working for him, gives the identity information the room needs, accepts Spanish-language accommodation without ceremony, and later gets greeted by Anayss with **`Bienvenido de vuelta!`** while the bot is still treating the moment like a generic arrival.",
-      "December 2023 finally supplies the role bridge the older biography was missing. Snow first argues for watching Ame as officer potential without pressuring him immediately. Sixteen days later he cites the thing people have actually been seeing — Ame has been **helping a lot** and is active — when he asks the officer room about promotion concerns. The work is not explained by the title; the title conversation is explained by the work.",
-      "The rest stays very Ame-sized. He is welcomed into the room, answers the next morning with **`Tysm n.n`**, and within weeks Snow invites his alliance thoughts into officer discussion. No coronation, no sudden leadership cosplay, no reason to pretend one room-access sequence turns him into a different command rank. Just a person whose usefulness becomes visible enough that the room starts making space around it."
-    ],
-    sections: ameSections,
-    closing: [
-      "Ame's strongest through-line is still practical clarity. At the front door he says what he needs and gives the useful answer. Later, other people notice that he is helping before they discuss a title, deliberately avoid making recognition into pressure, and then invite him into actual operating conversation. **Amexistir first. Office second.**"
-    ]
-  },
-
   nothien: {
     intro: [
       "Nothien is an archive-era returnee with one of UL's more selective definitions of friendship and one of its less glamorous care plans. They say they are not great with words; their answer is to **stay, show care, and cook comfort food**. They also admit the `friend bar` may be too high and that elevation can take years — unless somebody apparently `Speedrun`s the process by declaring them a friend and getting placed there tentatively.",

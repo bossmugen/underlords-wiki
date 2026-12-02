@@ -3,18 +3,10 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const ameNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   ame: {
     intro: [
-      "Ame — **Amexistir** in the stable account trail — is a current Game Officer, but the best way into the biography is the way the room first meets him: a language gap, a usable name, and a welcome that switches to Spanish. By June 2023 the same account names Club Dragon during another Lobby check-in; in November, Anayss recognizes a return before the bot can finish its form.",
-      "The public pattern after that is practical and warm. Ame sends the event reminder, offers spare shop space, and turns a new dungeon into an invitation to make a group. Then the file opens another door: Amexistir began as a singer pseudonym, Ame has songs, and a very handsome Blade Dancer in Lineage 2 apparently helped cause the RPG habit. Useful is real. It is just nowhere near the whole person."
+      "Ame makes a room easier to use. A greeting, a reminder, an extra spot, an invitation to form a group — the useful thing tends to arrive without a speech attached. He gives people the next useful piece and leaves the door open.",
+      "The practical streak is not the whole file: a very handsome Blade Dancer in Lineage 2 apparently recruited him into RPGs, and the songs he shares come with a quiet `with a lot of love`."
     ],
     sections: [
-      {
-        period: "Lobby",
-        title: "THE ROOM LEARNS HOW TO TALK TO AME",
-        paragraphs: [
-          "Ame's first strong line is almost aggressively practical: **`Hola entiendo poco inglés, mi nombre en el juego es el mismo que acá`**. The English gap is named without apology; the usable identity answer arrives in the same sentence. Ren switches the intake into Spanish, explains the remaining question, and the conversation keeps moving. Ame answers with **`tata`**, keeping a little of his own voice in a form that could otherwise have flattened him into a row of fields.",
-          "The same account passes through Lobby intake again in June 2023. Ame identifies his club as **Dragon** and starts one follow-up with **`Hola, ty`**. Ren again handles the practical welcome in Spanish. The June answer belongs to that check-in, not a permanent club biography. What makes the scene recognizable is how ordinary it stays: a direct answer, a tiny mixed-register reply, and Ren doing the useful thing again. Nobody asks Ame to turn the welcome into a speech. November supplies the better social beat: MEE6 produces another generic arrival card, and Anayss answers **`Hola Ame! Bienvenido de vuelta!`**. The bot sees an arrival. Anayss sees Ame coming back."
-        ]
-      },
       {
         period: "Announcements",
         title: "HUMAN PUSH NOTIFICATION, BUT MAKE IT FRIENDLY",
@@ -26,10 +18,9 @@ export const ameNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       },
       {
         period: "Name / music / games",
-        title: "AMEXISTIR WAS A SINGER NAME BEFORE IT WAS A PROFILE",
+        title: "THE MUSIC GETS SHARED WITHOUT A SALES PITCH",
         paragraphs: [
           "The gaming side has its own tiny origin story. Asked about RPG characters, Ame says the genre got its hooks in because of **`un blade dancer muy lindo en lineage 2`** — a very handsome Blade Dancer in Lineage 2. Apparently aesthetics got a vote in the gaming pipeline.",
-          "January 2024 asks about names and Ame quietly detonates the idea that this biography is mostly forms and event logistics. **Amexistir**, Ame explains, began as a singer pseudonym built from **`amar existir`** — loving existence. The name is sincere enough to keep; Ame is also perfectly willing to laugh at the construction and the grammar once the room starts looking at it.",
           "A later art-exhibit question gives the name somewhere to go. Ame posts a personal YouTube channel and says some of Ame's songs are there. The presentation is almost anti-salesmanship: worry that the music may not be especially entertaining, then admit it was made **`with a lot of love`**. The self-consciousness does not cancel the attachment to the work. It makes the attachment more visible. The name gives the creative side a place in the same file without making it explain the whole person. Ame tells the room where the word came from, laughs at the construction, then hands over the channel anyway. There is pride in showing the work, even when the presentation arrives wrapped in a small apology for possibly boring everybody."
         ]
       },
@@ -38,7 +29,6 @@ export const ameNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Petty Crimes",
         paragraphs: [
           "**Human Pet-Event Push Notification.** If the pet event is up, there is a very real chance Staff will receive the entire operational briefing in three or four words. Typos are corrected only to the extent absolutely required for the animal to become identifiable.",
-          "**`Hola, ty`.** Two languages and an internet abbreviation can apparently share one tiny doorway without filing a permit.",
           "**Pretty videogame man caused an RPG event.** A handsome Blade Dancer in Lineage 2 apparently helped recruit Ame into the genre. Mechanics may submit an appeal.",
           "**Named a singer pseudonym after loving existence, then audited the grammar.** Sincerity is permitted. So is immediately roasting your own branding.",
           "**`with a lot of love`.** Worries the songs may not entertain people; still tells the room exactly what went into making them. One sentence of hesitation, one sentence of sincerity.",
@@ -47,7 +37,41 @@ export const ameNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       }
     ],
     closing: [
-      "Ame's cleanest pattern is **low-friction participation**: say what is needed, make the room usable, offer what is spare, tell people when the thing is live, invite them into the group, and keep enough warmth in the sentence that efficiency never becomes distance. Then go make songs under a name about loving existence because apparently the Game Officer file had range."
+      "Ame's cleanest pattern is **low-friction participation**: say what is needed, make the room usable, offer what is spare, tell people when the thing is live, invite them into the group, and keep enough warmth in the sentence that efficiency never becomes distance. The practical notices, the RPG origin story, and the songs all belong to the same person without needing a title card."
     ]
-  }
+  },
+
+  amexistir: {
+    intro: [
+      "Amexistir came through the Lobby with a small practical snag: the welcome was in English, and he understood little of it. He said so in Spanish; Ren switched languages and kept the form moving. Months later, the same account came back through the doorway and Anayss recognized him."
+    ],
+    sections: [
+      {
+        period: "November 23, 2022",
+        title: "THE FORM SWITCHES LANGUAGES",
+        paragraphs: [
+          "Amexistir's first clear Lobby line is **`Hola entiendo poco inglés, mi nombre en el juego es el mismo que acá`**. Ren answers in Spanish, explains the bot's introduction, and keeps the welcome moving. He names the snag; Ren works around it; the conversation continues.",
+          "There is no grand speech about the language gap. The room just adjusts, gets the useful information, and carries on."
+        ]
+      },
+      {
+        period: "June–November 2023",
+        title: "A CHECK-IN, THEN A RETURN GREETING",
+        paragraphs: [
+          "At a June 2023 Lobby check-in, the same account lists **Club Dragon**. Ren again handles the welcome and the server rules in Spanish.",
+          "On November 17, MEE6 produces another welcome card. Anayss answers with **`Bienvenido de vuelta!`**. The bot treats it as another arrival; Anayss recognizes a return."
+        ]
+      },
+      {
+        period: "Petty Crimes",
+        title: "PETTY CRIMES",
+        paragraphs: [
+          "**`Hola, ty`.** Two languages and one tiny internet abbreviation fit in the same reply without anybody making a ceremony out of it."
+        ]
+      }
+    ],
+    closing: [
+      "The front door is not glamorous, but Ren makes it work and Anayss remembers who is coming back. A bot can ask for the same fields twice; a person can still recognize you."
+    ]
+  },
 };

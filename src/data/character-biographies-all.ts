@@ -294,16 +294,15 @@ export const allNarrativeCharacterBios: Record<string, CharacterNarrative> = {
 
 for (const module of finishedNarrativeModules) mergeNarrativeModule(allNarrativeCharacterBios, module);
 
-// Hard-canon repair: Run 107 carried a superseded Ame/Amexistir split. Ame = Amexistir.
-// Reapply the canonical person-first biography after historical overlays and remove the
-// orphan split narrative so a future resolver lookup cannot resurrect the duplicate person.
-mergeNarrativeModule(allNarrativeCharacterBios, ameModule);
 mergeNarrativeModule(allNarrativeCharacterBios, run111Module);
 mergeNarrativeModule(allNarrativeCharacterBios, run165Module);
 mergeNarrativeModule(allNarrativeCharacterBios, run253SuzimasuModule);
 // Ansun's dedicated Cast story is the canonical person-first owner; keep it after historical overlays.
 mergeNarrativeModule(allNarrativeCharacterBios, ansunModule);
-delete allNarrativeCharacterBios.amexistir;
+// Hard-canon identity split: Ame and Amexistir are separate people.
+// Apply their dedicated biographies last so historical overlays cannot reattach the Lobby account
+// or restricted officers-only material to the canonical Game Officer.
+mergeNarrativeModule(allNarrativeCharacterBios, ameModule);
 
 // Universal rule: every public character route resolves to a biography-shaped story.
 // Finished narratives win; deeper legacy profiles are folded into a person-shaped page;
