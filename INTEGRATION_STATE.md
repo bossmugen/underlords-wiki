@@ -5544,3 +5544,24 @@ The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` record
 
 - The final MAIN ledger-only reconciliation also received a fresh production build/deploy: exact master commit `45b60e8ab64419ee270ed4321c438ef1af2e06da`, run `46956729223`, job `143733000433`, SUCCESS. The live production marker matched `45b60e8`; deployment URL `https://a39e2841.underlords.pages.dev`. `verify:dist` passed, including 133 public person Markdown bodies and 10,563 internal hrefs across 307 generated HTML pages (306 Astro pages built).
 - Rooks' MAIN reader blob remains `42f103ab80f07484a2f42569c4aa1b5f67162808`; no public reader text changed in this final metadata commit. WIKI ledger row now points at MAIN live commit `45b60e8` / run `46956729223` / job `143733000433`; WIKI reader production remains Pages version `05242136dc0cd5604ead0f221e7dac42fb0dab44` with the verified Rooks Cast paragraph.
+
+
+# Run 464 — 2026-12-02T20:37Z — August Reunion + Main HQ publication-debt check
+
+## Census
+- Enumerated all 138 branches on REST pages 1–2: 30 matching miner refs (26 `archive-miner/*`, 4 `archive-miner-*`). Zero new, zero advanced, zero missing tracked refs. Persisted in `archive-intake/INTEGRATOR_BRANCH_STATE.json` before close.
+- Current MAIN / WIKI heads at census: `e17bb742ec892a54215c2dfa8ec645a3f978db49` / `75097bd114bbdc851d076cbc929c15951de9aa82`.
+
+## Assigned intake review
+- `archive-miner/aug-2026-living-ensemble-hourly` @ `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: read root checkpoint, Run28 overlay, Run28 site-candidates, and cumulative status. Momo / Anansa / Fire Legacy (receipts `786399917585203222`, `786400001566834738`, `786400573082828812`) is already integrated in MAIN Momo and WIKI Momo Cast/dossier. Other text-safe Run28 candidates cross-checked against current reader ownership; no new gap. Preserve 25/27 central handoff inventory vs 26/27 branch note; A/B remainder remains unknown_not_certified_not_zero.
+- `archive-miner/main-hq-hourly` @ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: read `checkpoint.md`, cumulative `site-candidates.md`, and integration state. Snow `pokeofficer` and parent-Facebook meme taste are already in MAIN `src/content/people/snow.md` and WIKI Snow Cast. Anayss coffee-before-language / Gabu water intervention is already in MAIN `src/content/people/anayss.md`, WIKI `src/data/dossier-snapshots/anayss.md`, and its existing Episode. No duplicate edits.
+
+## Remaining actionable dependencies
+- Main HQ remains 14/47 file-level handoffs; distinct accepted A/B remainder unknown_not_certified_not_zero. Gabu Health Mafia needs exact message IDs/speaker chain; Mugen/Sye Plutonian needs exact message ID; Anayss family-map attachments `972870641277599764` and `972870642028408882` remain uninspected; raw HQ ZIP/transcript bytes are not mounted. These are not safe publication inputs yet.
+- August remains 25/27 central vs 26/27 branch-note discrepancy; accepted A/B remainder unknown_not_certified_not_zero. Remaining visual-only attachments are not inspectable/approved in this run. No text-safe candidate was found missing on either reader.
+
+## Surface result
+- MAIN reader paths changed: 0. No safe accepted A/B reader delta remains in the reviewed assigned handoffs; do not create speculative filler.
+- WIKI reader paths changed: 0. Existing dossier / Cast / Episode owners already carry the text-safe material. No duplicate prose.
+- No build/deployment claimed because neither reader tree changed. Latest prior live verification remains the ledgered result, not a fresh Run464 deployment.
+- Reviewed miner SHAs already equalled consumed SHAs; no consumption cursor advanced. No miner branch merged. No unresolved identity or attribution question promoted.
