@@ -4691,3 +4691,8 @@ State recorded: 2026-12-01T13:49:16.745Z
 - **Additional branch for anti-starvation:** `archive-miner/daycare-2020-2026-hourly` at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; checkpoint-first review of the latest accessible 2026-09-22 10:02 checkpoint/findings/receipts/people/rabbit-holes/site-candidates/manifest. Gilli's probable paid voice-effect/tool tinkering remains delegated to the separate Daycare publication owner; no cross-owner public edit.
 - **BACKROOM remainder:** 57/60 file-level handoffs dispositioned; 3 exact-media holds remain. Accepted A/B candidate remainder is `unknown_not_certified_not_zero`; the branch remains active. Raw `6 war room.zip` backing is expired/source-blocked; Pass53/55/56 Officers Only material remains withheld. Candy's WINTER image itself remains media-uninspected.
 - **Consumption:** no miner `last_consumed_sha` advanced. BACKROOM and Daycare remain `review_overdue`; their null cursors remain because the one-time merge-base baseline is incomplete.
+
+
+### Run412 metadata correction
+
+The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c5205916f34309` failed the `audit:site` check because its new row omitted the required `files` array. The reader-content deployment at `b6df0f3c7fc6fe198c87b0ca94183c7516650634` had already succeeded; this follow-up adds the required WIKI reader-path array to the ledger row. The failure was limited to integration metadata and is being revalidated before the metadata commit is treated as complete.

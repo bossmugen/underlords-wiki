@@ -9903,6 +9903,15 @@
     "wiki_built_output_verified": true,
     "wiki_production_url": "https://bossmugen.github.io/underlords-wiki/characters/candy/",
     "consumed_sha_advanced": false,
-    "notes": "The MAIN biography and WIKI dossier already carried the Lobby-to-WINTER thread, but the visible WIKI Cast narrative did not. Folded the uncaptioned WINTER submission into Candy's existing person-first Cast biography, pinned that narrative as the active override, and updated the rich Cast profile. No image description, historical — Luna chronology, age field, or creator/captor/featured claim was added."
+    "notes": "The MAIN biography and WIKI dossier already carried the Lobby-to-WINTER thread, but the visible WIKI Cast narrative did not. Folded the uncaptioned WINTER submission into Candy's existing person-first Cast biography, pinned that narrative as the active override, and updated the rich Cast profile. No image description, historical — Luna chronology, age field, or creator/captor/featured claim was added.",
+    "files": [
+      "src/data/character-biographies-candy.ts",
+      "src/data/character-page-data.ts",
+      "src/data/character-bios-platelets.ts"
+    ],
+    "failedAttemptCommit": "6b119c101df61c9932c6b20378c5205916f34309",
+    "failedBuildRun": 46797599844,
+    "failedBuildJob": 143175444309,
+    "failedReason": "The first integration-ledger metadata commit omitted the required files array; audit:site rejected the ledger entry. The row is corrected in this follow-up commit."
   }
 ]
