@@ -28,8 +28,8 @@ export const feliNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "THE KEYBOARD WOULD LIKE TO TESTIFY",
         paragraphs: [
           "April 1, 2023 gives Feli his cleanest public-defense line. The Wall has him under scrutiny, Gilli has already supplied the suspicious-sip energy, and Feli arrives with: **`I... O and P is CLOSE`**. The opening `I...` sounds like a man discovering, in real time, that the available defense is not especially dignified. Then the explanation comes in caps anyway. Your Honor, the keyboard did it.",
-          "The room responds with wheeze reactions, including Daya. Feli does not counterattack or write a paragraph. He offers one concrete excuse and lets everyone laugh. The missing screenshot context means the exact typo stays unknown, but the social rhythm is completely intact: accused, tiny stall, practical defense, laughter.",
-          "Later that same day Moon remembers Feli back into another Dragon Raja group incident with **`I forgot feli was in this creativity too`**. That is not a formal creative credit. It is something more ordinary: somebody realizing mid-story that Feli belongs in the cast and correcting the omission out loud. He is part of the house's stupid shared incidents even when the clerk momentarily loses the paperwork."
+          "The room responds with wheeze reactions, including Daya. Feli does not counterattack or write a paragraph. One excuse, in all caps, and he lets the room do the rest. Whatever the screenshots say, the defense is the memorable part: accused, tiny stall, practical answer, laughter.",
+          "Later that day, Moon says she stumbled on Feli and others **“doing this to Anjou's statue.”** In a later Wall post, she names Tae, Yamiyo and Xin as the people with the idea, then remembers **`I forgot feli was in this creativity too`**. Feli gets cast twice: first as one of the people Moon found, then as the name she realizes she left out. He can apparently arrive in the story and still need to be added to the cast list afterward."
         ]
       },
       {

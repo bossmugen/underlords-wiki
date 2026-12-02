@@ -33,18 +33,18 @@ claims:
     sources:
       - label: "👅 Wall · 2023-04-01"
         href: "/channels/wall"
-  - text: "Later that same day, Moon included Feli in a multi-person Dragon Raja incident and returned hours later with `I forgot feli was in this creativity too`."
+  - text: "On April 1, 2023, Moon said she had stumbled on Feli and others doing something to Anjou's statue; later that evening she named Tae, Yamiyo and Xin as the idea people, then remembered `I forgot feli was in this creativity too`."
     evidence: "archive-confirmed"
     date: "2023-04-01"
     sources:
       - label: "👅 Wall · 2023-04-01"
         href: "/channels/wall"
-    note: "The four attached Dragon Raja screenshots were not visually inspected; the public claim preserves Moon's wording without describing `this` or ranking anyone's role in the incident."
+    note: "Moon's 15:21 and 19:01 Wall posts are chronologically same-day but not direct replies; the continuity is strongly suggestive. Keep screenshot descriptions and maker/capture/featured credits unresolved."
 antiFanon:
   - "Historical Lobby role arrays show Platelet + VIP on Feli's 2020 account. Export-time role snapshots do not date later Sniper appointment chronology and do not override user-confirmed roster canon."
   - "The September 27, 2020 Degen Rat / MEE6 / Mugen sequence shows that Feli was being anticipated immediately before his visible arrival. Mugen is the person visibly expecting him, but this does not prove she recruited him or reconstruct the technical admission path."
   - "The April 1, 2023 `O and P is CLOSE` line is not stored as a true Discord reply to the earlier pooled Deleted User post. Preserve chronology; do not invent the exact missing typo or unseen screenshot contents."
-  - "Moon's `creativity` language is peer characterization of one multi-person incident. It does not establish formal creative-office work, authorship of the attached screenshots, or a closeness ranking."
+  - "Moon's `creativity` is peer language, not a formal creative-office title; it does not establish screenshot authorship, capture, or a closeness ranking."
 relatedPeople:
   - "mugen"
   - "moon"
@@ -58,7 +58,7 @@ tags:
 
 # Feli
 
-Feli, also known as **lemoneli**, is a UL Sniper / junior officer. His surviving archive is thinner than some of the other Snipers', but it still has a clear beginning and a clear later-life beat: in 2020 his arrival is anticipated before his account appears, and by 2023 he is established enough to be part of the Wall's ordinary social prosecution.
+Feli, also known as **lemoneli**, is a UL Sniper / junior officer. His social style is compact: he can leave a room laughing with one sentence, then return years later to a greeting that lands like he never left. Mugen was already waiting for him in 2020; by 2023 he was in screenshot court, defending himself with keyboard geography and turning up in Moon's account of the Anjou statue “creativity.”
 
 ## Mugen had already cast him in the wrong entrance
 
@@ -66,12 +66,12 @@ On September 27, 2020, Mugen saw Degen Rat arrive in Lobby and greeted them with
 
 Feli barely has to do anything to make the entrance memorable. Mugen's anticipation has already supplied the comedy, and the real arrival closes a joke he never started. Somebody was waiting for *him*, not just another name for the intake form. Why Mugen expected him is unknown; her welcome is not proof she recruited him.
 
-## 2023 — A familiar member of the room
+## A familiar face in screenshot court
 
 The next clean direct scenes come almost three years later. By April 1, 2023, Feli is no longer being introduced; he is being roasted.
 
-One Wall sequence ends with his surviving defense: **`I... O and P is CLOSE`**. The screenshots attached to the thread have not been visually inspected, so the exact typo stays unreconstructed. The useful part is the response itself. Feli does not make a grand denial. He reaches for the physical keyboard and argues that the relevant letters are next to each other.
+One Wall sequence ends with Feli's defense: **`I... O and P is CLOSE`**. He does not offer a grand denial; he points to the keyboard and argues that the letters are neighbors. The room answers with wheeze reactions. He has one sentence, and the room does the rest.
 
-Later that day Moon pulls him into a separate multi-person Dragon Raja incident and eventually adds **`I forgot feli was in this creativity too`**. Again, the unseen screenshots are not turned into invented story. The social progression is enough: Feli has moved from the person whose arrival people are waiting for in 2020 to one of the familiar people who can be remembered, re-tagged, and folded into the Wall's group comedy in 2023.
+Later that day, Moon said she had stumbled on Feli and others doing something to Anjou's statue. In a later Wall post, she named Tae, Yamiyo and Xin as the people with the idea, then remembered **`I forgot feli was in this creativity too`**. Feli appears in the story twice: first as one of the people Moon found, then as the name she realizes she left out.
 
-The archive does not yet give Feli a dense middle chapter, so the bio should not fake one. What survives is a clean before-and-after: **anticipated arrival, then established presence**. His Sniper status is locked separately from those scenes; the scenes are useful because they show the person gradually becoming part of the room rather than because they can date the title.
+There is a gap between the 2020 Lobby entrance and the 2023 Wall days, but the character movement is clear: the person Mugen was waiting for has become somebody the room can pull into its jokes without a fresh introduction. His Sniper status is a separate canon fact; these scenes show the person, not the appointment date.
