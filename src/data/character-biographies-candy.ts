@@ -52,6 +52,7 @@ export const candyNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "A quiet WINTER entry",
         paragraphs: [
           "Candy also joins the WINTER Photoshoot. On December 12 she posts an uncaptioned entry during the submission window. There is no little explanation attached and no attempt to turn the post into a speech. She simply takes part in the theme.",
+          "There's a difference between being pulled into somebody else's joke and choosing to join an event. Candy does both. The Wall gives her a quick reply to a live prompt; WINTER gives her a place to submit something of her own. Those are different kinds of participation, and that is why the small entry belongs in the story. She can answer a person in the moment, then take part in a planned round without needing a conversation around the post. The submission is quiet, but it is not passive: Candy has chosen to put something into the event, and the room has another reason to know her name outside the Wall's running language. It is a second way of being present, not a second personality.",
           "It is a useful second lane for her. The Wall is where Candy's quick reactions become a shared language; WINTER is a creative event, and she turns up there too. The submission does not need a caption to count as participation. It sits beside the Lobby hello and the Wall exchanges as another small way she joins the house's activities."
         ]
       },
