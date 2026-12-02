@@ -118,7 +118,8 @@ export const locations = [
   { id:"main-hq", name:"Main HQ", type:"Backstage", logline:"Officer governance and operational memory. Main HQ predates the later DR Game HQ split." },
   { id:"richards-corpse", name:"Richard's Corpse On A Cooch", type:"Voice-room couch", logline:"The old Fight Club VC after it got upholstered: screaming-and-yelling ancestry becomes dinner, naps, streaming, and typed voice residue. Rich directly remembers Fight Club being turned into his couch; the exact rename date stays open." },
   { id:"panic-room", name:"Panic Room / speeling bee", type:"Core game room", logline:"A core UL room whose name tells you enough about the organization's spelling standards." },
-  { id:"mugs-casino", name:"Mugs Casino", type:"Core game room", logline:"One of the native room concepts that makes the server feel like a neighborhood instead of a category list." }
+  { id:"mugs-casino", name:"Mugs Casino", type:"Core game room", logline:"One of the native room concepts that makes the server feel like a neighborhood instead of a category list." },
+  { id:"photo-submissions", name:"Photo Submissions", type:"Contest floor", logline:"The Photoshoot room: theme cycles, example boards, official submissions, deadlines, judging, and a Saber-assisted reminder routine. Entrants kept becoming the crew for the next round." }
 ];
 
 export const gags = [
