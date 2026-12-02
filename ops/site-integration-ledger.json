@@ -11585,8 +11585,8 @@
     "public_routes": [
       "/characters/momo/"
     ],
-    "status": "pending_verification",
-    "publicationState": "pending_verification",
+    "status": "integrated_verified",
+    "publicationState": "integrated_verified",
     "clearance": "PUBLIC",
     "files": [
       "src/data/character-bios.ts",
@@ -11594,7 +11594,45 @@
       "src/data/dossier-snapshots/momo.md",
       "src/data/integrator-cast-run807-late-wall-momo-mimi.ts"
     ],
-    "notes": "The original 13:45 handoff misattributed the April 7 posts to Mia; user-confirmed stable-account canon assigns that exchange to Mimi and Momo. The 18:52 addendum and receipt delta resolve the April 9 parent as Mia's post 1094649591879712910 (attachment 1094649591409954886); Momo's reply is 1094815586002939954 and Mia's later reaction is 1094820953277612114. IMG_2752.png remains uninspected; no subjects, maker, or capture credit inferred. The legacy WIKI rich-bio fallback had a stale Mia↔Momo `Twinsss` section; that was removed."
+    "notes": "The original 13:45 handoff misattributed the April 7 posts to Mia; user-confirmed stable-account canon assigns that exchange to Mimi and Momo. The 18:52 addendum and receipt delta resolve the April 9 parent as Mia's post 1094649591879712910 (attachment 1094649591409954886); Momo's reply is 1094815586002939954 and Mia's later reaction is 1094820953277612114. IMG_2752.png remains uninspected; no subjects, maker, or capture credit inferred. The legacy WIKI rich-bio fallback had a stale Mia↔Momo `Twinsss` section; that was removed. Run452 verification: MAIN reader blobs for Momo/Mia match the exact Cloudflare production commit `54bcc8595bd66fa90cd13153f7b3f6461e8e405c`; run 46925726381/job 143619862848 succeeded and the live marker matched. WIKI Pages build version `52b3c8459264004041e560f2c79ef0c761a94202` deployed successfully in run 46927521419 (build 143626440468, deploy 143626706142, report 143626948796; preview=false). Downloaded and inspected artifact 15630264387; `characters/momo/index.html` contains the corrected Mia-parent / Mimi-and-Momo pair wording. Artifact SHA-256: 3c4a576a4820bf4c21bb88ef63f76f856a1372163cffa30d2781c87679cb2900. The exact attachment 1094649591409954886 remains uninspected; no image content or maker/capturer/featured-person claim is published.",
+    "main_reader_paths": [
+      "src/content/people/momo.md",
+      "src/content/people/mia.md"
+    ],
+    "main_reader_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c",
+    "main_production_run": 46925726381,
+    "main_production_job": 143619862848,
+    "main_live_url": "https://7dc8afaf.underlords.pages.dev",
+    "main_live_marker_verified": true,
+    "main_built_output_verified": true,
+    "main_built_output_paths": [
+      "people/mia/index.html",
+      "people/momo/index.html"
+    ],
+    "main_reader_blob_shas": {
+      "momo": "3caf2fc211e29f85ed5f59f7674bdd659417d7dd",
+      "mia": "dcb643c151cddc2d1dea73b153d1ae7bb02b3511"
+    },
+    "wiki_reader_commit": "52b3c8459264004041e560f2c79ef0c761a94202",
+    "wiki_build_run": 46927521417,
+    "wiki_pages_run": 46927521419,
+    "wiki_pages_build_job": 143626440468,
+    "wiki_pages_deploy_job": 143626706142,
+    "wiki_pages_report_job": 143626948796,
+    "wiki_pages_build_version": "52b3c8459264004041e560f2c79ef0c761a94202",
+    "wiki_pages_artifact_id": 15630264387,
+    "wiki_pages_artifact_sha256": "3c4a576a4820bf4c21bb88ef63f76f856a1372163cffa30d2781c87679cb2900",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/momo/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Momo true-replies to a Wall post by Mia (1094649591879712910)",
+      "you are both Mimi & Momo",
+      "Mia later replies with :Fat_Wheeze: (1094820953277612114)"
+    ],
+    "verified_at": "2026-12-02T16:39:21Z"
   },
   {
     "id": "backroom-pass05-gilli-rashta-cast-completeness-run451",
