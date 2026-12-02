@@ -4898,3 +4898,46 @@ The MAIN reader commit `46c0c41c2f84eec3eb235004ad00ecfe83196994` is deployed to
 MAIN HQ remains 14/47 handoffs in the central inventory (WIKI state: 15/47); accepted A/B remainder unknown/not certified/not zero. August Reunion remains 25/27 central (branch note: 26/27). Do not mark either family exhausted.
 
 Full miner census: 138 repository refs / 30 miner refs (26 slash-style, 4 hyphen-style); no new, advanced, or missing miner refs. Nine branches remain review-overdue; eleven pending-publication families remain delegated. Reviewed August Reunion, Main HQ, Daycare (delegated Gilli voice-effect candidate; no cursor advance), and both Club-Only recovery checkpoints. No miner consumed SHA advanced.
+
+
+# WIKI integration — 2026-12-02 Run421 — Photo Submissions no-gap review + ledger schema repair
+
+## Full branch census and assigned-family review
+
+- Main-site repository census: **138 branches / 30 miner refs** (26 `archive-miner/*`, 4 `archive-miner-*`). The two REST listing pages were exhausted; all matching refs were read. **0 new, 0 advanced, 0 missing tracked refs.**
+- Backlog rotation: **9 overdue/backlog** refs — `archive-miner/all-characters-hr-20260828`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`, and `archive-miner-photo-submissions-2021`. Eleven other pending-publication branches remain delegated to their separate owners; six null-consumed cursors remain incomplete.
+- Assigned branch `archive-miner-photo-submissions-2021` was read directly at `d45d441feca0110e9495f49b13df9666982bb45c`; `checkpoint.md` first. The branch HEAD still equals `last_consumed_sha`, so there is no miner delta and no cursor advance.
+- Rechecked the current checkpoint, `integration-state.md`, both cumulative handoffs, the 2026-10-30 exhaustion handoff/audit, manifest, open questions, latest findings/receipts/people addendum, and the two newest named candidate files:
+  - `site-candidate-2026-08-27-0010-early-repeat-entry-context.md` — LEXI, Laila and Miihi; receipt IDs `798420116374552596`, `798420201569517598`, `798420225716518932`, `798420339910377504`, `798420570072416277`, `805668415489835008`, `811621070733049886`, `818519188774977577`, `800197411184050256`, `800197418440327239`, `800197628763045898`, `805686930972737556`, `812055517882613810`, `818481503155650623`, `769955396320231434`, `769955774154801173`, `769955847752777728`, `805842449753833482`, `812025598058561578`, `819449931655807026`.
+  - `site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md` — receipts `800632487029112863`, `800632576280363019`, `800632681950871552`, `800632847504769055`, `819966871330750494`.
+- The 28 named candidate files and 34 cumulative headings remain fully dispositioned: **14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B.** The two aggregate handoffs — `site-candidates.md` and `site-candidates-hourly.md` — remain open. The distinct accepted A/B remainder is still `unknown_not_certified_not_zero`; this is not family exhaustion.
+- Both repository ledgers still have the Photo aggregate row open: MAIN `WAITING / BASEMENT`, WIKI `pending_publication / UNRESOLVED_AGGREGATE_HANDOFF`. No pending-verification row was left unexamined. The three source/provenance holds remain item-specific; they do not block unrelated text-safe work.
+
+## Held source dependencies
+
+- Winner→poster artifact bridge: `795646309440815114`.
+- Missing reply parents: `835940038549569627`, `872535327926009928`.
+- Inaccessible/uninspected original media: `835598011547516950`, `850373606083919892`.
+- Type-X context/identity bridge: `897041554089332737`.
+- Mërcy identity/context bridge: `907472763281887304`.
+- Event-channel audience/visibility remains unresolved; no unsupported MADE BY / CAPTURED BY / FEATURING credit is assigned.
+
+## Additional branch review / anti-starvation
+
+- `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b): checkpoint and Run28 overlay read. Momo's `Anansa/Fire Legacy` intake, age-field joke, darkness reply and reciprocal Mimi twin bit are already in MAIN `src/content/people/momo.md` and WIKI `src/data/character-biographies-momo.ts` / `src/data/dossier-snapshots/momo.md`; no duplicate reader text.
+- `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint-first recovery recheck at its already-consumed HEAD; no delta, no raw-archive re-mining, no cursor change. The longer Club-Only publication queue remains with its separate owner.
+
+## WIKI ledger schema repair and verification
+
+- The prior WIKI main head `ab3b5267998bc697b9bb384748ca4d06b6b7b807` failed the build because two ledger rows lacked the required `files` array: `main-hq-anayss-family-map-caption-run420` and `main-hq-anayss-family-map-images-run420`. The exact validator error was `Integration ledger entry is missing id, status, or files.`
+- Corrected only `ops/site-integration-ledger.json` in commit `a104648739e8ef7a438b4761b318fbd5f87be38f`: the caption row now lists its three existing WIKI reader paths; the source-blocked image row has `files: []`. No reader prose changed and the image hold remains source-blocked.
+- Exact-head Build run **46818181381**, job **143244967170**: **SUCCESS**. Astro emitted **670 pages**; built-site audit passed **670 HTML files / 27,309 internal references**.
+- Pages run **46818181442**: build job **143244967478**, deploy job **143245154599**, report job **143245252220** — all **SUCCESS**. `preview=false`; exact `pages_build_version` **a104648739e8ef7a438b4761b318fbd5f87be38f**. Artifact **15573892802**, SHA-256 `b5155ad10fb88e5599d0446116830abf316f6fabb7d1102fac7810e0abe51d94`, was extracted and checked. `characters/momo/index.html` contains the Anansa/Fire Legacy intake and the Mimi twin exchange; `characters/anayss/index.html` and `episodes/tumbleweed-family-tree-returns-2026/index.html` retain the May 8 family-map caption.
+- MAIN's current reader remains exact-live at `46c0c41c2f84eec3eb235004ad00ecfe83196994`; production run **46816701123**, job **143240005988**, passed exact Cloudflare live-marker verification (307 pages, 10,559 internal hrefs, 133 substantive public person bodies). The ten Photo/anti-starvation reader blobs checked against current MAIN master all match that live reader commit; later changes are integration metadata only.
+
+## Publication disposition
+
+- MAIN reader paths changed: **none**.
+- WIKI reader paths changed in this run: **none**; the WIKI-only change repairs the integration ledger schema.
+- No new Photo finding integrated, no duplicate added, no conflict resolved, no Photo consumed SHA advanced.
+- Photo remains **pending publication**, with **2 aggregate handoffs open**, **3 source/provenance-blocked headings**, **1 superseded heading**, and an uncertified accepted A/B remainder. Reopen when a source join resolves a listed dependency or an aggregate handoff yields a genuinely unrepresented text-safe A/B item.
