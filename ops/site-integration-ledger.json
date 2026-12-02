@@ -2611,7 +2611,7 @@
       "870839877002993684"
     ],
     "files": [],
-    "notes": "Anthos posted 'tae got sacrificed by roaches'; screenshot remains uninspected, so exact mechanics and image contents stay unpublished."
+    "notes": "The text-only casualty line is now separately integrated and verified in the active Tae Cast narrative and Roach Running Gag. This row tracks only attachment 870839877002993684; the binary remains uninspected, so exact mechanics, image contents, and media credits stay unpublished."
   },
   {
     "id": "backroom-pass36-img-8410-visual-hold",
@@ -10798,5 +10798,82 @@
       "Ricochet no longer lists Rich / DragonRich as an alias"
     ],
     "verifiedAt": "2026-12-02T06:47:00Z"
+  },
+  {
+    "id": "backroom-pass35-tae-roach-casualty-text-run430",
+    "family": "BACKROOM",
+    "status": "integrated_verified",
+    "finding": "Anthos's July 30 line `tae got sacrificed by roaches` is now folded into Tae's active Cast story and the structured Roach / Roachy / Roachable running-gag chronology. MAIN already carried the person-first scene; WIKI uses the source differently in its Cast and Gag owners. No new Episode.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-35.md#Tae roach casualty — text-only portion",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md#Tae roach casualty",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-35.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-35.md"
+    ],
+    "source_receipt_ids": [
+      "870839877246275625"
+    ],
+    "blocked_attachment_ids": [
+      "870839877002993684"
+    ],
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/tae/",
+      "/gags/"
+    ],
+    "files": [
+      "src/data/character-biographies-run410.ts",
+      "src/data/integrator-gags.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/tae.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_live",
+    "mainReaderCommit": "ed16f283aa7d9cd5b6aed0b88aa4b7eb15147a0b",
+    "mainReaderBlob": "3d7080bde074d9b31b3a522230af143bec067467",
+    "mainLiveVerification": "success_exact_live_marker_and_reader_blob_match",
+    "mainProductionRun": 46854751475,
+    "mainProductionJob": 143368297295,
+    "mainProductionUrl": "https://0d0b660c.underlords.pages.dev",
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-run410.ts",
+      "src/data/integrator-gags.ts"
+    ],
+    "wikiReaderCommit": "c6a0b558226a9a42e3c817b394a1793eed019efb",
+    "wikiBuildRun": 46854720039,
+    "wikiBuildJob": 143368189356,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46854719971,
+    "wikiPagesBuildJob": 143368189984,
+    "wikiPagesDeployJob": 143368521661,
+    "wikiPagesReportJob": 143368680112,
+    "wikiPagesBuildVersion": "c6a0b558226a9a42e3c817b394a1793eed019efb",
+    "wikiPagesArtifactId": 15591125215,
+    "wikiPagesArtifactDigest": "sha256:d35db86a957200814196bf4049dfc13747371beecb3bcf89d8069b3b1571800f",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputRoutes": [
+      "characters/tae/index.html",
+      "gags/index.html"
+    ],
+    "wikiBuiltOutputPages": 670,
+    "wikiBuiltOutputInternalReferences": 27297,
+    "wikiCurrentProductionCommit": "07f30f4998b5dbcdd378324141a3a3065e3a410a",
+    "wikiCurrentProductionBuildRun": 46855049717,
+    "wikiCurrentProductionBuildJob": 143369331770,
+    "wikiCurrentProductionPagesRun": 46855049602,
+    "wikiCurrentProductionDeployJob": 143369660576,
+    "wikiCurrentProductionReportJob": 143369796903,
+    "wikiCurrentProductionArtifactId": 15590737863,
+    "wikiCurrentProductionArtifactDigest": "sha256:c0cabce55e6c9b96af479b95f93ce9a8f5b7945f609cea3ed7ea5971c26f4961",
+    "wikiCurrentProductionPreview": false,
+    "wikiCurrentProductionBuiltOutputVerified": true,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "notes": "Text-only publication split from the media hold. The MAIN Tae biography already carried the scene and its blob matches the live MAIN commit ed16f283aa7d9cd5b6aed0b88aa4b7eb15147a0b. WIKI Cast narrative and Roach Gag use the same source differently; no duplicate Episode or image description. The attached binary remains source-blocked. The later WIKI production descendant 07f30f4998b5dbcdd378324141a3a3065e3a410a was also built/deployed with preview=false; its artifact was extracted and both rendered routes were inspected.",
+    "verifiedAt": "2026-12-02T09:51:14Z"
   }
 ]
