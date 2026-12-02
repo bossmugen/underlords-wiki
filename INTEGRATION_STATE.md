@@ -5604,3 +5604,5 @@ The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` record
 - No WIKI reader path changed; no new build/deploy claimed. No MAIN reader path changed either.
 - Remaining source holds remain on MAIN's BACKROOM inventory: Cen NightLife/Scary, Celeana trigger image, Tae roach screenshot, separate Pass36 IMG_8410, unavailable raw `6 war room.zip`, and withheld Pass53/55/56 Officers Only material. Accepted A/B remainder remains unknown/not certified/not zero.
 - BACKROOM remains review-overdue; `last_consumed_sha` remains null because the one-time baseline and full candidate inventory are incomplete. No miner branch was merged.
+
+- Run468 anti-starvation: Club-Only 2021–2026 checkpoint re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings remain with their separate publication owner, no new delta. Club-Only 2020 checkpoint re-read at HEAD/consumed SHA `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; Danny/Carlene/B-chan remain delegated, Feli↔Mugs and unavailable .z02–.z07 remain unresolved. No raw archive re-mining, no cursor advance, no WIKI reader edit.
