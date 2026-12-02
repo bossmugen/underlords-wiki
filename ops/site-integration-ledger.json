@@ -9034,7 +9034,7 @@
       "922880201556365323",
       "922881609269645402"
     ],
-    "main_reader_status": "pending_verification",
+    "main_reader_status": "live_verified",
     "main_reader_paths": [
       "src/content/people/shiyax.md"
     ],
@@ -9327,6 +9327,7 @@
       "src/data/character-biographies-feli.ts",
       "src/data/dossier-snapshots/feli.md"
     ],
-    "notes": "The 14:45 handoff's Feli keyboard-defense, Baby Lyssa ONE SECOND double-Wall, and Torr table-kun material were already reader-covered on both surfaces; no duplicate. The missing Anjou-statue detail is now folded into Feli's MAIN biography and WIKI Cast/dossier, while the existing WIKI Episode remains the structured event owner. MAIN and WIKI use different prose. Moon's stable account ID remains unresolved in this Main HQ people-index, so no Moon profile edit was made; `Moon` is retained only as the Wall speaker label in Feli's story."
+    "notes": "The 14:45 handoff's Feli keyboard-defense, Baby Lyssa ONE SECOND double-Wall, and Torr table-kun material were already reader-covered on both surfaces; no duplicate. The missing Anjou-statue detail is now folded into Feli's MAIN biography and WIKI Cast/dossier, while the existing WIKI Episode remains the structured event owner. MAIN and WIKI use different prose. Moon's stable account ID remains unresolved in this Main HQ people-index, so no Moon profile edit was made; `Moon` is retained only as the Wall speaker label in Feli's story.",
+    "main_reader_status": "live_verified"
   }
 ]
