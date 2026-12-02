@@ -12127,8 +12127,8 @@
     "public_routes": [
       "/characters/rooks/"
     ],
-    "status": "pending_publication",
-    "publicationState": "pending_verification",
+    "status": "integrated_verified",
+    "publicationState": "integrated_verified",
     "clearance": "PUBLIC",
     "files": [
       "src/data/character-biographies-rooks.ts"
@@ -12145,16 +12145,32 @@
       "src/data/character-biographies-rooks.ts"
     ],
     "wiki_reader_commit": "b27f32725817d2ca222606cc203323063e1f0d3f",
-    "wiki_build_run": null,
-    "wiki_pages_run": null,
-    "wiki_pages_build_version": null,
-    "wiki_pages_preview": null,
-    "wiki_built_output_verified": false,
-    "verified_at": null,
+    "wiki_build_run": 46951827235,
+    "wiki_pages_run": 46951827324,
+    "wiki_pages_build_version": "05242136dc0cd5604ead0f221e7dac42fb0dab44",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "verified_at": "2026-12-02T19:33:15Z",
     "family_remains_open": true,
     "remaining_file_handoffs": "14/47",
     "accepted_ab_remainder": "unknown_not_certified_not_zero",
     "consumed_sha_advanced": false,
-    "notes": "The MAIN Rooks page already folds the scene into Petty Crimes; WIKI dossier already carried the structured claim, but the visible Cast narrative did not. Added the scene to the existing WIKI Petty Crimes paragraph; no duplicate Episode or dossier claim. Reader commit b27f32725817d2ca222606cc203323063e1f0d3f is on main. As of this report no GitHub Actions Build or Pages run/status is available for that commit, so this row remains pending_verification and must not be marked integrated until the current reader build and deployed artifact are verified."
+    "notes": "MAIN already has the Rooks Disney Store / Pooh scene in src/content/people/rooks.md; the current blob 42f103ab80f07484a2f42569c4aa1b5f67162808 is unchanged and matches the last verified MAIN production commit 54bcc8595bd66fa90cd13153f7b3f6461e8e405c (Cloudflare run 46925726381/job 143619862848). WIKI dossier already held the structured claim, but the visible Cast narrative did not. The WIKI Cast fold is in src/data/character-biographies-rooks.ts at reader commit b27f32725817d2ca222606cc203323063e1f0d3f. Run462 verified the current main descendant 05242136dc0cd5604ead0f221e7dac42fb0dab44: Astro build 46951827235/job 143714995684 SUCCESS (670 HTML files, 27,297 internal references); GitHub Pages run 46951827324 deploy job 143715351817 and report job 143715603075 SUCCESS, preview=false, exact pages_build_version 05242136dc0cd5604ead0f221e7dac42fb0dab44. Artifact 15641904970 SHA-256 61b5785a9d6d6a81f1a91ca39490d551a86f1d683e43aa65bff34b7d6582870b was extracted; characters/rooks/index.html contains the Disney Store / Pooh paragraph. No new Episode, duplicate dossier claim, purchase claim, or image attribution. This closes the subcandidate only; Main HQ remains 14/47 file-level handoffs and accepted A/B remainder unknown_not_certified_not_zero.",
+    "wiki_deployed_commit": "05242136dc0cd5604ead0f221e7dac42fb0dab44",
+    "wiki_build_job": 143714995684,
+    "wiki_pages_build_job": 143714994518,
+    "wiki_pages_deploy_job": 143715351817,
+    "wiki_pages_report_job": 143715603075,
+    "wiki_pages_artifact_id": 15641904970,
+    "wiki_pages_artifact_sha256": "61b5785a9d6d6a81f1a91ca39490d551a86f1d683e43aa65bff34b7d6582870b",
+    "wiki_built_output_paths": [
+      "characters/rooks/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Rooks checked in from the Disney Store",
+      "Ansun immediately declared `rooks buying pooh`",
+      "Mugs went from `why is there pooh` to `aww` in fifteen seconds",
+      "Whether she actually bought anything is still a mystery"
+    ]
   }
 ]
