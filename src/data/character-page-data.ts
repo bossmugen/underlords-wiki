@@ -16,6 +16,7 @@ import { bishopNarrativeCharacterBios } from "./character-biographies-bishopthag
 import { mariaMoonNarrativeCharacterBios } from "./character-biographies-mariamoon";
 import { run39NarrativeCharacterBios } from "./character-biographies-run39";
 import { run410NarrativeCharacterBios } from "./character-biographies-run410";
+import { run354SnowNarrative } from "./character-biographies-run75-000-run354-snow";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -42,6 +43,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...bishopNarrativeCharacterBios,
   ...mariaMoonNarrativeCharacterBios,
   anayss: run39NarrativeCharacterBios.anayss,
+  snow: run354SnowNarrative.snow,
   tae: run410NarrativeCharacterBios.tae,
 };
 
