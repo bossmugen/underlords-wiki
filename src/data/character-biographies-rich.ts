@@ -54,7 +54,7 @@ export const richNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "Petty Crimes",
         paragraphs: [
-          "Was assigned an ornate communal reprimand-name whose intended trigger was, essentially, Rich doing Rich shit. Has apparently accepted that `strip club` can be a venue rule. Will calculate the minimum possible time-to-Wall if somebody invents the metric. Once diagnosed the Drink Water Reminder with insufficient watah. Has described himself as a `ramen butt`, volunteered `snoring and tooting asmr`, and responded to being commemoratively swept to his couch by checking where the tooting fell in the timeline. If Woosung objects to the joke he started, apparently the appeals process is one pat-head penguin. Systems brain, couch potato, same citizen."
+          "Was assigned an ornate communal reprimand-name whose intended trigger was, essentially, Rich doing Rich shit. Has apparently accepted that `strip club` can be a venue rule. Will calculate the minimum possible time-to-Wall if somebody invents the metric. Once diagnosed the Drink Water Reminder with insufficient watah. Once volunteered `That me when I’m shirtless in vc`; Ren replied, `I’m still wondering how you’re alive`. Rich supplied the comparison; Ren supplied the deadpan follow-up. Has described himself as a `ramen butt`, volunteered `snoring and tooting asmr`, and responded to being commemoratively swept to his couch by checking where the tooting fell in the timeline. If Woosung objects to the joke he started, apparently the appeals process is one pat-head penguin. Systems brain, couch potato, same citizen."
         ]
       }
     ],
