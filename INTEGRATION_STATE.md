@@ -4695,4 +4695,4 @@ State recorded: 2026-12-01T13:49:16.745Z
 
 ### Run412 metadata correction
 
-The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c5205916f34309` failed the `audit:site` check because its new row omitted the required `files` array. The reader-content deployment at `b6df0f3c7fc6fe198c87b0ca94183c7516650634` had already succeeded; this follow-up adds the required WIKI reader-path array to the ledger row. The failure was limited to integration metadata and is being revalidated before the metadata commit is treated as complete.
+The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c5205916f34309` failed the `audit:site` check because its new row omitted the required `files` array. The row was corrected in `48fa4865709f82047ffcdd7debc86d6ce318bdea` with the three WIKI reader paths. Revalidation succeeded: build `46797845033` / job `143176251220`; Pages `46797845041` / deploy job `143176459514` / report job `143176574771`, `preview=false`. Artifact `15565055918`, SHA-256 `f53a5e279ab185f2c6a21f39db80207e0c648da32f3fa1d2a72273eac8483e51`; its Candy HTML still contains the new WINTER narrative and Petty Crimes text.
