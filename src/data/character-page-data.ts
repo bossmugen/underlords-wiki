@@ -51,6 +51,8 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   snow: run354SnowNarrative.snow,
   tae: run410NarrativeCharacterBios.tae,
   candy: candyNarrativeCharacterBios.candy,
+  // Keep Acoryuie above the generic archive fallback and all later narrative overlays.
+  acoryuie: acoryuieNarrativeCharacterBios.acoryuie,
 };
 
 const richScore = (path: string): number => {
