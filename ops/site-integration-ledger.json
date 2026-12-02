@@ -11130,5 +11130,171 @@
     "verifiedAt": "2026-12-02T12:36:12Z",
     "source_candidate_disposition": "public Lobby subclaim integrated_verified; officer-room / leadership-rebuild continuation withheld as OFFICERS_ONLY",
     "notes": "The new narrative uses only public Lobby material. The separate DR GAME HQ / Officers Only officer-room and JAG governance material from Pass53–54 was not used or published. The WIKI dossier's identity guard remains: Anayss's use of 'Ame' is a scene-local address, not an alias or identity bridge to the separate Game Officer Ame. Existing WIKI Episode amexistir-spanish-lobby-return-2022-2023 remains the structured scene owner; no duplicate Episode was added. The Pages workflow's wiki-preview status is success on the current main head; the Pages workflow run ID is not exposed by the available status payload."
+  },
+  {
+    "status": "integrated_verified",
+    "clearance": "PUBLIC",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_live_commit": "21e3bae257de5601c053b447c305fedd7a231fd2",
+    "main_production_run": 46900966565,
+    "main_production_job": 143530102794,
+    "main_live_verification": "success_exact_live_marker",
+    "main_live_url": "https://ccc6ca8a.underlords.pages.dev",
+    "wiki_reader_commit": "93cbd7d12d3f43ce496ecc04af1355d9155ce205",
+    "wiki_build_run": 46899928173,
+    "wiki_build_job": 143526403006,
+    "wiki_pages_run": 46899928200,
+    "wiki_pages_build_job": 143526401835,
+    "wiki_pages_deploy_job": 143526785306,
+    "wiki_pages_report_job": 143527021800,
+    "wiki_pages_build_version": "93cbd7d12d3f43ce496ecc04af1355d9155ce205",
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15615791359,
+    "wiki_pages_artifact_sha256": "sha256:af1998b2e8abc7d0a38d91e9c0c20b22a14f361a38530ef260df1122030f0682",
+    "wiki_built_html_count": 670,
+    "wiki_built_internal_references": 27297,
+    "wiki_built_output_verified": true,
+    "wiki_current_live_commit": "e07a265d86165ba5a8a29c6d79403a8e0135c592",
+    "wiki_current_build_run": 46900820463,
+    "wiki_current_build_job": 143529569781,
+    "wiki_current_pages_run": 46900821097,
+    "wiki_current_pages_build_job": 143529571806,
+    "wiki_current_pages_deploy_job": 143529928027,
+    "wiki_current_pages_report_job": 143530128024,
+    "wiki_current_pages_build_version": "e07a265d86165ba5a8a29c6d79403a8e0135c592",
+    "wiki_current_pages_preview": false,
+    "wiki_current_pages_artifact_id": 15612788716,
+    "wiki_current_pages_artifact_sha256": "sha256:07dd0aaaa7e5aaa951bf9342267282473bd3747352f38525760b0b63bb6477f4",
+    "wiki_current_built_html_count": 670,
+    "wiki_current_built_internal_references": 27297,
+    "wiki_current_built_output_verified": true,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_live_verification": "success_exact_pages_build_version_and_artifact_contents",
+    "integrated_at": "2026-12-02T14:23:00Z",
+    "family_remains_open": true,
+    "remaining_file_handoffs": "14/47",
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "id": "main-hq-gabu-stripclub-self-reversal-cast-fold-run444",
+    "classification": "person_first_bio_scene_fold_into_existing_cast_narrative",
+    "finding": "Gabu's September 6, 2021 self-reversing Stripclub joke is folded into the WIKI Cast story. Rich's reply remains a true reply; Gabu's later dance emote stays chronological, and no physical conduct is inferred.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1445.md#Gabu person page + existing Stripclub Culture owner; hourly-findings-2026-08-26-1445.md; receipt-delta-2026-08-26-1445.md",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-1445.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-1445.md"
+    ],
+    "source_receipt_ids": [
+      "884570250576789564",
+      "884572371103653939",
+      "884573446904889354"
+    ],
+    "source_channel": "Wall",
+    "main_reader_paths": [
+      "src/content/people/gabu.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "changed_files": [
+      "src/data/character-biographies-narrative.ts"
+    ],
+    "public_routes": [
+      "/characters/gabu/"
+    ],
+    "wiki_built_output_paths": [
+      "characters/gabu/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "naked anymoreeee",
+      "nipples cold lol so imma strip",
+      "Go for this is strip club",
+      ":bunpoledance:"
+    ],
+    "note": "MAIN biography already had the text-only exchange and WIKI dossier already had the structured claim. Cast now shows Gabu's self-reversal, Rich's venue ruling and her later emote. No actual nudity or VC performance is inferred. Gilli's earlier attachment 884557954601349120 remains uninspected and unrelated."
+  },
+  {
+    "status": "integrated_verified",
+    "clearance": "PUBLIC",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "main_reader_status": "already_reader_covered_no_change",
+    "main_live_commit": "21e3bae257de5601c053b447c305fedd7a231fd2",
+    "main_production_run": 46900966565,
+    "main_production_job": 143530102794,
+    "main_live_verification": "success_exact_live_marker",
+    "main_live_url": "https://ccc6ca8a.underlords.pages.dev",
+    "wiki_reader_commit": "93cbd7d12d3f43ce496ecc04af1355d9155ce205",
+    "wiki_build_run": 46899928173,
+    "wiki_build_job": 143526403006,
+    "wiki_pages_run": 46899928200,
+    "wiki_pages_build_job": 143526401835,
+    "wiki_pages_deploy_job": 143526785306,
+    "wiki_pages_report_job": 143527021800,
+    "wiki_pages_build_version": "93cbd7d12d3f43ce496ecc04af1355d9155ce205",
+    "wiki_pages_preview": false,
+    "wiki_pages_artifact_id": 15615791359,
+    "wiki_pages_artifact_sha256": "sha256:af1998b2e8abc7d0a38d91e9c0c20b22a14f361a38530ef260df1122030f0682",
+    "wiki_built_html_count": 670,
+    "wiki_built_internal_references": 27297,
+    "wiki_built_output_verified": true,
+    "wiki_current_live_commit": "e07a265d86165ba5a8a29c6d79403a8e0135c592",
+    "wiki_current_build_run": 46900820463,
+    "wiki_current_build_job": 143529569781,
+    "wiki_current_pages_run": 46900821097,
+    "wiki_current_pages_build_job": 143529571806,
+    "wiki_current_pages_deploy_job": 143529928027,
+    "wiki_current_pages_report_job": 143530128024,
+    "wiki_current_pages_build_version": "e07a265d86165ba5a8a29c6d79403a8e0135c592",
+    "wiki_current_pages_preview": false,
+    "wiki_current_pages_artifact_id": 15612788716,
+    "wiki_current_pages_artifact_sha256": "sha256:07dd0aaaa7e5aaa951bf9342267282473bd3747352f38525760b0b63bb6477f4",
+    "wiki_current_built_html_count": 670,
+    "wiki_current_built_internal_references": 27297,
+    "wiki_current_built_output_verified": true,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_live_verification": "success_exact_pages_build_version_and_artifact_contents",
+    "integrated_at": "2026-12-02T14:23:00Z",
+    "family_remains_open": true,
+    "remaining_file_handoffs": "14/47",
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "id": "main-hq-noether-fourth-front-door-reset-cast-fold-run444",
+    "classification": "wiki_cast_narrative_completeness_repair_to_already_accepted_candidate",
+    "finding": "Noether's April 22, 2023 fourth visible Lobby Bouncer intake is folded into the existing WIKI Cast return/recognition story. MAIN and the WIKI dossier already carried the event; no separate Episode is added.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1145.md#Noether — movement / repeated front-door reset; hourly-findings-2026-08-26-1145.md; receipt-delta-2026-08-26-1145.md",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-1145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-26-1145.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-26-1145.md"
+    ],
+    "source_receipt_ids": [
+      "1099379551714426890"
+    ],
+    "source_channel": "Lobby",
+    "main_reader_paths": [
+      "src/content/people/noether.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-noether.ts"
+    ],
+    "changed_files": [
+      "src/data/character-biographies-noether.ts"
+    ],
+    "public_routes": [
+      "/characters/noether/"
+    ],
+    "wiki_built_output_paths": [
+      "characters/noether/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "October 2021–April 2023",
+      "April 22, 2023",
+      "fourth visible time",
+      "The paperwork keeps introducing somebody the room already recognizes"
+    ],
+    "note": "MAIN biography and WIKI dossier already carried the April 2023 event. Cast now folds it into the existing front-door/return pattern. The reason for reprocessing and Noether's first doorway remain unresolved; the historical age field was not republished."
   }
 ]
