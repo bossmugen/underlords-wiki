@@ -145,14 +145,10 @@ export const characterBios: Record<string, CharacterBio> = {
       {date:"2022–2023",title:"Screenshot court",text:"Repeated compressed reactions to Rummy and other Wall posts turn Mia into a recurring ratifier of the room's allegations without making her the author of the underlying evidence."},
       {date:"March 2023",title:"UL tenure gets birthday candles",text:"Mia marks her first UL anniversary as 'happy birthday to ul' and announces the start of year two. It supports her own anniversary framing, not a more precise formal join timestamp."},
       {date:"June–July 2023",title:"Somebody said make something; Mia already opened the file",text:"The communal doodle chain moves Ren idea → Mia canvas → Staff submissions → themed sequel. It is a scene about execution and participation, not proof of a standing creative department."},
-
-      }
     ],
     characterNotes:[
       {title:"It funny",text:"Mia can reduce an entire Wall editorial policy to two words."},
       {title:"Participation surface",text:"Her production instinct is less 'make an art object alone' and more 'open the file and get everybody's fingerprints on it.'"},
-
-      }
     ],
     roleNotes:["Current Pit Boss / Minister.","Primary wiki shelf: Directors / Specialists.","UL Interrogator · Game Officer · permanent Platelet."],
     canonNotes:["Mia is not Han.","Mia was not Media Director.","Do not use Reporter or Newscaster as her specialist title."]
