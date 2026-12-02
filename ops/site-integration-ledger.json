@@ -10710,12 +10710,16 @@
       "src/data/dossier-snapshots/ricochet.md",
       "src/data/integrator-episodes.ts",
       "src/data/cast-run1594-core-ricochet.ts",
-      "src/data/character-page-data.ts"
+      "src/data/character-page-data.ts",
+      "src/data/cast-run1581-rich.ts",
+      "src/data/cast.ts",
+      "src/data/character-biographies-rich.ts"
     ],
     "publicRoutes": [
       "/characters/ricochet/",
       "/characters/mugen/",
-      "/episodes/fight-club-to-ricochet-couch-2020-2022/"
+      "/episodes/fight-club-to-ricochet-couch-2020-2022/",
+      "/characters/rich/"
     ],
     "main_reader_paths_checked": [
       "src/content/people/ricochet.md"
@@ -10727,6 +10731,16 @@
     "clearance": "PUBLIC",
     "remainingBackroomFileHandoffs": 3,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
-    "notes": "MAIN already has the couch callback and Mugen's response in src/content/people/ricochet.md. WIKI now folds the care beat into Ricochet's existing person-first narrative, records it in the structured dossier, and adds Mugen to the existing Fight Club Episode cast; no duplicate Episode. The exact media from the separate Stalker submission remains with the Photo Submissions owner and is not used here. No technical room-rename date or channel-ID continuity is asserted."
+    "notes": "MAIN already has the couch callback and Mugen's response in src/content/people/ricochet.md. WIKI now folds the care beat into Ricochet's person-first narrative, records it in the structured dossier, and adds Mugen to the existing Fight Club Episode cast. The Rich / DragonRich biography no longer claims Fight Club as Rich's couch; the erroneous Rich alias and earlier Run1581 Ricochet/Rich bridge are corrected under the user-confirmed identity split. The exact media from the separate Stalker submission remains with the Photo Submissions owner and is not used here. No technical room-rename date or channel-ID continuity is asserted.",
+    "wiki_reader_paths_changed": [
+      "src/data/character-biographies-ricochet.ts",
+      "src/data/dossier-snapshots/ricochet.md",
+      "src/data/integrator-episodes.ts",
+      "src/data/cast-run1594-core-ricochet.ts",
+      "src/data/character-page-data.ts",
+      "src/data/cast-run1581-rich.ts",
+      "src/data/cast.ts",
+      "src/data/character-biographies-rich.ts"
+    ]
   }
 ]

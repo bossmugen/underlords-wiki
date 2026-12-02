@@ -47,7 +47,7 @@ export function applyRun1594CoreRicochetCast(
   mergeRelationship(relationships, {
     name: "Snow",
     note:
-      "Ricochet and Snow have a useful split-screen rhythm. Rich can keep `Imelda` and later `grandpa snow` alive as teasing labels, then in a completely boring practical moment ping Snow when Phoebe / Nyxii needs a role and tell Snow to `scroll up` when the context is missed. The same familiarity supports both mockery and low-friction escalation.",
+      "Ricochet and Snow have a useful split-screen rhythm. Ricochet can keep `Imelda` and later `grandpa snow` alive as teasing labels, then in a completely boring practical moment ping Snow when Phoebe / Nyxii needs a role and tell Snow to `scroll up` when the context is missed. The same familiarity supports both mockery and low-friction escalation.",
     href: "/characters/snow",
   });
 

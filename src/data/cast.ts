@@ -142,6 +142,16 @@ applyRun1633Acoryuie(allCharacters);
 applyRun1634PhotoSubmissionsBishop(allCharacters, previousGroups);
 applyRun1635MariaMoon(allCharacters, previousGroups);
 
+// Hard identity lock: Ricochet / dragonrichard is not Rich / DragonRich.
+// Keep this final guard after every historical cast overlay so no later merge can
+// reintroduce the ambiguous display name as a Ricochet alias.
+const canonicalRicochet = allCharacters.find((character) => character.id === "ricochet");
+if (canonicalRicochet) {
+  canonicalRicochet.aliases = (canonicalRicochet.aliases ?? []).filter(
+    (alias) => !["rich", "dragonrich"].includes(alias.toLowerCase()),
+  );
+}
+
 export const castGroups = previousGroups;
 export const characterById = new Map(allCharacters.map((character) => [character.id, character]));
 export const primaryGroupByCharacterId = new Map(

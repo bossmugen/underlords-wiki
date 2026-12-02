@@ -4,7 +4,7 @@ export const richNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   rich: {
     intro: [
       "Rich is the kind of person who hears a stupid premise and asks what the procedure is. Before UL gave him fake strip-club jurisdiction, panda escalation paths, Wall speedrun math and a hydration department that could fail its own audit, that same instinct was useful at full size: Amaurot leader, obvious Amaurot-side contact, builder of an S10-wide room people could actually use.",
-      "That is what makes the later couch years feel like the same man instead of a second character wearing his name. The institutions get less serious. The room gets softer. Rich keeps making spaces legible enough for people to gather in them — until Fight Club itself gets upholstered and everybody starts treating his voice room like a digital living room."
+      "That is what makes the later couch years feel like the same man instead of a second character wearing his name. The institutions get less serious. The room gets softer. Rich keeps making spaces legible enough for people to gather in them, then gradually becomes part of the furniture himself: the couch potato, the cooking sounds, the snoring-and-tooting ASMR, and the people who hang around while he does ordinary things."
     ],
     sections: [
       {
