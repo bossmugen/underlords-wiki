@@ -314,14 +314,17 @@
       "/episodes/darkasrai-aizzy-popstar-ferris-wheel-2021"
     ],
     "files": [
-      "src/data/dossier-snapshots/aizzy.md"
+      "src/data/dossier-snapshots/aizzy.md",
+      "src/data/dossier-snapshots/darkasrai.md",
+      "src/data/integrator-episodes.ts"
     ],
     "main_reader_status": "existing_person_story_verified_no_change",
     "main_reader_paths": [
       "src/content/people/rose.md",
-      "src/content/people/aizzy.md"
+      "src/content/people/aizzy.md",
+      "src/content/people/darkasrai.md"
     ],
-    "main_reader_live_commit": "e4771f5361a09ebdd083c324f392395dd926ad68",
+    "main_reader_live_commit": "e23142c99db0455125872c7f344272f8529da1dc",
     "wiki_reader_status": "integrated_verified",
     "wiki_reader_commit": "8dc1c8339fcb26e2719d9ca20d395e6e2d43755b",
     "wiki_build_run": 46233311338,
@@ -332,13 +335,13 @@
     "wiki_pages_build_version": "8dc1c8339fcb26e2719d9ca20d395e6e2d43755b",
     "live_url": "https://bossmugen.github.io/underlords-wiki/characters/aizzy/",
     "verifiedAt": "2026-12-02T03:59:30Z",
-    "note": "Final WIKI copy cleanup removes the visible Source notes section and keeps only the Gallery / media note in reader copy; source receipt, stable account ID, POSTED BY distinction, uninspected-media caveat, and relationship-status boundaries remain in frontmatter claims/antiFanon metadata. No new A/B claim, Episode, Cast row, or image attribution. MAIN already carries the richer person story.",
+    "note": "Final WIKI copy cleanup removes the visible Source notes section and keeps only the Gallery / media note in reader copy; source receipt, stable account ID, POSTED BY distinction, uninspected-media caveat, and relationship-status boundaries remain in frontmatter claims/antiFanon metadata. No new A/B claim, Episode, Cast row, or image attribution. MAIN already carries the richer person story.\nRun423 current-descendant verification: WIKI artifact 15576991432 from Pages run 46824129472 was extracted and inspected; all three routes contain the ferris-wheel scene/relationship/Episode. Current reader commit a91848e1233250ce9d9a336115d09d4ef31f387b built successfully (46824129466) and deployed preview=false with exact pages_build_version. MAIN Rose/Aizzy/DarkAsrai pages already carry the story and were confirmed in the successful exact-live-marker production commit e23142c / run 46820944705. This refresh adds no reader copy and does not close the aggregate Photo handoffs.",
     "prior_reader_commit": "60b88a65a2f9059075c30515558d918bc6f2d9a7",
-    "current_descendant_live_commit": "549e0f944e873d7b953f709d1d4760af265e0d0c",
-    "current_descendant_pages_build_version": "549e0f944e873d7b953f709d1d4760af265e0d0c",
-    "current_descendant_artifact_id": 15567653475,
-    "current_descendant_build_run": 46805763560,
-    "current_descendant_pages_run": 46805763570,
+    "current_descendant_live_commit": "a91848e1233250ce9d9a336115d09d4ef31f387b",
+    "current_descendant_pages_build_version": "a91848e1233250ce9d9a336115d09d4ef31f387b",
+    "current_descendant_artifact_id": 15576991432,
+    "current_descendant_build_run": 46824129466,
+    "current_descendant_pages_run": 46824129472,
     "current_descendant_built_output_verified": true,
     "main_current_live_commit": "0f3c5f9ee0de72d26a8f6cb7fd31d4ea06a49a80",
     "main_current_production_run": 46806334614,
@@ -372,7 +375,20 @@
       "main_live_commit": "0f3c5f9ee0de72d26a8f6cb7fd31d4ea06a49a80",
       "main_production_run": 46806334614,
       "main_production_job": 143205188409
-    }
+    },
+    "current_descendant_build_job": 143264860794,
+    "current_descendant_pages_build_job": 143264861368,
+    "current_descendant_pages_deploy_job": 143265072122,
+    "current_descendant_pages_report_job": 143265202462,
+    "current_descendant_pages_preview": false,
+    "current_descendant_verified_routes": [
+      "/characters/darkasrai/",
+      "/characters/aizzy/",
+      "/episodes/darkasrai-aizzy-popstar-ferris-wheel-2021/"
+    ],
+    "current_descendant_verified_at": "2026-12-02T06:29:15Z",
+    "main_reader_production_run": 46820944705,
+    "main_reader_production_job": 143254215161
   },
   {
     "id": "photo-lexi-early-repeat-copy-repair-run196",
