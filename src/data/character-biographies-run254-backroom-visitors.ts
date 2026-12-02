@@ -56,5 +56,34 @@ export const backroomVisitorNarratives: Record<string, CharacterNarrative> = {
         ]
       }
     ]
+  },
+
+  bobareii: {
+    intro: [
+      "BobaReii's name reached the Photoshoot room before the Discord login that survives in the Lobby. On October 6, Anthos posted `Moments submissions: BobaReii`; eight days later, BobaReii arrived on a replacement account and explained that the old one had died. Anayss answered `Wb` and finished the Lobby handoff.",
+      "It is a small relay, but a revealing one: Anthos had already carried the name into the event, and Anayss recognized it at the door. The account was new. The welcome was not."
+    ],
+    sections: [
+      {
+        period: "October 6, 2021",
+        title: "The name is already in Photoshoot",
+        paragraphs: [
+          "Anthos posts `Moments submissions: BobaReii` in the public Photoshoot room during NightLife. BobaReii is already part of the event's visible roll call before the replacement login appears in Lobby."
+        ]
+      },
+      {
+        period: "October 14, 2021",
+        title: "New login, familiar name",
+        paragraphs: [
+          "Eight days later, BobaReii introduces the replacement account with `new acc, old one died` and names Forsaken. Anayss answers `Haiii @BobaReii - Forsaken ! Wb`, then follows with `Role assigned`. No restart-the-introduction ceremony; the greeting treats this as a return."
+        ]
+      },
+      {
+        title: "Petty Crimes",
+        paragraphs: [
+          "Managed to have a Photoshoot entry in the room eight days before the replacement login made it back through the Lobby. The name beat the paperwork."
+        ]
+      }
+    ]
   }
 };
