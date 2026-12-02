@@ -149,6 +149,13 @@ export const mugenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "The reunion produces one of the best collisions between Boss, Mugs and ordinary adult life. Mugen has been helping reanimate a server, finding people, checking on people, making old references boot again, and generally behaving like somebody discovered necromancy in the Discord settings. Then she has to leave for an actual meeting.",
           "Her instruction to the room is `Don't burn the house down`. She tags Wolf, Gilli and Gabu: `babysit halp`. The replies are not reassuring. Mugen can be central without believing the room ceases to exist when she leaves. She can hand the house sideways. She can go do her real job while everybody else continues whatever regrettable experiment was already underway. Her calendar does not care that a six-year digital séance is in progress."
         ]
+      },
+      {
+        period: "Petty Crimes",
+        title: "Petty Crimes",
+        paragraphs: [
+          "At 4:59 a.m. on September 15, 2020, Mugs announced she was `craving chicken nuggets thanks to zoshaa and zepp`; nine seconds later she added `havent had them for years but`. The trigger stays offstage, but the blame is already assigned. One very specific snack emergency, not a recurring food doctrine."
+        ]
       }
     ],
     closing: [
