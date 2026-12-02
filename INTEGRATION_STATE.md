@@ -5430,3 +5430,10 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - WIKI Pages artifact `15630264387` (version `52b3c8459264004041e560f2c79ef0c761a94202`) was inspected at all four Cast routes. Build `46927521417` and Pages `46927521419` succeeded; current main metadata build `46931967349` and `wiki-preview` status also succeeded. MAIN live production marker `54bcc8595bd66fa90cd13153f7b3f6461e8e405c` matched on run `46925726381`.
 - Photo remains pending: 28/28 candidate files, 34/34 headings (16 reader-covered / 14 workflow-verified / 3 source/provenance-blocked / 1 superseded), 0 unrepresented text-safe file-level A/B, 2 aggregate handoffs open, accepted A/B remainder unknown_not_certified_not_zero. Exact source blockers are in [the Run454 report](`integration-state/run-454-2026-12-02-photo-submissions-cross-surface-audit.md`). No consumed SHA advanced.
 - Anti-starvation: All Characters HR 100 files vs current MAIN roster 101 non-Mugen entries (Torr absent); manifest 90 vs checkpoint/exhaustion 100/100; null cursor retained. Club-Only 2021/2020 checkpoints rechecked; no delta and no cursor movement.
+
+### Run454 final WIKI verification follow-up — 2026-12-02T17:40:48Z
+
+- The Run454 report/state commit `58a05835d16d0def42e6b9429b995de6140fb368` passed WIKI Build `46934135246` / build job `143650994232` and Pages deploy `46934135304` / deploy job `143651117592` / report job `143651166407`, all SUCCESS, `preview=false`.
+- Exact Pages `pages_build_version` is `58a05835d16d0def42e6b9429b995de6140fb368`; artifact `15636353445`, SHA-256 `129114ffe5778c96311581d530cc3e59610bda22b79cc3cc3e1a2418f322962a`.
+- Downloaded and inspected the deployed artifact. It contains `characters/hamittey/index.html`, `characters/lexi/index.html`, `characters/laila/index.html`, and `characters/miihi/index.html`; all expected 00:10 cohort text is present. The artifact contains 670 HTML files.
+- This is an integration-state/report-only commit; no WIKI reader path changed. The Photo aggregate remains `pending_publication`; source blockers and remaining candidate accounting are unchanged.
