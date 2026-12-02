@@ -120,6 +120,7 @@ export const FEATURED_ROOM_IDS = [
   "club-only",
   "the-wall",
   "main-hq",
+  "photo-submissions",
 ] as const;
 
 export const FRESH_DIRT = [
@@ -182,6 +183,7 @@ export const ROOM_LINEAGE: Record<string, string> = {
   "the-wall": "Wall of Shame → Hall of Fame argument → Wall of Shame/Fame",
   lobby: "Front porch · intake desk · bouncer-operated border crossing",
   "main-hq": "Officer governance · operational memory · backstage decisions",
+  "photo-submissions": "Photoshoot contest floor · themes · example boards · official submissions · Saber-assisted deadlines",
   "richards-corpse": "Fight Club VC ancestry → Rich's couch → dinner, naps, streams, and voice residue",
   "panic-room": "Core game room · speeling bee survived as native fast-finger typography",
   "mugs-casino": "Core game room · one more reason the server reads like a neighborhood",
