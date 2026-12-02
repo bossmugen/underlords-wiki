@@ -9095,5 +9095,75 @@
     "media_status": "source_blocked_uninspected",
     "media_scope": "Only the IMG_3379 visual/revision identity remains blocked; text-safe Cast copy is integrated without image description or creator credit.",
     "notes": "Folded the Tumbleweed retrieval into the existing 2026 reunion paragraph. MAIN already has the person-first scene and the WIKI dossier already has the structured claim. No new Episode. Do not claim that Rummy created or continuously edited the 2020 map; binary/revision identity remains unproven. Awaiting exact build/Pages verification."
+  },
+  {
+    "id": "main-hq-mugen-chicken-nugget-cast-repair-run405",
+    "family": "MAIN_HQ",
+    "status": "integrated_verified",
+    "classification": "person_first_cast_narrative_repair",
+    "finding": "Mugen's September 2020 chicken-nugget craving now has a visible Petty Crimes home in the WIKI Cast biography; MAIN already carried the person-first version and the WIKI dossier already held the structured claim.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1945.md#Mugen — chicken nugget resurrection",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_channel": "💬｜club-only",
+    "source_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/hourly-findings-2026-08-25-1945.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/receipt-delta-2026-08-25-1945.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1945.md"
+    ],
+    "source_receipt_ids": [
+      "755397476298653707",
+      "755397510494945370"
+    ],
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/mugen/"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/mugen.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_live_no_change",
+    "mainLiveCommit": "35d7af584069969ffcdac75a63e1756127833fbc",
+    "mainProductionRun": 46775805278,
+    "mainProductionJob": 143100861465,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "wikiExistingReaderPaths": [
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "wikiReaderPathsChanged": [
+      "src/data/character-biographies-mugen.ts"
+    ],
+    "wikiReaderCommit": "b4647c79adacea8e56ee84feccc964f8254b73a0",
+    "wikiBuildRun": 46776826356,
+    "wikiBuildJob": 143104385135,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 46776826162,
+    "wikiPagesBuildJob": 143104384498,
+    "wikiPagesDeployJob": 143104662675,
+    "wikiPagesReportJob": 143104788409,
+    "wikiPagesStatus": "success",
+    "wikiPagesBuildVersion": "b4647c79adacea8e56ee84feccc964f8254b73a0",
+    "wikiPagesPreview": false,
+    "wikiPagesArtifactId": 15554569550,
+    "wikiPagesArtifactDigest": "sha256:719d3586b87b35a793dffd5e84c3d6fda72f644a9c79a6d2ffccc16b17624ab4",
+    "wikiBuiltHtmlCount": 671,
+    "wikiBuiltInternalReferences": 27335,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/mugen/index.html"
+    ],
+    "wikiBuiltOutputContains": [
+      "Petty Crimes",
+      "craving chicken nuggets thanks to zoshaa and zepp",
+      "havent had them for years but"
+    ],
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/mugen/",
+    "verifiedAt": "2026-12-02T00:13:24Z",
+    "familyRemainsOpen": true,
+    "remainingFileHandoffs": "14/47",
+    "acceptedABRemainder": "unknown_not_certified_not_zero",
+    "candidateHold": "The preceding conversation that triggered the craving is not recovered. Publish only Mugen's exact craving and follow-up; do not assign an unverified cause to Zoshaa or Zepp.",
+    "notes": "WIKI-only Cast narrative completeness repair. MAIN already carried the person-first scene; its current blob matches the exact live MAIN production commit. The WIKI dossier already held the structured claim, but the active Cast narrative omitted it. Added a short Petty Crimes section to the existing Mugen Cast biography. No new Episode, no duplicate dossier, no media description, and no recurring food motif."
   }
 ]

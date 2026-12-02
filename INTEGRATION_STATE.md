@@ -4557,9 +4557,22 @@ State recorded: 2026-12-01T13:49:16.745Z
 - No reader paths changed in this verification refresh. Photo aggregate remains pending; two handoffs open; no Photo consumed-SHA advance.
 
 
-### Run404 current deployed-state confirmation — 2026-12-02 00:12Z
+# Run405 — 2026-12-01 — MAIN HQ Mugen chicken-nugget Cast repair
 
-- Current WIKI main commit `7743bca58f02373283776497ba582e77c85793da` passed Build Underlords Wiki **46776565528** and Pages deploy **46776565576**; deployment used `preview=false`, exact `pages_build_version` matched, artifact `15553169439`, and live Pages URL reported success.
-- The exact artifact was extracted and inspected again. Current built HTML contains `/characters/lena/`, `/characters/tamika/`, `/characters/crystalia/`, `/characters/persephone/`, `/characters/grimlee/`, `/episodes/persephone-festival-apology/`, and `/episodes/grimlee-four-rounds-no-caption-2021/`. Persephone's apology/follow-up and Grimlee's four-round chronology are present; all three newcomer Cast routes are present.
-- The WIKI ledger remains at 148 rows; Photo Submissions has 36 `integrated_verified`, 3 `integrated`, 1 `pending_publication`, and 1 `source_blocked_uninspected`. The source-blocked item is only the unavailable original-media subcandidate; the text Cast/Episode is already integrated. The aggregate handoff remains pending.
-- No WIKI reader path changed in Run404. This is the final verification of the current state/ledger commit, not a new reader publication and not family exhaustion.
+- **Source branch:** `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Read the root checkpoint first, then `site-candidates-2026-08-25-1945.md`, `hourly-findings-2026-08-25-1945.md`, and `receipt-delta-2026-08-25-1945.md` under `archive-intake/main-hq-2022-2026-tail-20260819/`.
+- **Candidate:** `site-candidates-2026-08-25-1945.md#Mugen — chicken nugget resurrection`.
+- **Receipts:** `755397476298653707` (Mugen: `craving chicken nuggets thanks to zoshaa and zepp`) and `755397510494945370` (Mugen: `havent had them for years but`). Source room is Club-Only, 2020-09-15; this is not relabeled as a Main HQ message.
+- **MAIN:** `src/content/people/mugen.md` already carries the scene in its person-first Petty Crimes material. Its current master blob `ec3a328f3f2875782114f5e3973cf51e15abb411` matches the exact live production commit `35d7af584069969ffcdac75a63e1756127833fbc`; production run `46775805278` succeeded. No MAIN reader edit.
+- **WIKI dossier:** `src/data/dossier-snapshots/mugen.md` already contained the structured claim. No duplicate dossier edit.
+- **WIKI Cast repair:** added a dedicated `Petty Crimes` section to `src/data/character-biographies-mugen.ts`, with the exact craving and nine-second follow-up. The trigger stays offstage; no cause is invented, and the one-off craving is not promoted into a recurring food doctrine. No new Episode.
+- **Reader commit:** `b4647c79adacea8e56ee84feccc964f8254b73a0`.
+- **Build:** `Build Underlords Wiki` run `46776826356`, job `143104385135`, SUCCESS. Astro built 671 pages; built-site audit passed with 671 HTML files and 27,335 internal references.
+- **Deployment:** `Deploy Underlords Wiki Preview` run `46776826162`; build job `143104384498`, deploy job `143104662675`, report job `143104788409`, all SUCCESS. Deploy log confirms `preview=false` and `pages_build_version=b4647c79adacea8e56ee84feccc964f8254b73a0`. `wiki-build` and `wiki-preview` commit statuses are SUCCESS.
+- **Artifact:** `15554569550`, SHA-256 `719d3586b87b35a793dffd5e84c3d6fda72f644a9c79a6d2ffccc16b17624ab4`. Extracted `characters/mugen/index.html` and confirmed `Petty Crimes`, `craving chicken nuggets thanks to zoshaa and zepp`, and `havent had them for years but` are present.
+- **Public route:** https://bossmugen.github.io/underlords-wiki/characters/mugen/.
+- **Local build limitation:** local `git clone` could not resolve `github.com`; GitHub Actions supplied the successful Astro/build-output/deploy verification.
+- **Family remains open:** Main HQ stays at 14/47 file-level handoffs; accepted A/B remainder remains `unknown_not_certified_not_zero`. This one Cast repair does not close the family. August Reunion remains at its existing 25/27 central handoff disposition with two visual-only holds; accepted A/B remainder is not certified zero.
+- **Other candidates checked, not duplicated:** Tae's dated Wall plaque / `ma bestie tae`, Ansun's poster-child/poster reputation, Noether/HamitteY dessert dispute, Oyasumi/Nelph chronology, Kiro/Moon/Feli scenes, Scar's `want me to exposed?`, and the Mugen/Sye Plutonian peer-language beat already have reader owners on the appropriate surfaces.
+- **Additional anti-starvation review:** `archive-miner/club-only-2021-2026-hourly` checkpoint-first review found no new branch delta; its A/B findings remain locked and retrieval avenues remain saturated. A separate overdue Louvre/AI Art/Athenaeum/Other Games branch was also checkpoint-first reviewed; the current checkpoint says exhausted/no reopen trigger, while the older rabbit-hole handoff still says active. Preserve that stale handoff contradiction; no new assigned-room A/B or public edit. Its `last_consumed_sha` remains null because the full merge-base baseline is incomplete.
+- **Consumption:** no miner SHA advanced in this run. August and Main HQ heads equal their existing consumed SHAs; Club-Only 2021–2026 remains consumed through current HEAD. The Louvre-family branch remains `last_consumed_sha=null`.
+
