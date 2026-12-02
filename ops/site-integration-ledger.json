@@ -12138,9 +12138,9 @@
     ],
     "main_reader_status": "existing_person_first_petty_crimes_story_already_present_no_change",
     "main_reader_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c",
-    "main_live_commit": "54bcc8595bd66fa90cd13153f7b3f6461e8e405c",
-    "main_live_url": "https://7dc8afaf.underlords.pages.dev",
-    "main_live_marker_verified": "previous_run_only_not_rechecked",
+    "main_live_commit": "d9aa58e416c19173a6afec4fe1a596452d98534b",
+    "main_live_url": "https://cb7ce6dc.underlords.pages.dev",
+    "main_live_marker_verified": true,
     "wiki_reader_paths": [
       "src/data/character-biographies-rooks.ts"
     ],
@@ -12171,6 +12171,16 @@
       "Ansun immediately declared `rooks buying pooh`",
       "Mugs went from `why is there pooh` to `aww` in fifteen seconds",
       "Whether she actually bought anything is still a mystery"
-    ]
+    ],
+    "main_production_run": 46954642735,
+    "main_production_job": 143725364678,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "main_live_verified_at": "2026-12-02T19:41:28Z",
+    "main_reader_blob_sha": "42f103ab80f07484a2f42569c4aa1b5f67162808",
+    "main_reader_blob_matches_live": true,
+    "main_built_pages": 306,
+    "main_internal_hrefs": 10563,
+    "main_public_bios": 133,
+    "main_build_deploy_verified": true
   }
 ]
