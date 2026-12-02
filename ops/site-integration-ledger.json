@@ -9642,5 +9642,65 @@
       "src/data/cast-run1626-backroom-bobareii.ts",
       "src/data/dossier-snapshots/bobareii.md"
     ]
+  },
+  {
+    "id": "backroom-pass26-nhou-nhouwu-duck-petty-crimes-run408",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "source_branch": "bossmugen/underlords:archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-26.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-26.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-26.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-26.md"
+    ],
+    "candidate": "Nhou — WALTZ partner prompt / Nhouwu + duck caption / seven Raja-dino hearts",
+    "receipt_ids": [
+      "865393424504717323"
+    ],
+    "attachment_ids": [
+      "865393422348976169"
+    ],
+    "files": [
+      "src/data/character-biographies-nhou.ts",
+      "src/data/dossier-snapshots/nhou.md"
+    ],
+    "publicRoutes": [
+      "/characters/nhou/"
+    ],
+    "reader_commit": "b213afc470d4933bad9f490f9c26bf576a985540",
+    "build_run_id": 46789096156,
+    "build_job_id": 143146652827,
+    "build_result": "success",
+    "pages_status": "success",
+    "pages_url": "https://bossmugen.github.io/underlords-wiki/characters/nhou/",
+    "summary": "The caption was already present in the six-photo sequence. Added the WALTZ partner-prompt context and seven Raja-dino reactions to the existing Cast Petty Crimes line; added a structured dossier claim and backstage antiFanon boundary. The caption leaves duck unidentified. MAIN src/content/people/nhou.md already carries the person-first Petty Crimes scene and its production marker matched the exact live commit. No new Episode, duplicate photo paragraph, visual description, or identity inference.",
+    "pages_run_id": 46789096190,
+    "pages_artifact_id": 15561196444,
+    "pages_artifact_sha256": "sha256:b1db4cd58e3ecbe3a9236471740b21c323b6cb4df41ece90fd68a28777c24aa9",
+    "pages_build_version": "b213afc470d4933bad9f490f9c26bf576a985540",
+    "pages_preview": false,
+    "built_output_path": "characters/nhou/index.html",
+    "built_output_generated": true,
+    "built_output_inspected": true,
+    "build_pages": 671,
+    "internal_references": 27335,
+    "verified_at": "2026-12-02T01:42:00Z",
+    "reader_paths": [
+      "src/data/character-biographies-nhou.ts",
+      "src/data/dossier-snapshots/nhou.md"
+    ],
+    "main_reader_paths": [
+      "src/content/people/nhou.md"
+    ],
+    "main_reader_commit": "8e05ad15227f2b06a05021fbbcf9d35ccca0a6c1",
+    "main_production_run_id": 46789067644,
+    "main_production_job_id": 143146557893,
+    "main_live_marker_verified": true,
+    "remaining_file_handoffs": "57/60 dispositioned; 3 exact-media holds",
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "consumed_sha_advanced": false
   }
 ]
