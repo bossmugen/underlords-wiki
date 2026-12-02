@@ -3,7 +3,7 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const wolfphenixNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   wolfphenix: {
     intro: [
-      "Wolfie is one of the people who makes a shared thing easier to see and easier to use. She can turn a club schedule into a planner people actually follow, turn the whole house into a nineteen-person picture, and remember an old screenshot well enough to go hunting for it six years later. Her messages can be tiny — `Ansun uwu`, `de corpses are aliiive`, `time to draag` — while the work behind them is anything but.",
+      "Wolfie is one of the people who makes a shared thing easier to see and easier to use. She can turn a club schedule into a planner people actually follow, turn the whole house into a nineteen-person picture, and remember an old screenshot well enough to go hunting for it years later. Her messages can be tiny — `Ansun uwu`, `de corpses are aliiive`, `time to draag` — while the work behind them is anything but.",
       "Mugen founded Underlords; Wolf was one of the four Altissa friends who came with her and became part of the founding circle. Her current titles are Caporegime / Secretary, News Editor and Game Officer. The titles fit the practical work she keeps doing, but they do not explain her: she makes the thing, leaves it open to correction, and rarely turns usefulness into a speech."
     ],
     sections: [
@@ -30,7 +30,7 @@ export const wolfphenixNarrativeCharacterBios: Record<string, CharacterNarrative
         title: "She remembers the joke, then goes looking for the screenshot",
         paragraphs: [
           "At the 2026 reunion, Mugen says the bots call them deranged. Wolf immediately remembers an old screenshot that would fit the accusation, then admits she cannot remember where she put it. Seventeen minutes later she is back in separate bursts — `i`, `found`, `iiit` — and presents the old Key/Woohyuk vehicle-escalation conversation as proof that UL has always been UL.",
-          "The little gap between remembering the exhibit and finding it is very Wolfie. She knows the thing exists, vanishes into the screenshot pile, then returns delighted that the six-year-old nonsense is still retrievable. The old conversation becomes useful again because somebody in the present can recognize it and laugh at the same people in it.",
+          "The little gap between remembering the exhibit and finding it is very Wolfie. She knows the thing exists, vanishes into the screenshot pile, then returns delighted that the old nonsense is still retrievable. The old conversation becomes useful again because somebody in the present can recognize it and laugh at the same people in it.",
           "When Whiskey wakes up again, Wolf calls the crowd `de corpses are aliiive` and says `time to draag`. Later Mugen tags Wolf, Gilli and Gabu with `pls babysit halp` before leaving for a meeting. Wolf's answer is `🫡`. No speech about seniority, no ceremony — just an old friend who knows the room and knows when she has been summoned."
         ]
       },
