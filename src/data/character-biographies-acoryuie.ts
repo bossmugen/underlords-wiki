@@ -3,29 +3,27 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const acoryuieNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   acoryuie: {
     intro: [
-      "Acoryuie is a quiet returner. They show up in the Photoshoot rounds, get a warm welcome-back from Mugen, and later remember Jas’s invitation as the bridge into a place where even brief conversations mattered.",
-      "They were not trying to fill every channel. The part they kept was the people."
+      "Acoryuie is a low-volume returner whose story is less about being everywhere than about finding a place that felt right. Two Photoshoot entries put them in the room; Mugen’s June welcome-back shows the room recognized them; their later account of Jas’s invitation explains why even brief exchanges stayed with them.",
+      "They did not need to be the loudest person in a channel for the people there to matter."
     ],
     sections: [
       {
-        period: "2021",
-        title: "Quiet does not mean absent",
+        title: "THE WELCOME BACK WASN’T A RESET",
         paragraphs: [
-          "The same stable account first answered to Cinders, then posted to the Colors and Mafia Photoshoots in April. The entries are small, but they put Acoryuie in the creative side of UL before the June welcome-back.",
-          "When Mugen greeted them with `welcome back bb` and `you know your way uwu`, it landed as recognition, not a grand reintroduction. By January 29, 2022, the account was answering as Juniper and naming Underlords as its club: `Juniper / Underlords / 18`."
+          "The same account first introduced itself as Cinders, then put entries into the Colors and Mafia Photoshoots in April 2021. When Mugen greeted them in June with “welcome back bb” and “you know your way uwu,” it was not a stranger being handed a map. Acoryuie had already been around, and the room had a little memory of them.",
+          "By January 29, 2022, the account answered the Lobby intake as “Juniper / Underlords / 18.” Cinders and Juniper are names attached to the same stable account; the reason for the shift is not the point here. Mugen’s earlier greeting already tells the more useful part: the welcome was recognition, not a reset."
         ]
       },
       {
-        period: "2022",
-        title: "Jas is the bridge",
+        title: "JAS OPENED THE DOOR; THE PEOPLE MADE IT WORTH RETURNING",
         paragraphs: [
-          "Acoryuie later credited Jas with inviting them into UL after they had known each other through an earlier club. They described a brief departure and return, but the part they lingered on was the people they had met along the way.",
-          "They remembered even short conversations as meaningful. That is a specific kind of social presence: not needing to be everywhere, but still keeping track of the people who made a small exchange feel worth having."
+          "In a later retrospective, Acoryuie said Jas invited them into UL after the two had known each other through an earlier club. They had tried other places because they had not found somewhere they fit, and later described a brief departure followed by a return.",
+          "Acoryuie also described themself as not especially talkative or active. In the same telling, they were glad to have met the people there and grateful for the positivity, even when the interactions were brief. That is a quieter kind of attachment: not needing to occupy every room, but remembering who made a small exchange worth keeping."
         ]
       }
     ],
     closing: [
-      "Acoryuie’s UL story is a familiar welcome, a few people worth remembering, and a reason to find the way back."
+      "Acoryuie did not leave behind a loud entrance. They left a couple of Photoshoot entries, a familiar welcome, and a clear explanation of what made a place worth finding again: the people who remembered them, and the conversations they were glad they had."
     ]
   }
 };
