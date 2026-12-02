@@ -37,3 +37,14 @@
 ## Consumption
 
 No BACKROOM or Whiskey consumed SHA advanced. The review was partial and selected; the null merge-base baselines remain incomplete. MAIN's branch-state and BACKROOM inventory records were updated. No miner branch was merged or cherry-picked.
+
+
+## Post-write WIKI build and Pages verification
+
+The initial WIKI state-only commit `7b39caf287690dbfa5699bd2e48e58fefea8a440` passed:
+- **Build Underlords Wiki:** run `46878141785`, build job `143449697083`, SUCCESS.
+- **Deploy Underlords Wiki Preview:** run `46878141678`; Pages artifact build job `143449877186`, deploy job `143450209944`, report job `143450376106`, all SUCCESS.
+- Deployment log confirms `preview: false`, `pages_build_version = 7b39caf287690dbfa5699bd2e48e58fefea8a440`, exact Pages deployment ID `7b39caf287690dbfa5699bd2e48e58fefea8a440`, and live target `https://bossmugen.github.io/underlords-wiki/`.
+- Artifact `15602570850` (`github-pages.zip`, 3,076,965 bytes) uploaded successfully. The run's final report status is SUCCESS.
+
+This addendum records the completed verification for the initial state commit. The following documentation-only commit is separately build/deploy-checked; its final run IDs are retained in the MAIN BACKROOM inventory and the integrator run report.
