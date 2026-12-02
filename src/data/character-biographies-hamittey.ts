@@ -87,7 +87,7 @@ export const hamitteyNarrativeCharacterBios: Record<string, CharacterNarrative> 
         title: "Petty Crimes",
         paragraphs: [
           "Has used the same Peepo exit-door GIF often enough for it to qualify as an emergency evacuation protocol. Has informed the room that other people's profile pictures make Hami uneasy, then returned later to confirm that yes, still uneasy.",
-          "Hates sinigang, chose Ocean over space, chose Water as a favorite element, and then promoted herself into a `water saviour` strongly enough to start believing in somebody on water's behalf. This does not explain the later Kool-Aid ocean. It does make the escalation feel less surprising.",
+          "Hates sinigang, chose Ocean over space, chose Water as a favorite element, and then claimed the `water saviour` title strongly enough to start believing in somebody on water's behalf. This does not explain the later Kool-Aid ocean. It does make the escalation feel less surprising.",
           "Side-eyed the iPhone vote during a 2022 Apple-versus-Samsung poll and later identified a Samsung A71 in a device poll. Dated phone-side allegiance; not a blood oath to Samsung Electronics.",
           "Has reduced an unfortunate food object to `itss a charcoal pancake` and separately argued that **cheese deserves to be pixels next**, with Swiss cheese explicitly included in the prosecution.",
           "Rejected a mug as an acceptable Kool-Aid solution because the actual objective was apparently **diving in the beverage**. When MOON later said `that's not how you make koolaid`, Ham answered **`Watch me`**.",
