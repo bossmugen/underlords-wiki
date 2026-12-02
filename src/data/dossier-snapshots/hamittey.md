@@ -58,11 +58,11 @@ claims:
     sources:
       - label: "Wall · 994781869201707119 / 994782107131969607 / 994782339211202633 / 994782475530272848 / 994782614244294717 / 994782662965342328"
         href: "/channels/wall"
-  - text: "On February 3, 2022 Noether accused HamitteY of hoarding desserts; HamitteY insisted there were none to share, and the two traded 'listen women' / 'Listen man' demands. Noether later posted that strawberry ice cream had been made because Hami had not shared."
+  - text: "On February 3, 2022 Noether accused HamitteY of keeping the desserts. Hami answered that there were none, then wrote `listen women i dont have any desserts`; Noether replied `Listen man  share desserte`, and Hami finished with `if i had i would but i dont`. Noether later posted the caption `I made strawberry ice cream, since you didn't share desserts`; Hami answered with a single `:Cute_Maddoggo:`."
     evidence: "archive-confirmed"
     date: "2022-02-03"
     sources:
-      - label: "Backroom Pass 34 · Wall · 938868331367243806, 938869367184191508, 938869817266548786, 938870689862135849, 938875022259388476"
+      - label: "Backroom Pass 34 · Wall · 938868331367243806, 938868693889347655, 938869367184191508, 938869817266548786, 938870689862135849, 938875022259388476, 938875215293857852"
         href: "/channels/wall"
     note: "Noether's caption is the source for the ice cream; attached photograph uninspected. No claim about how long preparation took."
   - text: "The same Peepo exit-door GIF recurred in HamitteY's Wall posts on December 1, 2021, January 7, 2022 and February 3, 2022."
