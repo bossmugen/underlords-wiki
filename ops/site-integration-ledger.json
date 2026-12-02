@@ -9329,5 +9329,39 @@
     ],
     "notes": "The 14:45 handoff's Feli keyboard-defense, Baby Lyssa ONE SECOND double-Wall, and Torr table-kun material were already reader-covered on both surfaces; no duplicate. The missing Anjou-statue detail is now folded into Feli's MAIN biography and WIKI Cast/dossier, while the existing WIKI Episode remains the structured event owner. MAIN and WIKI use different prose. Moon's stable account ID remains unresolved in this Main HQ people-index, so no Moon profile edit was made; `Moon` is retained only as the Wall speaker label in Feli's story.",
     "main_reader_status": "live_verified"
+  },
+  {
+    "id": "backroom-pass60-bobareii-person-first-cast-narrative-run407",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "source_branch": "bossmugen/underlords:archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-60.md"
+    ],
+    "candidate": "BobaReii — the Moments entry predates the replacement-account return",
+    "receipt_ids": [
+      "895299124923080754",
+      "898155892124581929",
+      "898159542578319390",
+      "898159601067896893"
+    ],
+    "files": [
+      "src/data/character-biographies-run254-backroom-visitors.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "publicRoutes": [
+      "/characters/bobareii/"
+    ],
+    "reader_commit": "af859763fdd9379cfdb75354a2f8a17c55b1e045",
+    "build_run_id": 46784688343,
+    "build_job_id": 143131514666,
+    "build_result": "success",
+    "pages_status": "success",
+    "pages_url": "https://bossmugen.github.io/underlords-wiki/characters/bobareii/",
+    "summary": "MAIN src/content/people/bobareii.md already carries the named NightLife entry and replacement-login return. WIKI already had the dossier snapshot, Cast entry, and shared Moments Submission Side Door Episode; the visible Cast narrative was missing and the route was not guarded as narrative-required. Added a distinct WIKI-only person-first Cast narrative with the Oct 6 entry, Oct 14 return, Anayss's Wb/Role assigned handoff, and a small Petty Crimes line. No new Episode, duplicate dossier/Cast entry, media description, or attribution upgrade. Original account ID and media maker/capturer/featured subjects remain unresolved. Astro build generated 671 pages and passed the built-site audit (671 HTML files, 27,335 internal references); wiki-build and wiki-preview statuses succeeded on the exact reader commit. No deploy-run ID or downloadable artifact was exposed, so no artifact-level HTML inspection is claimed."
   }
 ]
