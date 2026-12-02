@@ -59,7 +59,7 @@ export const nemoNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Petty Crimes",
         paragraphs: [
           "International procurement apparently had exactly one urgent specification. Nemo asks, `if youre in japan ship me a full art body pillow pls`, immediately clarifies `full detail`, and then closes the tender process with `it has to be origami tobiichi from date a live`. No generic anime-fan label can improve on a man issuing cross-border purchasing requirements for one extremely specific body pillow.",
-          "Other charges remain active: `Find nemo` becoming an actual mission joke; rejecting conventional Mafia weapons in favor of fins; Sanrio contraband strong enough that friends already called him Cinnamoroll; and the ancient Sniper paradox in which the person best known for crossing club boundaries also has to be located by his own coworkers."
+          "Other charges remain active: `Find nemo` becoming an actual mission joke; rejecting conventional Mafia weapons in favor of fins; Sanrio contraband strong enough that friends already called him Cinnamoroll; and the ancient Sniper paradox in which the person best known for crossing club boundaries also has to be located by his own coworkers. In November 2022, Gilli discovered Rummy and Kiro had never heard of Kirk Franklin; Daya fired back with `YES NAMO SANG IT`. Nemo gets drafted as the room's musical precedent, and nobody ever supplies the song title."
         ]
       },
       {
