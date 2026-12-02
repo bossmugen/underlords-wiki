@@ -99,7 +99,7 @@ export const photoQuietProfilesNarrative: Record<string, CharacterNarrative> = {
     closing: [
       "Ten is not the person who keeps the room's language tidy. Ten is the person who catches it, bends it into a new joke, and hands it back while everybody is still laughing. The room keeps recognizing Ten, and Ten keeps handing it one more joke to remember."
     ]
-  }
+  },
   yochan9: {
     intro: [
       "YｏＣｈａｎ9's UL story is brief, but the little arc has a shape: an exit that is not written as a final goodbye, then a return that does not need an announcement. Mugen says `for now` when the roster changes and wishes YｏＣｈａｎ9 luck with school; two months later, the SCARY round gets one picture and one `👀`."
