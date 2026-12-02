@@ -9927,5 +9927,73 @@
     "failed_build_run": 46797599844,
     "failed_build_job": 143175444309,
     "failed_reason": "Initial metadata row omitted required files array; corrected in the follow-up commit and revalidated successfully."
+  },
+  {
+    "id": "main-hq-zhenxi-lobby-to-wall-speedrun-run412",
+    "finding": "The Lobby welcome becomes a Wall filing 6m53s later; the room jokes about 'within 6 minutes of entry' and 'New record?'",
+    "source": "archive-miner/main-hq-hourly; archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1645.md; hourly-findings-2026-08-25-1645.md; receipt-delta-2026-08-25-1645.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/zhenxi/",
+      "/episodes/"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/zhenxi.md"
+    ],
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_file": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1645.md",
+    "source_files": [
+      "hourly-findings-2026-08-25-1645.md",
+      "receipt-delta-2026-08-25-1645.md"
+    ],
+    "receipt_ids": [
+      "845549948506472468",
+      "845549982727798814",
+      "845550058569072671",
+      "845550095118106655",
+      "845550152210448414",
+      "845550309941444668",
+      "845550326572646450",
+      "845551682191884339",
+      "845551707634139136",
+      "845551777184612382",
+      "845553640622391316",
+      "845553735748419664"
+    ],
+    "blocked_media_ids": [
+      "845549197867876414",
+      "845549948287189022"
+    ],
+    "main_reader_status": "integrated_verified",
+    "main_reader_path": "src/lib/wall-archive-exhibits.ts",
+    "main_reader_commit": "ad050af40fb7513bd85c89bf9df90715d8e971be",
+    "main_build_run": 46797766450,
+    "main_build_job": 143175991941,
+    "main_live_marker_verified": true,
+    "wiki_reader_status": "already_present_no_change",
+    "wiki_reader_paths": [
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/zhenxi.md"
+    ],
+    "wiki_reader_commit": "48fa4865709f82047ffcdd7debc86d6ce318bdea",
+    "wiki_build_run": 46797845033,
+    "wiki_build_job": 143176251220,
+    "wiki_pages_run": 46797845041,
+    "wiki_pages_deploy_job": 143176459514,
+    "wiki_pages_report_job": 143176574771,
+    "wiki_pages_build_version": "48fa4865709f82047ffcdd7debc86d6ce318bdea",
+    "wiki_pages_preview": false,
+    "wiki_artifact_id": 15565055918,
+    "wiki_artifact_sha256": "sha256:f53a5e279ab185f2c6a21f39db80207e0c648da32f3fa1d2a72273eac8483e51",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "characters/zhenxi/index.html",
+      "episodes/index.html"
+    ],
+    "notes": "WIKI already contained the structured Episode and dossier in production; no WIKI reader prose was changed or mirrored. The MAIN Wall exhibit is the complementary reader form. Production artifact 15565055918 confirms the scene in both built paths. The charge remains unknown; the six-minute phrase is Ansun's room characterization, not a stopwatch result; no stable person identity or preloaded-evidence claim is inferred. The two visual attachments remain uninspected."
   }
 ]

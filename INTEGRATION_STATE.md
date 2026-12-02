@@ -4696,3 +4696,16 @@ State recorded: 2026-12-01T13:49:16.745Z
 ### Run412 metadata correction
 
 The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c5205916f34309` failed the `audit:site` check because its new row omitted the required `files` array. The row was corrected in `48fa4865709f82047ffcdd7debc86d6ce318bdea` with the three WIKI reader paths. Revalidation succeeded: build `46797845033` / job `143176251220`; Pages `46797845041` / deploy job `143176459514` / report job `143176574771`, `preview=false`. Artifact `15565055918`, SHA-256 `f53a5e279ab185f2c6a21f39db80207e0c648da32f3fa1d2a72273eac8483e51`; its Candy HTML still contains the new WINTER narrative and Petty Crimes text.
+
+
+
+## Run412 — Main HQ: Zhēnxī Lobby-to-Wall speedrun (cross-surface audit)
+
+- **Source:** `archive-miner/main-hq-hourly` @ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; `site-candidates-2026-08-25-1645.md`, `hourly-findings-2026-08-25-1645.md`, and `receipt-delta-2026-08-25-1645.md`.
+- **WIKI reader was already complete:** the structured Episode is in `src/data/integrator-episodes.ts` and the dossier is in `src/data/dossier-snapshots/zhenxi.md`. No WIKI reader edit or duplicated prose was made.
+- **WIKI production verification:** build run `46797845033` (job `143176251220`) and Pages run `46797845041` (deploy job `143176459514`, report job `143176574771`); `preview=false`, Pages build version `48fa4865709f82047ffcdd7debc86d6ce318bdea`. Artifact `15565055918` (SHA-256 `f53a5e279ab185f2c6a21f39db80207e0c648da32f3fa1d2a72273eac8483e51`) was inspected: `characters/zhenxi/index.html` and `episodes/index.html` both contain the scene.
+- **MAIN complementary reader:** the text-only Wall exhibit was added to `src/lib/wall-archive-exhibits.ts` at reader commit `ad050af40fb7513bd85c89bf9df90715d8e971be`; build run `46797766450`, job `143175991941`, success; Cloudflare production marker matched the exact commit.
+- **Cross-surface decision:** MAIN owns the Wall exhibit with channel-specific receipts; WIKI retains the structured Episode/dossier. No identical prose was mirrored.
+- **Source boundaries:** charge unresolved; no stable person identity created from the display name; the preloaded-evidence image `845549197867876414` and Bouncer card `845549948287189022` remain uninspected. No image description or preloaded-evidence claim is made.
+- **Backlog:** Main HQ remains `14/47` file-level handoffs; accepted A/B remainder remains unknown / not certified / not zero. August remains `25/27` central vs `26/27` branch-note. No miner consumed SHA advanced.
+- **Concurrent WIKI metadata repair:** commit `6b119c101df61c9932c6b20378c5205916f34309` failed the ledger audit because a row lacked required `files`; commit `48fa4865709f82047ffcdd7debc86d6ce318bdea` supplied the field and the build/Pages deployment above succeeded. This did not change the Zhēnxī reader content.
