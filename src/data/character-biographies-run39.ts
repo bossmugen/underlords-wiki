@@ -137,7 +137,7 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
   hamittey: {
     intro: [
       "HamitteY / Wichita was in the house long before the Wall started selling the name by the pound. `Wichita` is Hami's Dragon Raja IGN, and that name already belongs to UL's earliest-member layer. By February, Hami can identify ShiyaX as `the auuuuu guy`: one recurring noise is enough to point the room toward the person it means.",
-      "Hami's name becomes a communal food-processing project. Anayss, Sycee, Snow, and Noether keep revising the label—Unsugar, Salty, CHEAP, then back again. Hami often answers the packaging with cat emotes; when Noether files a dessert complaint, Hami switches to full sentences and returns the same mock-command energy. The room keeps renaming Hami, and Hami keeps answering back."
+      "Hami's name becomes a communal food-processing project. Anayss, Sycee, Snow, and Noether keep revising the label—Unsugar, Salty, CHEAP, then back again—while Hami answers with cat emotes and lets the room keep packaging the name. The joke is not that the label swallows Hami; Hami stays in the conversation while everybody else tries to set the price."
     ],
     sections: [
       {
@@ -165,12 +165,11 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-        period: "February–July 2022",
-        title: "Noether and Hami keep the Wall supplied",
+        period: "July 2022",
+        title: "Noether and Hami become a renewable Wall commodity",
         paragraphs: [
-          "February had already given the pair a second register. Noether accused Hami of keeping all the desserts; Hami answered `i dont have no desserts`, then came back with `listen women i dont have any desserts`. Noether flipped it to `Listen man  share desserte`, and Hami held the line with `if i had i would but i dont`. Noether later posted the caption `I made strawberry ice cream, since you didn't share desserts`; Hami closed with one `:Cute_Maddoggo:`. The exchange moves through accusation, mock order, counterargument, and a wordless finish. Noether raises the charge, Hami answers the exact wording, and the final emote lets the whole case collapse without either of them having to announce the joke.",
-          "By July, Anayss tags Noether and HamitteY together with `ty for so much material`. Sota adds `Hammi's burning kids!`; Noether answers `hamcito onfire` and pleads `Im innocent , hamcito dont believe in me`, while Eos takes the joke into Spanish. The Wall has found a reliable pair: one ridiculous charge is enough to get Noether prosecuting and the rest of the room joining in.",
-          "Hami can be the product, the defendant, or the person answering the charge; Noether is happy to invent the case and occasionally make the dessert herself. The Wall gets another scene, but the two keep handing the joke back and forth."
+          "By July Anayss tags Noether and HamitteY together and thanks the pair for `so much material`. Ansun immediately adds another absurd Hami line and Noether keeps the exchange moving. The exact surrounding images stay attribution-fenced, but the peer recognition is explicit: this recurring interaction has become dependable Wall fuel.",
+          "By then the room expects Noether/Hami interaction to produce evidence. One of UL's earliest members has somehow become a renewable commodity, available in unsugar, salty, cheap, dessert-dispute, and emergency-exit editions."
         ]
       }
     ],

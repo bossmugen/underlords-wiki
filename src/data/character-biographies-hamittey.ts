@@ -18,7 +18,7 @@ export const hamitteyNarrativeCharacterBios: Record<string, CharacterNarrative> 
       {
         title: "The emergency exit is part of the performance",
         paragraphs: [
-          "HamitteY has a favorite defense once the room starts pointing back: the same Peepo exit-door GIF, deployed on separated Wall dates like a reusable stage direction. One appearance follows an Anayss filing that drags Hami into the caption. Another arrives seconds after Noether has made Hami the center of a deeply unserious food-related allegation. Cartoon Hami exits. Actual Hami remains very much in circulation.",
+          "On February 3, 2022, Noether accused Hami of keeping all the desserts. Hami answered `i dont have no desserts`, then came back with `listen women i dont have any desserts`; Noether returned `Listen man  share desserte`, and Hami held the line with `if i had i would but i dont`. Noether later posted the caption `I made strawberry ice cream, since you didn't share desserts`; Hami answered with one `:Cute_Maddoggo:`. The whole case moves from accusation to mock command to a cat emote. Hami can argue when the charge is short enough to fit in a message; when the explanation gets longer, the Peepo exit door is waiting.",
           "That repetition makes the GIF less an escape than a signature. Hami does not go silent, stop filing, or retreat from the room after using it. Hami keeps coming back. The joke is that everybody has watched the defendant flee the jurisdiction through a tiny animated door and the jurisdiction continues anyway."
         ]
       },
