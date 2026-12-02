@@ -146,7 +146,7 @@ export const plateletCharacterBios = {
       "Anthos's reassurance is one scene, not a closeness ranking.",
       "Animal sounds and emotes are communication, not literal identity."
     ]
-  }
+  },
 
   cele: {
     dek: "Permanent Platelet whose file gets better the moment the archive stops describing her through somebody else's joke and starts watching her own receipt-defense system collapse from `UR DONE` into keyboard smash and screaming cats.",
