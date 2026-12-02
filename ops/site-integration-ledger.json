@@ -1659,7 +1659,53 @@
     "wiki_built_output_paths": [
       "characters/han/index.html",
       "episodes/han-photoshoot-one-more-2021/index.html"
-    ]
+    ],
+    "last_live_reverification": {
+      "checked_at": "2026-12-02T19:16:30.333Z",
+      "run": "Run460",
+      "source_branch": "archive-miner-photo-submissions-2021",
+      "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+      "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md#Han's one-month retirement remains a clean tiny arc",
+      "receipt_ids": [
+        "878749916485283891",
+        "910066620104310825",
+        "917785205962600458"
+      ],
+      "main_live_commit": "0d098ca4096ad956965b10accf558c3a99c2633f",
+      "main_production_run": 46937127137,
+      "main_production_job": 143661569223,
+      "main_live_marker_matched": true,
+      "main_reader_blob_sha": "90cc053cf79427011e8131f247b4a33cc93b8276",
+      "main_reader_blob_matches_live_commit": true,
+      "main_built_output_path": "people/han/index.html",
+      "main_built_page_count": 306,
+      "main_built_internal_href_count": 10563,
+      "wiki_reader_commit": "a5b4f5ce864e9f45b74e285974c1d24a002fa3fa",
+      "wiki_build_run": 46939052569,
+      "wiki_build_job": 143668329594,
+      "wiki_pages_run": 46939052431,
+      "wiki_pages_deploy_job": 143668802304,
+      "wiki_pages_report_job": 143669896995,
+      "wiki_pages_build_version": "a5b4f5ce864e9f45b74e285974c1d24a002fa3fa",
+      "wiki_pages_preview": false,
+      "wiki_artifact_id": 15639985429,
+      "wiki_artifact_sha256": "sha256:968267f2983da501f9b3da302d96c90a004b9d9e64e5f57337a6ad818e0414db",
+      "wiki_built_output_verified": true,
+      "wiki_built_output_paths": [
+        "characters/han/index.html",
+        "episodes/han-photoshoot-one-more-2021/index.html"
+      ],
+      "wiki_built_output_contains": [
+        "probably gonna be the last submission for me",
+        "still have something left hehe",
+        "Petty Crimes",
+        "UL Media Director"
+      ],
+      "wiki_built_output_page_count": 670,
+      "classification": "current_live_artifact_revalidation_of_already_integrated_candidate",
+      "reader_paths_changed": false
+    },
+    "reverifiedAt": "2026-12-02T19:16:30.333Z"
   },
   {
     "id": "photo-syv-scary-caption-main-copy-repair-run228",
