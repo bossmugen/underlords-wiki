@@ -5437,3 +5437,10 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - Exact Pages `pages_build_version` is `58a05835d16d0def42e6b9429b995de6140fb368`; artifact `15636353445`, SHA-256 `129114ffe5778c96311581d530cc3e59610bda22b79cc3cc3e1a2418f322962a`.
 - Downloaded and inspected the deployed artifact. It contains `characters/hamittey/index.html`, `characters/lexi/index.html`, `characters/laila/index.html`, and `characters/miihi/index.html`; all expected 00:10 cohort text is present. The artifact contains 670 HTML files.
 - This is an integration-state/report-only commit; no WIKI reader path changed. The Photo aggregate remains `pending_publication`; source blockers and remaining candidate accounting are unchanged.
+
+### Run454 corrected-report deployment verification — 2026-12-02T17:45:01Z
+
+- The corrected Run454 report commit `385a20905214ee7da6bba30fbdef51749a643b0a` passed Build `46934387057` and Pages deploy `46934387071`; build, deploy, and report jobs all succeeded. Deploy job `143652010672` used `preview=false`; report job `143652091051` set the `wiki-preview` status to success.
+- Exact Pages build version: `385a20905214ee7da6bba30fbdef51749a643b0a`. Artifact `15637013648`, SHA-256 `56e52dd10d90fa66101250c2ca68c1ab4d809c221f8575c21b969f9f7cadb848`.
+- Re-extracted the deployed artifact and checked all four routes: HamitteY contains Wichita / Underlords / Flowers; LEXI contains Okaa-san / LoliParadise / S8 and the later returns; Laila contains the 1.637-second welcome and returns; Miihi contains the Lobby welcome and returns. **670 HTML files**.
+- The corrected HamitteY receipt is `819966871330750494`; the earlier typo is absent. No reader source path changed; Photo publication debt remains open exactly as recorded above.
