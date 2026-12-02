@@ -34,7 +34,7 @@ export function applyRun1626BackroomBobaReii(
     relationships: [
       {
         name: "Anthos",
-        note: "Anthos posted the public Moments entry labeled for BobaReii; the route by which the image reached Anthos remains unknown.",
+        note: "Anthos put BobaReii's name on the NightLife Moments roll call.",
         href: "/characters/anthos",
       },
       {
