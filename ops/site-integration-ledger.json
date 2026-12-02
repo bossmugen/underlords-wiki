@@ -10709,17 +10709,17 @@
       "src/data/character-biographies-ricochet.ts",
       "src/data/dossier-snapshots/ricochet.md",
       "src/data/integrator-episodes.ts",
-      "src/data/cast-run1594-core-ricochet.ts",
-      "src/data/character-page-data.ts",
       "src/data/cast-run1581-rich.ts",
+      "src/data/cast-run1594-core-ricochet.ts",
       "src/data/cast.ts",
-      "src/data/character-biographies-rich.ts"
+      "src/data/character-biographies-rich.ts",
+      "src/data/character-page-data.ts"
     ],
     "publicRoutes": [
       "/characters/ricochet/",
       "/characters/mugen/",
-      "/episodes/fight-club-to-ricochet-couch-2020-2022/",
-      "/characters/rich/"
+      "/characters/rich/",
+      "/episodes/fight-club-to-ricochet-couch-2020-2022/"
     ],
     "main_reader_paths_checked": [
       "src/content/people/ricochet.md"
@@ -10727,11 +10727,11 @@
     "main_reader_paths_changed": [],
     "main_reader_status": "already_reader_covered",
     "source_candidate_disposition": "reader_gap_found_WIKI_Cast_relationship_story_and_episode_cast",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "clearance": "PUBLIC",
     "remainingBackroomFileHandoffs": 3,
     "distinctAcceptedABRemainderStatus": "unknown_not_certified_not_zero",
-    "notes": "MAIN already has the couch callback and Mugen's response in src/content/people/ricochet.md. WIKI now folds the care beat into Ricochet's person-first narrative, records it in the structured dossier, and adds Mugen to the existing Fight Club Episode cast. The Rich / DragonRich biography no longer claims Fight Club as Rich's couch; the erroneous Rich alias and earlier Run1581 Ricochet/Rich bridge are corrected under the user-confirmed identity split. The exact media from the separate Stalker submission remains with the Photo Submissions owner and is not used here. No technical room-rename date or channel-ID continuity is asserted.",
+    "notes": "MAIN already has the couch callback and Mugen's response in src/content/people/ricochet.md; its current blob matches live commit 40c47aee58fc06b5eea59cdbcc99413d628132fc. WIKI now folds the care beat into Ricochet's person-first Cast narrative, records it in the structured dossier, and adds Mugen to the existing Fight Club Episode cast. The Rich / DragonRich biography no longer claims Fight Club as Rich's couch; the stale Run1581 Rich=Ricochet bridge and displayed Rich alias are corrected under the user-confirmed identity split. The final artifact was inspected for Ricochet, Rich, Mugen, and the Fight Club Episode. The exact media from the separate Stalker submission remains with the Photo Submissions owner and is not used here. No technical room-rename date or channel-ID continuity is asserted.",
     "wiki_reader_paths_changed": [
       "src/data/character-biographies-ricochet.ts",
       "src/data/dossier-snapshots/ricochet.md",
@@ -10741,6 +10741,62 @@
       "src/data/cast-run1581-rich.ts",
       "src/data/cast.ts",
       "src/data/character-biographies-rich.ts"
-    ]
+    ],
+    "source": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-03.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md"
+    ],
+    "receipts": [
+      "696926320357277777",
+      "696926349499039764",
+      "697342774764372028",
+      "699798390858448969",
+      "707408767339331645",
+      "756650337028276244",
+      "756650372411687056",
+      "756650632152088629",
+      "1059017270162108416"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/ricochet.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_verified",
+    "mainReaderCommit": "40c47aee58fc06b5eea59cdbcc99413d628132fc",
+    "mainProductionRun": 46825318493,
+    "mainProductionJob": 143268825076,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker; current Ricochet page blob matches the live commit",
+    "wikiReaderCommit": "2b7420d49884e2f50834956188be119826a40422",
+    "wikiBuildRun": 46827197194,
+    "wikiBuildJob": 143275060612,
+    "wikiPagesRun": 46827197131,
+    "wikiPagesBuildJob": 143275060561,
+    "wikiPagesDeployJob": 143275349017,
+    "wikiPagesReportJob": 143275473629,
+    "wikiPagesBuildVersion": "2b7420d49884e2f50834956188be119826a40422",
+    "wikiPagesArtifactId": 15577879834,
+    "wikiPagesArtifactSha256": "sha256:1246cd935a3f15ec13d13dc7fa1df174ec7806ced4d681b0673b8837d1cd376e",
+    "wikiPagesPreview": false,
+    "wikiPagesUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltPages": 670,
+    "wikiInternalReferences": 27297,
+    "wikiVerifiedRoutes": [
+      "/characters/ricochet/",
+      "/characters/rich/",
+      "/characters/mugen/",
+      "/episodes/fight-club-to-ricochet-couch-2020-2022/"
+    ],
+    "wikiBuiltOutputContains": [
+      "Ricochet Cast narrative contains the Fight Club couch / Mugen quieting / ramen-butt scene",
+      "Ricochet dossier includes the 2022-12-31 → 2023-01-01 couch-care claim",
+      "Mugen appears in the Fight Club Episode cast and receives the episode link",
+      "Rich biography no longer attributes Fight Club couch to Rich",
+      "Ricochet no longer lists Rich / DragonRich as an alias"
+    ],
+    "verifiedAt": "2026-12-02T06:47:00Z"
   }
 ]
