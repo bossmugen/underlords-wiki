@@ -100,4 +100,27 @@ export const photoQuietProfilesNarrative: Record<string, CharacterNarrative> = {
       "Ten is not the person who keeps the room's language tidy. Ten is the person who catches it, bends it into a new joke, and hands it back while everybody is still laughing. The room keeps recognizing Ten, and Ten keeps handing it one more joke to remember."
     ]
   }
+  yochan9: {
+    intro: [
+      "YｏＣｈａｎ9's UL story is brief, but the little arc has a shape: an exit that is not written as a final goodbye, then a return that does not need an announcement. Mugen says `for now` when the roster changes and wishes YｏＣｈａｎ9 luck with school; two months later, the SCARY round gets one picture and one `👀`."
+    ],
+    sections: [
+      {
+        title: "THE DOOR STAYED OPEN",
+        paragraphs: [
+          "In August 2021, Mugen marks YｏＣｈａｎ9 inactive and says the kick is `for now`; the next line is `Good luck with school! Hope to see you someday again`. The roster change still happens, but the wording leaves a way back. It reads less like a verdict than a hand on the door while real life takes the wheel.",
+          "On October 19, YｏＣｈａｎ9 turns up for SCARY with a picture and the entire caption `👀`. Gabu's prompt asks for something dark and ominous; the room answers with eleven GhostDance reactions. The return is as low-ceremony as the exit: one post, one emoji, and everybody else supplying the haunting."
+        ]
+      },
+      {
+        title: "Petty Crimes",
+        paragraphs: [
+          "One-emoji horror marketing: `👀` was the entire caption. Eleven GhostDance reactions supplied the special effects."
+        ]
+      }
+    ],
+    closing: [
+      "YｏＣｈａｎ9 does not need a big speech to make an appearance stick. Mugen leaves the door open; YｏＣｈａｎ9 walks back in and points at the dark."
+    ]
+  },
 };

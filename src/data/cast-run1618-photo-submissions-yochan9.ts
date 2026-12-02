@@ -18,7 +18,7 @@ export function applyRun1618PhotoSubmissionsYochan9(
     billing: "guest",
     role: "Photo Submissions entrant",
     era: "2021",
-    logline: "Gabu opened SCARY with a dark, ominous prompt and a lighting warning; YｏＣｈａｎ9 answered with one photo and one tiny caption: 👀. The room supplied eleven GhostDance reactions.",
+    logline: "Mugen leaves the door open when YｏＣｈａｎ9 goes inactive; the later SCARY return needs one picture, one 👀, and eleven GhostDance reactions.",
     tags: ["Photo Submissions", "SCARY", "2021", "One-emoji caption"],
     stableDiscordIds: ["835022648157143090"],
     claims: [
