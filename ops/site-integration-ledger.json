@@ -11213,7 +11213,10 @@
       "Go for this is strip club",
       ":bunpoledance:"
     ],
-    "note": "MAIN biography already had the text-only exchange and WIKI dossier already had the structured claim. Cast now shows Gabu's self-reversal, Rich's venue ruling and her later emote. No actual nudity or VC performance is inferred. Gilli's earlier attachment 884557954601349120 remains uninspected and unrelated."
+    "note": "MAIN biography already had the text-only exchange and WIKI dossier already had the structured claim. Cast now shows Gabu's self-reversal, Rich's venue ruling and her later emote. No actual nudity or VC performance is inferred. Gilli's earlier attachment 884557954601349120 remains uninspected and unrelated.",
+    "files": [
+      "src/data/character-biographies-narrative.ts"
+    ]
   },
   {
     "status": "integrated_verified",
@@ -11295,6 +11298,9 @@
       "fourth visible time",
       "The paperwork keeps introducing somebody the room already recognizes"
     ],
-    "note": "MAIN biography and WIKI dossier already carried the April 2023 event. Cast now folds it into the existing front-door/return pattern. The reason for reprocessing and Noether's first doorway remain unresolved; the historical age field was not republished."
+    "note": "MAIN biography and WIKI dossier already carried the April 2023 event. Cast now folds it into the existing front-door/return pattern. The reason for reprocessing and Noether's first doorway remain unresolved; the historical age field was not republished.",
+    "files": [
+      "src/data/character-biographies-noether.ts"
+    ]
   }
 ]
