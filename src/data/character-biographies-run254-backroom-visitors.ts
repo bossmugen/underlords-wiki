@@ -60,7 +60,7 @@ export const backroomVisitorNarratives: Record<string, CharacterNarrative> = {
 
   bobareii: {
     intro: [
-      "BobaReii's name reached the Photoshoot room before the Discord login that survives in the Lobby. On October 6, Anthos posted `Moments submissions: BobaReii`; eight days later, BobaReii arrived on a replacement account and explained that the old one had died. Anayss answered `Wb` and finished the Lobby handoff.",
+      "BobaReii's name reached the Photoshoot room before the replacement account showed up in Lobby. On October 6, Anthos posted `Moments submissions: BobaReii`; eight days later, BobaReii arrived on a replacement account and explained that the old one had died. Anayss answered `Wb` and finished the Lobby handoff.",
       "It is a small relay, but a revealing one: Anthos had already carried the name into the event, and Anayss recognized it at the door. The account was new. The welcome was not."
     ],
     sections: [
@@ -68,7 +68,7 @@ export const backroomVisitorNarratives: Record<string, CharacterNarrative> = {
         period: "October 6, 2021",
         title: "The name is already in Photoshoot",
         paragraphs: [
-          "Anthos posts `Moments submissions: BobaReii` in the public Photoshoot room during NightLife. BobaReii is already part of the event's visible roll call before the replacement login appears in Lobby."
+          "Anthos posts `Moments submissions: BobaReii` in the public Photoshoot room during NightLife. BobaReii's name is already on the NightLife list before the replacement account appears in Lobby."
         ]
       },
       {
