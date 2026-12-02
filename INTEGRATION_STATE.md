@@ -5337,3 +5337,14 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - The MAIN site made the only reader correction: src/pages/lore/spelling-crimes.astro now treats the August spelling Kahoot as a separate quiz and links to /history/2021 and this Episode. MAIN Cloudflare commit 6c7a9a9b5f7681c65e57ed5fbf93b88760dff3c2 passed workflow 46918676296 / job 143593701459; exact live marker matched.
 - Pass53/55/56 Officers Only content remains withheld, including Chubi/Chuutan officer-room/Petty Crimes material and the officer-room visibility incident. No private room contents or access-control details were published.
 - BACKROOM remains open: 57/60 file-level handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown_not_certified_not_zero. No miner consumed SHA advanced. WIKI main after this metadata update is a metadata-only descendant of the verified Pages build.
+
+
+## Run449 — 2026-12-02T15:38:49Z — Main HQ: Mia / Mimi identity repair
+
+- **Source family:** `archive-miner/main-hq-hourly`, intake `archive-intake/main-hq-2022-2026-tail-20260819/`; candidate `site-candidates-2026-08-25-1852-addendum.md`; receipts `1094649591879712910` (Mimi / Opalite Honey post) and `1094815586002939954` (Momo reply).
+- **Hard identity reconciliation:** Mia is stable account `439628808545632256` (Maho / Miaka / `.miaxxx` / `m x`). Mimi is stable account `783389804079349800` (Opalite Honey / `༯`). The Apr. 7/9 twin exchange is Mimi + Momo, not Mia + Momo.
+- **WIKI reader changes:** rewrote `src/data/character-biographies-mia.ts` as a person-first Cast biography; removed Mimi's aliases, the Apr. 7/9 twin exchange, and the misattributed 2024 Opalite Honey welcome from Mia. Updated `src/data/character-biographies-000-run336-mia.ts` so the typo/embarrassment catch-all is named **Petty Crimes**. WIKI Momo Cast and dossier already place the twin bit with Mimi; no duplicate edits there.
+- **Main comparison:** `src/content/people/mia.md` and `src/content/people/momo.md` already carry the correct split. Main backstage `MIA_PEOPLE_CATALOG.md` and `MOMO_PEOPLE_CATALOG.md` were corrected; the miner-branch `people-index.md` remains untouched and is superseded by `CANON_LOCKS.md`.
+- **Verification:** reader commit `6ffa9dbbc62d7216b6471aaf5a170986f1015922`; Build run `46920428476` = success; Pages run `46920428484` = success; `wiki-preview` status target green. Public URL: `https://bossmugen.github.io/underlords-wiki/characters/mia/`. Direct HTML fetch was unavailable in this runtime; deployment verification is the successful Pages workflow/status target.
+- **August Run 28:** Momo Anansa / Fire Legacy prehistory is already present in Main Momo, WIKI Momo Cast, and WIKI Momo dossier; duplicate/corroboration only, no new paragraph or Episode.
+- **Backlog remains open:** Main HQ has `14/47` file-level handoffs remaining; accepted A/B remainder is not certified zero. No family-wide consumed/exhausted claim.

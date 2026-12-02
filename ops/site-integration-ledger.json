@@ -11524,5 +11524,27 @@
     "wiki_built_output_sha256": "38cdac0fce8b0c79881c1ea06cccd125607651cead2456328495abad0fffa296",
     "verifiedAt": "2026-12-02T15:48:00Z",
     "note": "No WIKI reader change; the existing Episode is verified in the current Pages artifact. The MAIN spelling-crimes page now links to this Episode and explicitly distinguishes the August spelling quiz from February's Speeling Bee. No duplicate episode or unsupported winner ordering/result was added."
+  },
+  {
+    "id": "main-hq-mia-mimi-cast-identity-correction-run449",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_candidate": "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-25-1852-addendum.md",
+    "finding_ids": [
+      "1094649591879712910",
+      "1094815586002939954"
+    ],
+    "reader_paths": [
+      "src/data/character-biographies-mia.ts",
+      "src/data/character-biographies-000-run336-mia.ts"
+    ],
+    "wiki_paths": [
+      "/characters/mia/"
+    ],
+    "status": "INTEGRATED",
+    "commit": "6ffa9dbbc62d7216b6471aaf5a170986f1015922",
+    "build_run_id": 46920428476,
+    "deploy_run_id": 46920428484,
+    "verified_at": "2026-12-02T15:38:49Z",
+    "notes": "Mia (stable account 439628808545632256) is distinct from Mimi / Opalite Honey / ༯ (stable account 783389804079349800). The Apr 7/9 twin exchange belongs to Mimi and Momo, not Mia. WIKI Cast narrative rewritten person-first; Mimi aliases and twin scene removed from Mia. Main Mia/Momo reader pages and WIKI Momo Cast/dossier were already correct. GitHub Actions Build and Pages deployment succeeded; external HTML fetch was unavailable, so live verification is via the successful Pages run and green wiki-preview status target."
   }
 ]
