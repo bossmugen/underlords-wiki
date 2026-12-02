@@ -46,7 +46,7 @@ BobaReii's name made it into the Photoshoot room before the Discord account that
 
 ## Relationships
 
-**Anthos:** Carried the named submission into the public Photoshoot room. The route by which the image reached Anthos is unknown.
+**Anthos:** Put BobaReii's name on the NightLife Moments roll call.
 
 **Anayss:** Recognized the return and handled the replacement account's access without fuss.
 
