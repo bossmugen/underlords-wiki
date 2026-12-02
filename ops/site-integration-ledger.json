@@ -9164,6 +9164,9 @@
     "remainingFileHandoffs": "14/47",
     "acceptedABRemainder": "unknown_not_certified_not_zero",
     "candidateHold": "The preceding conversation that triggered the craving is not recovered. Publish only Mugen's exact craving and follow-up; do not assign an unverified cause to Zoshaa or Zepp.",
-    "notes": "WIKI-only Cast narrative completeness repair. MAIN already carried the person-first scene; its current blob matches the exact live MAIN production commit. The WIKI dossier already held the structured claim, but the active Cast narrative omitted it. Added a short Petty Crimes section to the existing Mugen Cast biography. No new Episode, no duplicate dossier, no media description, and no recurring food motif."
+    "notes": "WIKI-only Cast narrative completeness repair. MAIN already carried the person-first scene; its current blob matches the exact live MAIN production commit. The WIKI dossier already held the structured claim, but the active Cast narrative omitted it. Added a short Petty Crimes section to the existing Mugen Cast biography. No new Episode, no duplicate dossier, no media description, and no recurring food motif.",
+    "files": [
+      "src/data/character-biographies-mugen.ts"
+    ]
   }
 ]
