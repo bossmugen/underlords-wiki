@@ -5,7 +5,7 @@ aliases:
 pronouns: "he/him"
 roles:
   - "Sniper"
-summary: "Kaede is a current Sniper whose surviving UL record begins with a self-identifying 2021 Lobby post, continues through a recognized return in 2023, and becomes much more personal when WolfPhenix includes him in the anniversary portrait and he explains what that inclusion meant to him."
+summary: "Kaede is a current Sniper who notices who makes a place feel like home. He remembers the people behind the game and studies the work behind their kindness."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -102,29 +102,29 @@ tags:
   - "family"
   - "wolfphenix"
 ---
-
 # Kaede
 
-Kaede is a Sniper who remembers the people behind the game. His most recognizable habit is taking other people's care seriously: thanking Daya for what the group brings out in him, telling Yelik that their friendship lives outside Raja too, and noticing the work Wolfie puts into making everyone feel included. The jokes still land. He is, after all, a man who eventually decided he could be proud of belonging to a stripper club.
+Kaede is a Sniper who remembers the people behind the game. He takes other people's care seriously: thanking Daya for what the group brings out in him, telling Yelik that their friendship lives outside Raja too, and noticing the work Wolfie puts into making everyone feel included. The jokes still land. He is, after all, a man who eventually decided he could be proud to belong to a stripper club.
 
 ## The name Ren remembered
 
-Kaede's December 2021 Lobby message identifies him as **FuentesKaede**, S16 Jormungandr, Reaper and Illusionist, UnderLords. Mugen handles the practical welcome: role assigned, club rules, Discord Tour, Biodata. That message sits inside a pooled deleted-account export, so the identification applies to the message, not to every post under the account.
+Kaede's December 2021 Lobby introduction gives the room his in-game name and details: **FuentesKaede**, S16 Jormungandr, Reaper and Illusionist, UnderLords. Mugen handles the practical welcome: role assigned, club rules, Discord Tour, Biodata.
 
-When the same in-game identity comes through Lobby again in January 2023 on another Discord account, Ren recognizes him before the form can do much work: **`kaede linda eres tuuuu?`** Then comes **`bienvenida de regreso kaede linda`**. Her Spanish welcome is not a new membership ceremony. It is what it sounds like: somebody recognizing somebody she is happy to see.
+When the same in-game identity comes through Lobby again in January 2023, Ren recognizes him before the form can do much work: **"kaede linda eres tuuuu?"** Then comes **"bienvenida de regreso kaede linda"**. Her Spanish welcome sounds exactly like what it is: somebody recognizing somebody she is happy to see.
 
 ## The friends who made the game bigger
 
-At Christmas 2022, Kaede tells Daya that UL's affection makes him want to become a better person. He tells Yelik she is one of his best friendships **inside and outside the game**. It is an unusually direct way of saying that the relationship does not end at the login screen.
+At Christmas 2022, Kaede tells Daya that UL's affection makes him want to become a better person. He tells Yelik she is one of his best friendships **inside and outside the game**. It is an unusually direct way of saying the relationship does not end at the login screen.
 
-His gratitude toward WolfPhenix has an even longer history. In September 2020 he thanked her for helping make a place where friends became family; in January 2021 he said he was relieved and happy to have her there. In April 2021 he noticed how much attention she gave moderators and the server. He was still tagging her in the November 2025 anniversary celebrations. Those gestures make his reaction to her 2023 illustration less of a surprise.
+His gratitude toward WolfPhenix has an even longer history. In September 2020 he thanked her for helping make a place where friends became family; in January 2021 he said he was relieved and happy to have her there. In April 2021 he noticed how much attention she gave moderators and the server. He was still tagging her in the November 2025 anniversary celebrations. Those gestures make his reaction to her 2023 illustration feel like part of a longer conversation.
 
 ## A place in Wolfie's picture
 
-WolfPhenix's March 2023 anniversary illustration included nineteen UL people, Kaede among them. He studied the alley, LEDs, graffiti, tiny names, faces and poses. Then he explained the part that actually mattered: seeing himself with everyone else made him feel relieved, happy and loved. He thanked Wolf for putting him there.
+WolfPhenix's March 2023 anniversary illustration included nineteen UL people, Kaede among them. He studied the alley, LEDs, graffiti, floor names, faces and poses. Then he explained the part that mattered most: seeing himself with everyone else made him feel relieved, happy and loved. He thanked Wolf for putting him there.
 
 Wolf answered with her own gratitude and a wish for more ridiculous memories together. Kaede, having already been extremely sincere, wondered aloud why UL was a stripper club and concluded that he was proud to be one if these were his people.
 
 ## Petty Crimes
 
-Kaede can turn an art review into a love letter to the entire cast. He notices tiny visual details, remembers kindness years later, and ultimately embraces the stripper-club branding when it means standing with his people.
+Kaede can turn an art review into a love letter to the entire cast. He notices tiny visual details, remembers kindness years later, and can end a sincere thank-you by asking why the family is a strip club.
+
