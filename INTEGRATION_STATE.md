@@ -4963,3 +4963,16 @@ Full miner census: 138 repository refs / 30 miner refs (26 slash-style, 4 hyphen
 - The central BACKROOM inventory remains **57/60 file-level handoffs dispositioned; 3 exact-media handoffs remain** (Cen NightLife/SCARY, Celeana trigger, Tae roach-casualty screenshot). This is not a candidate count; accepted A/B remainder stays `unknown_not_certified_not_zero`. Separate holds remain: Pass36 IMG_8410, Pass40 Rich dead-account images, Pass41 Mugen/Tofu images, unavailable raw `6 war room.zip`, and Pass53/55/56 Officers Only material. No uninspected pixels or restricted material were published.
 - Anti-starvation branch `archive-miner/louvre-ai-art-athenaeum-other-games-hourly` was rechecked checkpoint-first at `4028088205d34ac1bfcc24e1c474e340fa5a5836`. The current checkpoint/saturation audit says exhausted at the current source boundary; no new bytes or retrieval route. The stale ACTIVE rabbit-hole line is superseded by the newer checkpoint.
 - Neither BACKROOM nor Louvre consumed SHA advanced; both remain `null` because the one-time merge-base baseline is not complete. No other consumed SHA advanced.
+
+
+## Run421 follow-up — MAIN exact live-marker refresh
+
+The earlier Run421 note named the preceding MAIN live commit `46c0c41c2f84eec3eb235004ad00ecfe83196994`. A later successful production run superseded it before the Run421 closeout. The authoritative current MAIN production reader is:
+
+- Commit `a3ee6d19cc3227945ae4ddae15a8bf9ea9d342af`, Cloudflare run **46818820953**, job **143247104917** — **SUCCESS**, exact live marker matched.
+- Astro emitted **306 pages**; the built-output audit verified **307 HTML files**, **10,559 internal hrefs**, **133 substantive public person Markdown bodies**, **14 public doors**, and **133 integration-ledger entries**.
+- Production deployment URL: https://1f7a5789.underlords.pages.dev (canonical root https://underlords.pages.dev/).
+- MAIN master before the final Run421 metadata refresh was `ac48ee4c46bdd5b042593d5b2474a65a96940dc3`; the current descendant `974a4433f9bf4eaa4d0f9eed49806e13d5a9f8cc` is four commits ahead of `a3ee6d1`, with only `archive-intake/INTEGRATOR_BRANCH_STATE.json` and the Run421 integration-report file changed. No public paths changed.
+- The ten Photo/anti-starvation reader blobs were rechecked at `a3ee6d1` against current MAIN master; all ten match exactly. No MAIN reader publication or redeploy was needed for Run421.
+
+This correction supersedes only the older MAIN live-marker reference in the Run421 audit; it does not alter the Photo Submissions disposition, branch consumption, or the concurrent BACKROOM integration note above.
