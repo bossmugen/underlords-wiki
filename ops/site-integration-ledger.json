@@ -6078,8 +6078,8 @@
   },
   {
     "id": "photo-gilli-beach-example-cast-fold-run329",
-    "finding": "Gilli's June 1 BEACH example-to-opening handoff now appears in the visible person-first Cast story, alongside the later shared Example Photos rhythm with Ren. MAIN already had the fuller biography scene; the existing WIKI BEACH Episode and dossier were retained.",
-    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Beach gets a mood board in five minutes flat — CORRECTED; #Ren quietly becomes one of the people keeping the visual brief alive; #Gilli and Ren overlap on Aug. 1 instead of one person owning the job",
+    "finding": "Anayss's June 1 Beach example post followed by her June 5 own entry now appears in the active Cast story as the same practical streak that keeps events moving; Gilli's opening, the existing Beach Episode and dossier remain the structured event record.",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md#Beach gets a mood board in five minutes flat — CORRECTED; #Ren quietly becomes one of the people keeping the visual brief alive; #Gilli and Ren overlap on Aug. 1 instead of one person owning the job; companion person candidate: archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-0545-anayss.md",
     "source_receipt_ids": [
       "849378136923832320",
       "849378339021520957",
@@ -6101,15 +6101,17 @@
       "2021-08-15 — Gilli posts Example Photos (876518547826819121); Ren follows (876519248116219915); Gilli opens POPSTAR the next morning (876863548733681695)"
     ],
     "status": "integrated_verified",
-    "integratedDate": "2026-12-01",
+    "integratedDate": "2026-12-02",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/gilli/",
       "/episodes/beach-example-photos-five-minute-launch-2021/",
-      "/episodes/gilli-ren-august-example-photos-2021/"
+      "/episodes/gilli-ren-august-example-photos-2021/",
+      "/characters/anayss/"
     ],
     "files": [
-      "src/data/character-biographies-gilli.ts"
+      "src/data/character-biographies-gilli.ts",
+      "src/data/character-biographies-run39.ts"
     ],
     "main_reader_status": "existing_main_bio_verified_no_change",
     "main_reader_path": "src/content/people/gilli.md",
@@ -6122,26 +6124,52 @@
     "main_deployment_preview_url": "https://554c49a1.underlords.pages.dev",
     "wiki_reader_status": "integrated_verified",
     "wiki_reader_paths_changed": [
-      "src/data/character-biographies-gilli.ts"
+      "src/data/character-biographies-gilli.ts",
+      "src/data/character-biographies-run39.ts"
     ],
-    "wiki_reader_commit": "04ee44bf0c45bce48be6ec46f5978d68ead9bf5b",
-    "wiki_build_run": 46580611890,
-    "wiki_build_job": 142413912298,
-    "wiki_pages_run": 46580611784,
-    "wiki_pages_deploy_job": 142414190177,
-    "wiki_pages_report_job": 142414289040,
-    "wiki_pages_build_version": "04ee44bf0c45bce48be6ec46f5978d68ead9bf5b",
-    "wiki_pages_artifact_id": 15454756384,
-    "wiki_pages_artifact_digest": "sha256:4d6cb74e7d833889c7dce83a656495558bbb10c855b527c600a2a0678f3dfb35",
+    "wiki_reader_commit": "68226fd1a806fe1d37de00438f474cf735e137eb",
+    "wiki_build_run": 46899274435,
+    "wiki_build_job": 143524068546,
+    "wiki_pages_run": 46899274723,
+    "wiki_pages_deploy_job": 143524382694,
+    "wiki_pages_report_job": 143524546438,
+    "wiki_pages_build_version": "68226fd1a806fe1d37de00438f474cf735e137eb",
+    "wiki_pages_artifact_id": 15615227921,
+    "wiki_pages_artifact_digest": "sha256:89692b83e663c3a7c8d5d916c5dfe33c9fd537f5fc0ffee3de3fc7459b5668b7",
     "wiki_pages_preview": false,
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "episode_routes": [
       "/episodes/beach-example-photos-five-minute-launch-2021/",
       "/episodes/gilli-ren-august-example-photos-2021/"
     ],
-    "verifiedAt": "2026-12-01T05:08:30Z",
+    "verifiedAt": "2026-12-02T14:13:33Z",
     "wiki_live_verification": "success_exact_pages_build_version_and_built_artifact_content",
-    "notes": "WIKI-only visible Cast narrative repair. MAIN src/content/people/gilli.md already carried the BEACH launch and August shared-example scenes. The structured WIKI dossier and existing Episodes were retained; no duplicate Episode or identical MAIN prose was added. The WIKI build passed with 666 pages; UL site audit passed with two warnings; built-site audit passed with 666 HTML files and 27,028 internal references. The deployed artifact's characters/gilli/index.html contains the new June/Anayss/August passages, and the existing BEACH Episode route contains its known receipt IDs. No image description or MADE BY/CAPTURED BY/FEATURING credit was inferred."
+    "notes": "WIKI-only visible Cast narrative repair. MAIN src/content/people/gilli.md already carried the BEACH launch and August shared-example scenes. The structured WIKI dossier and existing Episodes were retained; no duplicate Episode or identical MAIN prose was added. The WIKI build passed with 666 pages; UL site audit passed with two warnings; built-site audit passed with 666 HTML files and 27,028 internal references. The deployed artifact's characters/gilli/index.html contains the new June/Anayss/August passages, and the existing BEACH Episode route contains its known receipt IDs. No image description or MADE BY/CAPTURED BY/FEATURING credit was inferred. Run443: the Anayss source candidate was previously treated as covered because MAIN biography, WIKI dossier and Beach Episode existed, but the active WIKI Cast narrative lacked the helper→entrant behavior. Folded into the existing Anayss section; no duplicate Episode, no identical MAIN prose, and no MADE BY/CAPTURED BY/FEATURING attribution. Current Pages artifact contains the new paragraph at characters/anayss/index.html.",
+    "source_candidate_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-0545-anayss.md"
+    ],
+    "wiki_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "wiki_final_state_commit": "93cbd7d12d3f43ce496ecc04af1355d9155ce205",
+    "wiki_final_state_build_run": 46899928173,
+    "wiki_final_state_build_job": 143526403006,
+    "wiki_final_state_pages_run": 46899928200,
+    "wiki_final_state_pages_deploy_job": 143526785306,
+    "wiki_final_state_pages_report_job": 143527021800,
+    "wiki_final_state_pages_build_version": "93cbd7d12d3f43ce496ecc04af1355d9155ce205",
+    "wiki_final_state_pages_artifact_id": 15615791359,
+    "wiki_final_state_pages_artifact_digest": "sha256:af1998b2e8abc7d0a38d91e9c0c20b22a14f361a38530ef260df1122030f0682",
+    "wiki_final_state_pages_preview": false,
+    "wiki_final_state_html_path": "characters/anayss/index.html",
+    "wiki_final_state_html_sha256": "9407a9fa4b063f9d5bfcffb08c7c423016a5ad9dc3de20c88922cf4317531098",
+    "wiki_final_state_verification": "success_exact_pages_build_version_and_built_artifact_content",
+    "main_additional_reader_paths": [
+      "src/content/people/anayss.md"
+    ],
+    "main_additional_reader_blob_sha": "434b1e97df0620409b3d821f29cf0206da49e3df",
+    "main_additional_reader_live_commit": "f9a2870949c038b89f18e7b1cafd6d6797a468ed",
+    "main_additional_reader_workflow_run": 46899966465,
+    "main_additional_reader_workflow_job": 143526537577,
+    "main_additional_reader_live_verification": "success_exact_live_marker"
   },
   {
     "id": "photo-waltz-entrant-counterpart-cross-round-run331",
