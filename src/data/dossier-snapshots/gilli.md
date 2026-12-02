@@ -45,6 +45,13 @@ claims:
     sources:
       - label: "Main HQ · site-candidates-2026-08-26-1345.md · receipt 839317723020656690"
     note: "The burial line is a joke, not an actual threat. It adds a specific Gilli-authored mutation to the existing hydration pattern; the exact day is not asserted here."
+  - text: "In June–July 2021, Gilli made Rashta the punishment for not drinking water: `If you don't drink water you love Rashta`. Anthos answered `that is crossing a line`; Gilli kept the threat alive as `Rashta is your best friend` and `RASHTA WILL BE IN YOUR DREAMS!!`. By September, Ansun could open the reminder with `YOU THOUGHT IT WAS GILLI BUT ITS ME ANSUN!!!`, treating Gilli's voice as the recognizable house default."
+    evidence: "archive-confirmed"
+    date: "2021-06-28 – 2021-09-12"
+    sources:
+      - label: "Backroom Pass 05 · Announcements · 859190571481300992 / 859191285823176777 / 863132466789220363 / 863888744805040138 / 886692241685487627"
+        href: "/channels/announcements"
+    note: "Rashta's source/franchise remains unidentified; the punishment hierarchy is a running joke, not a literal threat or a statement about real-world relationships."
   - text: "On April 22, 2021, Gilli directly used the Drink Water / Eat Food Reminder ping: `D R I N K  W A T E R :water:`."
     evidence: "archive-confirmed"
     date: "2021-04-22"
