@@ -4,6 +4,7 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 import { grimleeNarrativeCharacterBios } from "./character-biographies-grimlee";
 import { doraNarrativeCharacterBios } from "./character-biographies-dora";
 import { ansunNarrativeCharacterBios } from "./character-biographies-ansun";
+import { wolfphenixNarrativeCharacterBios } from "./character-biographies-wolfphenix";
 import { hishiroNarrativeCharacterBios } from "./character-biographies-hishiro";
 import { confidentKittenNarrativeCharacterBios } from "./character-biographies-confident-kitten";
 import { photoLenaTamikaNarrative } from "./character-biographies-photo-submissions-lena-tamika";
@@ -33,6 +34,7 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...grimleeNarrativeCharacterBios,
   ...doraNarrativeCharacterBios,
   ...ansunNarrativeCharacterBios,
+  ...wolfphenixNarrativeCharacterBios,
   ...hishiroNarrativeCharacterBios,
   ...confidentKittenNarrativeCharacterBios,
   ...photoLenaTamikaNarrative,
@@ -125,7 +127,7 @@ const richRequired = new Set([
 ]);
 
 const narrativeRequired = new Set([
-  "acoryuie", "sye", "syv", "tae", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
+  "acoryuie", "sye", "syv", "wolfphenix", "tae", "gilli", "oyasumi", "snow", "anthos", "ansun", "daya", "ren", "ephxs", "reiinnaa",
   "hyaluna", "ritha", "suzimasu", "shiki", "yumi", "key", "nelph", "kaede", "hishiro", "eos", "crystalia", "miihi", "qin-mu",
   "bobareii", "candy", "ricochet",
   "dean", "gabu", "hamittey", "laila", "grimlee", "dora", "confident-kitten-50951", "yochan9", "kuroaren", "lena", "tamika", "shimoko", "lilly", "ten", "valantina", "bishopthaguru", "mariamoon", "cele", "amexistir",
