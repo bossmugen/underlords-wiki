@@ -4808,3 +4808,27 @@ The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c52
 ### Consumption
 - BACKROOM `last_consumed_sha` remains null because the one-time merge-base baseline is not certified complete. No consumed SHA advanced; no miner branch was merged or cherry-picked.
 - Anti-starvation review: `archive-miner/all-characters-hr-20260828` checkpoint, Run109 site candidates and exhaustion ledger rechecked. 100/100 canonical non-Mugen quarries are exhausted at the current source boundary; manifest 90 vs checkpoint/exhaustion 100 discrepancy remains unresolved, and the 1,209-commit merge-base compare is still capped at 300 changed paths. Null cursor / review_overdue remain; its publication family stays with its separate owner.
+
+
+---
+
+# WIKI integration — Run419 August Reunion / Wolf receipt hunt — 2026-12-02
+
+### Source and reconciliation
+- Assigned miner branch: `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; `last_consumed_sha` already equalled this HEAD, so no miner cursor advanced.
+- Candidate: `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run11-site-candidates.md#WolfPhenix — I FOUND IIIT`; supporting files `hourly-2026-08-26-run11-findings.md` and `hourly-2026-08-26-run11-receipts.md`. Indexed Wall parent message: `1536936223891922995`. The screenshot contains the 7:54-to-8:11 retrieval sequence; its internal lines have no separate Discord message IDs.
+- MAIN `src/content/people/wolfphenix.md` already contains the full person-first retrieval scene. The active WIKI Cast narrative at `/characters/wolfphenix` and the dossier snapshot also already contain it; no duplicate Cast paragraph was added.
+- The existing structured Episode `key-woohyuk-vehicle-escalation-2021` was the remaining reader gap: `src/data/integrator-episodes.ts` now includes Mugen's August 11 2026 “bots call us deranged” prompt, Wolf's forgotten screenshot, the seventeen-minute hunt, and her `i / found / iiit` return. This is the event/reference use, not copied Cast prose. No image description, original screenshot-capture credit, or exact 2021 day/channel claim was added.
+
+### Build and production verification
+- Final WIKI reader head: `78f7ab0f3a1552482566ca38d9651fbd31bd1dd2`; Episode content change commit: `1d4908ce94a1ee1639b5cc865ded52766675442b`. A lower-priority alternate Cast-module edit was reverted after artifact inspection showed the active Cast narrative already contained the scene; final reader diff is only `src/data/integrator-episodes.ts`.
+- Astro build run `46813756154`, job `143230155940`: SUCCESS. `npm run build` runs Astro plus `audit:site` and `audit:built`.
+- GitHub Pages run `46813756138`: build job `143230156156`, deploy job `143230369838`, report job `143230478573`: SUCCESS. Artifact `15570989248` was extracted; the built Episode page contains the new logline. Pages status targets the production URL `https://bossmugen.github.io/underlords-wiki/`.
+- MAIN production remains live at `1585789224ea6d8dd14bfb085ffff7c2ed22621f`, Cloudflare run `46808015265` / job `143210821376`: SUCCESS with exact live-marker match. `src/content/people/wolfphenix.md` is unchanged between that production commit and current master; no MAIN reader deployment was needed.
+
+### Backlog, census and consumption
+- Full miner census: 30 matching refs (26 `archive-miner/*`, 4 `archive-miner-*`), 0 new, 0 advanced, 0 missing. Nine refs remain review-overdue, eleven are delegated, nine are recovery-reviewed-current, one is source-blocked; six null-consumed cursors remain.
+- August Reunion central inventory remains **25/27 file-level handoffs**; its miner checkpoint still says **26/27**. Preserve the discrepancy; this candidate-level repair does not close the family.
+- Main HQ remains **14/47** in the central inventory; the previous WIKI snapshot says **15/47**. Preserve the discrepancy. Namo's trigger/parent, Mia/Momo's Apr. 9 parent, and Anayss's uninspected reunion images remain held; no file-level closure claimed.
+- Anti-starvation review: Club-Only 2021–2026 and Club-Only 2020 checkpoints/site-candidate handoffs rechecked at their already-consumed heads; their remaining candidate families stay with their separate owner. `archive-miner/whiskey-longitudinal-hourly` checkpoint, findings, receipts, rabbit holes, open questions, people/motifs, site candidates and manifest reviewed; its one-time merge-base baseline remains incomplete (436-commit / 300-path cap and additional intake path), so its null cursor stays null and status remains review-overdue.
+- No miner `last_consumed_sha` advanced. The only reader change this run is the WIKI Episode detail above; no miner branch was merged or cherry-picked.
