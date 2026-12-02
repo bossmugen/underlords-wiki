@@ -10105,5 +10105,81 @@
       "episodes/index.html"
     ],
     "notes": "WIKI already contained the structured Episode and dossier in production; no WIKI reader prose was changed or mirrored. The MAIN Wall exhibit is the complementary reader form. Production artifact 15565055918 confirms the scene in both built paths. The charge remains unknown; the six-minute phrase is Ansun's room characterization, not a stopwatch result; no stable person identity or preloaded-evidence claim is inferred. The two visual attachments remain uninspected."
+  },
+  {
+    "id": "backroom-pass1-roach-taxonomy-cross-surface-verification-run413",
+    "family": "BACKROOM",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-02",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Roach / Roachy / Roachable",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md"
+    ],
+    "source_receipt_ids": [
+      "799355381540192266",
+      "874104057244033024",
+      "874106117586812938",
+      "874839397281968138",
+      "874839536767750224",
+      "874839632334954547",
+      "890757214166483025"
+    ],
+    "clearance": "PUBLIC",
+    "finding": "The Reaper/roach metaphor becomes Gilli's rival-club taxonomy, then Anayss's usable shorthand for high active headcount. WIKI's canonical owners are the Running Gag and Episode indexes.",
+    "publicRoutes": [
+      "/gags/",
+      "/episodes/roach-roachy-roachable-war-room-2021/"
+    ],
+    "main_reader_paths": [
+      "src/content/people/gilli.md"
+    ],
+    "main_reader_status": "already_reader_covered_live",
+    "main_live_commit": "5dee8c84de7141d121667062000b26f5ac8f1c7e",
+    "main_production_run_id": 46800570462,
+    "main_production_job_id": 143185649250,
+    "main_live_marker_verified": true,
+    "wiki_existing_reader_paths": [
+      "src/data/integrator-gags.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "wiki_reader_paths_changed": [],
+    "wiki_reader_commit": "c321f3ae585a53ccd2cd405cba20be2bc56f6a7f",
+    "wiki_build_run_id": 46800667956,
+    "wiki_build_job_id": 143185978328,
+    "wiki_build_status": "success",
+    "wiki_build_pages": 670,
+    "wiki_build_internal_references": 27296,
+    "wiki_pages_run_id": 46800667986,
+    "wiki_pages_deploy_job_id": 143186149049,
+    "wiki_pages_report_job_id": 143186257417,
+    "wiki_pages_build_version": "c321f3ae585a53ccd2cd405cba20be2bc56f6a7f",
+    "wiki_pages_artifact_id": 15565538170,
+    "wiki_pages_artifact_sha256": "sha256:c27cd927969716bc84afb80965b641ff35ed1664651ab4239add6158a1bfe776",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_paths": [
+      "gags/index.html",
+      "characters/gilli/index.html"
+    ],
+    "wiki_built_output_contains": [
+      "Roach / Roachy / Roachable",
+      "The Roaches Started Bench-Pressing 220."
+    ],
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/gags/",
+    "verified_at": "2026-12-02T03:18:49.832Z",
+    "files": [
+      "src/data/integrator-gags.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "reader_paths": [
+      "src/data/integrator-gags.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "notes": "No WIKI reader edit was needed. The current production Gags page contains the full Roach / Roachy / Roachable genealogy and the Gilli Cast page links the structured Episode. MAIN already has the person-first Gilli passage. No duplicate Cast paragraph or Episode was added. January 14 remains earliest surviving reviewed use, not a proven origin. This does not close BACKROOM; three exact-media holds and the uncertified A/B remainder remain."
   }
 ]

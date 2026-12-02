@@ -4723,3 +4723,15 @@ The first WIKI integration-ledger metadata commit `6b119c101df61c9932c6b20378c52
 - Holds: 795646309440815114, 835940038549569627, 872535327926009928, 835598011547516950, 850373606083919892, 897041554089332737, 907472763281887304; event-channel visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits remain unresolved.
 - Anti-starvation: Whiskey mixed-corpus bridge handoff partially reviewed (no checkpoint; manifest first), missing 2022 H2 split disk and 436-ahead/300-file compare cap; separate owner, null cursor retained. Club-Only 2021–2026 and 2020 checkpoints re-read at consumed heads; no delta.
 - Consumption: Photo remains consumed through d45d441feca0110e9495f49b13df9666982bb45c; Whiskey remains null; Club-Only 2021–2026 / 2020 remain consumed through e45fb11c9239e236231bb65645dfd0285bc0078b / ed66714f8d2c18f23bbb2b951bf305f0fa913f21. No SHA advanced.
+
+
+## Run413-BACKROOM — 2026-12-02 — Gilli roach taxonomy verification
+
+- **Source:** `archive-miner/backroom-deals-2026-08-24` @ `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `site-candidates.md#Roach / Roachy / Roachable`, reconciled with root `checkpoint.md`, `findings.md`, and `receipts.md`.
+- **Receipts:** `799355381540192266`, `874104057244033024`, `874106117586812938`, `874839397281968138`, `874839536767750224`, `874839632334954547`, `890757214166483025`.
+- **MAIN:** `src/content/people/gilli.md` already carries the person-first Roach Taxonomist passage. Current blob matches live production commit `5dee8c84de7141d121667062000b26f5ac8f1c7e`; Cloudflare run **46800570462** / job **143185649250** succeeded and the exact live marker matched (306 pages, 10,554 internal hrefs).
+- **WIKI:** the structured Running Gag already exists in `src/data/integrator-gags.ts`; the Episode already exists in `src/data/integrator-episodes.ts`. Current production commit `c321f3ae585a53ccd2cd405cba20be2bc56f6a7f`; build **46800667956** / job **143185978328** succeeded (670 pages, 27,296 internal references); Pages **46800667986** / deploy job **143186149049** / report job **143186257417** succeeded with `preview=false`. Artifact **15565538170** was extracted and inspected; `gags/index.html` contains the full taxonomy and `characters/gilli/index.html` links the Episode.
+- **Surface choice:** no new WIKI Cast paragraph or Episode. MAIN keeps the rich person-first biography; WIKI keeps the structured Running Gag and Episode. This closes a stale pending-verification item only; it does not close BACKROOM.
+- **Anti-starvation review:** `archive-miner/all-characters-hr-20260828` @ `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`; Run109 checkpoint-first review found no new public candidate. Preserve the unresolved manifest 90 vs checkpoint/exhaustion 100 conflict.
+- **BACKROOM remainder:** 57/60 file-level handoffs dispositioned; 3 exact-media holds; accepted A/B remainder `unknown_not_certified_not_zero`. Pass53/55/56 Officers Only material remains withheld; raw `6 war room.zip` remains unavailable.
+- **Consumption:** no miner `last_consumed_sha` advanced; both reviewed null cursors remain unconsumed pending complete merge-base review.
