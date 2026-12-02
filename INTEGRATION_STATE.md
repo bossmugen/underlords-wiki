@@ -5485,3 +5485,8 @@ The Ren change noted above is the assigned Main HQ publication-debt repair, not 
 - MAIN reader repair is distinct: `src/content/people/snow.md` folds the same maintenance into Snow's character story. No identical prose mirrored; no new WIKI Episode.
 - Source handoff: `site-candidates.md` Pass 2 + `findings.md` + `receipts-pass-02.md`; receipts `757993679255240704`, `757993679792111766`, `772903199639601152`, `837109365457682432`, `952194192162033685`, `1064690346036035695`, `1355719467455479971`.
 - BACKROOM remains open: 57/60 file-level handoffs dispositioned, three exact-media holds, accepted A/B remainder `unknown_not_certified_not_zero`; `last_consumed_sha` remains null. No family closure from this one repair.
+
+
+### Run457 metadata validation follow-up — 2026-12-02T18:20:04.675Z
+
+The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` records the existing BACKROOM Snow scheduled-event Episode and the distinct MAIN biography fold. No WIKI reader source changed. The preceding production artifact `15637615927` (Pages version `12aba902956af5927362d18396672cf128a42858`, `preview=false`) was extracted and both Snow/Episode HTML routes were inspected. This follow-up is a metadata-only validation trigger; do not count it as a second reader change.
