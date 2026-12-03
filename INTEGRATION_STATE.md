@@ -5842,3 +5842,15 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Photo Submissions branch consumed SHA unchanged. Family remains open; accepted A/B remainder unknown / not certified / not zero.
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly at blob `20fa13993ab326831d3131dc2049263a3b90692c`; eleven previously locked A/B findings and RH-001–010 remain with the separate owner. No raw archive re-mining or consumed-SHA advance.
 - Prefix census reconfirmed 30 branch names (26 slash-style, 4 hyphen-style); branch search did not expose current per-ref SHAs, so the exact-SHA census values were not overwritten or guessed.
+
+
+## Run485 — 2026-12-03 — August Reunion / Tae search-crash Episode
+
+- Assigned intake read directly from `archive-miner/aug-2026-living-ensemble-hourly`: root `checkpoint.md`, cumulative `site-candidates.md`, and Run16 findings. Candidate #6, Tae's archive-search crash, is a distinct scene from the already-integrated person-level MAIN biography.
+- Exact source: August 11, 2026 Wall message `1536935166122008636`, image `image-87f2a55865b5ca89.png`. Tae asks whether she left an impression; Mugen reports that searching `tae` crashed; Tae repeats the search and says it crashed her PC. Cause remains unknown; no technical attribution is made.
+- WIKI-only reader repair: added Episode `tae-search-crash` to `src/data/wiki.ts` (commit `8f6385eff9a09462e3e12f805de91a58bee3935e`). MAIN already contains the scene in `src/content/people/tae.md`; no duplicate biography text.
+- GitHub Actions lookup for the exact reader commit returned no workflow runs. Build, Pages deployment, and live production verification are **pending**. Candidate remains `pending_verification`, not integrated.
+- Other August candidates checked: Snow OLD MAN chronology already appears in MAIN `src/content/people/snow.md`; Key/Woohyuk escalation already appears in MAIN Key and Woohyuk biographies; Tae's scene already appears in MAIN. The MariaMoon identity candidate remains deliberately non-entity pending identity/public-name resolution. No duplicate copy was added.
+- Main HQ checkpoint/site-candidates were read directly on `archive-miner/main-hq-hourly`. The Gabu Health Mafia item remains receipt-pending (exact message IDs / complete speaker chain absent); Mugen/Sye Plutonian remains exact-receipt-ID pending. The quarry's own exhaustion declaration and reopen triggers remain in force; no dry-search loop was restarted.
+- No miner branch was merged. No `last_consumed_sha` advanced. August accepted A/B remainder remains unknown/not certified/not zero. Main HQ family remains closed at current source boundary unless a listed reopen trigger appears.
+- Census: branch-prefix search reconfirmed 30 matching miner names (26 slash-style, 4 hyphen-style). Search returned names only, not SHAs; prior exact-SHA values were preserved and no fresh per-branch HEAD claim is made.
