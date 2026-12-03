@@ -6152,3 +6152,10 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Publication split: WIKI-only Cast repair because MAIN already told the scene in its person-first biography. The August Run27 candidate trio was cross-checked: Persephone, SaraBunny, and Seth already have MAIN person pages and WIKI dossier records; no duplicate text added. August Run28 Momo prehistory is already represented in MAIN and WIKI; no duplicate.
 - Census limitation: branch-name search returned 30 matching miner refs (26 slash-style, 4 hyphen-style) and pagination was exhausted. The connector search result exposed names only, not branch HEAD SHAs, so this run did not falsely refresh `last_seen_sha` or claim a SHA-complete census. Existing recorded HEADs were used for the selected intake review. No miner `last_consumed_sha` advanced.
 - Main HQ inventory remains 14/47 handoffs; August remains 25/27 central vs 26/27 branch-note. Family-wide accepted A/B remainder remains unknown / not certified / not zero. No family closure.
+
+
+### Verification follow-up — Anayss Cast repair, 2026-12-03
+
+- Build Underlords Wiki run `47219016157`, run number 6053, job `144655985103`: **SUCCESS**. Astro build step and final job completed successfully.
+- Deploy Underlords Wiki Preview run `47219016126`, run number 6046: build and deploy jobs were **CANCELLED**; report job was still running at last check. This is not a production Pages deployment and does not satisfy publication verification.
+- Reader commit `e224bbb73d40b77399307661243818c6f8317790` remains **pending_verification**. No candidate closure and no miner consumption cursor advance. Required next check: a successful non-preview Pages deployment for this exact commit or a descendant, then inspect the deployed `characters/anayss/index.html` artifact for the new map paragraph.
