@@ -6126,3 +6126,8 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Additional anti-starvation review: Photo Submissions checkpoint and cumulative site-candidates re-read; exhausted at current archive boundary, no new delta. The 2 aggregate handoffs and item-specific missing-parent/binary/attribution dependencies remain assigned to its separate owner.
 - WIKI reader paths changed: none. No new build/deploy was triggered. Current WIKI main before this metadata update was `1171192183acd6c0354b9a69a92d5b4de60902d4`, already verified by Build `47208284649` and Pages `47208284566` (deploy `144618781675`, report `144618958552`, exact Pages build version matched). MAIN's latest reader commit remains the previously verified `fb081348f43bb5c053039ba55f62b74b39ea327a`; later master commits are metadata-only.
 - August file handoff discrepancy remains 25/27 vs 26/27; Main HQ remains 14/47 vs 15/47. These are not accepted-candidate totals. Accepted A/B remainder remains unknown / not certified / not zero. Both assigned families remain open and `review_overdue`; no miner consumed SHA advanced.
+
+
+### Run1641 verification addendum
+
+- The Run1641 WIKI state commit `88d25fffaa74c3b51bb1f7470bf0409fb79a836f` triggered Preview workflow `47209459213`; build job `144622627993`, Pages deploy job `144622999646`, and preview-status report job `144623179789` all completed **SUCCESS**. This was the repository's preview workflow, not a new production reader deployment. No WIKI reader source changed.
