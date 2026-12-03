@@ -5763,3 +5763,10 @@ The WIKI workflow `47044245687` is the preview workflow. Its build, Pages deploy
 - Club-Only 2021–2026 checkpoint was re-read directly at its recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain with the separate owner. No raw archive re-mining; no consumed SHA advanced.
 - The 30-name branch census found 26 slash-style and 4 hyphen-style miner refs, with no new/missing names. Per-ref SHA refresh was unavailable through the connector, so MAIN state explicitly records the census as incomplete and retains existing last_seen SHAs. Do not infer that no branch advanced.
 - BACKROOM remains open; last_consumed_sha remains null. Three Pass60 Moments images remain uninspected and attribution-limited; raw War Room 2022–2023 remains blocked by unavailable `6 war room.zip` backing bytes.
+
+
+## Run479 audit correction — no new Cast reader publication
+
+The initial Pass59 Nelphie WIKI repair attempt targeted the wrong dossier key. The deployed preview artifact route is `/characters/nelph/`, not `/characters/nelphie/`. Inspecting `characters/nelph/index.html` showed that the active Cast page already contains the Dec. 2020 self-ID, July 2021 second-Kahoot win, and the later event-callout material. The new module was therefore unused and was removed; the resolver import/override was also removed. Cleanup commits: `a31b8a9ead45c088bcd0fe59cf1860ea03b75bd4` and `3804e796514a35895282fc2ad6dcb719f82c240f`. The cleanup build `47050875945` was still running at the final check; preview run `47050875933` was pending. No new WIKI reader change is claimed. Pass59 is marked duplicate/already-covered, not newly integrated.
+
+Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and WIKI `src/data/dossier-snapshots/ephxs.md`; Pass61 Panda/Eos and Candy are already covered. No safe text candidate among Pass59–61 remained missing on the inspected public surfaces. BACKROOM stays open and its consumed SHA remains null.
