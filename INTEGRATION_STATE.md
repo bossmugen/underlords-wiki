@@ -5982,3 +5982,17 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Candidate status: reader build and Pages preview deployment verified; independent live-page scrape remains unavailable. No miner consumed SHA advanced.
 
 - Exact candidate file fetched directly from the miner branch: `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`, blob `c249a31561fffb025d32d45df6c26b60b9048373`. It owns entry/status chronology; the earlier `site-candidate-2026-08-25-0645-early-repeat-cohort.md` remains the recurrence owner. No cohort count was republished as new.
+
+
+---
+
+# WIKI integration — 2026-12-03 Run490 — BACKROOM Pass59 Kahoot structured Episode
+
+- Full exact branch census: 138 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); new/missing 0; advanced 0. Exact heads refreshed from GitHub branches API pages 1–2 and persisted to MAIN branch state. No miner branch merged.
+- Primary branch: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read `checkpoint.md` first, then `site-candidates-pass-61.md`, `site-candidates-pass-60.md`, and `site-candidates-pass-59.md` directly on the miner branch. No raw archive re-mining.
+- Pass61 Panda/Eos and Candy candidates were already represented; no duplicate. Pass60 Moments Submission Side Door / Ephxs / Reiinnaa / BobaReii remain for further full candidate reconciliation; no identity/relationship inference or duplicate person pages created.
+- Pass59 Kahoot event already exists on MAIN at `src/content/records-events.json` as `events/kahoot`, with receipts 850534904475418655, 851168710680379422, 864921845160214528, 865313236172537866, 873628678809088010, 873686056938123284, 874033999436189746. Added a distinct structured WIKI Episode to `src/data/wiki.ts` (not copied prose): `kahoot-know-your-clowns-2021`. It preserves the unexplained four-winner expansion and keeps spelling-Kahoot distinct from Speeling Bee.
+- WIKI reader commit: `2fed9fe93075f08dbdbaae4805e2d356d07af46e`. Pages workflow run `47116039479` was in progress at last poll; build/deploy not yet verified. Candidate remains pending verification.
+- Anti-starvation: read `archive-miner/all-characters-hr-20260828` checkpoint directly; it declares 100/100 canonical non-Mugen character quarries exhausted at current archive boundary. No new publication warranted in this checkpoint-only bounded review; null baseline remains pending.
+- BACKROOM remains review_overdue and open. `last_consumed_sha` remains null; one-time merge-base/cumulative inventory is incomplete. Exact media holds and unavailable War Room ZIP remain candidate-specific blockers; accepted A/B remainder remains unknown / not certified / not zero. No miner cursor advanced.
+- MAIN reader paths changed: none; existing Kahoot event already owns the narrative. WIKI-only structured Episode added because the wiki's searchable episode index lacked the event.
