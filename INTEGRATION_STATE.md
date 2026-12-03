@@ -6008,3 +6008,15 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Census: 30 miner branch names (26 slash-style, 4 hyphen-style); second-page query empty. The latest complete exact-HEAD census remains MAIN state timestamp `2026-12-03T13:30:00Z`, 138 total branches, 0 new/missing/advanced. This run did not claim a newer per-branch SHA refresh from a names-only result.
 - Prior BACKROOM Pass59 Episode reader commit `2fed9fe93075f08dbdbaae4805e2d356d07af46e`: build run `47116039455` SUCCESS; Pages preview run `47116039479` CANCELLED. Do not mark that candidate deployed from the build alone; it remains pending verification.
 - No WIKI reader commit or build/deployment run was created in this pass. No miner consumed SHA advanced.
+
+
+# WIKI integration — 2026-12-03 Run492 — Snow / Officer ensemble pokeofficer dossier
+
+- Source branch: `archive-miner/main-hq-hourly`, known HEAD `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Read `archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md` first, then its `site-candidates.md` directly on the miner branch. The HQ checkpoint says the quarry is exhausted at the current archive boundary; no raw HQ transcript re-mining.
+- Candidate: `Snow / Officer ensemble — pokeofficer` in `site-candidates.md`; receipts `928733566488174643`, `928733629021032589`, `928739116928098304`. Snow's Jan. 6, 2022 Snowfyre business/officer card led into a proposal for collectible `pokeofficer` cards members could catch and turn in for prizes. The attached `snowcard.jpg` was not inspected; no visual or maker/captor/featured credit is assigned.
+- MAIN comparison: `src/content/people/snow.md` already contains this in Petty Crimes, describing the business/officer card turning into collectible Officer-card loot. No duplicate MAIN prose.
+- WIKI repair: `src/data/wiki.ts` Snow Cast entry now carries the pokeofficer proposal in its logline, tags, and quote index. This is a structured Cast reference, not a copied biography paragraph or standalone Episode.
+- Reader commit: `53cb8685f773b2cf8a4bd55653ef432b872b497f`. Exact-commit workflow lookup returned no runs at the time of this ledger entry. Astro build / Pages deployment are **pending verification**; candidate remains waiting, not integrated.
+- August cross-check: Run28 Momo Anansa / Fire Legacy prehistory already appears in MAIN `src/content/people/momo.md`; no duplicate. The MariaMoon 2021→2026 memory callback is already present in WIKI Family Reunion per prior ledger, but its earlier exact reader commit `574cd8012e8b62e847848e5348361f1eab125ac6` remains pending independent verification. August family is not exhausted.
+- Census: 30 miner branch names (26 slash-style, 4 hyphen-style); both branch-name search pages exhausted; no new/missing names. Exact branch-tip SHAs were not exposed by the names endpoint; retained last exact census at MAIN state timestamp `2026-12-03T13:30:00Z`. No consumed SHA advanced.
+- No miner branch merged. `last_consumed_sha` unchanged for both reviewed branches; publication verification is not complete.
