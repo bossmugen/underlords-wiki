@@ -5980,3 +5980,5 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - GitHub Actions published status context `wiki-preview=success` on reader commit `7a30919a47a73c9ce271bdef23e3bdf12bd8a751`, target URL `https://bossmugen.github.io/underlords-wiki/`.
 - Pages artifact `15722183449`, SHA-256 `5e9d984a1027daac6467eca2bade40584d915e9b5e72de47d3b14dbad4542c3e`, built from exact reader commit. Artifact HTML was not downloaded or inspected; direct web HTML retrieval was inaccessible. Treat the repository's Pages preview workflow as successful, but do not claim independent live-page content scraping or a separate production deployment workflow.
 - Candidate status: reader build and Pages preview deployment verified; independent live-page scrape remains unavailable. No miner consumed SHA advanced.
+
+- Exact candidate file fetched directly from the miner branch: `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`, blob `c249a31561fffb025d32d45df6c26b60b9048373`. It owns entry/status chronology; the earlier `site-candidate-2026-08-25-0645-early-repeat-cohort.md` remains the recurrence owner. No cohort count was republished as new.
