@@ -6028,3 +6028,11 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - The later commit's Build Underlords Wiki run `47129399650` succeeded; Pages preview/deployment run `47129399269` succeeded, including the deploy job. This successful later deployment supersedes the older MariaMoon commit's cancelled preview run `47098023967`.
 - Candidate `MariaMoon 2021 Lobby → 2026 reunion memory callback` is now **integrated_verified through the later deployed reader commit**. No Cast identity was created; stable account remains separate from Moon.
 - Independent live HTML retrieval remains inaccessible; verification is exact-commit GitHub Actions build + Pages deployment.
+
+
+### Run492 cross-surface completion — MAIN August reunion record
+
+- MAIN reader path `src/content/records-events.json` now contains `archive/august-reunion-2026`, a distinct archive event record for the 2021 Lobby → 2026 reunion MariaMoon memory callback. It keeps stable account `610294957378371608` distinct from Moon and does not create a Cast identity.
+- MAIN commit `1b7aa0a4f320af5b89ee5c96b4887f78f5abe673`; production workflow run `47130024067` completed successfully. The `Verify, build, deploy, and confirm live commit` step passed. Cloudflare production deployed `https://4cfb52e8.underlords.pages.dev`; log marker: `live production marker matched exact Git commit`.
+- This closes the MAIN side of the MariaMoon callback. WIKI already contains the same memory callback as part of the Family Reunion Episode, with different surface treatment, and was deployed in run `47129399269`.
+- August family remains open: this pass did not reconcile every Run17–27 candidate disposition or certify the remaining accepted A/B count.
