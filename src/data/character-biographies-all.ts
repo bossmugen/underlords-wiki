@@ -14,7 +14,6 @@ import * as ansunModule from "./character-biographies-ansun";
 import * as ameModule from "./character-biographies-ame";
 import * as amexistirModule from "./character-biographies-amexistir";
 import * as anthosModule from "./character-biographies-anthos";
-import * as anayssModule from "./character-biographies-anayss";
 import * as babyLyssaModule from "./character-biographies-baby-lyssa";
 import * as beaederModule from "./character-biographies-beaeder";
 import * as chibiterasuModule from "./character-biographies-chibiterasu";
@@ -308,8 +307,6 @@ mergeNarrativeModule(allNarrativeCharacterBios, ansunModule);
 mergeNarrativeModule(allNarrativeCharacterBios, ameModule);
 // Keep Amexistir's public Lobby story separate from the canonical Game Officer Ame.
 mergeNarrativeModule(allNarrativeCharacterBios, amexistirModule);
-// Anayss has a dedicated person-first Cast narrative; do not leave her as a role-card fallback.
-mergeNarrativeModule(allNarrativeCharacterBios, anayssModule);
 
 // Universal rule: every public character route resolves to a biography-shaped story.
 // Finished narratives win; deeper legacy profiles are folded into a person-shaped page;
