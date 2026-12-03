@@ -5875,3 +5875,15 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Deployment job log explicitly records `preview: false`, artifact `15707640126`, and `pages_build_version: d5e00bea98df5b76fde516ea1ffa3067548d74b7`; Pages deployment ID is the same commit SHA. Environment URL: `https://bossmugen.github.io/underlords-wiki/`.
 - The production deployment therefore contains the Waltz Episode reader commit `d5e00bea98df5b76fde516ea1ffa3067548d74b7`. Direct external HTML fetch was unavailable in this execution path, so the exact deployed Pages version is verified from the deployment log rather than an independent live-page content scrape.
 - Candidate disposition: `waltz-partner-choices-2021` = integrated and production-deployed on WIKI. The source family remains open; this does not close Photo Submissions or certify the accepted A/B remainder.
+
+
+## Run487 — 2026-12-03 — BACKROOM Photoshoot example-board Episode
+
+- BACKROOM Pass12 reviewed directly on `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`: root checkpoint first, then `site-candidates-pass-12.md`, `findings-pass-12.md`, and `receipts-pass-12.md`.
+- MAIN's current Ren and Anthos biographies already contain the person-first Example Photos / Official Submissions workflow and STALKER example-pack staging. No duplicate MAIN prose.
+- Added WIKI Episode `photoshoot-example-photo-runway-2021` to `src/data/wiki.ts`. It records the repeated examples-first / contestant-lane-second workflow, Ren's recurring visual-reference contributions, Anthos's staging, Sye joining an established practice, and distributed BEACH examples. Exact receipt IDs are embedded in the Episode. This is intentionally WIKI-only because the missing layer was a searchable structured Episode, not a missing person biography.
+- Reader commit: `7ed6bc5bab1980832ead4fca5bb9334503a91210`.
+- Astro build run `47087409790`, job `144187081792`: SUCCESS.
+- Pages run `47087409846`: build job `144187081792`, deploy job `144187365826`, and report job `144187613769` all SUCCESS. Deployment job log explicitly records `preview: false`, artifact `15710100496`, `pages_build_version: 7ed6bc5bab1980832ead4fca5bb9334503a91210`, and production environment URL `https://bossmugen.github.io/underlords-wiki/`. The production Pages deployment therefore includes the exact reader commit. Direct external HTML fetch was unavailable; deployment metadata provides exact version verification.
+- BACKROOM remains open and review_overdue. `last_consumed_sha` remains null because the full merge-base baseline and cumulative candidate inventory are incomplete. Pass12 STALKER maker/capturer attribution, Gilli/Ephxs context, and War Room 2022–2023 raw transcript remain held/source-blocked. Accepted A/B remainder remains unknown/not certified/not zero. No miner branch merged.
+- Anti-starvation: All Characters HR checkpoint/site-candidates/manifest/exhaustion ledger re-read. No new public change; preserve 100 vs 90 vs 101 denominator discrepancy. Its `last_consumed_sha` remains null pending full baseline review.
