@@ -5899,3 +5899,9 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - **Commit:** `a47d2a2608572083874fb9eba96a0de691d975a8`. Build/deployment workflow lookup: Build Underlords Wiki run `47088153262` was `in_progress` at lookup; preview run `47088153231` was cancelled. No production success is claimed yet.
 - **Other assigned-family review:** August checkpoint and Run28 overlay were read. Run28's Momo Anansa/Fire Legacy material is already represented in the existing Momo biography and is not duplicated. August corpus remains ACTIVE—THINNING, not exhausted. No miner `last_consumed_sha` advanced; no miner branch merged.
 - **Disposition:** one new WIKI Episode; MAIN-only existing person claim retained. Main HQ quarry remains closed absent a documented reopen trigger. August accepted A/B remainder remains unknown/not certified/not zero.
+
+
+### Run488 verification addendum
+- Reader commit `a47d2a2608572083874fb9eba96a0de691d975a8`: Build Underlords Wiki run `47088153262` / job `144189662892` completed SUCCESS. Steps confirm npm install and Astro wiki build succeeded.
+- Ledger commit `518739187bc47e37fcb6ee0cf8ac264f57da64b8`: Build Underlords Wiki run `47088320257` completed SUCCESS. Preview run `47088320359` remained in progress at last poll.
+- No production Pages deployment run/version or live marker was returned for the reader commit. Treat the Episode as build-verified but deployment-pending; do not mark the candidate fully integrated or advance miner consumption state.
