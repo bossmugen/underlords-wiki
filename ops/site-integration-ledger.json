@@ -800,14 +800,15 @@
       "741453146529857618",
       "741476655830401114"
     ],
-    "status": "integrated",
-    "integratedDate": "2026-11-29",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-03",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/snow"
     ],
     "files": [
-      "src/data/dossier-snapshots/snow.md"
+      "src/data/dossier-snapshots/snow.md",
+      "src/data/character-biographies-snow.ts"
     ],
     "main_reader_status": "existing_main_bio_coverage_no_change",
     "main_reader_path": "src/content/people/snow.md",
@@ -822,8 +823,29 @@
     "wiki_pages_build_version": "d84dddf23b316e45e7955ae25274075267ec7a69",
     "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
     "wiki_live_verification": "success_exact_commit_build_and_wiki_preview_status",
-    "verifiedAt": "2026-11-29",
-    "note": "MAIN's Snow biography already has the richer JAG scene, so no duplicate MAIN edit was made. WIKI's existing August 2020 dossier section now names the three chat record types and includes the Charge 14 Dragon Raja punchline. The source file also contains three separate holds: uninspected Gilli/Anayss images and the unrecovered Mia/Momo parent; Nobu's comedy-duo partner remains unresolved. These are not promoted into claims."
+    "verifiedAt": "2026-12-03T12:55:56Z",
+    "note": "The original JAG Charge 8 public-record clause is now visible in the active Snow biography, alongside the existing dossier snapshot. Current Pages build/deployment verifies the public character route; MAIN already carried the same clause.",
+    "wikiReaderCommit": "4ad53593b4394466c4dfa8fd84bc82993a651bdc",
+    "wikiBuildRun": 47110223749,
+    "wikiBuildJob": 144267384744,
+    "wikiPagesRun": 47110223847,
+    "wikiPagesBuildJob": 144267384746,
+    "wikiPagesDeployJob": 144267648894,
+    "wikiPagesReportJob": 144267787566,
+    "wikiPagesBuildVersion": "4ad53593b4394466c4dfa8fd84bc82993a651bdc",
+    "wikiPagesArtifactId": 15721751582,
+    "wikiPagesArtifactDigest": "sha256:d999a0b04ed19f1d9061289d741f3f2d45e16821799600e99c8ef3b64dbc2a79",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPath": "characters/snow/index.html",
+    "mainReaderPaths": [
+      "src/content/people/snow.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/snow.md",
+      "src/data/character-biographies-snow.ts"
+    ]
   },
   {
     "id": "photo-ren-seven-date-example-photos-main-bio-run205",
@@ -10841,10 +10863,10 @@
     ],
     "wikiReaderCommit": "4ad53593b4394466c4dfa8fd84bc82993a651bdc",
     "wikiBuildRun": 47110223749,
-    "wikiBuildJob": 144266707071,
+    "wikiBuildJob": 144267384744,
     "wikiPagesRun": 47110223847,
-    "wikiPagesDeployJob": 144266998260,
-    "wikiPagesReportJob": 144267134790,
+    "wikiPagesDeployJob": 144267648894,
+    "wikiPagesReportJob": 144267787566,
     "wikiPagesBuildVersion": "4ad53593b4394466c4dfa8fd84bc82993a651bdc",
     "wikiPagesArtifactId": 15721751582,
     "wikiPagesArtifactDigest": "sha256:d999a0b04ed19f1d9061289d741f3f2d45e16821799600e99c8ef3b64dbc2a79",
@@ -10862,7 +10884,7 @@
       "Be a decent human being"
     ],
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/snow/",
-    "verifiedAt": "2026-12-03T12:55:00Z",
+    "verifiedAt": "2026-12-03T12:55:56Z",
     "notes": "MAIN uses a shorter person-level angle inside Snow's existing access/privacy section; the full charge list remains on the canonical JAG lore page. WIKI Cast uses the same source differently by spelling out Charge 8's prohibition list and the exact Charge 14 wording. The active WIKI resolver maps snow to run354SnowNarrative; the legacy character-biographies-snow.ts was not edited. The structured Snow dossier already contains the claims, so no dossier or Episode was added. Nemo/Kirk Franklin and Cele/Marie Kondo from the same handoff were already reader-covered and not duplicated. Namo comedy-duo trigger, Mia/Momo parent, and Anayss family screenshots remain unresolved/source-blocked; the 15:45 handoff stays open at file level. Backroom Pass1 JAG handoff is the same 2020 incident already owned by this Main HQ row, so it was merged as corroborating/deepening source material rather than a duplicate candidate. MAIN's existing person-first access/privacy paragraph now adds Charge 6's `Mugens peaceful tea time` and Charge 24's `Be a decent human being` alongside the existing Charge 8/14 details. WIKI's active Cast narrative resolver (run354SnowNarrative) now adds the Charge 6 detail in its distinct narrative treatment; the structured dossier and JAG lore page remain the claims/full-detail owners. MAIN reader commit 1b986519227c9d196d76b5993cf6f604f8f526f9 passed exact-master production run 47043890775/job 144038745435. WIKI reader commit bb0b322dc5a3956ebb9750452663bf93a8196489 passed Astro build 47044245723/job 144039956585 and Pages deploy/report 47044245687 (deploy 144040208589, report 144040313212); exact artifact 15690083492 from main SHA bb0b322 was extracted and characters/snow/index.html inspected for the Charge 6 and Charge 24 lines. No new Episode or JAG page; no unsupported appointment or enforcement claim. Verification correction: run 47044245687 is the repository's preview workflow, not an independently verified production Pages deployment. The exact main-branch preview artifact was built/deployed and inspected, but the new Charge 6 Cast paragraph must remain pending_publication until a production Pages build/deploy for this reader commit is confirmed. The prior 8484da3 JAG narrative remains separately production-verified; the new cross-source detail is not yet counted as live.",
     "previouslyVerifiedWikiReaderCommit": "8484da3d2e7580b782c4893422faa8711c60dee8",
     "previouslyVerifiedWikiBuildRun": 46807312124,
@@ -10892,7 +10914,7 @@
       "Charge 24 drops the courtroom voice",
       "Be a decent human being"
     ],
-    "wikiPagesBuildJob": 144266707647,
+    "wikiPagesBuildJob": 144267384746,
     "wikiBuiltOutputPath": "characters/snow/index.html",
     "note": "Folded the missing Charge 8 Public records offenses clause and Charge 14 Dragon Raja in-game-kids joke into the existing August–December 2020 JAG section of Snow's active person-first biography. Existing Charge 6, Charge 15, Charge 24, and the broader Snow narrative were retained. The full alternate run354 overlay remains unimported because most of its material duplicates the active biography; only the two missing source-backed clauses were added. MAIN src/content/people/snow.md already contains both clauses. No new Episode, policy claim, enforcement claim, or Platelet/minor identity mapping."
   },
@@ -12300,6 +12322,18 @@
     "wikiBuiltOutputVerified": true,
     "wikiBuiltOutputPath": "characters/anayss/index.html",
     "verifiedAt": "2026-12-03T12:48:30Z",
-    "note": "WIKI-only Cast directory/route completeness repair. The full Anayss person-first narrative and dossier snapshot already existed, so no duplicate biography or Episode was created. MAIN already had the person-first profile in src/content/people/anayss.md. Added Anayss to the Cast listing and placed the existing Cast record in Officers and DR Officers groups. User-confirmed Underboss, Battle Leader and Game Officer roles retained; no appointment chronology inferred."
+    "note": "WIKI-only Cast directory/route completeness repair. The full Anayss person-first narrative and dossier snapshot already existed, so no duplicate biography or Episode was created. MAIN already had the person-first profile in src/content/people/anayss.md. Added Anayss to the Cast listing and placed the existing Cast record in Officers and DR Officers groups. User-confirmed Underboss, Battle Leader and Game Officer roles retained; no appointment chronology inferred.",
+    "wikiMetadataCommit": "243d132490878d8da6b6b9307878a95228778412",
+    "wikiMetadataBuildRun": 47110414772,
+    "wikiMetadataBuildJob": 144267384744,
+    "wikiMetadataPagesRun": 47110414878,
+    "wikiMetadataPagesDeployJob": 144267648894,
+    "wikiMetadataPagesReportJob": 144267787566,
+    "wikiMetadataPagesBuildVersion": "243d132490878d8da6b6b9307878a95228778412",
+    "wikiMetadataPagesArtifactId": 15722226542,
+    "wikiMetadataPagesArtifactDigest": "sha256:462522bb1ddd0079603986dac01bec82fac2f5fffb911a6a82fbfc95f4a8c5f6",
+    "wikiMetadataPreview": false,
+    "wikiMetadataBuiltOutputVerified": true,
+    "wikiMetadataVerifiedAt": "2026-12-03T12:55:56Z"
   }
 ]
