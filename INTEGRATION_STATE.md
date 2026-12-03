@@ -5693,3 +5693,11 @@ The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` record
 - Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site candidates, and open questions re-read directly on `archive-miner/club-only-2021-2026-hourly`; HEAD equals consumed SHA; eleven locked A/B findings and RH-001–010 remain with the separate owner. No cross-family publication.
 - Disposition: no reader paths changed on either surface; no consumed SHA advanced. No duplicate findings; no new conflict resolution. August remains 25/27 central handoffs vs 26/27 branch-note discrepancy; Main HQ file-level disposition remains 15/47 in latest WIKI state. Distinct accepted A/B remainder for both remains unknown / not certified / not zero. Do not mark either family consumed or exhausted.
 - Deployment: no reader source changed. Existing production verification remains historical; this metadata update must not be represented as a new reader deployment.
+
+
+## Run476 — 2026-12-02/03 — Photo Submissions audit + anti-starvation
+
+- MAIN performed and persisted a fresh exhaustive branch census: 138 repository branches; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 new, 0 advanced, 0 missing. No miner branches merged.
+- Assigned Photo Submissions branch read directly at HEAD `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint first, then cumulative candidates, exhaustion handoff/audit, and selected older candidate files. The current WIKI dossier for Acoryuie, Lilly, Ten and Dean already carries the accepted chronology/identity material; Ghostt's two-emote Scary scene is already in the Cast/dossier layer. No duplicate reader text or new Episode warranted.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings remain with their separate owner. All Characters HR checkpoint re-read at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`; 100/100 checkpoint/exhaustion versus 90 manifest and 101 non-Mugen MAIN roster discrepancy retained unresolved; null consumed cursor remains.
+- No WIKI reader paths changed; no Pages build/deployment triggered or claimed. Photo remains pending publication/overdue, consumed SHA unchanged, accepted A/B remainder unknown/not certified/not zero. Exact source holds remain in the MAIN publication inventory.
