@@ -6060,3 +6060,16 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Main HQ: checkpoint says quarry exhausted at current archive boundary; remaining mechanical in-game cessation date unresolved. Snow pokeofficer and Anayss coffee are already covered. Club-Only 2021–2026 checkpoint re-read; no new delta.
 - Census: 30 miner refs enumerated across all branch-name pages; 138 repository branches reported in existing census. Assigned August HEAD refreshed exactly. The other 29 exact HEADs were not refreshed this pass; last exact census SHA values retained. Census therefore marked incomplete, not falsely certified. No miner branch merged.
 - No consumed SHA advanced. August and Main HQ publication families remain open; accepted A/B remainder unknown/not certified/not zero.
+
+
+
+# WIKI integration — 2026-12-03 Run495 — BACKROOM Photoshoot Cast synthesis
+
+- **Source:** `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read intake `archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md` first, then `site-candidates-pass-11.md`, `site-candidates-pass-12.md`, and `findings-pass-12.md` directly on the miner branch. No raw archive re-mining.
+- **MAIN comparison:** accepted Pass12 material is already folded into `src/content/people/ren.md`, `src/content/people/anthos.md`, and `src/content/people/sye.md`. Ren's page synthesizes repeated Example Photos contribution across seven dates and shared setup with Anthos/Gilli; Anthos's page describes staging the reference lane and opening STALKER; Sye's page preserves the Jan 6 self-critical entry → Jan 31 examples turn without treating it as an exclusive role. No duplicate MAIN prose.
+- **WIKI repair:** added `src/data/cast-run1637-backroom-photoshoot.ts` and wired it through `src/data/cast.ts`. Ren's Cast dossier now includes repeated visual-reference behavior; Anthos's includes the examples→official submissions→open gate sequence and posted-by-only STALKER attribution; Sye's includes the hundred-tries→Example Photos progression. This is structured Cast treatment, not copied biography prose.
+- **Episode dedupe:** distinct Episode `photoshoot-example-photo-runway-2021` already exists in `src/data/wiki.ts`; no duplicate Episode was created. Its existing event account remains the process-scene owner.
+- **Attribution/holds:** Anthos is credited only as poster/curator of the three-image STALKER opening pack, not maker/captor. Example-image maker/captor/featured credits remain unassigned. Pass12 Ephxs submission question and Jan 2021 final public poster remain unresolved.
+- **WIKI commits:** overlay file commit `a8bd33f384b5ec92dc9ed10bd0831af7ded6ed70`; Cast wiring commit `bd0ffbee521712aaa2edfec45680b80a812a3634`. Build/deploy verification pending; do not mark candidates deployed until workflow completes.
+- **Census:** 138 repository branches, 30 miner refs (26 slash, 4 hyphen); pages 1–2 exhausted and all exact miner HEADs refreshed. No newly discovered miner refs. No miner branch merged.
+- **Consumption:** BACKROOM `last_consumed_sha` remains null; this is a partial candidate-family review, not a full baseline review. Remaining accepted A/B count is unknown / not certified / not zero. Exact-media and War Room source-access holds remain candidate-specific.
