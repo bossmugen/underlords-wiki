@@ -274,6 +274,16 @@ The joke does not replace the work. Through 2021 Anthos keeps carrying recurring
 
 That combination is the useful character progression. Anthos becomes more mythologized because she is around, not instead of being around.
 
+## Photo Submissions — FAMILY schedule revision
+
+A compact chronology for the round whose first cutoff did not hold:
+
+- **November 8, 2021:** Gabu opens FAMILY and advertises a November 15 submission cutoff (`907316247161614426`).
+- **November 18:** Anthos edits the public announcement to extend submissions through November 19 and judging through November 21 (`910920971366588527`).
+- **November 20:** Saber formally closes the room (`911677800908472430`).
+
+The public schedule changed; the reason did not survive. Keep the November 15 date as the original announcement, not the final operating deadline. Han's separate `probably gonna be the last submission for me` remark is not evidence about why the calendar moved.
+
 ## Relationship — Cele’s Daycare sentence
 
 - **2022-01-26:** Cele asks Anthos, **`when r u coming back wit the milk?`** By January, the milk joke is already in circulation.
