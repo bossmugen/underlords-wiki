@@ -214,7 +214,8 @@ export const run39NarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "THE ROOM THANKS HER FOR KEEPING IT MOVING",
         paragraphs: [
           "After the Club Showcase, Gabu tells Anayss, \`Ty for leading us\`. It is short, but it names the work: she kept the event moving and gave people something to follow. The compliment lands without a job-title ceremony.",
-          "Beach shows the same practical streak in a more playful setting. On June 1, Anayss posted the round’s “Example Photos” divider and an attachment; forty-eight seconds later Gilli opened submissions. Four days later, Anayss posted her own Beach entry. She helped put the reference layer in place, then joined the people answering the prompt. Helping set the homework did not get her out of doing it."
+          "Beach shows the same practical streak in a more playful setting. On June 1, Anayss posted the round’s “Example Photos” divider and an attachment; forty-eight seconds later Gilli opened submissions. Four days later, Anayss posted her own Beach entry. She helped put the reference layer in place, then joined the people answering the prompt. Helping set the homework did not get her out of doing it.",
+          "There is an older, funnier version of the same map irony. In September 2020, while Nhou and Anthos were comparing lag, Anayss admitted: `I lag when using the map >.>`, then explained, `Which is always cuz i get lost a lot`. By the following year she was the person routing newcomers through the Discord server map and the practical front door. The game map could still defeat her; the server map was apparently somebody else's problem now. Different map, same Anayss: perfectly capable of getting people where they need to go while being quite candid about her own navigation record."
         ]
       }
     ]
