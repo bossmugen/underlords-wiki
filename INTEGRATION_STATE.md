@@ -5830,3 +5830,15 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Additional pending branch reviewed directly: `archive-miner/all-characters-hr-20260828` at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`. Compared from merge-base `12d92d67998e247380bcb61c01b93d2277a22d45` to identify intake-only scope, then read `archive-intake/all-characters-hr-comprehensive-20260828/checkpoint.md` first, followed by `site-candidates.md`, `manifest.md`, and `exhaustion-ledger.md` directly on the miner branch.
 - No new safe publication candidate was promoted: Run109 says the Eos/Ansun person reads are stable; current candidate notes describe existing material or explicitly discourage prose churn. Preserve the unresolved scope conflict: checkpoint/exhaustion says 100/100 non-Mugen people, manifest says 90, while MAIN roster has 101 non-Mugen entries. Do not normalize the denominator or claim global exhaustion.
 - Branch remains `review_overdue`, `last_consumed_sha: null`; this was a bounded anti-starvation review, not completion of its full merge-base handoff inventory. No raw archives re-mined, no cursor advanced.
+
+
+## Run484 — 2026-12-03 — Photo Submissions / WolfPhenix + Ansun
+
+- Added WIKI Episode `ansun-uwu-stalker-entry` to `src/data/wiki.ts`, dated June 24, 2021. Exact source receipt: `857726839391518722`; source handoff: `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md`, cross-checked against `media-index.md` on `archive-miner-photo-submissions-2021`.
+- Episode records WolfPhenix's caption `Ansun uwu` without identifying the second depicted avatar. No MADE BY / CAPTURED BY / FEATURING credit is inferred.
+- MAIN already has the person-level scene in `src/content/people/wolfphenix.md`; no duplicate prose. This is WIKI-only because the missing layer was a searchable structured Episode.
+- Reader commits: `c4332ee3cf1654f764313ea5552c2391440c7451`, followed by exact receipt locator commit `68944854664d8330ff2818b2e7df025f275e17c7`.
+- GitHub Actions lookup for the final commit returned no workflow runs. Build, Pages deployment, and live production verification remain pending; this candidate is not marked integrated.
+- Photo Submissions branch consumed SHA unchanged. Family remains open; accepted A/B remainder unknown / not certified / not zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint read directly at blob `20fa13993ab326831d3131dc2049263a3b90692c`; eleven previously locked A/B findings and RH-001–010 remain with the separate owner. No raw archive re-mining or consumed-SHA advance.
+- Prefix census reconfirmed 30 branch names (26 slash-style, 4 hyphen-style); branch search did not expose current per-ref SHAs, so the exact-SHA census values were not overwritten or guessed.
