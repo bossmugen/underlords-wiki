@@ -6080,3 +6080,11 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Build Underlords Wiki run `47163239607` for exact reader commit `bd0ffbee521712aaa2edfec45680b80a812a3634`: **SUCCESS**; build job `144456202455` completed successfully.
 - Pages preview/deployment run `47163239575` initially cancelled its build/deploy jobs. The deploy job `144456550497` was explicitly re-run; GitHub accepted the rerun, but the run was still `pending` at this ledger update. Do not mark Run495 Cast changes deployed until the rerun's deploy job succeeds.
 - The separate ledger-only commit does not alter the reader build target. No independent live HTML scrape has been claimed.
+
+
+### Run497 verification follow-up — BACKROOM Pass12 Photoshoot Cast
+
+- The Run495 reader commit `bd0ffbee521712aaa2edfec45680b80a812a3634` is an ancestor of current deployed reader commit `607b0b6f47602131299dae187e2da85984714ddd` (compare: 7 commits ahead, 0 behind). The later deployment therefore includes `src/data/cast-run1637-backroom-photoshoot.ts` and its `src/data/cast.ts` wiring.
+- Exact descendant build: `47175908137`, conclusion **SUCCESS**. Pages deployment: `47175908136`, conclusion **SUCCESS**; build job `144501643822`, deploy job `144502024552`, report job `144502222197` all **SUCCESS**. The `Build GitHub Pages preview`, `Deploy to GitHub Pages`, and `Publish preview status` steps completed successfully.
+- Run495's own Pages run `47163239575` remains cancelled; it is superseded for publication status by the successful descendant deployment, not retroactively re-labelled successful. Candidate status: **integrated_verified by descendant Astro build + Pages deployment**.
+- The deployed commit is current WIKI main at this check. No independent live HTML scrape or artifact-page text inspection was performed. No new reader edit was made in this follow-up.
