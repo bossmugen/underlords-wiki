@@ -6073,3 +6073,10 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - **WIKI commits:** overlay file commit `a8bd33f384b5ec92dc9ed10bd0831af7ded6ed70`; Cast wiring commit `bd0ffbee521712aaa2edfec45680b80a812a3634`. Build/deploy verification pending; do not mark candidates deployed until workflow completes.
 - **Census:** 138 repository branches, 30 miner refs (26 slash, 4 hyphen); pages 1–2 exhausted and all exact miner HEADs refreshed. No newly discovered miner refs. No miner branch merged.
 - **Consumption:** BACKROOM `last_consumed_sha` remains null; this is a partial candidate-family review, not a full baseline review. Remaining accepted A/B count is unknown / not certified / not zero. Exact-media and War Room source-access holds remain candidate-specific.
+
+
+### Run495 verification follow-up
+
+- Build Underlords Wiki run `47163239607` for exact reader commit `bd0ffbee521712aaa2edfec45680b80a812a3634`: **SUCCESS**; build job `144456202455` completed successfully.
+- Pages preview/deployment run `47163239575` initially cancelled its build/deploy jobs. The deploy job `144456550497` was explicitly re-run; GitHub accepted the rerun, but the run was still `pending` at this ledger update. Do not mark Run495 Cast changes deployed until the rerun's deploy job succeeds.
+- The separate ledger-only commit does not alter the reader build target. No independent live HTML scrape has been claimed.
