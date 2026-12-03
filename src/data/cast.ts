@@ -70,6 +70,7 @@ import { applyRun1633Acoryuie } from "./cast-run1633-acoryuie";
 import { applyRun1634PhotoSubmissionsBishop } from "./cast-run1634-photo-submissions-bishop";
 import { applyRun1635MariaMoon } from "./cast-run1635-mariamoon";
 import { applyRun1636AugustSnow } from "./cast-run1636-august-snow";
+import { applyRun1637BackroomPhotoshoot } from "./cast-run1637-backroom-photoshoot";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
@@ -143,6 +144,7 @@ applyRun1633Acoryuie(allCharacters);
 applyRun1634PhotoSubmissionsBishop(allCharacters, previousGroups);
 applyRun1635MariaMoon(allCharacters, previousGroups);
 applyRun1636AugustSnow(allCharacters);
+applyRun1637BackroomPhotoshoot(allCharacters);
 
 for (const groupId of ["officers", "game-officers"]) {
   const group = previousGroups.find((candidate) => candidate.id === groupId);
