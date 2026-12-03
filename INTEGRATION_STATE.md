@@ -5628,3 +5628,24 @@ The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` record
 - BACKROOM remains open: 57/60 file-level handoffs dispositioned; three exact-media holds; separate Pass36/40/41 visual holds; raw `6 war room.zip` backing bytes unavailable; Pass53/55/56 Officers Only withheld. Accepted A/B remainder unknown/not certified/not zero. `last_consumed_sha` remains null; no family closure.
 - Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates, and open-questions re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings remain with its separate owner, no delta. No cursor advance.
 - MAIN/WIKI reader paths changed this run: none. No new production build/deployment was needed for reader content. This run repairs verification bookkeeping, not reader copy.
+
+
+# WIKI integration — 2026-12-02 Run471 — Photo Submissions FAMILY calendar repair
+
+### Source and reconciliation
+- Full branch-name census: 138 repository branches; 30 matching miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 newly discovered names; 0 missing tracked names. The branch-search endpoint returned names but not HEAD SHAs, so existing `last_seen_sha` values were retained rather than falsely represented as freshly refreshed. Photo branch was directly read at `d45d441feca0110e9495f49b13df9666982bb45c`.
+- Read `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md` first, then cumulative `site-candidates.md` on the miner branch.
+- Candidate integrated: FAMILY schedule revision. Gabu's November 8 opening (`907316247161614426`) advertised a November 15 cutoff; Anthos's edited November 18 announcement (`910920971366588527`) extended submissions through November 19 and judging through November 21; Saber closed the room November 20 (`911677800908472430`). The reason for the revision remains unknown. Han's separate `probably gonna be the last submission for me` remark is not evidence about scheduling intent.
+- Cross-surface comparison confirmed existing text-safe photo candidates for Sye, Ansun, Nhou, Lena, Tamika, Crystalia, WolfPhenix, Suzimasu, Han, Persephone and Valantina are already represented in canonical reader files. No duplicate prose added.
+
+### Reader repairs
+- MAIN: `src/content/people/anthos.md` — added the FAMILY schedule revision as a continuation of Anthos's existing practical calendar-maintenance story.
+- WIKI: `src/data/dossier-snapshots/anthos.md` — added a structured FAMILY schedule chronology with dated receipts and the unresolved reason boundary; not a copy of MAIN prose.
+- MAIN commit: `104ac27e5194c7b5fc476f0e972715353949b985`.
+- WIKI commit: `ec548ff2d6426a3e063d53c9403a5fdc86ec21ab`.
+
+### Verification and remaining debt
+- Both reader files were fetched again after commit and the new sections were present. GitHub Actions lookup returned no workflow runs for either commit at the time of this record; build and production deployment are therefore **pending verification**, not claimed successful.
+- Photo family remains open. Three source/provenance holds remain (missing reply parents `835940038549569627`, `872535327926009928`; original media `835598011547516950`, `850373606083919892`; plus poster/results and attribution/visibility joins). Aggregate distinct accepted A/B remainder remains unknown / not certified / not zero.
+- Miner `last_consumed_sha` remains `d45d441feca0110e9495f49b13df9666982bb45c`; candidate publication state is pending verification until both reader builds and the MAIN production deployment / WIKI Pages deployment are confirmed.
+- No other family was marked complete. No miner branch was merged.
