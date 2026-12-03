@@ -6036,3 +6036,13 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - MAIN commit `1b7aa0a4f320af5b89ee5c96b4887f78f5abe673`; production workflow run `47130024067` completed successfully. The `Verify, build, deploy, and confirm live commit` step passed. Cloudflare production deployed `https://4cfb52e8.underlords.pages.dev`; log marker: `live production marker matched exact Git commit`.
 - This closes the MAIN side of the MariaMoon callback. WIKI already contains the same memory callback as part of the Family Reunion Episode, with different surface treatment, and was deployed in run `47129399269`.
 - August family remains open: this pass did not reconcile every Run17–27 candidate disposition or certify the remaining accepted A/B count.
+
+
+### Photo Submissions publication repair — 2026-12-03
+
+- **Source:** `archive-miner-photo-submissions-2021` at HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. Read the branch checkpoint first, then the 00:10 early-repeat entry-context candidate and the 23:10 quiet-profile candidate. The latter is `site-candidate-2026-08-26-2310-quiet-profile-spines.md` (ACORYUIE / Juniper, Lilly, Ten).
+- **Cross-surface comparison:** MAIN `src/content/people/acoryuie.md` already contains the richer person-first story: the Cinders/Juniper first-party names, Jas invitation bridge, Ruby end-of-day companionship, Mugen's familiar welcome-back, and the later Underlords self-identification boundary. WIKI Cast had no Acoryuie entry. The 00:10 LEXI/Laila/Miihi candidate was already covered in WIKI Cast by the prior reader commit; no duplicate.
+- **WIKI reader repair:** Added a distinct Acoryuie Cast record in `src/data/wiki.ts`. It indexes the Photoshoot participation and Discord-side return chronology, and records Jas, Mugen, and Ruby as lived relationship links. It deliberately does not backdate the January 2022 Underlords self-identification or turn a Discord return into a game-club admission. Lilly and Ten remain separate candidate dispositions; this commit does not close the whole quiet-profile handoff.
+- **Reader commits:** initial write `11608fd2602b907225b3536569e65a8b54763c1f`; immediate wording correction `495e0cd5088e2ddf981c1fa52a3a396297b4ab28`. Final current reader commit is `495e0cd5088e2ddf981c1fa52a3a396297b4ab28`.
+- **Verification:** no workflow run was returned for either reader commit by the commit-scoped GitHub Actions query. No Astro build, Pages deployment, or live artifact verification is claimed. Candidate disposition is **pending_verification**, not integrated/closed.
+- **Surface split:** MAIN unchanged because the person-first biography already carries the fuller story. WIKI receives the structured Cast index; no duplicated MAIN prose or Episode was created.
