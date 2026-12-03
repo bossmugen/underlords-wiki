@@ -5798,3 +5798,22 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Anti-starvation: reviewed the current Main HQ handoff alongside the census. Club-Only 2021–2026 recovery remains open with its separate owner; no new material was copied across publication families. No raw archives re-mined.
 - MAIN reader paths changed: none; build/deploy not triggered. WIKI reader paths changed: none; build/deploy not triggered. No new live production commit is claimed. No miner consumption cursor advanced.
 - Next actionable dependency: exact Gabu message IDs plus full speaker chain (or accessible raw HQ transcript/ZIP); then continue candidate-by-candidate against both public surfaces. Keep photo binaries separately source-blocked until accessible and inspected.
+
+
+## Run483 — BACKROOM Pass12 / Sewer Ten WIKI Episode repair (2026-12-03)
+
+### Census and intake
+- Refreshed the miner-prefix census: 30 matching refs (26 `archive-miner/*`, 4 `archive-miner-*`); no new branch names. The current MAIN branch-state census already records all 30 miner heads and `complete=true`; this run did not rewrite its 138-ref census ledger.
+- Primary branch: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read root `checkpoint.md` first, then `site-candidates-pass-12.md`, `findings-pass-12.md`, and `receipts-pass-12.md` directly from the miner branch. No raw archive re-mining and no miner merge.
+- Pass12 Ren visual-reference behavior and Anthos example-pack staging were already present on MAIN in `src/content/people/ren.md` and `src/content/people/anthos.md`, and on WIKI in the active Ren and Anthos Cast narratives. No duplicate text was added.
+- The next safe missing scene was the January 14, 2021 Sewer Ten Morning. MAIN Mugen's person-first biography already carries the scene and its chronology corrections; WIKI's structured Episode list did not contain it.
+
+### WIKI reader repair
+- Added Episode `sewer-ten-morning` to `src/data/wiki.ts` (commit `675645575f1cccdf4ae4f083bcafff7606ced929`). It records the Server 10 → Sewer Ten / typo cascade, the Love-theme Alabama mutations, and Mugen/Anthos sorting the actual reward announcement.
+- The Episode explicitly preserves that Speeling Bee and Alabama predate January 2021; it does not claim the morning invented either joke. Cast: Mugen, Anthos, Gilli, Ansun.
+- MAIN reader unchanged because `src/content/people/mugen.md` already contains the person-first scene. This is intentionally WIKI-only: a searchable structured Episode, not duplicated biography prose.
+
+### Verification and remaining debt
+- WIKI Actions verification is pending for reader commit `675645575f1cccdf4ae4f083bcafff7606ced929`; do not count the candidate as production-integrated until Astro build, Pages deployment, and live version verification succeed.
+- BACKROOM Pass12 is reviewed for this targeted repair, but the branch-wide `last_consumed_sha` remains null; no consumption cursor advanced. The family is not exhausted. Exact remaining candidate count remains unknown / not certified / not zero.
+- Existing Pass12 media holds remain: the three STALKER opening examples are attributed as posted/curated by Anthos, not made/captured by her; Gilli's Ephxs submission context is unresolved; War Room 2022–2023 raw transcript remains inaccessible. Private officers-only material remains withheld.
