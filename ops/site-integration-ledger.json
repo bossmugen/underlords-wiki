@@ -12244,5 +12244,59 @@
     "accepted_ab_remainder": "unknown_not_certified_not_zero",
     "consumed_sha_advanced": false,
     "notes": "Run463 checkpoint-first review found no next text-safe A/B gap in Pass61. Existing WIKI treatment is not duplicated; no Episode or Cast prose changed. Exact-media holds remain individually blocked; War Room ZIP backing is unavailable; Officers Only material remains withheld. BACKROOM full one-time baseline remains incomplete and the family is not consumed."
+  },
+  {
+    "id": "main-hq-anayss-cast-directory-route-2026-12-03",
+    "finding": "Anayss now appears in the WIKI Cast directory and resolves to her existing person-first biography; MAIN already carried the full biography.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md#Anayss — coffee before language; cross-checked against MAIN src/content/people/anayss.md and existing WIKI src/data/dossier-snapshots/anayss.md + src/data/character-biographies-narrative.ts",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-03",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/anayss/"
+    ],
+    "files": [
+      "src/data/wiki.ts",
+      "src/data/cast.ts"
+    ],
+    "receiptIds": [
+      "749259018220077087",
+      "749259194531577856",
+      "749967471657615370",
+      "749969036678266901",
+      "751050916584489061",
+      "751051268377542687",
+      "751816722381537321",
+      "752847094477226026",
+      "752847113045671988",
+      "756131460749983859",
+      "757929930586587146",
+      "757929944067211385",
+      "757929954330804244",
+      "757929956956307526"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/anayss.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "wikiReaderPaths": [
+      "src/data/wiki.ts",
+      "src/data/cast.ts"
+    ],
+    "wikiReaderCommit": "7d86942e2aac7b3b18bdfb56b9728a55b9f6b90b",
+    "wikiBuildRun": 47109143886,
+    "wikiBuildJob": 144262867317,
+    "wikiPagesRun": 47109143849,
+    "wikiPagesBuildJob": 144262867968,
+    "wikiPagesDeployJob": 144263275899,
+    "wikiPagesReportJob": 144263407522,
+    "wikiPagesBuildVersion": "7d86942e2aac7b3b18bdfb56b9728a55b9f6b90b",
+    "wikiPagesArtifactId": 15719004338,
+    "wikiPagesArtifactDigest": "sha256:b3e47525f1961d8c68ddb24342f636050b0a8553d26a1f62728d723694f1a2c7",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPath": "characters/anayss/index.html",
+    "verifiedAt": "2026-12-03T12:48:30Z",
+    "note": "WIKI-only Cast directory/route completeness repair. The full Anayss person-first narrative and dossier snapshot already existed, so no duplicate biography or Episode was created. MAIN already had the person-first profile in src/content/people/anayss.md. Added Anayss to the Cast listing and placed the existing Cast record in Officers and DR Officers groups. User-confirmed Underboss, Battle Leader and Game Officer roles retained; no appointment chronology inferred."
   }
 ]
