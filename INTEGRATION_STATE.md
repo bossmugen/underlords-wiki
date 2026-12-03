@@ -6050,3 +6050,13 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - **Surface result:** MAIN unchanged; WIKI final reader source restored to pre-run content. No new public reader publication is claimed. Existing source-page owners remain in the Photo ledger.
 - **Anti-starvation:** Daycare checkpoint-first review found the quarry exhausted and the Gilli older-account / paid voice-effect candidate belongs to the separate Daycare owner; no cross-family publication or consumption advance.
 - **Consumption:** Photo Submissions and Daycare cursors were not advanced; neither full accepted-candidate family review nor all required Daycare handoffs were completed in this run.
+
+
+# WIKI integration — 2026-12-03 Run494 — August Reunion Snow Cast repair
+
+- Source branch: `archive-miner/aug-2026-living-ensemble-hourly`, HEAD `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Read checkpoint, Run28 overlay, and cumulative `site-candidates.md` directly. Candidate: `site-candidates.md#1. OLD MAN SNOW — PUT THE MISSING MIDDLE BACK`.
+- MAIN: `src/content/people/snow.md` folds the 2026 ancient/dinosaur/Mesozoic/Babylon callback into Snow's existing 2020–2022 old-man genealogy. Commit `818a95feb793d48f74e2b6751edaa090e4739f6e`; production workflow `47152770936` / job `144418461171` SUCCESS, including exact-master live-marker verification.
+- WIKI: `src/data/cast-run1636-august-snow.ts` + `src/data/cast.ts` add the same source as structured Cast material, not copied biography prose. Reader commit `3a599753d2563edede311b6fe65fe6f71edb456c`; Astro build `47152836033` / job `144418694509` SUCCESS; Pages deploy `47152835971` / deploy job `144419130030` and report job `144419384895` SUCCESS, preview=false. Artifact HTML was not independently inspected.
+- Main HQ: checkpoint says quarry exhausted at current archive boundary; remaining mechanical in-game cessation date unresolved. Snow pokeofficer and Anayss coffee are already covered. Club-Only 2021–2026 checkpoint re-read; no new delta.
+- Census: 30 miner refs enumerated across all branch-name pages; 138 repository branches reported in existing census. Assigned August HEAD refreshed exactly. The other 29 exact HEADs were not refreshed this pass; last exact census SHA values retained. Census therefore marked incomplete, not falsely certified. No miner branch merged.
+- No consumed SHA advanced. August and Main HQ publication families remain open; accepted A/B remainder unknown/not certified/not zero.
