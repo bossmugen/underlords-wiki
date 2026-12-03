@@ -5770,3 +5770,11 @@ The WIKI workflow `47044245687` is the preview workflow. Its build, Pages deploy
 The initial Pass59 Nelphie WIKI repair attempt targeted the wrong dossier key. The deployed preview artifact route is `/characters/nelph/`, not `/characters/nelphie/`. Inspecting `characters/nelph/index.html` showed that the active Cast page already contains the Dec. 2020 self-ID, July 2021 second-Kahoot win, and the later event-callout material. The new module was therefore unused and was removed; the resolver import/override was also removed. Cleanup commits: `a31b8a9ead45c088bcd0fe59cf1860ea03b75bd4` and `3804e796514a35895282fc2ad6dcb719f82c240f`. The cleanup build `47050875945` was still running at the final check; preview run `47050875933` was pending. No new WIKI reader change is claimed. Pass59 is marked duplicate/already-covered, not newly integrated.
 
 Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and WIKI `src/data/dossier-snapshots/ephxs.md`; Pass61 Panda/Eos and Candy are already covered. No safe text candidate among Pass59–61 remained missing on the inspected public surfaces. BACKROOM stays open and its consumed SHA remains null.
+
+
+## Run480 — 2026-12-02 — August Reunion + Main HQ cross-surface disposition
+
+- MAIN's Run480 candidate audit found no missing reader-safe item among August Run28 Momo, August Run27 Persephone/SaraBunny/Seth, or Main HQ's dated Yelik candidate. WIKI's active dossiers already cover each; no Cast/Episode/dossier prose was added.
+- Main HQ Gabu Health Mafia / nickname-vandalism remains source-blocked because the handoff lacks exact message IDs and the complete speaker chain; raw Main HQ transcript/ZIP bytes are unavailable. Do not infer attribution.
+- No WIKI reader path changed and no new Pages production deployment is claimed. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 handoff-count discrepancies remain unresolved; neither is a certified accepted A/B candidate count. Both assigned publication families remain open.
+- No miner consumption cursor advanced. The branch census currently has 30 recorded miner names, but current per-ref HEAD refresh was unavailable; do not infer that no branch advanced.
