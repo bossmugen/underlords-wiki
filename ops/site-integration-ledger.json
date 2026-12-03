@@ -10812,14 +10812,14 @@
     "id": "main-hq-snow-jag-person-first-bio-fold-run417",
     "finding": "Deepen Snow's active Cast biography with the 2020 JAG Public records charge and Charge 14's Dragon Raja self-repeal. Keep the structured dossier as the claims/receipt owner; do not create a duplicate Episode.",
     "source": "archive-miner/main-hq-hourly @ e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c · archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md · site-candidates-2026-08-25-1545.md · hourly-findings-2026-08-25-1545.md · receipt-delta-2026-08-25-1545.md · BACKROOM corroboration: archive-miner/backroom-deals-2026-08-24 / archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Snow JAG Chargebook; findings.md; receipts.md",
-    "status": "pending_publication",
-    "integratedDate": "2026-12-02",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-03",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/snow/"
     ],
     "files": [
-      "src/data/character-biographies-run75-000-run354-snow.ts"
+      "src/data/character-biographies-snow.ts"
     ],
     "receiptIds": [
       "741453146529857618",
@@ -10831,24 +10831,24 @@
     "mainReaderPaths": [
       "src/content/people/snow.md"
     ],
-    "mainReaderStatus": "integrated_verified",
+    "mainReaderStatus": "already_reader_covered",
     "mainLiveCommit": "1b986519227c9d196d76b5993cf6f604f8f526f9",
     "mainProductionRun": 47043890775,
     "mainProductionJob": 144038745435,
     "mainLiveUrl": "https://aa62b843.underlords.pages.dev",
     "wikiReaderPaths": [
-      "src/data/character-biographies-run75-000-run354-snow.ts"
+      "src/data/character-biographies-snow.ts"
     ],
-    "wikiReaderCommit": "bb0b322dc5a3956ebb9750452663bf93a8196489",
-    "wikiBuildRun": 47044245723,
-    "wikiBuildJob": 144039956585,
-    "wikiPagesRun": 47044245687,
-    "wikiPagesDeployJob": 144040208589,
-    "wikiPagesReportJob": 144040313212,
-    "wikiPagesBuildVersion": "bb0b322dc5a3956ebb9750452663bf93a8196489",
-    "wikiPagesArtifactId": 15690083492,
-    "wikiPagesArtifactDigest": "sha256:77e7d6e72c02479058cac0c121a681d633f9f40e4828c35db28378363d8b9926",
-    "wikiPagesPreview": true,
+    "wikiReaderCommit": "4ad53593b4394466c4dfa8fd84bc82993a651bdc",
+    "wikiBuildRun": 47110223749,
+    "wikiBuildJob": 144266707071,
+    "wikiPagesRun": 47110223847,
+    "wikiPagesDeployJob": 144266998260,
+    "wikiPagesReportJob": 144267134790,
+    "wikiPagesBuildVersion": "4ad53593b4394466c4dfa8fd84bc82993a651bdc",
+    "wikiPagesArtifactId": 15721751582,
+    "wikiPagesArtifactDigest": "sha256:d999a0b04ed19f1d9061289d741f3f2d45e16821799600e99c8ef3b64dbc2a79",
+    "wikiPagesPreview": false,
     "wikiBuiltPages": 670,
     "wikiBuiltInternalReferences": 27305,
     "wikiBuiltOutputVerified": true,
@@ -10862,7 +10862,7 @@
       "Be a decent human being"
     ],
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/snow/",
-    "verifiedAt": "2026-12-03T05:40:40Z",
+    "verifiedAt": "2026-12-03T12:55:00Z",
     "notes": "MAIN uses a shorter person-level angle inside Snow's existing access/privacy section; the full charge list remains on the canonical JAG lore page. WIKI Cast uses the same source differently by spelling out Charge 8's prohibition list and the exact Charge 14 wording. The active WIKI resolver maps snow to run354SnowNarrative; the legacy character-biographies-snow.ts was not edited. The structured Snow dossier already contains the claims, so no dossier or Episode was added. Nemo/Kirk Franklin and Cele/Marie Kondo from the same handoff were already reader-covered and not duplicated. Namo comedy-duo trigger, Mia/Momo parent, and Anayss family screenshots remain unresolved/source-blocked; the 15:45 handoff stays open at file level. Backroom Pass1 JAG handoff is the same 2020 incident already owned by this Main HQ row, so it was merged as corroborating/deepening source material rather than a duplicate candidate. MAIN's existing person-first access/privacy paragraph now adds Charge 6's `Mugens peaceful tea time` and Charge 24's `Be a decent human being` alongside the existing Charge 8/14 details. WIKI's active Cast narrative resolver (run354SnowNarrative) now adds the Charge 6 detail in its distinct narrative treatment; the structured dossier and JAG lore page remain the claims/full-detail owners. MAIN reader commit 1b986519227c9d196d76b5993cf6f604f8f526f9 passed exact-master production run 47043890775/job 144038745435. WIKI reader commit bb0b322dc5a3956ebb9750452663bf93a8196489 passed Astro build 47044245723/job 144039956585 and Pages deploy/report 47044245687 (deploy 144040208589, report 144040313212); exact artifact 15690083492 from main SHA bb0b322 was extracted and characters/snow/index.html inspected for the Charge 6 and Charge 24 lines. No new Episode or JAG page; no unsupported appointment or enforcement claim. Verification correction: run 47044245687 is the repository's preview workflow, not an independently verified production Pages deployment. The exact main-branch preview artifact was built/deployed and inspected, but the new Charge 6 Cast paragraph must remain pending_publication until a production Pages build/deploy for this reader commit is confirmed. The prior 8484da3 JAG narrative remains separately production-verified; the new cross-source detail is not yet counted as live.",
     "previouslyVerifiedWikiReaderCommit": "8484da3d2e7580b782c4893422faa8711c60dee8",
     "previouslyVerifiedWikiBuildRun": 46807312124,
@@ -10891,7 +10891,10 @@
       "Mugens peaceful tea time",
       "Charge 24 drops the courtroom voice",
       "Be a decent human being"
-    ]
+    ],
+    "wikiPagesBuildJob": 144266707647,
+    "wikiBuiltOutputPath": "characters/snow/index.html",
+    "note": "Folded the missing Charge 8 Public records offenses clause and Charge 14 Dragon Raja in-game-kids joke into the existing August–December 2020 JAG section of Snow's active person-first biography. Existing Charge 6, Charge 15, Charge 24, and the broader Snow narrative were retained. The full alternate run354 overlay remains unimported because most of its material duplicates the active biography; only the two missing source-backed clauses were added. MAIN src/content/people/snow.md already contains both clauses. No new Episode, policy claim, enforcement claim, or Platelet/minor identity mapping."
   },
   {
     "id": "aug-reunion-run11-wolf-receipt-hunt-episode-run419",
