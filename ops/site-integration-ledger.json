@@ -12335,5 +12335,50 @@
     "wikiMetadataPreview": false,
     "wikiMetadataBuiltOutputVerified": true,
     "wikiMetadataVerifiedAt": "2026-12-03T12:55:56Z"
+  },
+  {
+    "id": "aug-reunion-old-man-snow-mesozoic-cast-run494",
+    "family": "AUGUST_REUNION",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#1. OLD MAN SNOW — PUT THE MISSING MIDDLE BACK",
+    "source_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/checkpoint-2026-10-30-run28.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md"
+    ],
+    "finding": "Snow's 2020–2022 old-man mythology now has its 2026 reunion endpoint: ancient / dinosaur / Mesozoic buddy / Babylon tablet reader.",
+    "reader_paths": [
+      "src/data/cast-run1636-august-snow.ts",
+      "src/data/cast.ts"
+    ],
+    "public_routes": [
+      "/characters/snow/"
+    ],
+    "status": "integrated_verified",
+    "publicationState": "integrated_verified",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/cast-run1636-august-snow.ts",
+      "src/data/cast.ts"
+    ],
+    "main_reader_paths": [
+      "src/content/people/snow.md"
+    ],
+    "main_reader_commit": "818a95feb793d48f74e2b6751edaa090e4739f6e",
+    "main_workflow_run": 47152770936,
+    "main_live_marker_verified": true,
+    "wiki_reader_commit": "3a599753d2563edede311b6fe65fe6f71edb456c",
+    "wiki_build_run": 47152836033,
+    "wiki_build_job": 144418694509,
+    "wiki_pages_run": 47152835971,
+    "wiki_pages_deploy_job": 144419130030,
+    "wiki_pages_report_job": 144419384895,
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": false,
+    "verified_at": "2026-12-03T16:35:00Z",
+    "family_remains_open": true,
+    "consumed_sha_advanced": false,
+    "notes": "WIKI structured Cast treatment is deliberately not a duplicate of the MAIN biography prose. Astro build and Pages deploy/report succeeded. Artifact extraction / direct HTML inspection was not completed, so no built-output audit is claimed. The August family remains open and its remaining accepted A/B count is unknown/not certified/not zero."
   }
 ]
