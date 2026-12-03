@@ -5736,3 +5736,30 @@ The WIKI workflow `47044245687` is the preview workflow. Its build, Pages deploy
 - Additional checkpoint-first reviews: Daycare branch `archive-miner/daycare-2020-2026-hourly` @ `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c` (Gilli probable paid voice-effect tinkering remains with its separate owner; no cross-family publication); Club-Only 2021–2026 @ `e45fb11c9239e236231bb65645dfd0285bc0078b` (HEAD=consumed; eleven locked A/B remain with separate owner); Club-Only 2020 @ `ed66714f8d2c18f23bbb2b951bf305f0fa913f21` (HEAD=consumed; Danny/Carlene/B-chan and Feli↔Mugs source holds remain with separate owner). No consumed SHA advanced.
 - MAIN public reader plus ledger is live-verified at `58b68df51312db9cc0cd5b0f579a5ecadfc3ed0d`, Cloudflare production run `47045132692` / job `144042905076` success.
 - WIKI active Cast reader commit `bb0b322dc5a3956ebb9750452663bf93a8196489` builds successfully and its preview artifact `15690083492` was inspected, but the WIKI workflow remains preview-only. The new Charge 6 sentence remains `pending_publication` until a production Pages deployment is confirmed. Existing JAG narrative remains separately verified at `8484da3d2e7580b782c4893422faa8711c60dee8`.
+
+
+---
+
+# WIKI integration — 2026-12-02 Run479 — BACKROOM Nelphie Cast repair
+
+### Source and reconciliation
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24`, recorded HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `last_consumed_sha` remains null. Read checkpoint first, then Pass59/60/61 candidates, findings, and receipts directly from the miner branch.
+- Pass59 Nelphie/Kahoot was already present in MAIN `src/content/people/nelphie.md` and WIKI `src/data/dossier-snapshots/nelphie.md`. The missing layer was the rendered Cast narrative.
+- Pass60 Ephxs was already represented by MAIN `src/content/people/ephxs.md`; no new page or duplicated scene. The Moments image and transfer mechanism remain uninspected/unresolved.
+- Pass61 Panda/Eos WALTZ and Candy WINTER were already covered; no duplicate prose. Snow JAG and Gabu front-desk material likewise already covered.
+
+### Reader repair — WIKI only
+- Added `src/data/character-biographies-nelphie.ts` and registered `nelphieNarrativeCharacterBios.nelphie` in `src/data/character-page-data.ts`.
+- The new Cast narrative folds the Dec. 2020 self-identification, June/July recurring Kahoot and July second-Kahoot win, later event callouts, and November 2FA warning into one person-first account. It does not assign Nelphie a historical officer/Staff title or an ordinal Kahoot rank.
+- MAIN remains unchanged because its person-first Nelphie biography already covers these scenes. WIKI retains the structured dossier/Episodes as the reference layer; this is not mirrored MAIN prose.
+- Source candidate: `site-candidates-pass-59.md`; findings: `findings-pass-59.md`; receipts: `receipts-pass-59.md`. Key receipts: `788827631642345493`, `865313236172537866`, `901635188013035520`, `912148868681056297`, `912585110304460851`, `912585981268480091`, `916135374592540682`.
+
+### Build / deployment
+- Reader module commit: `ae941f54174d44e2e470a46c8cf6b832d2585c68`.
+- Resolver commit: `a297b522dda6897360f99928655efb3db6e0e431`.
+- Build run `47050582007` and preview run `47050582003` were in progress at the initial check. Production Pages deployment and exact live verification remain pending; do not mark the candidate integrated until those pass.
+
+### Anti-starvation and state
+- Club-Only 2021–2026 checkpoint was re-read directly at its recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain with the separate owner. No raw archive re-mining; no consumed SHA advanced.
+- The 30-name branch census found 26 slash-style and 4 hyphen-style miner refs, with no new/missing names. Per-ref SHA refresh was unavailable through the connector, so MAIN state explicitly records the census as incomplete and retains existing last_seen SHAs. Do not infer that no branch advanced.
+- BACKROOM remains open; last_consumed_sha remains null. Three Pass60 Moments images remain uninspected and attribution-limited; raw War Room 2022–2023 remains blocked by unavailable `6 war room.zip` backing bytes.
