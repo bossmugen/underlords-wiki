@@ -142,15 +142,10 @@ applyRun1633Acoryuie(allCharacters);
 applyRun1634PhotoSubmissionsBishop(allCharacters, previousGroups);
 applyRun1635MariaMoon(allCharacters, previousGroups);
 
-allCharacters.push({
-  id: "anayss",
-  name: "Anayss",
-  billing: "main",
-  role: "Underboss · Battle Leader · Game Officer",
-  era: "2020–present",
-  logline: "Warm front-door guide, tactical briefer, creative contributor, and the person who can turn a battle plan into a stripper-club costume department without losing the actual assignments.",
-  tags: ["Officer", "Underboss", "Battle Leader", "Game Officer", "Lobby", "Photoshoot", "Petty Crimes"],
-});
+for (const groupId of ["officers", "game-officers"]) {
+  const group = previousGroups.find((candidate) => candidate.id === groupId);
+  if (group && !group.characterIds.includes("anayss")) group.characterIds.push("anayss");
+}
 
 // Hard identity lock: Ricochet / dragonrichard is not Rich / DragonRich.
 // Keep this final guard after every historical cast overlay so no later merge can
