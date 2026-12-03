@@ -5972,3 +5972,11 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - **Consumption:** no miner cursor advanced. Photo branch HEAD equals its recorded consumed SHA, but the publication family remains open because other accepted A/B candidates and source-blocked questions remain. All Characters HR null baseline remains incomplete; no false exhaustion or consumption claim.
 - **Open holds:** LEXI later club transition; Laila/Miihi own onboarding answers; missing reply parents `835940038549569627` and `872535327926009928`; winner-to-poster bridge; candidate-specific media maker/captor/featured attribution.
 - **Census:** branch-name search returned 30 miner refs (26 slash-style, 4 hyphen-style), all matching the tracked inventory. That endpoint returned names only; the MAIN state preserves last-known exact SHAs and explicitly records that this run did not independently refresh every branch tip SHA.
+
+
+### Run489 verification addendum
+- Build Underlords Wiki run `47111659613` / job `144271713654`: **SUCCESS**.
+- Deploy Underlords Wiki Preview run `47111659581`: build job `144271715703`, deploy job `144271993226`, report job `144272198218`: all **SUCCESS**.
+- GitHub Actions published status context `wiki-preview=success` on reader commit `7a30919a47a73c9ce271bdef23e3bdf12bd8a751`, target URL `https://bossmugen.github.io/underlords-wiki/`.
+- Pages artifact `15722183449`, SHA-256 `5e9d984a1027daac6467eca2bade40584d915e9b5e72de47d3b14dbad4542c3e`, built from exact reader commit. Artifact HTML was not downloaded or inspected; direct web HTML retrieval was inaccessible. Treat the repository's Pages preview workflow as successful, but do not claim independent live-page content scraping or a separate production deployment workflow.
+- Candidate status: reader build and Pages preview deployment verified; independent live-page scrape remains unavailable. No miner consumed SHA advanced.
