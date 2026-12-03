@@ -5866,3 +5866,12 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - Anti-starvation: reviewed `archive-miner/all-characters-hr-20260828` at `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`: checkpoint, site-candidates, and manifest. No new safe publication candidate; Eos/Ansun and named candidate notes remain already represented or explicitly no-churn. Preserve unresolved scope contradiction: checkpoint/exhaustion says 100/100, manifest says 90, MAIN roster count says 101 non-Mugen entries. Branch remains `review_overdue`, `last_consumed_sha: null`; merge-base baseline/full inventory incomplete, so no cursor advancement.
 - Club-Only 2021–2026 branch remains at `e45fb11c9239e236231bb65645dfd0285bc0078b`, already consumed; prior locked A/B set and RH-001–010 remain with the separate publication owner. No raw archive re-mining or cross-family publication.
 - No miner branch merged. Photo family remains open; remaining accepted A/B count unknown / not certified / not zero. Missing reply parents `835940038549569627` and `872535327926009928`, results/poster bridge, and inaccessible media inspection remain source blockers for their specific candidates; they do not block this text-safe Episode.
+
+
+### Run486 verification close — production Pages deployment succeeded
+
+- Astro build: run `47081803120`, build job `144167376807`, SUCCESS.
+- Pages deployment: run `47081802599`; build job `144167375552`, deploy job `144167637523`, report job `144167782830`, all SUCCESS.
+- Deployment job log explicitly records `preview: false`, artifact `15707640126`, and `pages_build_version: d5e00bea98df5b76fde516ea1ffa3067548d74b7`; Pages deployment ID is the same commit SHA. Environment URL: `https://bossmugen.github.io/underlords-wiki/`.
+- The production deployment therefore contains the Waltz Episode reader commit `d5e00bea98df5b76fde516ea1ffa3067548d74b7`. Direct external HTML fetch was unavailable in this execution path, so the exact deployed Pages version is verified from the deployment log rather than an independent live-page content scrape.
+- Candidate disposition: `waltz-partner-choices-2021` = integrated and production-deployed on WIKI. The source family remains open; this does not close Photo Submissions or certify the accepted A/B remainder.
