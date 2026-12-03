@@ -5672,3 +5672,14 @@ The Run457 ledger/state commit `31377b5a370bee5a82d4a9504420dd05fe9f05b7` record
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly on its miner branch at recorded HEAD / consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings remain with the separate owner. No new delta, no raw archive re-mining, no cursor change.
 - Verification: no reader-content commit was made, so no new MAIN Cloudflare or WIKI Pages deployment is claimed. Current publishing heads inspected before state recording: MAIN `c106f837bd2e94812f054a8b969aa87b91e039f7`; WIKI `3db813b1eaab6d266b96b3daf7c895f818300416`. The WIKI push build and preview workflow runs for the current head completed successfully; preview is not a production deployment.
 - Exact remaining Photo blockers: missing reply parents `835940038549569627` and `872535327926009928`; original media `835598011547516950` and `850373606083919892`; results/poster bridge `795646309440815114`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING joins. No safe text-only gap was found among the reviewed candidate owners, so no speculative publication was made.
+
+
+---
+
+# WIKI integration — Run474 — 2026-12-03 — August Reunion + Main HQ audit
+
+- Full MAIN branch census persisted first: 138 repository branches, 30 miner refs (26 slash-style / 4 hyphen-style), no newly discovered refs, no advanced consumed cursors, no missing tracked refs. No miner branch merged.
+- Reviewed August Reunion Run28 and Main HQ checkpoint/candidate handoffs directly on their miner branches. The candidate-level WIKI Cast material for Momo, Daya, Yelik, Anayss, Snow, Key, Ren, and Tae is already present in the active reader biographies / Episodes / dossiers. No duplicate WIKI prose or new Episode warranted.
+- Backroom Pass61 checkpoint/candidates rechecked for anti-starvation; Panda/Eos and Candy are already represented. Publication ownership remains with the Backroom integrator.
+- WIKI reader paths changed: none. No build/deployment triggered because no reader content changed. No consumed SHA advanced. August remains 25/27 vs 26/27 handoff discrepancy; Main HQ remains 14/47 handoffs; accepted A/B remainder is not certified zero.
+- Exact visual holds remain uninspected (including Momo IMG_2720 and Backroom Cen NightLife/Scary). Do not infer image content or media authorship.
