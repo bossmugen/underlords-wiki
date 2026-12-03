@@ -5817,3 +5817,10 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - WIKI Actions verification is pending for reader commit `675645575f1cccdf4ae4f083bcafff7606ced929`; do not count the candidate as production-integrated until Astro build, Pages deployment, and live version verification succeed.
 - BACKROOM Pass12 is reviewed for this targeted repair, but the branch-wide `last_consumed_sha` remains null; no consumption cursor advanced. The family is not exhausted. Exact remaining candidate count remains unknown / not certified / not zero.
 - Existing Pass12 media holds remain: the three STALKER opening examples are attributed as posted/curated by Anthos, not made/captured by her; Gilli's Ephxs submission context is unresolved; War Room 2022–2023 raw transcript remains inaccessible. Private officers-only material remains withheld.
+
+
+### Run483 final verification — successful production deployment
+- WIKI Astro build run `47066741717`, job `144115567623`: SUCCESS for reader commit `675645575f1cccdf4ae4f083bcafff7606ced929`.
+- The first preview attempt `47066741896` was cancelled after a later state commit superseded it; the replacement Pages run `47066775060` completed successfully. Build job `144115801374`, deploy job `144115999672`, and report job `144116150894` all succeeded.
+- Deployment log confirms `preview=false`, artifact `15700045352`, SHA-256 `049f01f24272750ff52ba15cc41b418cc12e4c09b3e7ab44793e883d9a0747e9`, and exact `pages_build_version` `aaba8b962717df89c1622dece7b3c33bcddd7a29`. Production environment: `https://bossmugen.github.io/underlords-wiki/`.
+- The deployed commit is the state commit and includes the reader commit as its parent. Candidate `sewer-ten-morning` is now **integrated and production-deployed on WIKI**. MAIN already contained the person-first scene; no MAIN reader edit was needed.
