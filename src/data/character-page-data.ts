@@ -20,7 +20,6 @@ import { run39NarrativeCharacterBios } from "./character-biographies-run39";
 import { run410NarrativeCharacterBios } from "./character-biographies-run410";
 import { run354SnowNarrative } from "./character-biographies-run75-000-run354-snow";
 import { candyNarrativeCharacterBios } from "./character-biographies-candy";
-import { nelphieNarrativeCharacterBios } from "./character-biographies-nelphie";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -52,7 +51,6 @@ const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   snow: run354SnowNarrative.snow,
   tae: run410NarrativeCharacterBios.tae,
   candy: candyNarrativeCharacterBios.candy,
-  nelphie: nelphieNarrativeCharacterBios.nelphie,
   // Keep Acoryuie above the generic archive fallback and all later narrative overlays.
   acoryuie: acoryuieNarrativeCharacterBios.acoryuie,
 };
