@@ -6020,3 +6020,11 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 - August cross-check: Run28 Momo Anansa / Fire Legacy prehistory already appears in MAIN `src/content/people/momo.md`; no duplicate. The MariaMoon 2021→2026 memory callback is already present in WIKI Family Reunion per prior ledger, but its earlier exact reader commit `574cd8012e8b62e847848e5348361f1eab125ac6` remains pending independent verification. August family is not exhausted.
 - Census: 30 miner branch names (26 slash-style, 4 hyphen-style); both branch-name search pages exhausted; no new/missing names. Exact branch-tip SHAs were not exposed by the names endpoint; retained last exact census at MAIN state timestamp `2026-12-03T13:30:00Z`. No consumed SHA advanced.
 - No miner branch merged. `last_consumed_sha` unchanged for both reviewed branches; publication verification is not complete.
+
+
+### Run492 verification follow-up — August reunion callback
+
+- The previously pending MariaMoon reunion callback is present in the current `src/data/wiki.ts` blob `e2c78b2e72297e9d06d95165b47735124cfb4cb7` and therefore included in the later exact-commit reader publication `53cb8685f773b2cf8a4bd55653ef432b872b497f`.
+- The later commit's Build Underlords Wiki run `47129399650` succeeded; Pages preview/deployment run `47129399269` succeeded, including the deploy job. This successful later deployment supersedes the older MariaMoon commit's cancelled preview run `47098023967`.
+- Candidate `MariaMoon 2021 Lobby → 2026 reunion memory callback` is now **integrated_verified through the later deployed reader commit**. No Cast identity was created; stable account remains separate from Moon.
+- Independent live HTML retrieval remains inaccessible; verification is exact-commit GitHub Actions build + Pages deployment.
