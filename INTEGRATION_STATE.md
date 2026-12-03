@@ -6131,3 +6131,13 @@ Pass60 Ephxs was also already present in MAIN `src/content/people/ephxs.md` and 
 ### Run1641 verification addendum
 
 - The Run1641 WIKI state commit `88d25fffaa74c3b51bb1f7470bf0409fb79a836f` triggered Preview workflow `47209459213`; build job `144622627993`, Pages deploy job `144622999646`, and preview-status report job `144623179789` all completed **SUCCESS**. This was the repository's preview workflow, not a new production reader deployment. No WIKI reader source changed.
+
+
+### Run 11 — 2026-12-03 22:04Z — Photo Submissions candidate-level no-gap audit
+
+- MAIN full branch census refreshed and persisted first: 138 repository branches; 30 miner refs (26 slash, 4 hyphen); no new, advanced, or missing refs. No miner branch merged.
+- Assigned Photo Submissions branch reviewed directly at HEAD / last_consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; checkpoint first, then cumulative candidates, hourly candidates, selected dated candidate files, exhaustion handoff and audit.
+- Cross-surface comparisons found no remaining text-safe reader gap in the reviewed candidates. Anayss Beach example/entry, Marsy New Year caption, Persephone Festival apology, Nhou self-💩 reaction, Lena/Tamika/Crystalia newcomer chronology, Ren/Gilli repeated Example Photos sequence, Yochan9 Scary, and Syv Scary are already represented in MAIN person pages and/or WIKI Cast/dossier/Episode owners. No duplicate prose or event was added.
+- Photo remains `review_overdue` / open: two aggregate handoffs unresolved; reply parents `835940038549569627` and `872535327926009928`; winner→poster bridge `795646309440815114`; uninspected Confident Kitten originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel visibility and unsupported media credits. Accepted A/B remainder remains `unknown_not_certified_not_zero`; no family closure and no consumed-SHA advance.
+- Anti-starvation checkpoint review: `archive-miner/all-characters-hr-20260828`, `archive-intake/all-characters-hr-comprehensive-20260828/checkpoint.md` and `site-candidates.md`. It declares 100/100 character quarries exhausted at current archive boundary; the source checkpoint retains an unresolved 90-file manifest vs 100-person count vs MAIN roster 101 discrepancy. No cursor advanced because the complete baseline review is not finished.
+- MAIN/WIKI reader paths changed: none. No Astro build or deploy was triggered; no production success claimed. WIKI ledger remains unchanged because no reader candidate was newly integrated.
