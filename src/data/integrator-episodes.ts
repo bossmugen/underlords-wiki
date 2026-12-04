@@ -1342,4 +1342,13 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rummy"]
   },
 
-];
+  {
+    id: "snow-moch-vc-freezie-prosecution-2020",
+    title: "Snow's VC Monch Defense Meets the One-Freezie Prosecution.",
+    season: "2020",
+    date: "November 4, 2020",
+    kind: "Wall / voice chat / running joke / Snow and Zoshaa",
+    logline: "ShiyaX tells Snow that if he would literally type so she could screenshot him, he too could make the Wall (773643330105245717). Snow has an answer ready: ‘That is why i leave my best material in vc 😛’ (773643428893556746). Anthos immediately supplies the peer review — ‘all u do in vc is monch’ (773643501048168448). Zoshaa then prosecutes the double standard: Anthos says Snow spends VC monching, but Zoshaa eats one (1) freezie and gets grief for it (773644023415046194). Snow's best material apparently requires a microphone; Zoshaa's snack requires a defense attorney.",
+    cast: ["Snow", "Zoshaa", "Anthos", "ShiyaX"]
+  },
+];\n
