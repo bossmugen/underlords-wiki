@@ -12511,5 +12511,20 @@
       "src/data/dossier-snapshots/miihi.md"
     ],
     "note": "No new reader content was required: the named accepted candidates are already represented by the listed MAIN/WIKI owners. This ledger row records a completed no-duplicate cross-surface disposition, not a new reader edit or a fresh production deployment. Two aggregate handoffs remain open and the family remains unconsumed."
+  },
+  {
+    "id": "backroom-run527-pass37-pass61-reconciliation",
+    "finding": "Pass37 Aeshleen and Snow candidates plus Pass61 Panda/Eos and Candy rechecked against current WIKI dossiers; all already represented, no duplicate reader prose.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-37.md; checkpoint-pass-61.md; site-candidates-pass-61.md; findings-pass-61.md",
+    "status": "reviewed_no_reader_change",
+    "reviewedAt": "2026-12-04T20:28:00Z",
+    "clearance": "PUBLIC_TEXT_DUPLICATE_MEDIA_HELD",
+    "filesChecked": [
+      "src/data/dossier-snapshots/aeshleen.md",
+      "src/data/dossier-snapshots/snow.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "filesChanged": [],
+    "notes": "Aeshleen welcome/Wall sprint and nickname explanation already present. Snow raining-nude-bush witness chain already present without identifying Ana or describing the unseen image. Panda/Eos and Candy arcs already present per prior verified integration. War Room 2022–2023 remains source-blocked pending raw transcript re-upload. BACKROOM null-baseline reconciliation remains open; no consumed SHA advanced."
   }
 ]
