@@ -12483,5 +12483,33 @@
     "wikiBuiltOutputPath": "characters/anayss/index.html",
     "verifiedAt": "2026-12-04T02:33:00Z",
     "notes": "WIKI reader commit e224bbb added the paragraph to Anayss's existing Cast section: September 2020 game-map lag and getting lost are set against her later practical routing of newcomers through the Discord server map. The MAIN person-first page already contains the fuller contrast; no duplicate MAIN prose or new Episode was needed. Current main Pages deployment was built from descendant commit 4c4aef922ade481c2b5011648044afdef16e50dc (Build 47249290260; Pages deploy 47249290101, preview=false). Extracted artifact 15798885389 and inspected characters/anayss/index.html: the rendered page contains the `I lag when using the map` / `Which is always cuz i get lost a lot` wording and the later front-door/server-map contrast. This is a verification closure of the existing reader repair, not a new A/B finding."
+  },
+  {
+    "id": "photo-submissions-run14-cross-surface-audit-2026-12-04",
+    "finding": "Corrected the prior false report of missing Lena/Tamika/Crystalia pages; current MAIN biographies and WIKI Cast/dossier owners already contain the accepted Photo Submissions chronology. HamitteY, LEXI, Laila and Miihi are also covered.",
+    "source": "archive-miner-photo-submissions-2021 checkpoint.md; site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md; site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md; site-candidate-2026-08-27-0010-early-repeat-entry-context.md; people-index-addendum-2026-08-27-0010.md",
+    "status": "waiting",
+    "integratedDate": null,
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/lena",
+      "/characters/tamika",
+      "/characters/crystalia",
+      "/characters/hamittey",
+      "/characters/lexi",
+      "/characters/laila",
+      "/characters/miihi"
+    ],
+    "files": [
+      "src/data/cast-run1614-photo-submissions-early-entrants.ts",
+      "src/data/dossier-snapshots/lena.md",
+      "src/data/dossier-snapshots/tamika.md",
+      "src/data/dossier-snapshots/crystalia.md",
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/dossier-snapshots/laila.md",
+      "src/data/dossier-snapshots/miihi.md"
+    ],
+    "note": "No WIKI reader change: these accepted text-safe candidates are already represented. Two aggregate handoffs remain open; exact source/provenance blockers are retained in the family ledger. No production deployment was triggered."
   }
 ]
