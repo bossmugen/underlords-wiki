@@ -12442,3 +12442,15 @@
 
 - MAIN reader commit `261f04cab0c2e2fdbeb3765ae98bd50d1d052382` passed Cloudflare production workflow `47245462938`, job `144747484509` (**SUCCESS**). Astro built 308 pages; dist checks verified 133 public biographies, Club-Only output, archive images, and 10,618 internal hrefs. Cloudflare deployed `261f04c` to `https://92dedd02.underlords.pages.dev`; exact live production marker matched the commit.
 - WIKI remains unchanged because `src/data/integrator-gags.ts#corpses-reanimation` already contains the 2021 Eos/Mugen prehistory. No duplicate Episode/Cast prose; no WIKI deployment needed for this item.
+
+
+## Run503 — Photo Submissions no-gap review (2026-12-04 02:01Z)
+
+- Assigned miner branch: `archive-miner-photo-submissions-2021`, HEAD / last_consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; no branch delta.
+- Read the branch checkpoint first, then cumulative `site-candidates.md`, `site-candidates-hourly.md`, `integrator-handoff-2026-10-30-exhausted.md`, `open-questions.md`, `integration-state.md`, and four person-level candidate files.
+- Candidate files checked: `site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md`; `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`; `site-candidate-2026-08-26-2310-quiet-profile-spines.md`; `site-candidate-2026-08-26-2310-dean-support-tech-bridge.md`.
+- MAIN/WIKI comparison: HamitteY's Wichita/Underlords/23 → Flowers chronology; LEXI's LoliParadise/S8 self-report and Laila/Miihi entry chronology; Acoryuie/Lilly/Ten quiet-profile chronology; and Dean/Beansprout's stable Support Tech account bridge are already represented by the current person-first Cast narratives/dossier snapshots and relevant Episodes. No duplicate prose or new Episode warranted.
+- WIKI reader paths changed: none. The aggregate candidate remains `pending_publication`; do not close the family. Inventory: 28 named files / 34 headings dispositioned; 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder `unknown_not_certified_not_zero`.
+- Exact dependencies: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- WIKI ledger commit: `27d244b0676608b00add94dff767970a2e8dad33`. No reader build/deploy triggered by this ledger-only change; no production verification claimed for Run503 reader content.
+- Anti-starvation: All Characters HR Run109 checkpoint/site-candidate review remains partial because the null-cursor merge-base baseline is incomplete; preserve the 100/100 checkpoint/exhaustion vs 90 manifest vs 101 MAIN roster discrepancy. Club-Only 2021–2026 checkpoint re-read at consumed HEAD; eleven locked A/B findings remain delegated to its separate owner. No consumed SHA advanced on either branch.
