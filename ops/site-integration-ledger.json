@@ -1251,27 +1251,40 @@
     "main_reader_status": "integrated_verified",
     "wiki_reader_paths": [
       "src/data/dossier-snapshots/korea.md",
-      "src/data/integrator-episodes.ts"
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-korea.ts"
     ],
-    "wiki_reader_commit": "fa0c31c012fe407dec385769afdab628b7ac460a",
+    "wiki_reader_commit": "1eb6ed7410e6539fa052dc0051ca05fe7f15c9ef",
     "wiki_reader_status": "integrated_verified",
     "main_live_commit": "31be68793a6bfcb71e84814b2611cc0571319393",
     "main_workflow_run": 46280181633,
     "main_workflow_job": 141400346365,
     "main_live_verification": "success_exact_master_build_deploy_live_commit",
     "main_deployment_url": "https://95fefddc.underlords.pages.dev",
-    "wiki_build_run": 46280184523,
-    "wiki_build_job": 141400354866,
-    "wiki_pages_run": 46280184449,
-    "wiki_pages_deploy_job": 141400477461,
-    "wiki_pages_build_version": "fa0c31c012fe407dec385769afdab628b7ac460a",
+    "wiki_build_run": 47274600123,
+    "wiki_build_job": 144845189068,
+    "wiki_pages_run": 47274600066,
+    "wiki_pages_deploy_job": 144845368658,
+    "wiki_pages_build_version": "1eb6ed7410e6539fa052dc0051ca05fe7f15c9ef",
     "wiki_pages_verification": "success_exact_pages_build_version",
-    "verified_at": "2026-11-29T15:46:03Z",
+    "verified_at": "2026-12-04T05:35:30Z",
     "files": [
       "src/data/dossier-snapshots/korea.md",
       "src/data/integrator-episodes.ts"
     ],
-    "note": "Added the missing Feb. 21, 2021 Wall callback: KOREA answers Woohyuk's lifeguard offer with `Coming from captain save a hoe himself~`. Folded it into the existing MAIN Korea/Woohyuk relationship thread and WIKI structured relationship/Episode. June 25 `expose him pls` and July 15 WALTZ were already represented; R23-05 witness-top-up exchange is already in Woohyuk's MAIN/WIKI Petty Crimes and was not duplicated. WALTZ image remains uninspected; no Dark/Light visual assignment, account-authorization claim, romance inference, or image credits."
+    "note": "Added the missing Feb. 21, 2021 Wall callback: KOREA answers Woohyuk's lifeguard offer with `Coming from captain save a hoe himself~`. Folded it into the existing MAIN Korea/Woohyuk relationship thread and WIKI structured relationship/Episode. June 25 `expose him pls` and July 15 WALTZ were already represented; R23-05 witness-top-up exchange is already in Woohyuk's MAIN/WIKI Petty Crimes and was not duplicated. WALTZ image remains uninspected; no Dark/Light visual assignment, account-authorization claim, romance inference, or image credits. Run505 Cast repair: MAIN Korea/Woohyuk already had the February roast, June Ren summon, and July WALTZ production scene; WIKI dossier/Episode already held structured history, but Cast narrative omitted the earlier relationship runway. Added that contextual sequence to src/data/character-biographies-korea.ts without duplicating the Episode or dossier. Astro build 47274600123/job 144845189068 SUCCESS; GitHub Pages 47274600066 build/deploy/report jobs 144845189210/144845368658/144845471283 SUCCESS, preview=false, exact pages_build_version matches 1eb6ed7410e6539fa052dc0051ca05fe7f15c9ef. Artifact 15813315243 SHA-256 f7e2f1361d19c0e2f6cbb6af85fd57d9e5cc115dba0a4a2110879b3123cfedb5 inspected; characters/korea/index.html contains the new relationship sequence. The WALTZ image remains uninspected; no image interpretation or maker/captor/featured credit.",
+    "wiki_pages_report_job": 144845471283,
+    "wiki_pages_artifact_id": 15813315243,
+    "wiki_pages_artifact_digest": "sha256:f7e2f1361d19c0e2f6cbb6af85fd57d9e5cc115dba0a4a2110879b3123cfedb5",
+    "wiki_pages_preview": false,
+    "wiki_built_output_verified": true,
+    "wiki_built_output_path": "characters/korea/index.html",
+    "wiki_built_output_contains": [
+      "captain save a hoe himself",
+      "expose him pls",
+      "force take photos",
+      "Dark fairy dances with the Light"
+    ]
   },
   {
     "id": "backroom-pass17-mugen-wrong-photo-2026-11-29",
