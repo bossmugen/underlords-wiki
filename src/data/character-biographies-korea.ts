@@ -31,8 +31,8 @@ export const koreaNarrativeCharacterBios: Record<string, CharacterNarrative> = {
       {
         title: "THE BACKSTAGE IS PART OF THE PERFORMANCE",
         paragraphs: [
-          "The WALTZ prompt asked people to bring a partner. Korea's caption says she goes onto Woohyuk's account just to change and force take photos, then puts a cape over the whole operation: Dark fairy dances with the Light. It is a very Korea contrast: practical setup in one clause, theatrical title in the next.",
-          "That makes Woohyuk part of the scene and Korea part of the production. It does not tell us who pressed the capture button, who made the image, or which avatar is which. The caption is the surviving performance; the pixels have not been inspected."
+          "The Woohyuk material has a little runway before the photo. In February he offered the room a lifeguard; Korea answered, **Coming from captain save a hoe himself~**. By June, after Woohyuk posted a screenshot and admitted **I cri**, Ren tagged Korea with **expose him pls**. Ren did not need to explain the assignment. Three weeks later WALTZ asked everybody to bring a partner, and Korea's caption says she went onto Woohyuk's account just to change and force take photos, then gave the result its fairy-tale title: **Dark fairy dances with the Light~**.",
+          "That is a specific social arrangement, not a relationship label: Korea is comfortable roasting Woohyuk, Ren knows to summon her when he needs exposing, and Korea narrates herself as taking charge of the photo production. Her caption is the source for the account-access claim. It does not tell us the access arrangement, who pressed the capture button, who made the image, or which avatar is which; the pixels have not been inspected."
         ]
       },
       {
