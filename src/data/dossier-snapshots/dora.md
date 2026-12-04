@@ -34,12 +34,13 @@ claims:
     sources:
       - label: "Photo Submissions · 872636046922379324 / 872636046653947944"
         href: "/events/photo-submissions"
-  - text: "August 22 return: Dora enters POPSTAR."
+  - text: "On August 22, Dora submits to POPSTAR while saying she is unsure whether submissions are still open: `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS`."
     evidence: "archive-confirmed"
     date: "2021-08-22"
     sources:
-      - label: "Photo Submissions · 879105132304941077"
+      - label: "Photo Submissions · 879227238904647712"
         href: "/events/photo-submissions"
+    note: "Do not label her objectively late; the August 22 listed date and August 23 extension leave the cutoff ambiguous."
 antiFanon:
   - "Forsaken is Dora's direct July 2021 club identification, not evidence of UL in-game membership."
   - "Lapis and Dora's WALTZ partnership does not establish romance or when they met."
@@ -63,7 +64,7 @@ tags:
 
 Anayss pointed Dora toward Photo Submissions when she came through the Lobby as a **Forsaken** visitor on July 10, 2021. Dora named KuroAren in her own WALTZ entry that day. Less than two days later Lapis was submitting another WALTZ entry with Dora tagged as her partner. One dance prompt, two different partners, and absolutely no reason to turn either screenshot into a marriage certificate. That is a fairly efficient server tour: here's the contest channel; congratulations, you're in the contest.
 
-Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that broke the no-outside-editing rule. The correction came with a soft landing: **`Haii doraaaa`**, followed by a precise explanation, then **`It’s oki if you post the Og pic without the sentence`**. Ren wasn't waving the rule away, but she wasn't trying to make the entrant disappear either. Dora was back with a POPSTAR image on August 22.
+Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that broke the no-outside-editing rule. The correction came with a soft landing: **`Haii doraaaa`**, followed by a precise explanation, then **`It’s oki if you post the Og pic without the sentence`**. Ren wasn't waving the rule away, but she wasn't trying to make the entrant disappear either. Dora was back for POPSTAR on August 22, but not with any confidence that the door was still open. Her caption was **`IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS`**. The listed deadline was August 22; Gilli announced the following morning that three hours remained and moved the cutoff to August 23. Dora was not necessarily late—the room had made the clock confusing enough that she could not tell. Eight hug reactions met the post, and the entry went in anyway.
 
 ## Episodes
 
@@ -74,7 +75,7 @@ Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that br
 | 2021-07-12 | Lapis posts WALTZ entry naming Dora as partner |
 | 2021-08-04 | Ren explains outside-editing rule and offers original-image route |
 | 2021-08-04 | Dora posts a DUSK TIL DAWN attachment later that day; whether it implements Ren’s suggested fix is unknown |
-| 2021-08-22 | Dora posts another entry for POPSTAR |
+| 2021-08-22 | Dora submits to POPSTAR with `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS`; the deadline is ambiguous from the entrant's side |
 
 ## Relationships
 
