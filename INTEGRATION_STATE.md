@@ -12506,3 +12506,14 @@
 - Uninspected IMG_2377 and Oct. 30 image batch, unresolved grasshopper screenshot and shame-war trigger, unavailable War Room ZIP, and Officers Only material remain held.
 - Secondary anti-starvation: All Characters HR Run109 checkpoint/site-candidate/findings reviewed; no reader mutation recommended. Preserve 100/90/101 scope discrepancy; null baseline remains incomplete.
 - No WIKI reader paths changed; no build or production deployment claimed. BACKROOM remains open, overdue, and null-consumed pending full baseline reconciliation.
+
+---
+
+## Run504 — Photo Submissions cross-surface no-gap review (2026-12-04)
+
+- Full miner census: 30 refs (26 slash-style, 4 hyphen-style); all pages exhausted and all 30 exact HEADs refreshed. No new, advanced, or missing branches. MAIN census/state update is commit d22e770973566d9c5fb36543e450d6f55a8048a2.
+- Assigned Photo Submissions branch archive-miner-photo-submissions-2021 reviewed directly at HEAD / consumed SHA d45d441feca0110e9495f49b13df9666982bb45c. Checkpoint, cumulative site-candidates, hourly candidates, open questions, exhaustion handoff, and selected person candidate files reviewed.
+- HamitteY, LEXI/Laila/Miihi, Acoryuie/Lilly/Ten, Dean/Beansprout, Grimlee, and DarkAsrai/Aizzy selected candidates already have MAIN person-page and WIKI Cast/dossier/Episode coverage. No duplicate reader prose or Episode created.
+- Photo inventory remains open: 28/28 named candidate files classified; 34/34 headings dispositioned (16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded); 2 aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. Exact dependencies: winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported maker/captor/featured credits.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and SC-001–011 reviewed directly at HEAD / consumed SHA e45fb11c9239e236231bb65645dfd0285bc0078b; eleven A/B candidates remain with separate publication owner; no new delta.
+- No WIKI reader paths changed; no build/deployment claimed. No miner branches merged; no consumed SHA advanced. Reader work was intentionally withheld because selected candidates were already covered and remaining dependencies do not support a safe new claim.
