@@ -12452,7 +12452,7 @@
       "858064810973724702",
       "858064887895687178"
     ],
-    "status": "pending_verification",
+    "status": "preview_verified_pending_production",
     "clearance": "PUBLIC",
     "files": [
       "src/data/integrator-gags.ts"
@@ -12462,7 +12462,12 @@
     ],
     "mainReaderCommit": "1ad7f8b47175081e020c4dbac2e42c7ac0bb0686",
     "wikiReaderCommit": "d940c207a108b0cfbf18cf4e506619f36c45972d",
-    "note": "Distinct from Pride's lost-body story; original incident date/mechanics unresolved. WIKI is a structured running gag; MAIN is folded into Gabu's Petty Crimes. Build and production verification pending."
+    "note": "Distinct from Pride's lost-body story; original incident date/mechanics unresolved. WIKI is a structured running gag; MAIN is folded into Gabu's Petty Crimes. Build and production verification pending. WIKI Astro build and preview Pages deploy/report succeeded; WIKI production deployment not verified. MAIN exact-master production build/deploy/live confirmation succeeded.",
+    "wikiBuildRun": 47354207100,
+    "wikiPagesRun": 47354207090,
+    "wikiPagesPreview": true,
+    "mainProductionRun": 47354202125,
+    "mainProductionStatus": "success_exact_commit"
   }
 ]
 
