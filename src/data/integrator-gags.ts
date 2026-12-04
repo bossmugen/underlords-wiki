@@ -78,6 +78,12 @@ export const integratedGags = [
       "The phrase acquired legs and then immediately lost the ability to stand. On September 1, 2020 Ansun wrote ‘_slides into his dms_’; Anthos posted a literal sliding-person GIF and admitted that from then on the phrase made her picture it, and Mugs answered with a Tenor explicitly titled ‘slide-into-dms.’ By October Rooks was deploying an animated server emoji actually named SlideInDms. Then the August 14, 2026 Family Reunion retrieval used ‘SLIDE TO THEIR DMS’ as an instruction while the Anthos summons screenshot visibly staged a prone/sliding person above ‘The clowns are calling for you’ / ‘Will you heed their call.’ The exact 2026 visual is not proven to be the 2020 GIF or emoji binary, and no trustworthy 2021–2025 intermediate survivor has surfaced. September 1 is earliest surviving evidence in this genealogy, not a creation myth.",
   },
   {
+    id: "corpse-inc",
+    name: "Corpse.Inc",
+    logline:
+      "In a June 25, 2021 retrospective, Gabu remembers Ansun and RV losing Mugs's in-game corpse. Ren names it ‘the first day of corpse.Inc’ and immediately escalates to ‘Amber alert LOSE CORPSE.’ The original incident date and mechanics remain missing, and this is separate from Pride's lost-body story. The company apparently began with a missing avatar and a deeply unnecessary emergency broadcast.",
+  },
+  {
     id: "corpses-reanimation",
     name: "Corpses / Reanimation",
     logline:
