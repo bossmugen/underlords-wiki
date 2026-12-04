@@ -12399,5 +12399,40 @@
     "family_remains_open": true,
     "consumed_sha_advanced": false,
     "notes": "WIKI structured Cast treatment is deliberately not a duplicate of the MAIN biography prose. Astro build and Pages deploy/report succeeded. Artifact extraction / direct HTML inspection was not completed, so no built-output audit is claimed. The August family remains open and its remaining accepted A/B count is unknown/not certified/not zero."
+  },
+  {
+    "id": "photo-submissions-run500-no-gap-audit",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md + site-candidates-hourly.md",
+    "source_receipt_ids": [
+      "795646309440815114",
+      "835940038549569627",
+      "872535327926009928",
+      "835598011547516950",
+      "850373606083919892",
+      "897041554089332737",
+      "907472763281887304"
+    ],
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_publication",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "main_reader_paths": [
+      "src/content/people/noether.md",
+      "src/content/people/hamittey.md",
+      "src/content/people/han.md",
+      "src/content/people/snow.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-narrative.ts",
+      "src/data/dossier-snapshots/noether.md",
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/dossier-snapshots/han.md"
+    ],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-03T23:59:13Z",
+    "consumed_sha_advanced": false,
+    "notes": "Checkpoint-first direct-branch review. Noether/HamitteY return recognition and food dialect, HamitteY Flowers onboarding, Han's tentative Popstar entry and creative-return sequence, and Snow's Facebook-meme/pokeofficer material already have canonical reader coverage. No duplicate prose. Two aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero. Keep missing parent replies, winner→poster bridge, uninspected original media, Type-X/Mërcy identity/context, event visibility and unsupported maker/captor/featured credits blocked. This is not family exhaustion."
   }
 ]
