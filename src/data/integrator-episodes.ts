@@ -1322,5 +1322,14 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rich","Ren"]
   },
 
+  {
+    id: "mr-streamer-gabus-chair-2021-2023",
+    title: "Gabu's Chair Got a Name, a Mention, and Valentine's Day.",
+    season: "2021–2023",
+    date: "2021 – February 2023",
+    kind: "Wall / recurring object / Gabu running gag",
+    logline: "Gabu's chair becomes Mr. Streamer: a named object with its own Discord mention. In the 2021 exchange, Gabu blames the chair; when Gilli says it ran away, Gabu asks, 'Did he dumped me????' (917582821038624778, 917582892241129482, 917583351198679090, 917584411476758529, 917586160182779924). The joke survives long enough to return on February 14, 2023, when Gabu tags '@Mr. Streamer (Gabu's Chair) ❤️' (1074791845290323978). The chair is the punchline; this is not evidence of a human romance or relationship.",
+    cast: ["Gabu", "Gilli"]
+  },
 
 ];
