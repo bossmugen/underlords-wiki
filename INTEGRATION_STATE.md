@@ -12539,3 +12539,52 @@
 - WIKI reader paths changed: none. Current main commit `6c5ec56ecafc6229dd818a30143fd9b062055e8a` Build run **47274894481** success; Pages preview run **47274894468** success. WIKI intentionally received no duplicate Snow prose: Cast/dossier already carries the JAG material.
 - MAIN reader repair: `src/content/people/snow.md` changed only to replace a broken `/channels/main-hq` source link with the existing `/archive` index. This repairs a real broken link without exposing private HQ content or changing the claim. MAIN commit `7896615a38ead1fe966224402fade187b59f2547`, production run **47275402350**, job **144847828578**, SUCCESS; 308 pages and 10,620 internal hrefs verified; exact live production marker matched at https://017be7a8.underlords.pages.dev.
 - No miner branch merged. No consumed SHA advanced; each reviewed branch was already consumed through its current HEAD. Neither assigned publication family is closed.
+
+
+# Run507 — BACKROOM Pass60/61 cross-surface no-gap review
+
+Date: 2026-12-04
+
+## Branch census
+- MAIN SITE repository: 138 branches; 30 miner branches (26 `archive-miner/*`, 4 `archive-miner-*`).
+- Both branch-list pages exhausted; all 30 exact HEAD SHAs refreshed and compared with the persisted census.
+- No new, advanced, or missing miner refs. No miner branch merged.
+
+## Assigned BACKROOM review
+Source branch: `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+
+Reviewed directly from the branch:
+- `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md`
+- `findings-pass-60.md`
+- `receipts-pass-60.md`
+- `rabbit-holes-pass-60.md`
+- `checkpoint-pass-61.md`
+- `site-candidates-pass-61.md`
+- `findings-pass-61.md`
+- `receipts-pass-61.md`
+- `rabbit-holes-pass-61.md`
+
+### Candidate reconciliation
+- Pass60 Moments Side Door, Ephxs, Reiinnaa, and BobaReii: already represented on MAIN SITE in `src/content/people/ephxs.md`, `reiinnaa.md`, `bobareii.md`, and the MAIN SITE integration ledger row `backroom-moments-side-door-2026-10-31`.
+- WIKI already has the person-first Cast narrative module `src/data/character-biographies-run254-backroom-visitors.ts`, the structured dossiers `src/data/dossier-snapshots/{ephxs,reiinnaa,bobareii}.md`, and the structured `moments-submission-side-door-2021` Episode.
+- Pass61 Panda/Eos and Candy: already integrated in MAIN SITE person pages and WIKI `src/data/character-biographies-panda.ts` / `character-biographies-candy.ts`; no duplicate prose.
+- Older Pass59 Kahoot program/correction scene: MAIN SITE Nelph biography already carries the second-Kahoot result; WIKI `src/data/integrator-episodes.ts` already owns `ul-kahoot-2021-three-rounds`. The existing built output contains the quiz chronology and four June winners; no duplicate Episode.
+
+## Verification
+- WIKI main reader HEAD before cleanup: `e9e56092f4d8e98c9d93d6c00641bdb53fe19418`. A duplicate narrative override was briefly staged, then removed after discovering the existing Run254 module already supplied the Cast narratives. No net reader-content change.
+- Intermediate cleanup commit `0678ba12593663a99ee4108cd962301cff6f12b2` had a schema-audit failure because a temporary ledger row still referenced the deleted temporary file; Astro itself built successfully. The ledger row was removed in `c837523344ff9469dd2e61a001e159c65cff6d77`.
+- Final WIKI Build `47281882254`, job `144869204252`: SUCCESS.
+- Final Pages deploy `47281882221`: build job `144869225506`, deploy job `144869418110`, report job `144869512754`: all SUCCESS.
+- Artifact `15815812227`, SHA-256 `468ced8736e43f89d25b71e041fd3e90c1eb2211562fe520b1a323ce97600374`, inspected. 677 HTML pages. `characters/ephxs/index.html`, `characters/reiinnaa/index.html`, `characters/bobareii/index.html`, and `episodes/ul-kahoot-2021-three-rounds/index.html` are present and contain the expected narrative/episode text.
+- MAIN SITE reader files were not changed. Last reader repair remains `src/content/people/snow.md` commit `7896615a38ead1fe966224402fade187b59f2547`, Cloudflare production run `47275402350` SUCCESS. Subsequent MAIN SITE commits in this pass were archive-intake state/report only.
+
+## Disposition
+- New findings integrated: 0; Pass60/61 items are already reader-covered.
+- Duplicates combined: no new public copy; existing shared scene owners retained.
+- Conflicts/rabbits held: uninspected Moments attachments and their maker/captor/featured-person attribution; raw `6 war room.zip` unavailable; Officers Only material remains withheld; three exact-media handoffs remain open. Do not infer a DM/proxy/transfer mechanism.
+- BACKROOM accepted A/B remainder remains `unknown_not_certified_not_zero`; 57/60 file-level handoffs is not candidate exhaustion.
+- BACKROOM `last_consumed_sha` remains null; the complete merge-base baseline and candidate-level inventory are not finished.
+- Secondary anti-starvation: re-read `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoint.md` on `archive-miner/club-only-2021-2026-hourly` at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. No new delta; eleven locked A/B items remain with their separate publication owner. No cursor change.
+
+## Remaining publication debt
+No safe unrepresented reader candidate was found in the reviewed Pass59–61 set. The next BACKROOM pass must continue the candidate-level inventory beyond Pass61 rather than re-publish these scenes. Source-only items remain individually blocked; they do not block unrelated text-safe work.
