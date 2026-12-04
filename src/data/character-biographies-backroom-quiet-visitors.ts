@@ -8,7 +8,7 @@ export const backroomQuietVisitorNarratives: Record<string, CharacterNarrative> 
     ],
     sections: [
       {
-        title: "GH OULIE BEFORE THE PAPERWORK",
+        title: "GHOULIE BEFORE THE PAPERWORK",
         paragraphs: [
           "Gilli's answer is the important part: no interrogation, no request to explain who Ghoulie is, just a laugh and an answer. Ephxs then supplies the requested club. The familiarity is clear even if the exact relationship behind `my ghoulie` stays theirs.",
           "A few weeks later Gilli posts a `Photo Moments Submission: Ephxs` in the Photoshoot channel. The label puts Ephxs's name into the event, but the post does not tell us who made the image, who captured it, or who appears in it."
