@@ -12713,3 +12713,12 @@ No safe unrepresented reader candidate was found in the reviewed Pass59–61 set
 - Pass57–61 selected candidates are already represented on their canonical reader owners or remain held for identity/media/source reasons; no duplicate prose added.
 - BACKROOM `last_consumed_sha` remains null because the complete merge-base/candidate inventory is unfinished. Accepted A/B remainder remains `unknown_not_certified_not_zero`; no family exhaustion claim.
 - Anti-starvation reviews: All Characters HR checkpoint and Club-Only 2021–2026 / Club-Only 2020 recovery checkpoints were re-read; their current consumed SHAs remain unchanged. No raw archive re-mining and no miner branch merge.
+
+
+### Run524 verification addendum — corrective cleanup complete
+
+- The public reader files are restored to their pre-run content; no Pass56 Officers Only material remains in the current MAIN or WIKI reader heads.
+- MAIN cleanup commit `613ef0b8e6ad05175268f59e185dba3f86e949c5` passed exact-master production workflow `47378857942`; the live production marker matched that exact commit at `https://24f1f705.underlords.pages.dev`.
+- WIKI cleanup commit `bc421bdb7b6d406307e310f9293666ba771896a9` is included in the clean current Pages build; WIKI state commit `264af95da61f4c08ca939ad9db95f5ba0848e953` passed Astro build `47379036797` and Pages deployment `47379037189` with `preview=false`, exact Pages build version `264af95da61f4c08ca939ad9db95f5ba0848e953`, at `https://bossmugen.github.io/underlords-wiki/`.
+- Pass56 remains withheld; no Pass56 reader candidate is marked integrated. BACKROOM remains open with `last_consumed_sha` null and accepted A/B remainder uncertified.
+- The transient commits remain in Git history; no force-push or history rewrite was performed. Current reader heads and live deployments contain the cleanup state.
