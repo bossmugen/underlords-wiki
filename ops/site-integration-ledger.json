@@ -12483,5 +12483,80 @@
     "wikiBuiltOutputPath": "characters/anayss/index.html",
     "verifiedAt": "2026-12-04T02:33:00Z",
     "notes": "WIKI reader commit e224bbb added the paragraph to Anayss's existing Cast section: September 2020 game-map lag and getting lost are set against her later practical routing of newcomers through the Discord server map. The MAIN person-first page already contains the fuller contrast; no duplicate MAIN prose or new Episode was needed. Current main Pages deployment was built from descendant commit 4c4aef922ade481c2b5011648044afdef16e50dc (Build 47249290260; Pages deploy 47249290101, preview=false). Extracted artifact 15798885389 and inspected characters/anayss/index.html: the rendered page contains the `I lag when using the map` / `Which is always cuz i get lost a lot` wording and the later front-door/server-map contrast. This is a verification closure of the existing reader repair, not a new A/B finding."
+  },
+  {
+    "id": "backroom-moments-side-door-quiet-visitor-cast-narratives-run507",
+    "finding": "The three Moments-side-door visitors now have dedicated person-first Cast narratives: Ephxs's Ghoulie-first entrance and Gilli return, Reiinnaa's account reset and Gilli recognition, and BobaReii's named entry preceding the replacement login and Anayss welcome. No image content or transfer mechanism is inferred.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md; findings-pass-60.md; receipts-pass-60.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-04",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ephxs/",
+      "/characters/reiinnaa/",
+      "/characters/bobareii/"
+    ],
+    "files": [
+      "src/data/character-biographies-backroom-quiet-visitors.ts",
+      "src/data/character-page-data.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/ephxs.md",
+      "src/content/people/reiinnaa.md",
+      "src/content/people/bobareii.md"
+    ],
+    "mainReaderStatus": "existing_person_first_bios_verified_no_reader_change",
+    "receiptIds": [
+      "871220461395124304",
+      "871220484782567425",
+      "871220485453651979",
+      "879237597300408341",
+      "928732197270220860",
+      "887091618992242740",
+      "887091961109049395",
+      "887271925544546344",
+      "891842910838988800",
+      "891843127713890355",
+      "895299124923080754",
+      "898155892124581929",
+      "898159542578319390",
+      "898159601067896893"
+    ],
+    "wikiReaderCommit": "e9e56092f4d8e98c9d93d6c00641bdb53fe19418",
+    "wikiBuildRun": 47281613368,
+    "wikiBuildJob": 144868336257,
+    "wikiPagesRun": 47281613365,
+    "wikiPagesBuildJob": 144868425193,
+    "wikiPagesDeployJob": 144868615473,
+    "wikiPagesReportJob": 144868728582,
+    "wikiPagesArtifactId": 15816411165,
+    "wikiPagesArtifactDigest": "sha256:2b93a71e5aff89dc91a0b80f0b6b263f1ed14e2397c8fdcc34cb95fc6387d105",
+    "wikiPagesPreview": false,
+    "wikiBuiltPages": 677,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPaths": [
+      "characters/ephxs/index.html",
+      "characters/reiinnaa/index.html",
+      "characters/bobareii/index.html"
+    ],
+    "wikiBuiltOutputChecks": {
+      "ephxs": [
+        "Who has my ghoulie",
+        "Gilli's immediate answer",
+        "Welcome back"
+      ],
+      "reiinnaa": [
+        "replacement-account return",
+        "Gilli's 'Gotcha in hun' reply",
+        "Petty Crimes narrative"
+      ],
+      "bobareii": [
+        "Moments entry before replacement login",
+        "Anayss welcome-back exchange",
+        "Petty Crimes narrative"
+      ]
+    },
+    "verifiedAt": "2026-12-04T06:31:00Z",
+    "notes": "MAIN already has the person-first narratives and was not edited. WIKI had structured Cast dossiers and claims but no dedicated narrative modules for these three routes. Added a shared module and explicit page-data override. The source's uninspected attachments remain undescribed; no maker/capturer/featured credits or transfer mechanism added. Pass60 candidate is now reader-complete on both surfaces; this does not close BACKROOM."
   }
 ]
