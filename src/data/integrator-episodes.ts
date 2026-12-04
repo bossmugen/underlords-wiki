@@ -1332,4 +1332,14 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Gabu", "Gilli"]
   },
 
+  {
+    id: "rummy-look-upward-photoshoot-2021",
+    title: "Rummy's January Entry Looked Upward",
+    season: "2021",
+    date: "January 8, 2021",
+    kind: "Photoshoot / participant submission / caption",
+    logline: "Rummy submitted a Photoshoot entry under phenomenal_lamb_14960 with the caption “♡︎It better to look upward than to look downward ♡︎” (797231738023706694). The post received thirteen heart-eyes reactions. The caption is Rummy's own accompanying text; the attached image has not been visually inspected, so this episode makes no claim about what it depicts or who created it. A small earnest artifact from a participant more often remembered for the room's spelling jokes.",
+    cast: ["Rummy"]
+  },
+
 ];
