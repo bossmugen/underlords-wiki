@@ -12412,3 +12412,11 @@
 - MAIN and WIKI reader paths changed: none. This is not publication-family exhaustion.
 - Source holds: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Last verified reader production/build state remains Run499: MAIN production succeeded on `f06c52d0e14b16342aa6d48ff4cf69a6321dae93` (run `47223448348`); WIKI Build `47223502701` and Pages preview deploy `47223502821` succeeded, but preview is not counted as production Pages verification. Current publishing branches contain metadata-only commits since those reader verifications.
+
+
+### Run500 verification follow-up — 2026-12-04
+
+- MAIN `master` commit `387136cfd34ac2ff82806db68691c41a1bc07979`: Cloudflare production workflow `47232661188`, job `144703512531`, **SUCCESS**. Exact live production marker matched commit `387136c`; URL `https://62f5144a.underlords.pages.dev`. Built 308 pages; 133 public person biographies passed person-first verification; 10,617 internal hrefs verified. This was metadata-only; no reader path changed.
+- WIKI first validation on `11bc2537c3c571eec6fcd9c017f908c8397db66a` failed the integration-ledger schema audit because the new Run500 row omitted required `files`. The Astro build itself passed. The row was repaired with `files: []` in commit `971f227f156c6e5ffd7e53add03f8a42ab5b84d1`.
+- WIKI Build `47232764653`, job `144703870055`, **SUCCESS** on the fixed commit. Preview workflow `47232764665`, deploy job `144704106089`, **SUCCESS**; artifact `15787358351`. This is a preview deployment, not a production Pages verification. No WIKI reader source changed, so no production reader deployment was required by this pass.
+- MAIN and WIKI reader paths changed: none. Photo remains open/overdue, with 2 aggregate handoffs and unresolved source blockers; no consumed SHA advanced.
