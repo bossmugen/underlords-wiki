@@ -12436,3 +12436,9 @@
 - The August Run16 Corpses / Reanimation candidate (2021-05-02 Eos/Mugen Wall scene; receipts `838649091336437800`, `838651365168775169`, `838658011504836621`) is already represented in the WIKI running-gag owner `src/data/integrator-gags.ts#corpses-reanimation`. No duplicate Episode or Cast biography prose was added. MAIN received the missing Culture / Running Bits fold in `src/content/records-tropes.json`, commit `261f04cab0c2e2fdbeb3765ae98bd50d1d052382`; its production verification remains pending.
 - Main HQ selected candidate check: Anayss coffee, Snow pokeofficer, Ren police dossiers, Noether/hamcito and other reviewed text-safe material already has the relevant reader owner. Gabu Health Mafia exact speaker chain, Mugen/Sye Plutonian exact message ID, and raw HQ ZIP/transcript remain blocked. Preserve the MAIN 14/47 vs WIKI 15/47 file-handoff count discrepancy; accepted A/B remainder is not certified.
 - No WIKI reader path changed; no build/deploy claimed for this no-change pass. No miner branch merged and no consumed SHA advanced.
+
+
+### Run502 verification follow-up — MAIN production complete (2026-12-04)
+
+- MAIN reader commit `261f04cab0c2e2fdbeb3765ae98bd50d1d052382` passed Cloudflare production workflow `47245462938`, job `144747484509` (**SUCCESS**). Astro built 308 pages; dist checks verified 133 public biographies, Club-Only output, archive images, and 10,618 internal hrefs. Cloudflare deployed `261f04c` to `https://92dedd02.underlords.pages.dev`; exact live production marker matched the commit.
+- WIKI remains unchanged because `src/data/integrator-gags.ts#corpses-reanimation` already contains the 2021 Eos/Mugen prehistory. No duplicate Episode/Cast prose; no WIKI deployment needed for this item.
