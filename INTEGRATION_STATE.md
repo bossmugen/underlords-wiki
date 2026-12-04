@@ -12420,3 +12420,12 @@
 - WIKI first validation on `11bc2537c3c571eec6fcd9c017f908c8397db66a` failed the integration-ledger schema audit because the new Run500 row omitted required `files`. The Astro build itself passed. The row was repaired with `files: []` in commit `971f227f156c6e5ffd7e53add03f8a42ab5b84d1`.
 - WIKI Build `47232764653`, job `144703870055`, **SUCCESS** on the fixed commit. Preview workflow `47232764665`, deploy job `144704106089`, **SUCCESS**; artifact `15787358351`. This is a preview deployment, not a production Pages verification. No WIKI reader source changed, so no production reader deployment was required by this pass.
 - MAIN and WIKI reader paths changed: none. Photo remains open/overdue, with 2 aggregate handoffs and unresolved source blockers; no consumed SHA advanced.
+
+
+### Run501 — August reunion Snow Cast built-output verification (2026-12-03)
+
+- Candidate: `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#1. OLD MAN SNOW — PUT THE MISSING MIDDLE BACK` on `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`.
+- Reader files: `src/data/cast-run1636-august-snow.ts`, `src/data/cast.ts`; reader commit `3a599753d2563edede311b6fe65fe6f71edb456c`.
+- Build run `47152836033`; production Pages run `47152835971`; artifact `15750495680`, digest `sha256:cc662d1872b9dc367d45d97924e77dd7a58083d28e92422f81e0db34b0dbd696`; preview=false.
+- Downloaded and extracted the exact artifact, then inspected `characters/snow/index.html`. Verified the old-man sequence includes the September 2020 fake 50th, MySpace Grandpa, 2022 misplacing/forgotten-IGN jokes, and 2026 Mesozoic/Babylonian-tablet endpoint. Built-output verification is now complete.
+- This closes only the previous WIKI output-audit gap for this candidate. August reunion remains open (25/27 central file handoffs; branch note says 26/27; preserve discrepancy; accepted A/B remainder unknown/not certified/not zero). No miner consumed SHA advanced.
