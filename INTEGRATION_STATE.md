@@ -12488,8 +12488,8 @@
     "id": "photo-submissions-run14-cross-surface-audit-2026-12-04",
     "finding": "Corrected the prior false report of missing Lena/Tamika/Crystalia pages; current MAIN biographies and WIKI Cast/dossier owners already contain the accepted Photo Submissions chronology. HamitteY, LEXI, Laila and Miihi are also covered.",
     "source": "archive-miner-photo-submissions-2021 checkpoint.md; site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md; site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md; site-candidate-2026-08-27-0010-early-repeat-entry-context.md; people-index-addendum-2026-08-27-0010.md",
-    "status": "waiting",
-    "integratedDate": null,
+    "status": "integrated",
+    "integratedDate": "2026-12-04",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/lena",
@@ -12510,6 +12510,6 @@
       "src/data/dossier-snapshots/laila.md",
       "src/data/dossier-snapshots/miihi.md"
     ],
-    "note": "No WIKI reader change: these accepted text-safe candidates are already represented. Two aggregate handoffs remain open; exact source/provenance blockers are retained in the family ledger. No production deployment was triggered."
+    "note": "No new reader content was required: the named accepted candidates are already represented by the listed MAIN/WIKI owners. This ledger row records a completed no-duplicate cross-surface disposition, not a new reader edit or a fresh production deployment. Two aggregate handoffs remain open and the family remains unconsumed."
   }
 ]
