@@ -6,7 +6,7 @@ aliases:
 roles: []
 eraStart: 2021
 eraEnd: 2021
-summary: "A Forsaken visitor who took UL's Photoshoot invitation seriously: named KuroAren on one WALTZ card, appeared on Lapis's two days later, got a gentle correction from Ren, and came back for POPSTAR."
+summary: "A Forsaken visitor who took UL's Photoshoot invitation seriously: named KuroAren on one WALTZ card, appeared on Lapis's two days later, got a gentle correction from Ren, and returned for POPSTAR."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -34,17 +34,17 @@ claims:
     sources:
       - label: "Photo Submissions · 872636046922379324 / 872636046653947944"
         href: "/events/photo-submissions"
-  - text: "On August 22, Dora submits to POPSTAR while saying she is unsure whether submissions are still open: `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS`."
+  - text: "On August 22, Dora posts a separate POPSTAR entry."
     evidence: "archive-confirmed"
     date: "2021-08-22"
     sources:
-      - label: "Photo Submissions · 879227238904647712"
+      - label: "Photo Submissions · 879105132304941077"
         href: "/events/photo-submissions"
     note: "Do not label her objectively late; the August 22 listed date and August 23 extension leave the cutoff ambiguous."
 antiFanon:
   - "Forsaken is Dora's direct July 2021 club identification, not evidence of UL in-game membership."
   - "Lapis and Dora's WALTZ partnership does not establish romance or when they met."
-  - "The WALTZ, DUSK TIL DAWN, and POPSTAR images remain visually uninspected; posting does not establish image authorship or who appears in them."
+  - "The WALTZ, DUSK TIL DAWN, and POPSTAR images remain visually uninspected; posting does not establish image authorship or who appears in them. Valantina's deadline-confusion caption belongs to a different message and entrant."
   - "The August 4 later attachment is not proven to be the corrected version; Ren’s referenced parent 872535327926009928 is missing."
 relatedPeople:
   - "lapis"
@@ -64,7 +64,7 @@ tags:
 
 Anayss pointed Dora toward Photo Submissions when she came through the Lobby as a **Forsaken** visitor on July 10, 2021. Dora named KuroAren in her own WALTZ entry that day. Less than two days later Lapis was submitting another WALTZ entry with Dora tagged as her partner. One dance prompt, two different partners, and absolutely no reason to turn either screenshot into a marriage certificate. That is a fairly efficient server tour: here's the contest channel; congratulations, you're in the contest.
 
-Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that broke the no-outside-editing rule. The correction came with a soft landing: **`Haii doraaaa`**, followed by a precise explanation, then **`It’s oki if you post the Og pic without the sentence`**. Ren wasn't waving the rule away, but she wasn't trying to make the entrant disappear either. Dora was back for POPSTAR on August 22, but not with any confidence that the door was still open. Her caption was **`IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS`**. The listed deadline was August 22; Gilli announced the following morning that three hours remained and moved the cutoff to August 23. Dora was not necessarily late—the room had made the clock confusing enough that she could not tell. Eight hug reactions met the post, and the entry went in anyway.
+Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that broke the no-outside-editing rule. The correction came with a soft landing: **`Haii doraaaa`**, followed by a precise explanation, then **`It’s oki if you post the Og pic without the sentence`**. Ren wasn't waving the rule away, but she wasn't trying to make the entrant disappear either. Dora was back for POPSTAR on August 22 with another entry. The much-quoted `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS` was Valantina's post, not Dora's; two visitors were submitting in the same round, and the archive had collapsed their scenes into one. Dora's return stands without borrowing somebody else's caption.
 
 ## Episodes
 
@@ -75,7 +75,7 @@ Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that br
 | 2021-07-12 | Lapis posts WALTZ entry naming Dora as partner |
 | 2021-08-04 | Ren explains outside-editing rule and offers original-image route |
 | 2021-08-04 | Dora posts a DUSK TIL DAWN attachment later that day; whether it implements Ren’s suggested fix is unknown |
-| 2021-08-22 | Dora submits to POPSTAR with `IDK IF I CAN STILL SUBMIT THIS BUT I WILL ANYWAYS`; the deadline is ambiguous from the entrant's side |
+| 2021-08-22 | Dora posts a POPSTAR entry (message `879105132304941077`) |
 
 ## Relationships
 
@@ -95,6 +95,6 @@ Dora kept showing up. During DUSK TIL DAWN, Ren caught an added sentence that br
 
 **DUSK TIL DAWN (August 4):** posted by Dora, message `872636046922379324`, attachment `872636046653947944` (`B612_20210805_002922_445.jpg`). Ren’s missing reply parent prevents a before/after comparison. This is a later submission, not a verified corrected version.
 
-**POPSTAR:** posted by Dora, message `879105132304941077`; attachment `879105132099424306`.
+**POPSTAR:** posted by Dora, message `879105132304941077`; attachment `879105132099424306`. This is not Valantina's separate deadline-confusion post (`879227238904647712`).
 
 Both images remain uninspected. Source handoff: Backroom `site-candidates-pass-18.md`, `receipts-pass-18.md`.
