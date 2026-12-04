@@ -12433,6 +12433,8 @@
     "reader_paths_changed": [],
     "reviewed_at": "2026-12-03T23:59:13Z",
     "consumed_sha_advanced": false,
-    "notes": "Checkpoint-first direct-branch review. Noether/HamitteY return recognition and food dialect, HamitteY Flowers onboarding, Han's tentative Popstar entry and creative-return sequence, and Snow's Facebook-meme/pokeofficer material already have canonical reader coverage. No duplicate prose. Two aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero. Keep missing parent replies, winner→poster bridge, uninspected original media, Type-X/Mërcy identity/context, event visibility and unsupported maker/captor/featured credits blocked. This is not family exhaustion."
+    "notes": "Checkpoint-first direct-branch review. Noether/HamitteY return recognition and food dialect, HamitteY Flowers onboarding, Han's tentative Popstar entry and creative-return sequence, and Snow's Facebook-meme/pokeofficer material already have canonical reader coverage. No duplicate prose. Two aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero. Keep missing parent replies, winner→poster bridge, uninspected original media, Type-X/Mërcy identity/context, event visibility and unsupported maker/captor/featured credits blocked. This is not family exhaustion.",
+    "files": [],
+    "buildFailureFollowup": "Run 47232673513 failed the integration-ledger schema audit because this row initially omitted required files; Astro build itself passed. Added files: [] and retriggered validation."
   }
 ]
