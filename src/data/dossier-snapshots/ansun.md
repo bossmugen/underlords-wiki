@@ -13,6 +13,13 @@ summary: "Ansun's archive moves from a May 2020 Discord check-in into voice-twin
 summaryEvidence: "inferred"
 publication: "public"
 claims:
+  - text: "On August 24, 2020, Pride called Ansun `the poster child of UL greatest hits` in the Wall after Rookie Cookie posted an image involving him."
+    evidence: "archive-confirmed"
+    date: "2020-08-24"
+    sources:
+      - label: "BACKROOM Pass 16 · Wall message 747571578975289454"
+        href: "/channels/wall"
+    note: "The trigger image remains uninspected; this records the reputation label, not the image contents or a literal count of Ansun appearances."
   - text: "On May 10, 2022, Ren nominated Ansun for the imaginary first-shame award while Rummy proposed a shame ranking, Panda disputed how to measure it, and Rich later declared a shame war."
     evidence: "archive-confirmed"
     date: "2022-05-10"
