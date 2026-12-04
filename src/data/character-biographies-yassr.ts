@@ -70,13 +70,7 @@ export const yassrNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "This is the rare case where a bot taking somebody's job is good news. Saber can keep the glamorous ten-minute-reminder portfolio. Yassr does not need a monopoly on notifications for the useful streak to remain visible."
         ]
       },
-      {
-        period: "November 13, 2024",
-        title: "A cover request, not a title",
-        paragraphs: [
-          "Sye tags Wolf and Yassr when she cannot be online and asks someone to run Club Clash (1306293049982455870). It is a small but concrete role beat: Yassr is one of the people named when a live event needs cover. The message does not show who ultimately ran it, so the dossier keeps the distinction between being asked and completing the job."
-        ]
-      },
+
       {
         period: "November 21, 2024",
         title: "The useful part was never the timer",
