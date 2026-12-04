@@ -12429,3 +12429,10 @@
 - Build run `47152836033`; production Pages run `47152835971`; artifact `15750495680`, digest `sha256:cc662d1872b9dc367d45d97924e77dd7a58083d28e92422f81e0db34b0dbd696`; preview=false.
 - Downloaded and extracted the exact artifact, then inspected `characters/snow/index.html`. Verified the old-man sequence includes the September 2020 fake 50th, MySpace Grandpa, 2022 misplacing/forgotten-IGN jokes, and 2026 Mesozoic/Babylonian-tablet endpoint. Built-output verification is now complete.
 - This closes only the previous WIKI output-audit gap for this candidate. August reunion remains open (25/27 central file handoffs; branch note says 26/27; preserve discrepancy; accepted A/B remainder unknown/not certified/not zero). No miner consumed SHA advanced.
+
+
+## Run502 — August Reunion / Main HQ cross-surface disposition (2026-12-03)
+
+- The August Run16 Corpses / Reanimation candidate (2021-05-02 Eos/Mugen Wall scene; receipts `838649091336437800`, `838651365168775169`, `838658011504836621`) is already represented in the WIKI running-gag owner `src/data/integrator-gags.ts#corpses-reanimation`. No duplicate Episode or Cast biography prose was added. MAIN received the missing Culture / Running Bits fold in `src/content/records-tropes.json`, commit `261f04cab0c2e2fdbeb3765ae98bd50d1d052382`; its production verification remains pending.
+- Main HQ selected candidate check: Anayss coffee, Snow pokeofficer, Ren police dossiers, Noether/hamcito and other reviewed text-safe material already has the relevant reader owner. Gabu Health Mafia exact speaker chain, Mugen/Sye Plutonian exact message ID, and raw HQ ZIP/transcript remain blocked. Preserve the MAIN 14/47 vs WIKI 15/47 file-handoff count discrepancy; accepted A/B remainder is not certified.
+- No WIKI reader path changed; no build/deploy claimed for this no-change pass. No miner branch merged and no consumed SHA advanced.
