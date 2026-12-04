@@ -12399,9 +12399,51 @@
     "family_remains_open": true,
     "consumed_sha_advanced": false,
     "notes": "WIKI structured Cast treatment is deliberately not a duplicate of the MAIN biography prose. Astro build and Pages deploy/report succeeded. Artifact extraction / direct HTML inspection was not completed, so no built-output audit is claimed. The August family remains open and its remaining accepted A/B count is unknown/not certified/not zero."
+  },
+  {
+    "id": "backroom-pass21-no-gap-run11-2026-12-04",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-21.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md"
+    ],
+    "finding": "Pass21 Snow anti-Wall/Fountain and watermelon-mustard person-register candidates already have current WIKI owners; Pass61 Panda/Eos and Candy are already represented. No distinct Episode or Cast change warranted.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_publication",
+    "clearance": "PUBLIC_TEXT_ONLY",
+    "files": [],
+    "wiki_reader_paths": [],
+    "main_reader_paths": [
+      "src/content/people/snow.md",
+      "src/content/people/tofu.md",
+      "src/content/people/baby-lyssa.md",
+      "src/content/people/ren.md",
+      "src/content/people/woohyuk.md"
+    ],
+    "wikiReaderStatus": "existing_reader_coverage_no_change",
+    "mainReaderStatus": "existing_reader_coverage_no_change",
+    "blockedItems": [
+      "IMG_2377.jpg attachment 953797556494819328 uninspected",
+      "Oct. 30 Nintendo image batch not bridged to Snow callback",
+      "Grasshopper fight screenshot/referent unresolved",
+      "Shame-war trigger/participants unresolved",
+      "Raw 6 war room.zip backing unavailable",
+      "Pass53/55/56 Officers Only material withheld"
+    ],
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "notes": "Direct branch review only; no miner merge. Current reader owners already cover the text-safe Pass21 candidates. No reader build/deploy claimed because no reader files changed. Full BACKROOM merge-base baseline remains incomplete; 57/60 is file-handoff disposition only, not candidate exhaustion."
   }
 ]
-
 
 ## Run500 — Photo Submissions no-gap + All Characters HR anti-starvation review (2026-12-03)
 
@@ -12454,3 +12496,13 @@
 - Exact dependencies: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - WIKI ledger commit: `27d244b0676608b00add94dff767970a2e8dad33` passed Build + Preview workflow `47248945563` (build/deploy/report success). WIKI integration-state commit `92e6cb00887452ef842b6ec55c25d0131e580ee2` passed Build + Preview workflow `47249102957` (build/deploy/report success). These were preview validations; no production Pages deployment was required because no WIKI reader path changed.
 - Anti-starvation: All Characters HR Run109 checkpoint/site-candidate review remains partial because the null-cursor merge-base baseline is incomplete; preserve the 100/100 checkpoint/exhaustion vs 90 manifest vs 101 MAIN roster discrepancy. Club-Only 2021–2026 checkpoint re-read at consumed HEAD; eleven locked A/B findings remain delegated to its separate owner. No consumed SHA advanced on either branch.
+
+
+## Run 11 — BACKROOM Pass 21 cross-surface review (2026-12-04)
+
+- Branch census: 30 miner refs (26 slash-style, 4 hyphen-style); no new, advanced, or missing refs.
+- Reviewed BACKROOM root checkpoint and Pass 21 checkpoint/site-candidates/findings/receipts/rabbit-holes, plus Pass 61 handoffs directly on `archive-miner/backroom-deals-2026-08-24`.
+- Snow anti-Wall/Fountain and watermelon-mustard participant registers are already folded into current MAIN/WIKI Snow, Tofu, Ghoulie, and Ren readers; Pass61 Panda/Eos and Candy are also already covered. No duplicate prose or Episode added.
+- Uninspected IMG_2377 and Oct. 30 image batch, unresolved grasshopper screenshot and shame-war trigger, unavailable War Room ZIP, and Officers Only material remain held.
+- Secondary anti-starvation: All Characters HR Run109 checkpoint/site-candidate/findings reviewed; no reader mutation recommended. Preserve 100/90/101 scope discrepancy; null baseline remains incomplete.
+- No WIKI reader paths changed; no build or production deployment claimed. BACKROOM remains open, overdue, and null-consumed pending full baseline reconciliation.
