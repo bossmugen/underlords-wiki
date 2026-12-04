@@ -20,6 +20,7 @@ import { run39NarrativeCharacterBios } from "./character-biographies-run39";
 import { run410NarrativeCharacterBios } from "./character-biographies-run410";
 import { run354SnowNarrative } from "./character-biographies-run75-000-run354-snow";
 import { candyNarrativeCharacterBios } from "./character-biographies-candy";
+import { backroomQuietVisitorNarratives } from "./character-biographies-backroom-quiet-visitors";
 
 export type CharacterClaim = { text: string; evidence?: string; date?: string };
 export type PublicCharacterBio = CharacterBio & {
@@ -33,6 +34,7 @@ const richModules = import.meta.glob("./character-bios*.ts", { eager: true }) as
 const narrativeModules = import.meta.glob("./character-biographies*.ts", { eager: true }) as Record<string, LooseModule>;
 const explicitNarrativeOverrides: Record<string, CharacterNarrative> = {
   ...acoryuieNarrativeCharacterBios,
+  ...backroomQuietVisitorNarratives,
   ...grimleeNarrativeCharacterBios,
   ...doraNarrativeCharacterBios,
   ...ansunNarrativeCharacterBios,
