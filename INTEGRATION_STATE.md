@@ -12588,3 +12588,12 @@ Reviewed directly from the branch:
 
 ## Remaining publication debt
 No safe unrepresented reader candidate was found in the reviewed Pass59–61 set. The next BACKROOM pass must continue the candidate-level inventory beyond Pass61 rather than re-publish these scenes. Source-only items remain individually blocked; they do not block unrelated text-safe work.
+
+
+## Run511 — BACKROOM Pass61 parity audit (2026-12-04)
+
+- MAIN `master` and WIKI `main` were fetched before review. Full MAIN branch census: 138 branches, 30 miner refs (26 slash-style, 4 hyphen-style); both pages exhausted. Exact miner HEAD SHAs match the persisted census: 0 new, 0 advanced, 0 missing.
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: reviewed Pass61 checkpoint, site candidates, findings, receipts, rabbit holes and manifest directly. Panda/Eos WALTZ receipt `864701966230880266` and Candy Lobby/WINTER receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406` are already present on MAIN and WIKI. No duplicate reader copy.
+- MAIN ledger has no actionable BACKROOM WAITING entry; its three BACKROOM non-integrated entries are withheld uninspected visual material. WIKI has no actionable BACKROOM pending-publication entry; source-blocked media, unavailable `6 war room.zip`, and Officers Only material remain blocked/withheld. No privacy/source boundary relaxed.
+- Secondary anti-starvation: `archive-miner/all-characters-hr-20260828` checkpoint Run109 re-read; 100/100 HRs exhausted at source boundary, but manifest says 90 and MAIN roster has 101 non-Mugen entries. Preserve discrepancy; null consumed cursor remains because merge-base baseline incomplete. Club-Only 2021–2026 checkpoint re-read at consumed HEAD; no delta; 11 A/B items remain delegated.
+- No MAIN/WIKI reader files changed. No build/deploy triggered by this metadata-only report. Last verified reader builds/deployments remain those recorded in Run509. BACKROOM remains open; accepted A/B remainder unknown/not certified/not zero; `last_consumed_sha` remains null.
