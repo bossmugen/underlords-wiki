@@ -12511,5 +12511,42 @@
       "src/data/dossier-snapshots/miihi.md"
     ],
     "note": "No new reader content was required: the named accepted candidates are already represented by the listed MAIN/WIKI owners. This ledger row records a completed no-duplicate cross-surface disposition, not a new reader edit or a fresh production deployment. Two aggregate handoffs remain open and the family remains unconsumed."
+  },
+  {
+    "id": "backroom-pass16-ansun-greatest-hits-early-wall-reputation-run11",
+    "finding": "Ansun's Wall reputation was already legible by August 24, 2020: Pride called him `the poster child of UL greatest hits`. Folded into his existing Wall appeals / ready-poster biography rather than added as a standalone event.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-16.md#3 Ansun; findings-pass-16.md; receipts-pass-16.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-04",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ansun/"
+    ],
+    "files": [
+      "src/data/character-biographies-ansun.ts",
+      "src/data/dossier-snapshots/ansun.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/ansun.md"
+    ],
+    "mainReaderCommit": "531464ddd1444ddc52b5576c9145d8de418446bd",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-ansun.ts",
+      "src/data/dossier-snapshots/ansun.md"
+    ],
+    "wikiReaderCommit": "5d4afebe97551fe1ece0b0a13d98dbe3e1aac007",
+    "wikiBuildRepairCommit": "19efe557cb5e9ea10575051252c417f6f637e437",
+    "wikiBuildRun": 47429371119,
+    "wikiBuildJob": 145378312193,
+    "wikiPagesRun": 47429371113,
+    "wikiPagesDeployJob": 145378601998,
+    "wikiPagesReportJob": 145378732096,
+    "wikiPagesBuildVersion": "19efe557cb5e9ea10575051252c417f6f637e437",
+    "wikiPagesArtifactId": 15893215801,
+    "wikiPagesArtifactDigest": "sha256:0e46196a735d57fea89321675660fbc119dc51cad62cea6d90cbee6130871bb1",
+    "wikiPagesPreview": false,
+    "verifiedAt": "2026-12-04T21:32:00Z",
+    "notes": "WIKI structured Cast narrative + dossier now place Ansun's August 24, 2020 `poster child of UL greatest hits` reputation before the later self-authored Wall fame campaign. MAIN folds it into the existing person-first Wall appeal section. Trigger image remains uninspected; no description or creator/captor/featured attribution. Also repaired a pre-existing escaped newline at end of integrator-episodes.ts after first build caught it; final Astro build + GitHub Pages deployment succeeded, preview=false."
   }
 ]
