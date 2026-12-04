@@ -12528,3 +12528,8 @@
     "notes": "Aeshleen welcome/Wall sprint and nickname explanation already present. Snow raining-nude-bush witness chain already present without identifying Ana or describing the unseen image. Panda/Eos and Candy arcs already present per prior verified integration. War Room 2022–2023 remains source-blocked pending raw transcript re-upload. BACKROOM null-baseline reconciliation remains open; no consumed SHA advanced."
   }
 ]
+
+
+## Run528 — 2026-12-04 — August Reunion + Main HQ cross-surface review
+
+No WIKI reader paths changed. The assigned August Reunion root candidates and sampled Main HQ text candidates were checked against the current WIKI Cast/dossier/Episode owners; the accepted text is already represented and duplicate prose was intentionally avoided. August remains open at 25/27 central file handoffs (26/27 in the branch note; discrepancy preserved), with screenshot binaries and Tumbleweed revision lineage blocked. Main HQ remains open at 14/47; the Gabu Health Mafia speaker chain, Mugen/Sye Plutonian exact message ID, inaccessible raw HQ ZIP/transcript, and uninspected Anayss family-map media remain blockers. No officers-only content was published. Club-Only 2021–2026 was reviewed as the additional anti-starvation branch; its eleven A/B findings remain delegated to its publication owner. No miner consumed SHA advanced and no family is marked consumed. MAIN intake census/review state is recorded in commit 2ee27fecbbf19ccd77dcca074257ccb5a32eebeb; this WIKI note is metadata-only, not a reader deployment.
