@@ -12442,6 +12442,27 @@
     "family_remains_open": true,
     "accepted_ab_remainder": "unknown_not_certified_not_zero",
     "notes": "Direct branch review only; no miner merge. Current reader owners already cover the text-safe Pass21 candidates. No reader build/deploy claimed because no reader files changed. Full BACKROOM merge-base baseline remains incomplete; 57/60 is file-handoff disposition only, not candidate exhaustion."
+  },
+  {
+    "id": "backroom-corpse-inc-2026-12-04",
+    "finding": "Gabu recalls Ansun and RV losing Mugs's in-game corpse; Ren names the episode Corpse.Inc and calls an Amber Alert",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-49.md / receipts-pass-49.md",
+    "source_receipt_ids": [
+      "858064680127037481",
+      "858064810973724702",
+      "858064887895687178"
+    ],
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/integrator-gags.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/gabu.md"
+    ],
+    "mainReaderCommit": "1ad7f8b47175081e020c4dbac2e42c7ac0bb0686",
+    "wikiReaderCommit": "d940c207a108b0cfbf18cf4e506619f36c45972d",
+    "note": "Distinct from Pride's lost-body story; original incident date/mechanics unresolved. WIKI is a structured running gag; MAIN is folded into Gabu's Petty Crimes. Build and production verification pending."
   }
 ]
 
