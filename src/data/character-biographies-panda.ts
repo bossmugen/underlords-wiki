@@ -23,6 +23,13 @@ export const pandaNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
+        title: "HE WANTS THE SHAME STATISTICS NORMALIZED",
+        paragraphs: [
+          "In May 2022, when Rummy proposed a `Shame ranking award` and floated Panda or Tae for first or second, Panda did not object to being in the running. He objected to the methodology: `you gotta do it by most or how quickly relative to joining`. Total shame and shame velocity were apparently two different columns, and somebody needed to decide which one the award was measuring. Ren immediately brought historical priority into the argument by saying the first-shame award belonged to Ansun; after the room started dragging old exhibits back up, Rich announced that `The shame war has begun🤣`.",
+          "It is a very Panda intervention. He can be loud enough to volunteer himself for the Wall, but when the room tries to rank the damage he wants the denominator stated first. The exchange never becomes an official contest with formal rules or a confirmed winner; it is a brief argument over what counts as a fair comparison, followed by everybody producing more evidence anyway. The existing Shame War episode keeps the scene's wider cast and chronology; here the useful part is Panda treating even a joke ranking like a problem that deserves a better metric."
+        ]
+      },
+      {
         title: "CONTEXT IS A DEFENSE UNTIL IT ISN'T",
         paragraphs: [
           "Panda's Wall brain has an unexpectedly strict editorial policy: if you are going to prosecute somebody, label the exhibit correctly. When Eos drops `shame.png`, Marian immediately objects that `there's a whole meaning and context missing to that`. Months later, when Eos brings back another Panda receipt, Marian does not deny having said shameful things; he complains that *this* is what Eos chose, `and without context, no less`. The defense is not innocence. The defense would simply like accurate footnotes.",
