@@ -12719,3 +12719,13 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Anti-starvation: `archive-miner/all-characters-hr-20260828` checkpoint + Run109 findings/candidates reviewed; 100/100 canonical non-Mugen quarries exhausted at current archive boundary. Null-baseline recovery remains incomplete; no consumed SHA advanced. Club-Only 2021–2026 checkpoint re-read at current consumed HEAD; eleven locked A/B findings and RH-001–010 remain delegated/open; no raw archive re-mining.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. WIKI Astro build run 47507889861 succeeded on the ledger commit; Pages preview run 47507889898 was cancelled. No reader source changed, so no new WIKI public deployment is claimed. MAIN production workflow 47507872855 succeeded for ledger commit 364233a3c892da7219c06f24ba5ec0b8cffa156b and confirmed the exact live production marker at https://9d2d5831.underlords.pages.dev. WIKI aggregate Photo row remains `pending_publication`, because the two cumulative handoffs and source blockers are not closed. No consumed SHA advanced.
 - MAIN branch-state status remains 9 `review_overdue`, 11 `pending_publication_delegated`, 6 null-consumed branches. Overdue: Photo Submissions, All Characters HR, August Reunion, BACKROOM, Birthdays/PR/VC, Daycare, Louvre/AI Art, Main HQ, Whiskey. No branch cursor was advanced by this bounded review.
+
+
+## Integrator review — 2026-12-05 — August Reunion / Main HQ parity (Run 11)
+
+- MAIN full branch census: 138 repository branches; 30 matching miner refs (26 slash-style, 4 hyphen-style); exact HEADs refreshed 30/30, no new/advanced/missing miner refs.
+- Assigned August Reunion and Main HQ checkpoints/candidates read directly from their miner branches. August Run28 Momo / Anansa / Fire Legacy is already integrated. Main HQ candidate cross-checks confirm existing reader coverage for Snow's pokeofficer proposal, Noether returns/hamcito, Kaede/Ren welcome, Anayss coffee, and Oyasumi/TankHead94 chronology.
+- No new reader-safe gap found among checked items. No MAIN or WIKI reader files changed; no build/deploy claimed.
+- August queue remains open: central 25/27 file-level handoffs versus branch-note 26/27. Preserve discrepancy; accepted A/B remainder is not certified as zero. Gilli exact media and Pebble identity remain individually held. Main HQ raw ZIP/transcript payload unavailable; current checkpoint marks accessible quarry exhausted.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and site-candidates read; eleven locked A/B findings and retrieval-locality blockers remain delegated. Full candidate reconciliation not completed; no consumed SHA advanced.
+- Branch-state census and notes persisted on MAIN. No miner branch merged.
