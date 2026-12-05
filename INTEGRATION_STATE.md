@@ -12558,8 +12558,63 @@
     "notes": "Panda's contribution is the metric dispute: total shame versus speed relative to joining. No official scoring system or winner is claimed. Existing Episode keeps the broader cast and chronology; this is a person-first Cast fold. IMG_8410.png remains uninspected; no visual claim. BACKROOM last_consumed_sha remains null pending full merge-base baseline/candidate inventory. Astro build run 47548175827 succeeded on descendant commit 909869ce60ef9be877afb83a8701ebc696b78e08. Pages preview run 47548175808 is queued; production Pages deployment has not been verified. Exact reader commit f2db19438be3bfb8ceab2f6ebfe8a56c691ea5d4 passed Astro build 47548027608 and GitHub Pages preview build/deploy/report 47548027684 (preview artifact 15943688493). Descendant ledger commit 909869ce60ef9be877afb83a8701ebc696b78e08 passed Astro build 47548175827. A later preview run 47548175808 was cancelled during superseding metadata updates. Production Pages commit was not independently verified; preview deployment is not described as production.",
     "wikiPreviewArtifact": 15943688493,
     "wikiPreviewArtifactSha256": "sha256:036074246c63586874fe3cb58236e363ae7897458ecec5bf773aea8062781208"
+  },
+  {
+    "id": "photo-submissions-run11-cross-surface-parity-2026-12-05",
+    "finding": "Photo Submissions cumulative candidate parity rechecked; no WIKI reader gap. MAIN Gilli duplicate Beach paragraph removed.",
+    "source": "bossmugen/underlords archive-miner-photo-submissions-2021 at d45d441feca0110e9495f49b13df9666982bb45c; checkpoint.md, site-candidates.md, site-candidates-hourly.md, integration-state.md, open-questions.md",
+    "status": "no_wiki_reader_change_verified",
+    "integratedDate": "2026-12-05",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gilli/",
+      "/characters/ren/",
+      "/characters/grimlee/"
+    ],
+    "filesChecked": [
+      "src/data/character-biographies-gilli.ts",
+      "src/data/character-biographies-ren.ts",
+      "src/data/character-biographies-grimlee.ts"
+    ],
+    "mainReaderPathsChanged": [
+      "src/content/people/gilli.md"
+    ],
+    "mainReaderCommit": "68e82478dff9335b9909892715ad966a6e0f0133",
+    "mainBuildRun": 47563007657,
+    "mainBuildStatus": "success",
+    "mainProductionDeployment": "success_exact_live_production_marker",
+    "wikiReaderPathsChanged": [],
+    "wikiHead": "c793207174a40c59a800dec7c530d0912fec2169",
+    "wikiBuildRun": 47559898031,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 47559898030,
+    "wikiPagesDeployStatus": "success",
+    "photoInventory": {
+      "namedCandidateFiles": 28,
+      "cumulativeHeadings": 34,
+      "unrepresentedTextSafeFileLevelAB": 0,
+      "aggregateHandoffsOpen": 2,
+      "sourceProvenanceBlocked": 3,
+      "superseded": 1,
+      "acceptedABRemainder": "unknown_not_certified_not_zero"
+    },
+    "receiptIdsReviewed": [
+      "864701966230880266",
+      "796493388856688670",
+      "810917283755982878",
+      "833465934517501963",
+      "841462092493881364",
+      "861301163228135434",
+      "871516826079731712",
+      "876519248116219915",
+      "871516734203527198",
+      "876518547826819121",
+      "876863548733681695"
+    ],
+    "notes": "No new Photo candidate was missing from WIKI: Grimlee's four-round entry is already represented in Cast; Ren's repeated Example Photos/shared setup is already represented in Cast; Gilli's Beach and August preflight sequence is already represented in Cast. WIKI intentionally unchanged to avoid duplicate prose. Holds: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event-channel visibility; unsupported maker/captor/featured credits. No Photo consumed SHA advanced."
   }
 ]
+
 
 
 ## Run528 — 2026-12-04 — August Reunion + Main HQ cross-surface review
