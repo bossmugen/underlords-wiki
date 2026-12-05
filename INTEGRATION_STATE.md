@@ -12620,3 +12620,15 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Assigned Main HQ branch `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: checkpoint + latest 22:24 candidate reviewed. Yelik, Oyasumi, Nelph, Anayss, Daya/Mugen and sampled earlier candidates are already represented on their canonical surfaces. The checkpoint states the HQ quarry is exhausted at the current archive boundary; raw HQ ZIP/transcript is not mounted. No safe additional text candidate could be verified; accepted A/B remainder remains unknown/not certified/not zero. No consumed-SHA advance.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain source-locality blocked. BACKROOM checkpoint re-read at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; its Pass20 work remains owned by the separate integrator.
 - Reader changes: none on MAIN or WIKI this pass; no build/deploy was triggered. This is a verified no-duplicate audit, not publication completion. Exact blockers: uninspected media binaries/provenance in August; missing accessible raw Main HQ ZIP/transcript and remaining candidate-level disposition inventory in HQ. Do not mark either family exhausted or advance consumption based on this audit.
+
+
+## Run12 — 2026-12-05 — BACKROOM Pass23 Woohyuk/Ren witness top-up
+
+- Assigned miner: `archive-miner/backroom-deals-2026-08-24`, intake `archive-intake/chat-2026-08-24-backroom-batch-miner/`.
+- Source candidate: `site-candidates-pass-23.md`, Candidate 3; receipt `receipts-pass-23.md#R23-05`; messages `858902106094174218` (Snow), `858902443432345601` (Woohyuk), and `858902489000574976` (Ren).
+- MAIN parity check: `src/content/people/woohyuk.md` already folds the failed witness top-up into Woohyuk's `Petty Crimes`; no MAIN prose duplicated or changed.
+- WIKI reader change: `src/data/integrator-episodes.ts`, structured Episode `woohyuk-witness-top-up-wall-2021`. It records the fake plea bargain and timing, while leaving the triggering exhibit unidentified and avoiding literal bribery claims.
+- WIKI commit: `8b48750b378502f87146c7f4e31eba3988784c91`.
+- Build/deploy verification: workflow `47479173251` (Build Underlords Wiki) completed successfully against the exact commit. Pages preview workflow `47479173208` was queued at last check; Pages/live deployment is not yet verified.
+- Intentional surface split: MAIN keeps the person-level joke in Woohyuk's biography; WIKI gives the scene a searchable Episode. No copied prose.
+- BACKROOM candidate disposition: R23-05 is integrated in MAIN and WIKI build-verified; the family remains open. Three exact-media handoffs remain plus other unclosed candidate inventory; accepted A/B remainder remains unknown/not certified/not zero. No branch consumed SHA advanced.
