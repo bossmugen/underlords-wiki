@@ -12632,3 +12632,6 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Build/deploy verification: workflow `47479173251` (Build Underlords Wiki) completed successfully against the exact commit. Pages preview workflow `47479173208` was queued at last check; Pages/live deployment is not yet verified.
 - Intentional surface split: MAIN keeps the person-level joke in Woohyuk's biography; WIKI gives the scene a searchable Episode. No copied prose.
 - BACKROOM candidate disposition: R23-05 is integrated in MAIN and WIKI build-verified; the family remains open. Three exact-media handoffs remain plus other unclosed candidate inventory; accepted A/B remainder remains unknown/not certified/not zero. No branch consumed SHA advanced.
+
+
+- Final verification follow-up, 2026-12-05: WIKI build workflow `47479173251` and preview deployment workflow `47479173208` both completed successfully against reader commit `8b48750b378502f87146c7f4e31eba3988784c91`. The integration-ledger follow-up commit `6d1a490ea2f949b3d15d07dbeb2e8a4a9e756a1c` records the run; its own workflow was not yet visible at the last check. The reader content itself is build- and preview-deploy-verified.
