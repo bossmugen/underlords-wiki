@@ -12531,7 +12531,7 @@
     "id": "backroom-panda-shame-ranking-cast-fold-2026-12-05",
     "finding": "Panda's May 2022 shame-ranking methodology folded into the WIKI Cast biography; existing Shame War Episode remains the structured incident owner",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-36.md; findings-pass-36.md; receipts-pass-36.md",
-    "status": "pending_verification",
+    "status": "astro_build_success_pages_preview_queued",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/panda/",
@@ -12552,10 +12552,10 @@
     ],
     "mainReaderStatus": "already_contains_shame-ranking_methodology",
     "wikiReaderCommit": "f2db19438be3bfb8ceab2f6ebfe8a56c691ea5d4",
-    "wikiBuildRun": null,
-    "wikiPagesRun": null,
+    "wikiBuildRun": 47548175827,
+    "wikiPagesRun": 47548175808,
     "verifiedAt": null,
-    "notes": "Panda's contribution is the metric dispute: total shame versus speed relative to joining. No official scoring system or winner is claimed. Existing Episode keeps the broader cast and chronology; this is a person-first Cast fold. IMG_8410.png remains uninspected; no visual claim. BACKROOM last_consumed_sha remains null pending full merge-base baseline/candidate inventory."
+    "notes": "Panda's contribution is the metric dispute: total shame versus speed relative to joining. No official scoring system or winner is claimed. Existing Episode keeps the broader cast and chronology; this is a person-first Cast fold. IMG_8410.png remains uninspected; no visual claim. BACKROOM last_consumed_sha remains null pending full merge-base baseline/candidate inventory. Astro build run 47548175827 succeeded on descendant commit 909869ce60ef9be877afb83a8701ebc696b78e08. Pages preview run 47548175808 is queued; production Pages deployment has not been verified."
   }
 ]
 
