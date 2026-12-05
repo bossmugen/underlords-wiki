@@ -82,7 +82,7 @@ export const suzimasuNarrativeCharacterBios: Record<string, CharacterNarrative> 
           "Scary-person credibility was apparently damaged beyond repair by **forgetting a drink in the bathroom**.",
           "Has an alien-conversation memory living in Sota's head as an all-night / roughly four-hour event. Duration is remembered, not independently clocked; the aliens are nevertheless now part of the file.",
           "Answers food prompts with **`SMOKED MEAT ANYKIND GIBBBB`**. Mugen's `Bbq bb` shorthand had evidence behind it.",
-          "Has been documented trying to play **two games, text UL, and acquire dinner at once**. Founder status: confirmed. Additional arms: tragically unsupported.",
+          "On April 15, 2020, Suzi spelled out the actual multitask stack: **Yakuza 0**, Dragon Raja, texting UL, and then, in a follow-up, getting dinner on. Four jobs, one login. Founder status: confirmed. Additional arms: tragically unsupported.",
           "May file an apology *before* committing the offense. `I'm sorry` followed by `I HAD TO TRY IT LMAOOOO` is less remorse than a courtesy notification.",
           "Has personally announced **`I never check in`** and still accumulated repeated welcome-back language. A deeply inefficient attendance strategy with suspiciously good retention.",
           "Helped start UL and was still remembered for getting freaked out by UL afterhours. The building apparently exceeded one of its own founders' recommended operating conditions.",
