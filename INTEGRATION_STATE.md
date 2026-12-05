@@ -12587,3 +12587,12 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Exact source/provenance holds remain: winner→poster bridge (795646309440815114); missing reply parents (835940038549569627, 872535327926009928); inaccessible originals (835598011547516950, 850373606083919892); Type-X context (897041554089332737); Mërcy identity/context (907472763281887304); event visibility and unsupported maker/captor/featured credits.
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly at recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven A/B findings remain locked; target-file retrieval-locality barrier and RH-001–010 remain open. No raw archive re-mining and no consumed-SHA advance.
 - No WIKI reader path changed; no build/deploy triggered. This ledger entry records a no-duplicate review, not publication. MAIN branch-state audit recorded separately in commit `06a207500483cd8212cb01fc12297a7c90e40729`.
+
+
+## Run11 — 2026-12-05 — BACKROOM Pass20 Wall self-filing
+
+- Source: `archive-miner/backroom-deals-2026-08-24` → `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-20.md#1 Wall / Lore — The Wall Starts Filing Itself`; receipts `814343511250829352`, `814343593782542376`, `885359004728049695`, `885359019974340638`, `885359256193364009`, `885359294772555817`, `885363732761423932`.
+- WIKI structured Episode `snow-self-files-wall-shame-2020-2021` already contains the February screenshot-only rule, September Lyssa/Marian exchange, and Snow's `saving us the trouble of screen capturing this lol` response. No WIKI reader change or duplicate Episode.
+- MAIN biography fold: `src/content/people/snow.md`, reader commit `9c22050e8222a64beb17fb7e5e566e5145989fb2`; production verification was pending when recorded. WIKI intentionally receives no parallel prose because its existing Episode is the canonical structured treatment.
+- Pass17 Valantina, Pass18 Dora/Ren/Lapis, Pass19 Dean/Ren, and Pass20 Sota candidates were checked against the current MAIN/WIKI readers and already represented. No duplicate prose added.
+- BACKROOM remains open and unconsumed: 3 exact-media handoffs remain; accepted A/B remainder is `unknown_not_certified_not_zero`. Sewer Ten result and Snow bush media/context remain unresolved. No miner branch was merged and no consumed SHA advanced.
