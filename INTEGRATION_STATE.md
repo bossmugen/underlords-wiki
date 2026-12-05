@@ -12596,3 +12596,6 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - MAIN biography fold: `src/content/people/snow.md`, reader commit `9c22050e8222a64beb17fb7e5e566e5145989fb2`; production verification was pending when recorded. WIKI intentionally receives no parallel prose because its existing Episode is the canonical structured treatment.
 - Pass17 Valantina, Pass18 Dora/Ren/Lapis, Pass19 Dean/Ren, and Pass20 Sota candidates were checked against the current MAIN/WIKI readers and already represented. No duplicate prose added.
 - BACKROOM remains open and unconsumed: 3 exact-media handoffs remain; accepted A/B remainder is `unknown_not_certified_not_zero`. Sewer Ten result and Snow bush media/context remain unresolved. No miner branch was merged and no consumed SHA advanced.
+
+
+- Verification follow-up, 2026-12-05: MAIN Snow biography reader commit `9c22050e8222a64beb17fb7e5e566e5145989fb2` passed exact-master production workflow `47462385210`; MAIN integration-ledger commit `23a37ac40fee8d0dfd49256c00c2b0acd677272b` passed production workflow `47462537953`. WIKI's existing Episode remains the structured owner; no WIKI reader changes were required.
