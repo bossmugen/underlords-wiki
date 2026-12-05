@@ -12599,3 +12599,6 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 
 
 - Verification follow-up, 2026-12-05: MAIN Snow biography reader commit `9c22050e8222a64beb17fb7e5e566e5145989fb2` passed exact-master production workflow `47462385210`; MAIN integration-ledger commit `23a37ac40fee8d0dfd49256c00c2b0acd677272b` passed production workflow `47462537953`. WIKI's existing Episode remains the structured owner; no WIKI reader changes were required.
+
+
+- Correction to the verification note above, 2026-12-05: the first MAIN ledger verification (workflow `47462643236`) failed because its `publicDestinations` incorrectly included the WIKI Episode route. The reader build/deploy for `src/content/people/snow.md` itself succeeded in workflow `47462385210`. MAIN ledger was corrected in commit `e413ec26cc3a62b3db7e8b18c07a28413e851825` to list only `/people/snow`; its production verification workflow `47462719007` was still in progress at this note. WIKI Episode `snow-self-files-wall-shame-2020-2021` remains the separate structured owner; no WIKI reader edit.
