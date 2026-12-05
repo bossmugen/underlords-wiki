@@ -12577,3 +12577,13 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Club-Only 2021–2026: checkpoint re-read at current HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain unchanged. No raw archive re-mining.
 - Photo Submissions: checkpoint re-read at current HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; 28/28 named files and 34/34 headings remain dispositioned, 0 unrepresented file-level text-safe A/B in the classified set, two aggregate handoffs open, three source/provenance holds, one superseded. Accepted A/B remainder remains unknown/not certified/not zero.
 - Miner consumption: no `last_consumed_sha` advanced. Full branch census refreshed on MAIN in `archive-intake/INTEGRATOR_BRANCH_STATE.json`, commit `f12f1d9c06d3b9e46cefc3872d9e157a571cf5ee`; 30/30 miner refs found and all 30 current SHAs refreshed.
+
+
+## Integrator pass — 2026-12-04 — Photo Submissions no-gap audit
+
+- Assigned miner branch: `archive-miner-photo-submissions-2021`; checkpoint, cumulative site candidates, hourly candidates, and intake integration state read directly from that branch.
+- Cross-surface disposition: the classified text-safe A/B material is already represented. In particular, Ren's recurring Example Photos work is present in the MAIN person page and in this WIKI dossier's person read and structured Episode entry; the seven-date sequence (Jan 6, Feb 15, Apr 18, May 10, Jul 4, Aug 1, Aug 15) is already present. No duplicate prose or new Episode was added.
+- Current family inventory remains open: 28/28 named candidate files classified; 34/34 headings dispositioned; zero unrepresented file-level text-safe A/B within that classified set; two aggregate handoffs remain open; accepted A/B remainder remains unknown/not certified/not zero. Do not mark the family exhausted or advance its consumed SHA.
+- Exact source/provenance holds remain: winner→poster bridge (795646309440815114); missing reply parents (835940038549569627, 872535327926009928); inaccessible originals (835598011547516950, 850373606083919892); Type-X context (897041554089332737); Mërcy identity/context (907472763281887304); event visibility and unsupported maker/captor/featured credits.
+- Anti-starvation: Club-Only 2021–2026 checkpoint read directly at recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven A/B findings remain locked; target-file retrieval-locality barrier and RH-001–010 remain open. No raw archive re-mining and no consumed-SHA advance.
+- No WIKI reader path changed; no build/deploy triggered. This ledger entry records a no-duplicate review, not publication. MAIN branch-state audit recorded separately in commit `06a207500483cd8212cb01fc12297a7c90e40729`.
