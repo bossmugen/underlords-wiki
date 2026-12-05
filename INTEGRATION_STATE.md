@@ -12526,6 +12526,36 @@
     ],
     "filesChanged": [],
     "notes": "Aeshleen welcome/Wall sprint and nickname explanation already present. Snow raining-nude-bush witness chain already present without identifying Ana or describing the unseen image. Panda/Eos and Candy arcs already present per prior verified integration. War Room 2022–2023 remains source-blocked pending raw transcript re-upload. BACKROOM null-baseline reconciliation remains open; no consumed SHA advanced."
+  },
+  {
+    "id": "backroom-panda-shame-ranking-cast-fold-2026-12-05",
+    "finding": "Panda's May 2022 shame-ranking methodology folded into the WIKI Cast biography; existing Shame War Episode remains the structured incident owner",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-36.md; findings-pass-36.md; receipts-pass-36.md",
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/panda/",
+      "/episodes/shame-war-2022"
+    ],
+    "files": [
+      "src/data/character-biographies-panda.ts"
+    ],
+    "receiptIds": [
+      "973669323992346624",
+      "973669463058681896",
+      "973670119338800",
+      "973670794263674910",
+      "973676124162895912"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/panda.md"
+    ],
+    "mainReaderStatus": "already_contains_shame-ranking_methodology",
+    "wikiReaderCommit": "f2db19438be3bfb8ceab2f6ebfe8a56c691ea5d4",
+    "wikiBuildRun": null,
+    "wikiPagesRun": null,
+    "verifiedAt": null,
+    "notes": "Panda's contribution is the metric dispute: total shame versus speed relative to joining. No official scoring system or winner is claimed. Existing Episode keeps the broader cast and chronology; this is a person-first Cast fold. IMG_8410.png remains uninspected; no visual claim. BACKROOM last_consumed_sha remains null pending full merge-base baseline/candidate inventory."
   }
 ]
 
