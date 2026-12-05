@@ -12824,3 +12824,6 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - MAIN reader paths changed: none. MAIN commit `af32955c1dd24e5bed39ec36e37c5a5c572a6219` refreshed census; no reader deployment triggered by intake-only change.
 - BACKROOM `last_consumed_sha` remains null; full merge-base-to-HEAD intake review and cumulative accepted-candidate inventory are incomplete. Branch remains `review_overdue`. No consumed SHA advanced and no miner branch merged.
 - No public lore item was newly marked integrated. This pass repaired a duplicate in an already-published character dossier; it is not BACKROOM family exhaustion.
+
+
+- Anti-starvation branch reviewed: `archive-miner/all-characters-hr-20260828` at `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`; checkpoint and Run109 site-candidates re-read. The 100/100 non-Mugen HR exhaustion-at-current-boundary close remains valid; no reader mutation warranted. This checkpoint/candidate recheck does not complete its null-baseline merge-base review; branch remains `review_overdue`, consumed SHA null.
