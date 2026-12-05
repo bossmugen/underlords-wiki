@@ -12635,3 +12635,13 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 
 
 - Final verification follow-up, 2026-12-05: WIKI build workflow `47479173251` and preview deployment workflow `47479173208` both completed successfully against reader commit `8b48750b378502f87146c7f4e31eba3988784c91`. The integration-ledger follow-up commit `6d1a490ea2f949b3d15d07dbeb2e8a4a9e756a1c` records the run; its own workflow was not yet visible at the last check. The reader content itself is build- and preview-deploy-verified.
+
+
+## Integrator review — 2026-12-05 — Photo Submissions parity / Club-Only anti-starvation
+
+- MAIN branch census: 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); prefix searches exhausted with no new/missing names. Exact SHA values retained from the verified 30/30 refresh at 2026-12-05T04:35Z; this review did not independently refresh every head.
+- Assigned Photo Submissions miner: `archive-miner-photo-submissions-2021`, recorded HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint, cumulative/hourly candidate handoffs, and the two 2026-08-27 00:10 candidate files were read directly from the miner branch.
+- Candidate-level parity: HamitteY's Wichita / Underlords / 23 → Flowers chronology is already in MAIN `src/content/people/hamittey.md` and WIKI `src/data/character-biographies-hamittey.ts` / `src/data/dossier-snapshots/hamittey.md`; LEXI's LoliParadise / S8 status boundary, Laila's 1.637-second Gilli welcome, and Miihi's October 2020 Lobby entry plus LOVE/Lonely/Flowers recurrence are already represented on the corresponding reader pages. No duplicate prose or reader edit was warranted.
+- Photo family remains open, not exhausted: 28/28 named candidate files and 34/34 headings dispositioned; zero unrepresented file-level text-safe A/B within that classified set; two aggregate handoffs open; three source/provenance holds; one superseded heading; accepted A/B remainder unknown/not certified/not zero. No consumed-SHA advance.
+- Anti-starvation: Club-Only 2021–2026 checkpoint read directly from `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`, equal to recorded consumed SHA. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner; target-file retrieval-locality remains the dependency. No raw archive re-mining.
+- WIKI reader paths changed: none. No WIKI build/deploy was triggered; this metadata-only note does not claim a new production verification. MAIN branch-state census/review record committed as `1cbd2c488cc5e9fb5d2a3467ccf2cc805460efc3`.
