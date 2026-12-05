@@ -12563,3 +12563,17 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly; eleven locked A/B findings and the target-file source-locality barrier remain with its separate publication owner. BACKROOM Pass17 reviewed: Valantina's POPSTAR deadline-uncertainty and Council visitor/onboarding sequence surfaced; both remain with the separately assigned BACKROOM owner. No cross-family publication or consumption advance.
 - Full miner branch-name census: 30 refs (26 slash, 4 hyphen), search exhausted. Exact SHA refresh was not completed for all 30; no all-head-refresh claim. MAIN central branch-state commit: `809c842704921477b65d34699a4e62096a1b0a61`.
 - No WIKI reader build/deployment was triggered because no WIKI reader source changed. This is a no-duplicate review, not a new publication.
+
+
+## Integrator pass — 2026-12-05 — Moon Lobby acronym detail
+
+- Source: `archive-miner/main-hq-hourly` → `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-2310.md`, candidate **“Moon — from What is a ign? to maintaining the Barista”**.
+- Receipts: Lobby `1011434452095873164` (Moon: `What is a ign?`) and `1011434485927129199` (Ren: `In game name`).
+- WIKI reader: `src/data/character-biographies-moon.ts`, commit `f248fc9a00ea53f70dbb80b6687b88ed5c02a962`. The scene is folded into the existing 2022 Lobby entrance chronology as a small person-detail beat; no standalone Episode was created.
+- MAIN reader: `src/content/people/moon.md` already carries this scene; no duplicate MAIN prose or commit.
+- WIKI verification: Astro build and GitHub Pages deploy succeeded in run `47455415544`; exact commit status contexts `wiki-build` and `wiki-preview` both report success. Pages artifact `15902884347`, digest `sha256:46f311d4c0a66d761e2c58f8590eff2d91c0eef3e9e2618f8b2c430b62fe883b`. The artifact HTML was not downloaded for direct content inspection; deployment status is verified, direct built-output inspection is not claimed.
+- Main HQ candidate reconciliation: Anayss/Daya (21:10), Oyasumi/Nelph (22:10), Kiro/Moon/Feli (23:10), Ansun/Anthos (00:10), Kaede/Feli (19:06), and Yelik (22:24) sampled against both readers. The selected items were already represented or belonged in backstage/episode structures; no duplicate prose added.
+- August Reunion Run28: Momo / Anansa / Fire Legacy is already integrated; Daya/Mugen and Anayss continuity are already reader-covered. No consumed-SHA advance.
+- Club-Only 2021–2026: checkpoint re-read at current HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain unchanged. No raw archive re-mining.
+- Photo Submissions: checkpoint re-read at current HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; 28/28 named files and 34/34 headings remain dispositioned, 0 unrepresented file-level text-safe A/B in the classified set, two aggregate handoffs open, three source/provenance holds, one superseded. Accepted A/B remainder remains unknown/not certified/not zero.
+- Miner consumption: no `last_consumed_sha` advanced. Full branch census refreshed on MAIN in `archive-intake/INTEGRATOR_BRANCH_STATE.json`, commit `f12f1d9c06d3b9e46cefc3872d9e157a571cf5ee`; 30/30 miner refs found and all 30 current SHAs refreshed.
