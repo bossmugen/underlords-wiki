@@ -1351,4 +1351,15 @@ export const integratedEpisodes: Episode[] = [
     logline: "ShiyaX tells Snow that if he would literally type so she could screenshot him, he too could make the Wall (773643330105245717). Snow has an answer ready: ‘That is why i leave my best material in vc 😛’ (773643428893556746). Anthos immediately supplies the peer review — ‘all u do in vc is monch’ (773643501048168448). Zoshaa then prosecutes the double standard: Anthos says Snow spends VC monching, but Zoshaa eats one (1) freezie and gets grief for it (773644023415046194). Snow's best material apparently requires a microphone; Zoshaa's snack requires a defense attorney.",
     cast: ["Snow", "Zoshaa", "Anthos", "ShiyaX"]
   },
+
+  {
+    id: "woohyuk-witness-top-up-wall-2021",
+    title: "Woohyuk Tried to Top Up the Witnesses.",
+    season: "2021",
+    date: "June 27, 2021",
+    kind: "Wall / Woohyuk and Ren / running joke",
+    logline: "During a Wall exchange on June 27, Snow drops a brief `~ded~  -LMFAO~` (858902106094174218). Woohyuk immediately asks, `Bro- pls delete, I will top up the witnesses` (858902443432345601). Ren refuses eleven seconds later: `Money can’t buy my silence` (858902489000574976). It is a tiny fake plea bargain, and the timing is the whole joke: Woohyuk tries to turn the Wall into a negotiable court; Ren is already enjoying the prosecution too much to accept payment. The triggering exhibit remains unidentified, so this episode records the attempted deal, not whatever got posted.",
+    cast: ["Woohyuk", "Ren", "Snow"]
+  },
+
 ];
