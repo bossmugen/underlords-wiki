@@ -12762,3 +12762,13 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain delegated to the separate publication owner. No raw archive re-mining or consumed-SHA change.
 - MAIN reader paths checked: `src/content/people/ren.md`, `key.md`, `tae.md`, `snow.md`, `noether.md`. WIKI reader paths checked: `src/data/dossier-snapshots/ren.md`, `tae.md`. No new duplicate-free text gap; no reader files changed. No MAIN/WIKI reader build or production deployment is claimed for this pass.
 - Publication debt remains open: August visual-only reunion candidates await accessible approved media; the 25/27 vs 26/27 discrepancy remains unresolved; Main HQ has 14/47 file-level handoffs not yet reconciled, with distinct A/B count uncertified. No family-exhaustion claim. No duplicate prose was published to either surface.
+
+
+## Integrator review — 2026-12-05 — Photo Submissions Run 20
+
+- MAIN branch census refreshed: 138 refs / 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); exact heads 30/30, no new/advanced/missing refs.
+- Assigned Photo branch reviewed directly at `d45d441feca0110e9495f49b13df9666982bb45c`; no delta. Inventory remains 28 named files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; zero unrepresented text-safe file-level A/B; two aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero.
+- No reader edit. Source blockers remain winner/poster bridge, missing reply parents, inaccessible original media, Type-X context, Mërcy identity/context, event visibility, and unsupported maker/captor/featured credits. Do not invent pixels or attribution.
+- Club-Only 2021–2026 checkpoint re-read for anti-starvation at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain delegated; no raw re-mining or cursor movement.
+- MAIN latest successful production run `47507872855` built `364233a3c892da7219c06f24ba5ec0b8cffa156b`; current master is 15 report/state-only commits ahead, no reader-path changes. WIKI current main `24a41ceefecfd593ab7fc9fb7c763ff8fb34c145` passed Build `47543089461` and Preview `47543089437`.
+- No consumed SHA advanced. Photo remains open/review_overdue; no family exhaustion claim. No miner branch merged.
