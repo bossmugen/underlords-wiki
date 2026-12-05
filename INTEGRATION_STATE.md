@@ -12602,3 +12602,6 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 
 
 - Correction to the verification note above, 2026-12-05: the first MAIN ledger verification (workflow `47462643236`) failed because its `publicDestinations` incorrectly included the WIKI Episode route. The reader build/deploy for `src/content/people/snow.md` itself succeeded in workflow `47462385210`. MAIN ledger was corrected in commit `e413ec26cc3a62b3db7e8b18c07a28413e851825` to list only `/people/snow`; its production verification workflow `47462719007` was still in progress at this note. WIKI Episode `snow-self-files-wall-shame-2020-2021` remains the separate structured owner; no WIKI reader edit.
+
+
+- Final verification, 2026-12-05: corrected MAIN ledger commit `e413ec26cc3a62b3db7e8b18c07a28413e851825` passed exact-master production workflow `47462719007` (job `145491920671`), including the site integration verifier, build, deployment, and live-commit confirmation. The first attempt failed only because the WIKI Episode route was incorrectly included in MAIN `publicDestinations`; the corrected MAIN entry lists `/people/snow` only. WIKI's existing Episode `snow-self-files-wall-shame-2020-2021` remains the structured counterpart; no WIKI reader prose duplicated.
