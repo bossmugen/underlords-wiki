@@ -12663,3 +12663,14 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 - Photo aggregate remains `pending_publication`: two aggregate handoffs open, accepted A/B remainder unknown/not certified/not zero. The exact original-media inspection subcandidate remains `source_blocked_uninspected`; no image pixels or maker/captor/featured-person credits are inferred.
 - Exact unresolved dependencies: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility and unsupported media credits.
 - No WIKI reader path changed; no build or Pages deployment was triggered. This is a no-duplicate parity review, not family exhaustion or a consumed-SHA advance.
+
+
+## Run11 — 2026-12-05 — BACKROOM Pass30 Suzi Petty Crimes repair
+
+- Full miner name census: 30 refs (26 `archive-miner/*`, 4 `archive-miner-*`); slash-prefix continuation exhausted with no additional names. No new/missing branch names. Exact HEAD SHA refresh was not repeated for all 30; persisted `last_seen_sha` values were retained.
+- Assigned branch: `archive-miner/backroom-deals-2026-08-24`, intake `archive-intake/chat-2026-08-24-backroom-batch-miner/`, recorded HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Reviewed root checkpoint plus selected Pass23–31 candidate handoffs and Pass23/24/30 findings. No raw archive re-mining.
+- New reader repair: Pass30 `site-candidates-pass-30.md#Suzi — four things at once`; receipts `700174946088779787`, `700175025906384916`, and `696939165996286005`. MAIN `src/content/people/suzimasu.md` now names Yakuza 0, Dragon Raja, UL chat and dinner as the four-task stack, and folds in Nothien's one-off healer chase. WIKI `src/data/character-biographies-suzimasu.ts` tightens the structured Petty Crimes entry with the exact four-task sequence; its existing healer detail remains. This is a person-level Petty Crimes refinement, not a new formal role or permanent playstyle.
+- MAIN reader commit `fbaf745f6c35b6f99bb5f645e409cd3a5380f0ae`; exact-master production build/deploy workflow `47494675152` completed SUCCESS.
+- WIKI reader commit `7fc5b569ca82e9e6e463525746222e6cb0dba63a`; Astro build `47494677567` SUCCESS; GitHub Pages build/deploy/report workflow `47494677554` SUCCESS; artifact `15922235793`. The live page could not be independently fetched in this pass, so no stronger live-content assertion is made.
+- No WIKI prose copied from MAIN; no new Episode required. Existing structured Petty Crimes is the canonical WIKI owner.
+- BACKROOM remains open: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero. `last_consumed_sha` remains null because full merge-base baseline/candidate inventory is incomplete. No miner branch consumed SHA advanced.
