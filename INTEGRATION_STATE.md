@@ -12531,7 +12531,7 @@
     "id": "backroom-panda-shame-ranking-cast-fold-2026-12-05",
     "finding": "Panda's May 2022 shame-ranking methodology folded into the WIKI Cast biography; existing Shame War Episode remains the structured incident owner",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-36.md; findings-pass-36.md; receipts-pass-36.md",
-    "status": "astro_build_success_pages_preview_queued",
+    "status": "preview_deployed_production_unverified",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/panda/",
@@ -12553,9 +12553,11 @@
     "mainReaderStatus": "already_contains_shame-ranking_methodology",
     "wikiReaderCommit": "f2db19438be3bfb8ceab2f6ebfe8a56c691ea5d4",
     "wikiBuildRun": 47548175827,
-    "wikiPagesRun": 47548175808,
-    "verifiedAt": null,
-    "notes": "Panda's contribution is the metric dispute: total shame versus speed relative to joining. No official scoring system or winner is claimed. Existing Episode keeps the broader cast and chronology; this is a person-first Cast fold. IMG_8410.png remains uninspected; no visual claim. BACKROOM last_consumed_sha remains null pending full merge-base baseline/candidate inventory. Astro build run 47548175827 succeeded on descendant commit 909869ce60ef9be877afb83a8701ebc696b78e08. Pages preview run 47548175808 is queued; production Pages deployment has not been verified."
+    "wikiPagesRun": 47548027684,
+    "verifiedAt": "2026-12-05T17:29:00Z",
+    "notes": "Panda's contribution is the metric dispute: total shame versus speed relative to joining. No official scoring system or winner is claimed. Existing Episode keeps the broader cast and chronology; this is a person-first Cast fold. IMG_8410.png remains uninspected; no visual claim. BACKROOM last_consumed_sha remains null pending full merge-base baseline/candidate inventory. Astro build run 47548175827 succeeded on descendant commit 909869ce60ef9be877afb83a8701ebc696b78e08. Pages preview run 47548175808 is queued; production Pages deployment has not been verified. Exact reader commit f2db19438be3bfb8ceab2f6ebfe8a56c691ea5d4 passed Astro build 47548027608 and GitHub Pages preview build/deploy/report 47548027684 (preview artifact 15943688493). Descendant ledger commit 909869ce60ef9be877afb83a8701ebc696b78e08 passed Astro build 47548175827. A later preview run 47548175808 was cancelled during superseding metadata updates. Production Pages commit was not independently verified; preview deployment is not described as production.",
+    "wikiPreviewArtifact": 15943688493,
+    "wikiPreviewArtifactSha256": "sha256:036074246c63586874fe3cb58236e363ae7897458ecec5bf773aea8062781208"
   }
 ]
 
