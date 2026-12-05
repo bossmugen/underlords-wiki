@@ -12535,7 +12535,7 @@
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/panda/",
-      "/episodes/shame-war-2022"
+      "/episodes/wall-shame-ranking-war-2022"
     ],
     "files": [
       "src/data/character-biographies-panda.ts"
