@@ -1,6 +1,17 @@
 import type { Episode } from "./wiki";
 
 export const integratedEpisodes: Episode[] = [
+
+  {
+    id: "shiyax-gets-his-own-shiyax-in-game-2021",
+    title: "The Wall Congratulated Shiya on Getting His Own ShiyaX in Game",
+    season: "2021",
+    date: "June 15, 2021",
+    kind: "Wall / Dragon Raja / member milestone",
+    logline: "Anayss posts an image-led Wall item and tags ShiyaX (854452619552620545, 854452758832742422). Shiya answers, " + String.raw`"I still can’t believe it"` + " (854452802393866280). Baby Lyssa, Woohyuk and Mugen all pile on with congratulations. About an hour later Woohyuk supplies the only explanation in the text: " + String.raw`"Got his own shiyax in game"` + " (854466647218061332). That is enough to make the celebration legible as a Dragon Raja milestone, but not enough to name the object: the screenshot remains uninspected, so no NPC, title, avatar, statue, or other specific form is assigned. The room's reaction is the scene — a familiar name apparently showing up in-game, and Shiya sounding genuinely unable to believe it.",
+    cast: ["ShiyaX", "Anayss", "Baby Lyssa", "Woohyuk", "Mugen"]
+  },
+
   {
     id: "celeana-stalker-tree-climbing-2021",
     title: "Celeana Took the STALKER Brief Literally",
