@@ -13234,3 +13234,12 @@ Run 26 verification addendum: MAIN Snow biography commit `a8ca1d35450b77a3559969
 - Holds: all three SCARY attachments remain visually uninspected; no image descriptions, maker/capturer/featured-person claims. Moments submission mechanism remains unresolved. Raw War Room 2022–2023 `6 war room.zip` backing expired/unavailable; source-blocked. Officers Only Pass53/55/56 remain withheld. No private material published.
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain delegated to the separate owner. No raw archive re-mining.
 - Consumption: BACKROOM `last_consumed_sha` remains null; full null-baseline/merge-base inventory is incomplete. BACKROOM remains `review_overdue`; do not mark the family exhausted. Remaining accepted A/B candidate count remains unknown/not certified/not zero. No consumed SHA advanced.
+
+
+## Integrator Run 26 — 2026-12-06 — Photo Submissions MAIN event repair
+
+- MAIN `src/content/records-2021.json` / `events/photo-submissions` now carries the contest's sourced launch genealogy, LOVE theme, MAFIA crop-rule/help scene, and Gabu/Sye Saber operations, with unresolved poster/media-credit/source boundaries left explicit.
+- MAIN commit `7cce0df27ca35107962fce0db07543c745ea3d3c` passed Cloudflare Production Build + Deploy run `47682726034`, exact-master job `146187254578` success.
+- WIKI `src/data/integrator-episodes.ts` already contains `photoshoot-contest-launch-from-poll-to-poster-2020-2021`; no WIKI prose duplicated and no WIKI reader path changed. This was intentionally MAIN-only because MAIN owns the richer event narrative while WIKI already has the structured episode.
+- Assigned Photo miner remains at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; no branch delta and no consumed SHA advance. Photo family remains open with 2 aggregate handoffs, 3 source/provenance holds, 1 superseded, and accepted A/B remainder unknown_not_certified_not_zero.
+- WIKI build/deploy was not triggered because no WIKI source changed. No new WIKI production deployment claim is made.
