@@ -13253,3 +13253,13 @@ Run 26 verification addendum: MAIN Snow biography commit `a8ca1d35450b77a3559969
 - MAIN reader commit `7ff5d90b788a6bfeedb744e9c1ebc59a6d205669` passed production build/deploy/live-commit verification in Actions run `47685529289`, job `146196077434`.
 - Intentional MAIN-only publication: the WIKI already had the structured Episode and dossiers; copying MAIN narrative would create redundant prose. WIKI production deployment was not newly tested because no WIKI reader source changed.
 - BACKROOM remains open and unconsumed (`last_consumed_sha: null`). Pass 60/61 candidates for Panda/Eos and Candy are already represented; raw War Room 2022–2023 ZIP remains source-blocked; exact-media and Officers Only holds remain. No miner branch merged and no consumed SHA advanced.
+
+
+## Integrator Run 28 — 2026-12-06 — August Reunion + Main HQ publication-debt audit
+
+- Full main-site miner census: 138 repository refs / 30 matching miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing; all exact heads match persisted `last_seen_sha`.
+- Assigned August Reunion branch reviewed checkpoint-first through Run 28 at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Momo's Anansa / Fire Legacy prehistory is already reader-covered; no duplicate. The 25/27 central vs 26/27 branch-note disposition discrepancy remains unresolved; accepted A/B remainder is not certified as zero. The early website screenshot remains withheld pending the exact binary; Fire Legacy→UL transition remains source-blocked.
+- Assigned Main HQ branch reviewed checkpoint-first at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. All 16 site-candidate headings were compared against current MAIN and WIKI readers: 15 already have reader owners; Gabu Health Mafia remains blocked pending exact message IDs and speaker chain. The HQ quarry is exhausted at the current archive boundary; raw 2022–2023 War Room/HQ ZIP backing is unavailable.
+- Secondary anti-starvation review: BACKROOM Pass 61 at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; Panda/Eos WALTZ and Candy WINTER already have reader owners. Raw War Room ZIP backing remains unavailable. Full null-baseline reconciliation is incomplete; BACKROOM `last_consumed_sha` remains null.
+- No reader paths changed; no new material integrated; no consumed SHA advanced. No miner branch merged. No MAIN/WIKI prose was duplicated.
+- MAIN latest production workflow `47685529289` succeeded. WIKI current-main Build `47685820579` and Preview `47685820628` succeeded; no new production Pages deployment was verified by this audit.
