@@ -1361,5 +1361,15 @@ export const integratedEpisodes: Episode[] = [
     logline: "During a Wall exchange on June 27, Snow drops a brief `~ded~  -LMFAO~` (858902106094174218). Woohyuk immediately asks, `Bro- pls delete, I will top up the witnesses` (858902443432345601). Ren refuses eleven seconds later: `Money can’t buy my silence` (858902489000574976). It is a tiny fake plea bargain, and the timing is the whole joke: Woohyuk tries to turn the Wall into a negotiable court; Ren is already enjoying the prosecution too much to accept payment. The triggering exhibit remains unidentified, so this episode records the attempted deal, not whatever got posted.",
     cast: ["Woohyuk", "Ren", "Snow"]
   },
+,
+  {
+    id: "watermelon-mustard-tribunal-2021",
+    title: "The Watermelon-Mustard Tribunal",
+    season: "2021",
+    date: "July 2, 2021",
+    kind: "Wall / food opinions / viral-video argument",
+    logline: "A watermelon-with-mustard video turns the Wall into a food court. Tofu declares `Watermelon is gross, fight me`, then doubles down that it is disgusting. Baby Lyssa searches for an explanation and returns with `who tf puts mustard on watermelon` and `this is some colonizer shit`; Mob supplies the viral-reference context. RV is tempted to try it: `Is it bad I wanna try it`. Woohyuk rejects watermelon itself as `just sweet water` in `a form of a melon`, `tryna play us dumb`. Anthos had earlier said `he ATE watermelon x mustard`, but the referent is unresolved. This episode records the opinions and viral clip, not proof that any UL member ate the combination.",
+    cast: ["Tofu", "Baby Lyssa", "Mob", "RV", "Woohyuk", "Anthos"]
+  },
 
 ];
