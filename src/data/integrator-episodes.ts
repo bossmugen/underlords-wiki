@@ -2,6 +2,16 @@ import type { Episode } from "./wiki";
 
 export const integratedEpisodes: Episode[] = [
   {
+    id: "celeana-stalker-tree-climbing-2021",
+    title: "Celeana Took the STALKER Brief Literally",
+    season: "2021",
+    date: "June 18, 2021",
+    kind: "Photo Submissions / STALKER / participant caption",
+    logline: "Celeana's STALKER entry came with the caption 'just the daily tree climbing to spy on ppl✨👅✨' (855555787966906388). The joke lands because 'daily' makes sneaking around to spy on people sound like an ordinary routine. The caption makes her a participant in the theme's premise, not merely an officer-side target. The attachment survives as image0-172c173937f4d02d.jpg, but its visual contents have not been inspected; no claim about who or what appears in it is made.",
+    cast: ["Celeana"]
+  },
+
+  {
     id: "yoza-lobby-to-stalker-2021",
     title: "Twenty-One Minutes from Lobby to STALKER",
     season: "2021",
