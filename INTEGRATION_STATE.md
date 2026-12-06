@@ -12999,3 +12999,8 @@ Census correction — 2026-12-06T02:36Z: after the initial assigned-branch refre
 - BACKROOM remains open and `review_overdue`: last recorded 57/60 file handoffs dispositioned; three exact-media holds; separate Pass36 `IMG_8410.png`; unavailable `6 war room.zip` backing bytes for War Room 2022–2023; Officers Only Pass53/55/56 material withheld. Accepted A/B remainder remains unknown/not certified/not zero; `last_consumed_sha=null`.
 - MAIN reader paths changed this run: none; existing Pass49 reader candidate's production verification was closed. WIKI reader paths changed: none. Existing WIKI Corpse.Inc Episode/Cast ownership retained; no duplicate Episode or biography paragraph.
 - No miner branch merged. No consumed SHA advanced. No family exhaustion claim. Surface split: MAIN's Mugen person biography remains the full narrative owner; WIKI keeps its structured Episode/Cast representation.
+
+
+## Run 15 — 2026-12-06 — August Reunion + Main HQ parity review
+
+Reviewed the assigned August Reunion and Main HQ handoffs against current WIKI Cast dossiers/narratives and structured Episodes. Eos's May 2021 corpse exchange is already present in the Eos dossier and visible Cast narrative (`src/data/character-biographies-run571.ts`); no duplicate. Snow and Momo text-safe material is already covered on MAIN. Main HQ Gabu Health Mafia remains receipt-pending; Mugen/Sye Plutonian lacks an exact receipt ID. No WIKI reader paths changed, no Pages build/deploy triggered, and no miner SHA advanced. August/Main HQ handoff-count discrepancies remain unresolved and are not candidate totals. Club-Only 2021–2026 checkpoint reviewed for anti-starvation; its eleven A/B findings remain delegated.
