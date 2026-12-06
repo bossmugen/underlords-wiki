@@ -12736,5 +12736,52 @@
     "consumed_sha_advanced": false,
     "reviewed_at": "2026-12-06T22:56:00Z",
     "notes": "Checkpoint-first direct-branch reconciliation. Current file-level text-safe A/B candidates are already represented in the prior MAIN/WIKI candidate parity audit; no WIKI prose was duplicated. The Photo Submissions family remains open: two aggregate handoffs still need subclaim-level reconciliation and the listed source/provenance dependencies remain. Do not mark consumed/exhausted. No WIKI reader path changed."
+  },
+  {
+    "id": "backroom-run31-pass57-61-candidate-parity-2026-12-06",
+    "finding": "Checkpoint-first targeted review of BACKROOM Pass57–61; current reader owners already cover the text-safe named candidates, so no duplicate reader prose was added.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · checkpoint.md; checkpoint-pass-61.md; site-candidates-pass-57.md through site-candidates-pass-61.md; findings-pass-58.md; receipts-pass-58.md; findings-pass-61.md; receipts-pass-61.md; rabbit-holes.md",
+    "status": "reviewed_no_reader_change_baseline_open",
+    "integratedDate": "2026-12-06",
+    "clearance": "PUBLIC_TEXT_REVIEWED_MEDIA_AND_PRIVACY_HOLDS_RETAINED",
+    "publicRoutes": [
+      "/characters/yoza",
+      "/characters/akariel",
+      "/characters/nelphie",
+      "/characters/ephxs",
+      "/characters/reiinnaa",
+      "/characters/bobareii",
+      "/characters/panda",
+      "/characters/candy"
+    ],
+    "filesChecked": [
+      "src/content/people/akariel.md",
+      "src/content/people/nelphie.md",
+      "src/content/people/reiinnaa.md",
+      "src/content/people/bobareii.md",
+      "src/data/dossier-snapshots/ephxs.md",
+      "src/data/dossier-snapshots/reiinnaa.md",
+      "src/data/dossier-snapshots/bobareii.md",
+      "src/data/dossier-snapshots/nelphie.md",
+      "src/data/dossier-snapshots/akariel.md"
+    ],
+    "filesChanged": [],
+    "receiptIdsReviewed": [
+      "799125329297145866",
+      "799125366220390411",
+      "865313236172537866",
+      "872571287581622332",
+      "871220461395124304",
+      "879237597300408341",
+      "928732197270220860",
+      "887271925544546344",
+      "891842910838988800",
+      "895299124923080754",
+      "898155892124581929",
+      "864701966230880266",
+      "919512145027301406"
+    ],
+    "consumedShaAdvanced": false,
+    "notes": "Pass57–61 text-safe candidate owners checked against both actual reader surfaces. Nelphie/Kahoot, Ephxs/Reiinnaa/BobaReii, Panda/Eos, Candy, and Akariel are already represented; no missing text-safe candidate certified. Akariel≠Zyrcant hard identity split preserved. Exact media remains uninspected; War Room 2022–23 raw backing remains unavailable; Officers Only Pass53/55/56 remain withheld. BACKROOM is still 57/60 file-level handoffs dispositioned, with accepted A/B remainder unknown_not_certified_not_zero. Targeted review only; null consumed SHA retained pending complete merge-base baseline."
   }
 ]
