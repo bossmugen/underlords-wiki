@@ -13173,3 +13173,13 @@ Reviewed directly on miner branches, checkpoint first:
 - Duplicates/holds: Pass 21 Snow preemptive self-shame and 2023 Fountain-of-Youth mutation are already represented; no duplicate prose. Pass 22 Snow/Wall archivist thread not added in this pass. Grasshopper fight remains unresolved. NintendoShitcube IMG_2377.jpg, Snow's Oct 30 image batch, and Celeana's attachment remain visually uninspected; no claims about their contents. Raw War Room 2022–2023 remains inaccessible.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at archive-miner/club-only-2021-2026-hourly; eleven locked A/B findings and RH-001–010 remain with the other publication owner. Club-Only 2020 checkpoint re-read; Danny/Carlene/B-chan remain delegated, Feli↔Mugs remains unresolved pending item-level/pinned-artifact evidence, and .z02–.z07 remain unavailable. No raw archive re-mining.
 - BACKROOM remains review_overdue, last_consumed_sha=null; no miner branch merged and no consumed SHA advanced. Previous inventory remains 57/60 handoffs dispositioned, with exact-media, inaccessible War Room ZIP, and Officers Only holds. Accepted A/B remainder is unknown/not certified/not zero. Candidate inventory is not exhausted; Pass 22 now has one additional text-safe candidate published, with aggregate and source-blocked debt still open.
+
+
+
+## Integrator Run 26 — 2026-12-06 — BACKROOM Pass 23: Snow and the Wall archivists
+
+- Added structured Episode `snow-feeds-the-wall-archivists-2020` to `src/data/integrator-episodes.ts`; commit `94e14f18a1f45d361c17985ba92d065499ffe0a1`.
+- The Oct. 16, 2020 episode records Snow's expectation that Sycee/Kuki/Anayss would post him, Anayss's habituation, Sye's `I can’t beat them to it`, Snow's description of Ansun waiting in the wings, and Juicy Cookie's `both` verdict. Kuki is not identity-merged; the triggering remark remains unknown.
+- This is structured episode coverage, not copied MAIN biography prose. MAIN folded Sye's line into Snow's existing biography.
+- The first WIKI write had an extra separator comma; it was corrected in commit `94e14f18a1f45d361c17985ba92d065499ffe0a1` and the resulting source re-fetched. Build/deploy verification is pending; do not mark publication complete until Actions confirms it.
+- BACKROOM remains unconsumed and overdue; no miner SHA advanced.
