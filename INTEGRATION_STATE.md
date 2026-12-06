@@ -12684,5 +12684,57 @@
     ],
     "verifiedAt": "2026-12-06T21:58:00Z",
     "notes": "No reader path changed. Do not advance the photo miner consumed SHA or mark the family exhausted. Candidate-level source recovery/aggregate reconciliation remains required."
+  },
+  {
+    "id": "photo-submissions-run30-2026-12-06-checkpoint-reconciliation",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/open-questions.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/integration-state.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/manifest.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/integrator-handoff-2026-10-30-exhausted.md"
+    ],
+    "source_receipt_ids": [
+      "795646309440815114",
+      "835940038549569627",
+      "872535327926009928",
+      "835598011547516950",
+      "850373606083919892",
+      "897041554089332737",
+      "907472763281887304"
+    ],
+    "status": "reviewed_no_reader_change_source_blocked_remainder",
+    "publicationState": "waiting_aggregate_reconciliation_and_source_recovery",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "main_reader_paths_changed": [],
+    "wiki_reader_paths_changed": [],
+    "candidate_inventory": {
+      "namedCandidateFiles": 28,
+      "cumulativeHeadings": 34,
+      "readerCovered": 16,
+      "workflowVerified": 14,
+      "unrepresentedTextSafeAB": 0,
+      "aggregateHandoffsOpen": 2,
+      "sourceOrProvenanceBlocked": 3,
+      "superseded": 1,
+      "acceptedABRemainder": "unknown_not_certified_not_zero"
+    },
+    "holds": [
+      "winner-to-poster bridge 795646309440815114",
+      "missing reply parents 835940038549569627 and 872535327926009928",
+      "uninspected original media 835598011547516950 and 850373606083919892",
+      "Type-X context/media 897041554089332737",
+      "Mërcy identity/context/media 907472763281887304",
+      "event-channel audience/visibility",
+      "unsupported MADE BY / CAPTURED BY / FEATURING credits"
+    ],
+    "consumed_sha_advanced": false,
+    "reviewed_at": "2026-12-06T22:56:00Z",
+    "notes": "Checkpoint-first direct-branch reconciliation. Current file-level text-safe A/B candidates are already represented in the prior MAIN/WIKI candidate parity audit; no WIKI prose was duplicated. The Photo Submissions family remains open: two aggregate handoffs still need subclaim-level reconciliation and the listed source/provenance dependencies remain. Do not mark consumed/exhausted. No WIKI reader path changed."
   }
 ]
