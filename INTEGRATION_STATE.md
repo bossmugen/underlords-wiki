@@ -13048,3 +13048,37 @@ Reviewed the assigned August Reunion and Main HQ handoffs against current WIKI C
 - MAIN current reader commit 4151a3192ae72a037b7805a278e09c01ad9e3ccc passed Cloudflare production run 47629071628; subsequent main master metadata commits do not touch reader paths.
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly at HEAD/consumed SHA e45fb11c9239e236231bb65645dfd0285bc0078b. Eleven locked A/B findings and RH-001–010 remain delegated to its separate publication owner; no branch delta or cursor change.
 - No consumed SHA advanced. Photo remains review_overdue because aggregate/source debt remains unresolved, not because an unchanged miner delta was skipped.
+
+
+# Integrator Run 19 — WIKI integration state record — 2026-12-06 — August Reunion + Main HQ parity
+
+## Census
+- 138 repository branches; 30 matching miner refs (26 slash-style, 4 hyphen-style).
+- Both branch-list pages exhausted; 0 new, 0 advanced, 0 missing; 30/30 exact heads match persisted `last_seen_sha`.
+- No miner branch merged. All `last_consumed_sha` values unchanged.
+
+## Assigned publication family
+Reviewed directly on miner branches, checkpoint first:
+- `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: `checkpoint.md`, `checkpoint-2026-10-30-run28.md`, `site-candidates.md`, `hourly-2026-10-30-run28-site-candidates.md`, `hourly-2026-10-30-run28-findings.md`, `hourly-2026-10-30-run28-report.md`.
+- `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: `checkpoint.md`, `site-candidates.md`, and cumulative dated candidate handoffs referenced by the current checkpoint/inventory.
+
+### August candidate disposition
+- Root `site-candidates.md`: Snow missing-middle; MariaMoon stable-account return; Key/Woohyuk vehicle-homicide scene; 2021 Throwback Shames genealogy; Ren's breaststroke screenshot custody; Tae search-failure beat. All are already represented in the appropriate MAIN biography/Wall and WIKI Cast/Episode owners.
+- `hourly-2026-10-30-run28-site-candidates.md` / `hourly-2026-10-30-run28-findings.md`: Momo 2020 Anansa / Fire Legacy prehistory; already present in MAIN Momo and WIKI Momo. Receipts: `786399783224344576`, `786399917585203222`, `786400001566834738`, `786400573082828812`.
+- Held, not guessed: Run12 website screenshot receipt `1537902581874032732`; Run08 Mugen slide screenshots are absent from the miner tree; Tumbleweed binary/revision continuity remains unproven. No visual description or attribution fabricated.
+- Remaining inventory: 25/27 central vs 26/27 branch overlay; accepted A/B remainder unknown/not certified/not zero.
+
+### Main HQ candidate disposition
+- Cumulative `site-candidates.md` and latest checkpoint compared against MAIN and WIKI. Snow/PokeOfficer + Facebook meme taste; Ren's RAJA Police dossiers and Officer Country; Noether returns/hamcito; Anayss coffee/otters; Rummy BLING/stink-off; Yelik; Kaede; Daya→Mugen rhythm; and other selected text-safe items already have reader owners.
+- Still blocked: Gabu Health Mafia exact speaker/message chain; Mugen/Sye Plutonian exact receipt ID; raw HQ ZIP/transcript bytes; uninspected media including Chicken, Mean Tree, Marian/Eos, Nobu/WOO, Alkey, Nhou/Snow, Anjou and other individually listed holds. No unsupported author/capturer/subject credits added.
+- Remaining inventory: MAIN 14/47; WIKI ledger 15/47. Preserve discrepancy; accepted A/B remainder unknown/not certified/not zero.
+
+## Anti-starvation
+- `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint and cumulative site-candidates re-read; eleven locked A/B findings and RH-001–010 remain with the separate owner; no delta.
+- Additional pending branch `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: checkpoint re-read; BACKROOM publication remains with its separate owner; no cross-family publication or cursor change.
+
+## Publication / verification
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No new reader build/deploy triggered.
+- Current MAIN reader commit `4151a3192ae72a037b7805a278e09c01ad9e3ccc`: Cloudflare production workflow run `47629071628`, success.
+- Current WIKI reader commit `bcf2fb5dd3c577e18e52ebd40f971f5da5fa7ad3`: Astro build `47629075517` and Pages workflow `47629075496`, success, production (preview=false) per Run22 verification record.
+- No new findings integrated; no consumed SHA advanced. This is not a family-exhaustion declaration. The exact blockers are missing source receipts/speaker chain, inaccessible raw HQ bytes, and inaccessible/uninspected original media.
