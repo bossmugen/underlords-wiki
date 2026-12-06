@@ -13024,3 +13024,15 @@ Reviewed the assigned August Reunion and Main HQ handoffs against current WIKI C
 - Main HQ: Yelik and prior text-safe profile/scene candidates already have reader owners. Gabu Health Mafia remains blocked by missing exact IDs/full speaker chain and unavailable raw HQ transcript; Mugen/Sye Plutonian lacks exact receipt ID.
 - Anti-starvation: Club-Only 2021–2026 and 2020 checkpoints re-read; existing A/B/source holds remain delegated to their owners.
 - No reader paths changed; no Astro/Pages deployment triggered; no consumed SHA advanced. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 handoff discrepancies remain unresolved; accepted A/B remainder unknown/not certified/not zero.
+
+
+## Integrator review — 2026-12-06 — BACKROOM STALKER challenge mechanic (Run 18)
+
+- Full branch census: 138 repository refs; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); both matching-ref prefixes exhausted; 30/30 exact heads refreshed; 0 new, 0 advanced, 0 missing.
+- Source branch `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; root checkpoint, cumulative findings/receipts/rabbit-holes/site-candidates/manifest reviewed directly.
+- New WIKI reader enrichment: existing Episode `stalker-photoshoot-round-open-extension-close-2021` now includes Gilli's September 7, 2020 definition (receipt `752561360465821846`) and Ren's June 17, 2021 AFK/officer-finding proposal (receipt `855136865845772289`). The episode remains one structured timeline; no duplicate Episode.
+- MAIN reader counterpart: `src/lib/photo-submissions-overrides.ts` adds the challenge mechanic inside the existing Photo Submissions narrative. MAIN Cloudflare run 47629071628/job 146017169135 succeeded on exact reader commit `4151a3192ae72a037b7805a278e09c01ad9e3ccc`.
+- WIKI reader commit `bcf2fb5dd3c577e18e52ebd40f971f5da5fa7ad3`; build 47629075517/job 146017179650 SUCCESS; Pages run 47629075496, build/deploy/report jobs 146017179300/146017292491/146017357206 SUCCESS; production URL https://bossmugen.github.io/underlords-wiki/. Artifact 15979435412 generated but not independently extracted.
+- Held: June 20 Anthos/Mugen corpse-repositioning subdetail pending exact IDs. No winner, actual submission image, or media credits inferred.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative site-candidates re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B and RH-001–010 remain delegated; no delta.
+- BACKROOM remains open, `last_consumed_sha=null`, last recorded file handoffs 57/60 dispositioned, three exact-media holds plus separate Pass36/40/41 visual holds, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 withholding. Accepted A/B remainder unknown/not certified/not zero. No miner SHA advanced.

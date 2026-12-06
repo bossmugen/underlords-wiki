@@ -12548,5 +12548,59 @@
     "wikiPagesPreview": false,
     "verifiedAt": "2026-12-04T21:32:00Z",
     "notes": "WIKI structured Cast narrative + dossier now place Ansun's August 24, 2020 `poster child of UL greatest hits` reputation before the later self-authored Wall fame campaign. MAIN folds it into the existing person-first Wall appeal section. Trigger image remains uninspected; no description or creator/captor/featured attribution. Also repaired a pre-existing escaped newline at end of integrator-episodes.ts after first build caught it; final Astro build + GitHub Pages deployment succeeded, preview=false."
+  },
+  {
+    "id": "backroom-stalker-challenge-mechanic-run18",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_file": "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Stalker Photoshoot",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md"
+    ],
+    "source_receipt_ids": [
+      "752561360465821846",
+      "855136865845772289"
+    ],
+    "finding": "Gilli's 2020 Stalker challenge definition was a sneaky photo of a judge without the judge knowing; Ren's 2021 proposal was to leave officers AFK around Raja after the club event so members could find them. Added as context to the existing STALKER deadline Episode.",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-06",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/stalker-photoshoot-round-open-extension-close-2021/"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "mainReaderPaths": [
+      "src/lib/photo-submissions-overrides.ts"
+    ],
+    "mainReaderCommit": "4151a3192ae72a037b7805a278e09c01ad9e3ccc",
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "mainWorkflowRun": 47629071628,
+    "mainWorkflowJob": 146017169135,
+    "wikiReaderPaths": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "wikiReaderCommit": "bcf2fb5dd3c577e18e52ebd40f971f5da5fa7ad3",
+    "wikiBuildRun": 47629075517,
+    "wikiBuildJob": 146017179650,
+    "wikiPagesRun": 47629075496,
+    "wikiPagesDeployJob": 146017292491,
+    "wikiPagesReportJob": 146017357206,
+    "wikiPagesBuildVersion": "bcf2fb5dd3c577e18e52ebd40f971f5da5fa7ad3",
+    "wikiPagesArtifactId": 15979435412,
+    "wikiPagesPreview": false,
+    "verifiedAt": "2026-12-06T08:30:00Z",
+    "family_remains_open": true,
+    "remaining_file_handoffs": "57/60 last recorded; 3 exact-media holds",
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "consumed_sha_advanced": false,
+    "notes": "MAIN adds a reader-facing narrative section; WIKI enriches its existing structured STALKER deadline Episode. June20 Anthos/Mugen corpse-repositioning subdetail remains omitted pending exact IDs. WIKI artifact generated but not independently extracted in this runtime. BACKROOM remains open and last_consumed_sha remains null."
   }
 ]
