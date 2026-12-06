@@ -13015,3 +13015,12 @@ Reviewed the assigned August Reunion and Main HQ handoffs against current WIKI C
 - Current WIKI Pages deployment: build `47619131197` and deploy `47619131273` succeeded for exact main commit `4767bff74460bdad231dfdf2177ae47ba084f834`; artifact `15974672723`, SHA-256 `c883bdc9df1e191913ef690824c0d945e335248342aec7a5ee0ee2ad22d01e67`. Extracted built output: 681 HTML pages / 27,774 internal hrefs. Checked `characters/mugen/index.html`, `panda`, `candy`, and `snow`; current output contains the Corpse.Inc/Gabu follow-up, Panda's WALTZ pairing, Candy's WINTER submission, and Snow's JAG charge details.
 - Anti-starvation: Daycare branch `archive-miner/daycare-2020-2026-hourly` at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c` reviewed checkpoint-first; quarry exhausted at current boundary. Gilli's paid voice-effect/tool tinkering remains a probable B-level Petty Crimes candidate with the separate Daycare owner. Club-Only 2021–2026 checkpoint re-read; eleven locked A/B findings and RH-001–010 remain delegated.
 - No reader paths changed in this pass; no miner branches merged; no consumed SHA advanced. BACKROOM remains `review_overdue`, `last_consumed_sha=null`, 57/60 handoffs dispositioned at last recorded inventory, accepted A/B remainder unknown/not certified/not zero. Remaining dependencies: three exact-media handoffs plus separate Pass36 `IMG_8410.png` visual hold; unavailable `6 war room.zip` backing for 2022–2023; Pass53/55/56 Officers Only material withheld. Full null-baseline merge-base reconciliation remains incomplete.
+
+
+## Integrator review — 2026-12-06 — August Reunion + Main HQ parity (Run 17)
+
+- Full branch census: 138 repository refs; 30 miner refs (26 slash-style, 4 hyphen-style); both branch pages exhausted; 0 new, 0 advanced, 0 missing. Exact heads refreshed.
+- August: Run27 Persephone/SaraBunny/Seth and Run28 Momo are already represented in MAIN biographies and WIKI Cast/dossier owners. No duplicate prose.
+- Main HQ: Yelik and prior text-safe profile/scene candidates already have reader owners. Gabu Health Mafia remains blocked by missing exact IDs/full speaker chain and unavailable raw HQ transcript; Mugen/Sye Plutonian lacks exact receipt ID.
+- Anti-starvation: Club-Only 2021–2026 and 2020 checkpoints re-read; existing A/B/source holds remain delegated to their owners.
+- No reader paths changed; no Astro/Pages deployment triggered; no consumed SHA advanced. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 handoff discrepancies remain unresolved; accepted A/B remainder unknown/not certified/not zero.
