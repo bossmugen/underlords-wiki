@@ -13198,3 +13198,10 @@ Run 26 verification addendum: MAIN Snow biography commit `a8ca1d35450b77a3559969
 - Census: 30 miner branch names enumerated (26 slash-style, 4 hyphen-style), all branch-name pages exhausted. Exact HEAD comparison refreshed only BACKROOM and Club-Only 2021–2026 this run; other 28 SHA snapshots were not refreshed. MAIN branch-state record documents this limitation.
 - WIKI reader commit `621ad86299f3a45ae2e5664c6457adcd68ca78ed`; Build Underlords Wiki run `47667120251` and Preview run `47667120267` were still in progress at last check. Production Pages deployment is not verified. Keep this candidate pending_verification until build and live deployment complete.
 - No miner branch merged; BACKROOM `last_consumed_sha` remains null because the one-time null-baseline / full handoff reconciliation is incomplete. Existing backlog includes 57/60 handoffs dispositioned in the prior inventory, three exact-media holds, inaccessible War Room 2022–2023 raw ZIP, Officers Only withheld material, and accepted A/B remainder unknown_not_certified_not_zero.
+
+
+### Run 27 verification addendum — 2026-12-06
+
+- Build Underlords Wiki run `47667120251` completed success; Astro build step succeeded.
+- Deploy Underlords Wiki Preview run `47667120267` completed success; build, Pages artifact upload, deploy job `146137702582`, and report job all succeeded. This is a preview deployment, not independent production Pages verification.
+- The WIKI episode remains reader-build verified and preview-deployed. Production live commit is not independently verified; keep publication status pending_verification for production parity.
