@@ -13183,3 +13183,6 @@ Reviewed directly on miner branches, checkpoint first:
 - This is structured episode coverage, not copied MAIN biography prose. MAIN folded Sye's line into Snow's existing biography.
 - The first WIKI write had an extra separator comma; it was corrected in commit `94e14f18a1f45d361c17985ba92d065499ffe0a1` and the resulting source re-fetched. Build/deploy verification is pending; do not mark publication complete until Actions confirms it.
 - BACKROOM remains unconsumed and overdue; no miner SHA advanced.
+
+
+Run 26 verification addendum: MAIN Snow biography commit `a8ca1d35450b77a35599692882858f086d718f81` completed UL Production Build + Deploy run `47661706146` / job `146120483614`, including exact-master live-commit verification. WIKI episode commit `94e14f18a1f45d361c17985ba92d065499ffe0a1` passed Build Underlords Wiki run `47661734163` (run 6220). Its preview build/upload succeeded in `47661734194`, but deploy was cancelled by a newer run; production Pages deployment is not confirmed. The subsequent ledger-triggered build `47661792383` was still running at last check. Keep WIKI deployment status pending.
