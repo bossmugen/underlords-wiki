@@ -13243,3 +13243,13 @@ Run 26 verification addendum: MAIN Snow biography commit `a8ca1d35450b77a3559969
 - WIKI `src/data/integrator-episodes.ts` already contains `photoshoot-contest-launch-from-poll-to-poster-2020-2021`; no WIKI prose duplicated and no WIKI reader path changed. This was intentionally MAIN-only because MAIN owns the richer event narrative while WIKI already has the structured episode.
 - Assigned Photo miner remains at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`; no branch delta and no consumed SHA advance. Photo family remains open with 2 aggregate handoffs, 3 source/provenance holds, 1 superseded, and accepted A/B remainder unknown_not_certified_not_zero.
 - WIKI build/deploy was not triggered because no WIKI source changed. No new WIKI production deployment claim is made.
+
+
+## Integrator Run — 2026-12-06 — BACKROOM Pass 60 Moments side door
+
+- Cross-surface comparison completed for the three named Moments-side-door entries: Ephxs (Ethereal), Reiinnaa (Forsaken), and BobaReii (Forsaken). Their individual WIKI dossiers already contain the relevant Lobby, visitor, and return chronology; no dossier duplication was warranted.
+- The structured Episode **The Moments Side Door** already exists in `src/data/integrator-episodes.ts` (around line 700). It remains the WIKI owner for searchable incident chronology; no reader path changed.
+- MAIN added the fuller gossip-forward event treatment to `src/content/records-2021.json` / `events/photo-submissions`, including Gilli's Ephxs post, Anthos's Reiinnaa/BobaReii posts, the separate return/account-reset beats, and strict POSTED BY vs image-maker/capturer/featured-person boundaries.
+- MAIN reader commit `7ff5d90b788a6bfeedb744e9c1ebc59a6d205669` passed production build/deploy/live-commit verification in Actions run `47685529289`, job `146196077434`.
+- Intentional MAIN-only publication: the WIKI already had the structured Episode and dossiers; copying MAIN narrative would create redundant prose. WIKI production deployment was not newly tested because no WIKI reader source changed.
+- BACKROOM remains open and unconsumed (`last_consumed_sha: null`). Pass 60/61 candidates for Panda/Eos and Candy are already represented; raw War Room 2022–2023 ZIP remains source-blocked; exact-media and Officers Only holds remain. No miner branch merged and no consumed SHA advanced.
