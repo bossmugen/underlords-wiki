@@ -12977,3 +12977,13 @@ MAIN metadata commit: c2950ce43edae10a87fee9ecc5190b45fa388750. No MAIN or WIKI 
 
 
 Census correction — 2026-12-06T02:36Z: after the initial assigned-branch refresh, all 30 exact miner refs were fetched by branch name. The full 30/30 heads match persisted last_seen_sha; no new, advanced, or missing branch. The MAIN branch-state census records the complete refresh and the earlier 2-of-30 interim count is superseded.
+
+
+## Integrator review — 2026-12-06 — BACKROOM Pass61 / Club-Only anti-starvation (Run 13)
+
+- Full MAIN branch census: 138 repository refs; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`). All 30 exact HEAD SHAs refreshed; no new, advanced, or missing branches.
+- BACKROOM at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: Pass61 checkpoint/findings/receipts/site-candidates/rabbit-holes and Pass53 Rummy/Noether/Chubi/Ame handoffs reviewed directly. Panda/Eos WALTZ and Candy Lobby→WINTER are already represented in both MAIN and WIKI person pages; no duplicate prose. Pass53 Rummy Agent/application-sniping and officer rebuild material originate in Officers Only DR GAME HQ and remain withheld. No reader files changed.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain unchanged; target-room retrieval-locality barrier persists. No raw archive re-mining.
+- BACKROOM remains `review_overdue`, `last_consumed_sha=null`; last recorded inventory 57/60 file handoffs dispositioned, three exact-media holds, accepted A/B remainder unknown/not certified/not zero. War Room 2022–2023 is source-blocked because `6 war room.zip` backing bytes are unavailable. Full null-baseline merge-base reconciliation remains incomplete.
+- MAIN reader files changed: none. Prior Mugen Daya note commit `96ddbff3f34395eede7b9355c7e2b2a91ee77f45` production workflow 47588471530 succeeded. WIKI reader files changed: none this run; prior Daya note commit `d1506c21f938fe20c62913f628fe33121bd6fcb7` build 47588475022 and preview 47588475011 succeeded; production Pages deployment not independently verified.
+- No miner branch merged; no consumed SHA advanced; no candidate marked newly integrated. Surface split: none.
