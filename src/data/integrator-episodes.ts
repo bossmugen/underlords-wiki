@@ -1382,4 +1382,14 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Tofu", "Baby Lyssa", "Mob", "RV", "Woohyuk", "Anthos"]
   },
 
+,
+  {
+    id: "snow-feeds-the-wall-archivists-2020",
+    title: "Snow Knew Exactly Who Was Waiting to Post Him.",
+    season: "2020",
+    date: "October 16, 2020",
+    kind: "Wall / recurring capture ecosystem / Snow and his regular archivists",
+    logline: "Snow says he had figured he would give Sycee, Kuki or Anayss something to post (766861274872545300). Anayss says she is used to him saying that kind of thing and ignored it (766861682391252992); Sye answers that she cannot beat the others to it (766861777865932812). Snow then contrasts Anayss being numb to his posts with Ansun always waiting in the wings (766862398890967050), and Juicy Cookie settles the choice with both (766862463697420308). The scene catches a small, familiar posting ecosystem: Snow knows his audience, Anayss has developed immunity, Ansun is poised for the next exhibit, and Sye is trying to get there first. Preserve Kuki as Snow’s wording; do not identity-merge it by name resemblance. The triggering remark is not recovered.",
+    cast: ["Snow", "Anayss", "Sye", "Ansun", "Juicy Cookie"]
+  },
 ];
