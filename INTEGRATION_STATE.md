@@ -13082,3 +13082,9 @@ Reviewed directly on miner branches, checkpoint first:
 - Current MAIN reader commit `4151a3192ae72a037b7805a278e09c01ad9e3ccc`: Cloudflare production workflow run `47629071628`, success.
 - Current WIKI reader commit `bcf2fb5dd3c577e18e52ebd40f971f5da5fa7ad3`: Astro build `47629075517` and Pages workflow `47629075496`, success, production (preview=false) per Run22 verification record.
 - No new findings integrated; no consumed SHA advanced. This is not a family-exhaustion declaration. The exact blockers are missing source receipts/speaker chain, inaccessible raw HQ bytes, and inaccessible/uninspected original media.
+
+
+### Run 19 verification follow-up — 2026-12-06
+
+- Run 19 WIKI integration-state commit `0ce74b9252728dba56060d3c60aff649bffa04a1` passed Astro build `47634058092` (success) and GitHub Pages deployment `47634058094` (success, preview=false); deploy job `146033123545` completed successfully. This was a metadata/report-only commit; no reader source paths changed.
+- MAIN Run 19 report/state commit `ad56aa67329c7967167bf0a86d1d0bef8f2faa32` changed only `archive-intake/INTEGRATOR_BRANCH_STATE.json` and the integration report. No MAIN reader deployment was triggered by Run 19; the latest production workflow for the reader source remains `47630073620` on `69a327dce1f9018fa35e4925e2f5fdba0141f383`, success.
