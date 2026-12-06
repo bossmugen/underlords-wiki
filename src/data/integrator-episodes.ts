@@ -1402,4 +1402,14 @@ export const integratedEpisodes: Episode[] = [
     logline: "Snow says he had figured he would give Sycee, Kuki or Anayss something to post (766861274872545300). Anayss says she is used to him saying that kind of thing and ignored it (766861682391252992); Sye answers that she cannot beat the others to it (766861777865932812). Snow then contrasts Anayss being numb to his posts with Ansun always waiting in the wings (766862398890967050), and Juicy Cookie settles the choice with both (766862463697420308). The scene catches a small, familiar posting ecosystem: Snow knows his audience, Anayss has developed immunity, Ansun is poised for the next exhibit, and Sye is trying to get there first. Preserve Kuki as Snow’s wording; do not identity-merge it by name resemblance. The triggering remark is not recovered.",
     cast: ["Snow", "Anayss", "Sye", "Ansun", "Juicy Cookie"]
   },
+
+  {
+    id: "scary-opening-syveon-ghost-2021",
+    title: "SCARY Opened. Syveon Wrote a Horror Title Card; Ghost Shrugged Twice.",
+    season: "2021",
+    date: "October 19, 2021",
+    kind: "Photoshoot / SCARY / participant captions",
+    logline: "SCARY opened with a prompt asking members to show the judges what gave them a scare, encouraging dark or ominous work and noting that lighting mattered (900068070364684408). A few hours later, Syveon captioned an entry \"-Sometimes the darkness takes over-\" (900109479109095494); the message was edited about sixteen seconds after posting, but the earlier wording is unavailable. Later that afternoon Ghost submitted two custom worried-shrug emotes and nothing else in the caption (900159114997530644). Same theme, two very different ways of introducing the work: Syveon supplied a miniature gothic title card; Ghost let the paired shrugs do the talking. Both attachments remain visually uninspected, so this episode describes their captions, not the images.",
+    cast: ["Syveon", "Ghost"]
+  },
 ];
