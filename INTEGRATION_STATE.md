@@ -12612,6 +12612,46 @@
       "876863548733681695"
     ],
     "notes": "No new Photo candidate was missing from WIKI: Grimlee's four-round entry is already represented in Cast; Ren's repeated Example Photos/shared setup is already represented in Cast; Gilli's Beach and August preflight sequence is already represented in Cast. WIKI intentionally unchanged to avoid duplicate prose. Holds: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event-channel visibility; unsupported maker/captor/featured credits. No Photo consumed SHA advanced."
+  },
+  {
+    "id": "backroom-vokunteer-word-callback-2021",
+    "finding": "The December 6, 2021 `vokunteer` typo becomes shared vocabulary in one afternoon: Mugen asks, Gilli recognizes it, Anayss volunteers as tribute, and Ren carries it into a December 18 callback. Folded into the existing UL typing-crimes story and WIKI Running Gags index.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Vokunteer; receipts.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-06",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/gags#vokunteer"
+    ],
+    "files": [
+      "src/data/integrator-gags-backroom-vokunteer.ts"
+    ],
+    "receiptIds": [
+      "917568868753481869",
+      "917582223761371217",
+      "917582458592055336",
+      "917583531457273886",
+      "921871845274308709"
+    ],
+    "mainReaderPaths": [
+      "src/pages/lore/spelling-crimes.astro"
+    ],
+    "mainReaderCommit": "878b19f1c1a323e51ec07bc8c787303d5466c8ab",
+    "mainProductionWorkflowRun": 47638930607,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "wikiReaderCommit": "a73efa840a0e928fd479c05a978f9bb544225d3f",
+    "wikiBuildRun": 47638933512,
+    "wikiBuildJob": 146048581829,
+    "wikiPagesRun": 47638933475,
+    "wikiPagesDeployJob": 146048703959,
+    "wikiPagesReportJob": 146048764750,
+    "wikiPagesBuildVersion": "a73efa840a0e928fd479c05a978f9bb544225d3f",
+    "wikiPagesArtifactId": 15983436083,
+    "wikiPagesArtifactSha256": "sha256:e8a9aa17bc855db7c09b525311b461c8e556d8ebd2c2fb71dbec1377480f27a2",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": false,
+    "verifiedAt": "2026-12-06T10:34:00Z",
+    "notes": "WIKI's structured Running Gags index now has Vokunteer as a compact vocabulary lifecycle; MAIN's spelling-crimes page carries the fuller scene. Build and Pages deploy/report succeeded. Artifact HTML was not independently extracted in this pass."
   }
 ]
 
