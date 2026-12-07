@@ -37,15 +37,6 @@ claims:
     evidence: "canon-lock"
   - text: "Current corrected roster canon files Chibiterasu under Game Officers and carries Parterre Gardener as a specialist appointment. The Lobby receipts do not date either appointment."
     evidence: "canon-lock"
-  - text: "In the December 19, 2023 officer discussion, Snow raised Chu for consideration after seeing activity and help; Sye remembered club-visiting and a possible prior refusal, while Noether said to ask whether Chu wanted the role now and could stay longer. Snow welcomed Chubi into the officer room on December 21."
-    evidence: "archive-confirmed"
-    date: "2023-12-19 – 2023-12-21"
-  - text: "On May 27, 2024, Anayss proposed Chuutan for officer; Sye reminded her that Chuutan was already an officer, and Anayss corrected herself."
-    evidence: "archive-confirmed"
-    date: "2024-05-27"
-  - "The December 19 discussion records Sye’s recollection of a prior refusal; the earlier offer and response are not in this receipt set."
-  - "Club-visiting was raised as a practical consideration, not a loyalty defect or automatic disqualifier."
-  - "The May 2024 repeat proposal is not a second appointment."
 antiFanon:
   - "Do not treat the March 2022 MEE6 welcome as proof of Chibiterasu's first-ever UL membership date. It is the earliest clean surviving Lobby receipt currently carried here."
   - "The May 2024 welcome is another account/door event, not proof that Chibiterasu left UL and rejoined."
@@ -76,12 +67,6 @@ In March 2022, the Lobby's Bouncer asks the usual intake questions. The stable `
 A year later, Chubi appears somewhere more social than paperwork. Mugen's March 31, 2023 anniversary wrap-up congratulates the event's **`Nitro Snipers`** and names `@Chubi` in the list. The announcement thanks the broader group for anniversary greetings, messages, presents, art, posters and banners, but it does not identify which exact contribution qualified Chubi. The safe claim is participation and public recognition inside the anniversary ritual. `Nitro Sniper` is the announcement's joke/event label; it does not move Chibi onto the formal Sniper shelf or authorize the wiki to invent an unseen artifact.
 
 Two years after the first stable-account check-in, the same account is carded again. This time the answer begins **`Chuu~tan, Underlords`** and ends with a Cat_Drool emote. Sye follows with **`chu chu`**. The exchange is tiny, but it does exactly enough: Chuu~tan is not an unrelated new person created by punctuation, and the human response carries a little familiarity that the generic Bouncer card cannot. The form is asking for identity; the room is already playing with the name.
-
-## The officer room asked before it assigned
-
-In December 2023, Snow put Chu and Ame on the agenda because they were active and helping in the club. Sye liked Chu, but remembered that she visited other clubs and might have declined an earlier offer. Noether did not turn that into a veto. She suggested asking whether Chu wanted the role now and whether she could stay longer. Snow welcomed Chubi into the officer room two days later.
-
-The distinction matters: the room did not treat a useful person as an automatic volunteer. It discussed whether the work suited her, then opened the door. Five months later, Anayss proposed Chuutan for officer again. Sye reminded her that Chuutan was already an officer; Anayss tried to reconstruct the fact in real time before admitting she needed sleep. It is a tiny, very human confirmation that the appointment had become ordinary enough to forget.
 
 That is currently the honest progression. Chubi self-identifies as Chibiterasu in 2022; the same social name is publicly recognized in a 2023 anniversary ritual; the same account later presents Chuu~tan in 2024; the room answers in familiar shorthand; current roster canon places all of those names under one Game Officer / Parterre Gardener file. None of that tells us when either appointment began, and the gardening title is not permission to invent a flower obsession, a real-world hobby, or a personality made out of horticultural metaphors.
 
