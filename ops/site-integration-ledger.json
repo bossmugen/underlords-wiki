@@ -12641,13 +12641,24 @@
     "reviewed_at": "2026-12-07T01:31:40Z",
     "consumed_sha_advanced": false,
     "files": [],
-    "notes": "Targeted cross-surface check found inspected text-safe candidate owners already present: Suzi healer chase/multitasking and Illien lunch/scheduling; Tumbleweed/Illien/RV-Zoshaa; Pride lost-body distinct from Mugen Corpse.Inc; Crystalia/Noether-HamitteY/Hishiro; Noether/HamitteY/Hishiro Pass34. No duplicate WIKI prose or Episode. No reader build/deploy triggered. Club-Only checkpoint skimmed for anti-starvation; 11 A/B findings remain delegated. BACKROOM full null-baseline remains incomplete, last_consumed_sha null, accepted A/B remainder unknown_not_certified_not_zero. Media, unavailable War Room ZIP, and Officers Only holds remain. Initial WIKI validation failed only because `files` incorrectly listed source-branch handoff names as WIKI-local files; corrected to `files: []` and retained explicit source provenance in `source_files`. Astro build itself completed; validation rerun required.",
+    "notes": "Targeted cross-surface check found inspected text-safe candidate owners already present: Suzi healer chase/multitasking and Illien lunch/scheduling; Tumbleweed/Illien/RV-Zoshaa; Pride lost-body distinct from Mugen Corpse.Inc; Crystalia/Noether-HamitteY/Hishiro; Noether/HamitteY/Hishiro Pass34. No duplicate WIKI prose or Episode. No reader build/deploy triggered. Club-Only checkpoint skimmed for anti-starvation; 11 A/B findings remain delegated. BACKROOM full null-baseline remains incomplete, last_consumed_sha null, accepted A/B remainder unknown_not_certified_not_zero. Media, unavailable War Room ZIP, and Officers Only holds remain. Initial WIKI validation failed only because `files` incorrectly listed source-branch handoff names as WIKI-local files; corrected to `files: []` and retained explicit source provenance in `source_files`. Astro build itself completed; validation rerun required. Corrected validation run: Astro build 47730042167/job 146337065951 SUCCESS; GitHub Pages preview build/deploy/report 47730042196 jobs 146337066461/146337250021/146337331570 SUCCESS, preview=true, artifact 16021331551. This validates the WIKI metadata commit only; no production reader deployment or reader content change.",
     "source_files": [
       "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
       "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
       "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md",
       "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:site-candidates-pass-22.md through site-candidates-pass-34.md",
       "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:site-candidates-pass-48.md through site-candidates-pass-56.md"
-    ]
+    ],
+    "wikiBuildRun": 47730042167,
+    "wikiBuildJob": 146337065951,
+    "wikiBuildConclusion": "success",
+    "wikiPagesRun": 47730042196,
+    "wikiPagesDeployJob": 146337250021,
+    "wikiPagesReportJob": 146337331570,
+    "wikiPagesConclusion": "success",
+    "wikiPagesPreview": true,
+    "wikiPagesArtifactId": 16021331551,
+    "wikiBuiltOutputVerified": false,
+    "verifiedAt": "2026-12-07T01:36:40Z"
   }
 ]
