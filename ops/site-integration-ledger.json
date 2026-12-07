@@ -12746,5 +12746,78 @@
       "Pass53/55/56 Officers Only material withheld"
     ],
     "notes": "No reader files changed and no new reader build/deployment triggered. Existing reader verification is retained from prior ledger rows: Pass57 Yoza/WIKI route and MAIN live marker; Pass59 Kahoot MAIN live marker and WIKI production artifact; Pass61 Candy WIKI production artifact. Overall family is not exhausted. BACKROOM last_consumed_sha remains null pending the full baseline."
+  },
+  {
+    "id": "backroom-run37-pass59-61-no-gap-2026-12-07",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-59.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-59.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-59.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md"
+    ],
+    "source_receipt_ids": [
+      "788827631642345493",
+      "850534904475418655",
+      "851168710680379422",
+      "864921845160214528",
+      "865313236172537866",
+      "873628678809088010",
+      "873686056938123284",
+      "874033999436189746",
+      "871220461395124304",
+      "879237597300408341",
+      "887091618992242740",
+      "887271925544546344",
+      "891842910838988800",
+      "895299124923080754",
+      "898155892124581929",
+      "864701966230880266",
+      "919512145027301406"
+    ],
+    "finding": "Pass59 Kahoot/Nelphie, Pass60 Moments Submission Side Door and visitor profiles, and Pass61 Panda/Eos WALTZ plus Candy WINTER were reconciled against current reader owners. All text-safe items already have distinct MAIN/WIKI owners; no duplicate prose or Episode was warranted.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_baseline_and_source_recovery",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "main_reader_paths": [
+      "src/content/people/nelphie.md",
+      "src/content/people/ephxs.md",
+      "src/content/people/reiinnaa.md",
+      "src/content/people/bobareii.md",
+      "src/content/people/panda.md",
+      "src/content/people/candy.md",
+      "src/content/records-2021.json"
+    ],
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/nelphie.md",
+      "src/data/character-biographies-nelph.ts",
+      "src/data/character-biographies-panda.ts",
+      "src/data/character-biographies-candy.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "reader_paths_changed": [],
+    "files": [],
+    "reviewed_at": "2026-12-07T03:30:00Z",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "remaining_text_safe_candidates_in_reviewed_slice": 0,
+    "blocked_subitems": [
+      "Cen NightLife/SCARY original media (896927530597097533; 900473087999496212)",
+      "Celeana trigger image (850498788299636747)",
+      "Tae roach-casualty screenshot (870839877002993684)",
+      "Pass36 IMG_8410 visual (973675315169738804)",
+      "Pass40 Rich visual binaries unavailable (1089078882428276846; 1089078882742833172; 1089078883019665468)",
+      "6 war room.zip backing bytes unavailable for 2022–2023",
+      "Officers Only Pass53/55/56 withheld"
+    ],
+    "notes": "Current reader comparison found all reviewed text-safe items already represented. MAIN current production reader commit 504dc542a9bbcf631ab3843e4fa77c6a0c9656ce passed exact-live Cloudflare workflow 47736694002/job 146358276207; subsequent MAIN changes are intake/state metadata only. Current WIKI main 540322c0caea6f529a2855a3b21e4b03d5c2de10 built and deployed to GitHub Pages via 47739629466/47739629440; artifact 16025650291 was inspected (686 HTML pages) and contains the Nelph Cast page, Kahoot Episode, Panda WALTZ paragraph, and Candy WINTER section. No new WIKI reader text was added. BACKROOM remains unconsumed because the full null-baseline/merge-base reconciliation is incomplete; 57/60 handoffs are dispositioned, three exact-media holds remain, and accepted A/B remainder is unknown/not certified/not zero."
   }
 ]
