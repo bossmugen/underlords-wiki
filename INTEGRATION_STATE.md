@@ -13081,3 +13081,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - WIKI reader commit: `c7d1adbef5a00f996e0632faed206d3bdab7bfed`; Build run `47911887132` SUCCESS; Pages preview run `47911886927` SUCCESS.
 - Downloaded artifact `16099269137` (SHA-256 `0a19dd2d5996740a41d4cca19bea2212dcc5d196fb28081af25b8d61144fdc63`), inspected its nested `artifact.tar`, and verified generated HTML at `episodes/only-the-in-game-club-is-shutting-down-2025/index.html`. The public July 1 club/Discord distinction and July 2–3 Dean/Ren/Gabu aftermath are present.
 - **Status remains `pending_verification`**: the Pages workflow is a preview deployment, and live production route/commit marker could not be verified. No production deployment is claimed. Private officers-only deliberations remain withheld.
+
+
+## Integrator Run 11 — 2026-12-07 — August Reunion + Main HQ parity
+
+- Rechecked WIKI `main` and the Tae Cast narrative in `src/data/character-biographies-tae.ts`. Tae's Aug. 11 2026 Wall/search-crash scene is already present under the structured Running Gags / Wall section; no WIKI reader edit or duplicate Episode was needed.
+- MAIN added the missing person-first Petty Crimes callback to `src/content/people/tae.md` (source candidate: August Reunion `site-candidates.md`, heading 6; receipt `1536935166122008636`). MAIN workflow `47924096669` was still in progress at last check, so this is not yet marked deployed/verified.
+- Main HQ Gabu Health Mafia remains blocked pending exact receipt IDs and full speaker chain; Mugen/Sye Plutonian remains pending its exact carrier receipt. Raw Main HQ transcript/ZIP is unavailable in this runtime. No unsupported attribution or chronology added.
+- No WIKI reader paths changed. Existing WIKI build/live artifact remains the last verified version; no claim of a new WIKI deployment.
