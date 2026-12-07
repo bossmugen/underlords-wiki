@@ -12787,7 +12787,7 @@
     "publicationState": "waiting_baseline_and_source_recovery",
     "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
     "main_reader_paths": [
-      "src/content/people/nelphie.md",
+      "src/content/people/nelph.md",
       "src/content/people/ephxs.md",
       "src/content/people/reiinnaa.md",
       "src/content/people/bobareii.md",
@@ -12796,7 +12796,7 @@
       "src/content/records-2021.json"
     ],
     "wiki_reader_paths": [
-      "src/data/dossier-snapshots/nelphie.md",
+      "src/data/dossier-snapshots/nelph.md",
       "src/data/character-biographies-nelph.ts",
       "src/data/character-biographies-panda.ts",
       "src/data/character-biographies-candy.ts",
@@ -12818,6 +12818,18 @@
       "6 war room.zip backing bytes unavailable for 2022–2023",
       "Officers Only Pass53/55/56 withheld"
     ],
-    "notes": "Current reader comparison found all reviewed text-safe items already represented. MAIN current production reader commit 504dc542a9bbcf631ab3843e4fa77c6a0c9656ce passed exact-live Cloudflare workflow 47736694002/job 146358276207; subsequent MAIN changes are intake/state metadata only. Current WIKI main 540322c0caea6f529a2855a3b21e4b03d5c2de10 built and deployed to GitHub Pages via 47739629466/47739629440; artifact 16025650291 was inspected (686 HTML pages) and contains the Nelph Cast page, Kahoot Episode, Panda WALTZ paragraph, and Candy WINTER section. No new WIKI reader text was added. BACKROOM remains unconsumed because the full null-baseline/merge-base reconciliation is incomplete; 57/60 handoffs are dispositioned, three exact-media holds remain, and accepted A/B remainder is unknown/not certified/not zero."
+    "notes": "Current reader comparison found all reviewed text-safe items already represented. MAIN current production reader commit 504dc542a9bbcf631ab3843e4fa77c6a0c9656ce passed exact-live Cloudflare workflow 47736694002/job 146358276207; subsequent MAIN changes are intake/state metadata only. Current WIKI main 540322c0caea6f529a2855a3b21e4b03d5c2de10 built and deployed to GitHub Pages via 47739629466/47739629440; artifact 16025650291 was inspected (686 HTML pages) and contains the Nelph Cast page, Kahoot Episode, Panda WALTZ paragraph, and Candy WINTER section. No new WIKI reader text was added. BACKROOM remains unconsumed because the full null-baseline/merge-base reconciliation is incomplete; 57/60 handoffs are dispositioned, three exact-media holds remain, and accepted A/B remainder is unknown/not certified/not zero. Canonical Nelph reader paths are `/people/nelph` on MAIN (`src/content/people/nelph.md`) and `/characters/nelph` on WIKI (`src/data/dossier-snapshots/nelph.md` + `src/data/character-biographies-nelph.ts`). The `/people/nelphie` path is a 301 alias; the similarly named content snapshot is not the active reader. MAIN reader commit dd392725 is included in exact-live production commit 504dc542 (run 47736694002/job 146358276207). WIKI active Cast narrative commit 74c3fe75 is included in Pages deployment dae8a7fb (build 47743471503; Pages 47743471536; artifact 16026783460), whose `characters/nelph/index.html` contains the 2020 self-ID, Kahoot win and 2FA help.",
+    "main_reader_commit": "dd392725550af49696ee1f8d86587b659b4943c9",
+    "main_live_commit": "504dc542a9bbcf631ab3843e4fa77c6a0c9656ce",
+    "main_workflow_run": 47736694002,
+    "main_workflow_job": 146358276207,
+    "main_live_verification": "success_exact_master_build_deploy_live_marker",
+    "wiki_reader_commit": "74c3fe75bf91cb48fc7ed7652aeb6ddfcec9552c",
+    "wiki_dossier_blob": "96dd6c5852643e27dcf83bfadc138f307cf2553c",
+    "wikiBuildRun": 47743471503,
+    "wikiPagesRun": 47743471536,
+    "wikiPagesArtifactId": 16026783460,
+    "wikiPagesBuildVersion": "dae8a7fb124de4ff2680f4aa6156d7e97c57deda",
+    "wikiBuiltOutputVerified": true
   }
 ]
