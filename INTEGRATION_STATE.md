@@ -13022,3 +13022,14 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Club-Only 2021–2026 checkpoint re-read as recovery continuation at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 unchanged, locality barrier persists, no cross-family publication.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No builds triggered by this run. Prior MAIN Gilli reader commit `9af8ceb9b9a873292eb1561b93a57a15e855788f` passed production build/deploy run [47879194198](https://github.com/bossmugen/underlords/actions/runs/47879194198), including exact-master verification. Current WIKI main commit `3fb7a51913bc909f1414a0ad30d631468b1116ae` passed build run [47879415589](https://github.com/bossmugen/underlords-wiki/actions/runs/47879415589); preview deploy run 47879415267 succeeded (preview only, not production).
 - Consumed SHA updates: none. Photo remains current at HEAD=consumed SHA; All Characters remains null-baseline/review-overdue; Club-Only remains current at HEAD=consumed SHA. No miner branches merged.
+
+
+## UL Integrator Run 54 — 2026-12-07 — BACKROOM Pass59–61 + Daycare anti-starvation
+
+- MAIN full branch census: 138 repository refs; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`). Exact HEADs refreshed for all 30; 0 new, 0 advanced, 0 missing.
+- BACKROOM direct-branch review at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: read checkpoint first, then Pass61 checkpoint/candidates and Pass60/59 candidate handoffs. Pass60 Moments Side Door is already in MAIN `src/content/records-2021.json` and WIKI `src/data/integrator-episodes.ts` as `moments-submission-side-door-2021`. Pass59 Kahoot/Nelphie and Pass61 Panda/Eos/Candy already have reader owners. No duplicate prose or Episode.
+- MAIN and WIKI reader paths changed: none. No reader build/deploy was triggered by this review. Current WIKI main commit `4dab66dcc8c2ad47e0379ffb2ad4c08093f7d7b5` passed Astro build `47891807945` and preview Pages run `47891808007`; preview=true, not production. MAIN current master `629de118e3f9281f2d96def6dda5d476c031a11d` has no surfaced push workflow for this metadata-only state.
+- Anti-starvation: Daycare branch `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c` checkpoint reviewed. Quarry exhausted at current boundary; Gilli probable voice-effect/tool-tinkering candidate remains delegated to Daycare owner.
+- BACKROOM remains open and unconsumed: `last_consumed_sha=null`; last recorded file handoffs 57/60 dispositioned; accepted A/B remainder unknown/not certified/not zero. Full null-baseline reconciliation incomplete; raw War Room ZIP unavailable; exact-media holds and Officers Only Pass53/55/56 remain blocked/withheld.
+- Conflicts preserved: Pass61 checkpoint is latest overlay; root checkpoint stale through Pass12; Candy→Luna chronology unresolved. No media attribution inferred.
+- Consumed SHA updates: none. No miner branches merged.
