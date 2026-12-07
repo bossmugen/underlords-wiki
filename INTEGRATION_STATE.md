@@ -12785,3 +12785,14 @@
     "notes": "Pass57–61 text-safe candidate owners checked against both actual reader surfaces. Nelphie/Kahoot, Ephxs/Reiinnaa/BobaReii, Panda/Eos, Candy, and Akariel are already represented; no missing text-safe candidate certified. Akariel≠Zyrcant hard identity split preserved. Exact media remains uninspected; War Room 2022–23 raw backing remains unavailable; Officers Only Pass53/55/56 remain withheld. BACKROOM is still 57/60 file-level handoffs dispositioned, with accepted A/B remainder unknown_not_certified_not_zero. Targeted review only; null consumed SHA retained pending complete merge-base baseline."
   }
 ]
+
+
+## Run 32 — 2026-12-06T23:59Z — Photo Submissions checkpoint-first reconciliation
+
+- Source branch: `archive-miner-photo-submissions-2021`; recorded source HEAD / consumed SHA: `d45d441feca0110e9495f49b13df9666982bb45c` (no new intake delta surfaced; consumed SHA not advanced).
+- Directly reviewed on the miner branch: `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md`, `site-candidates.md`, `site-candidates-hourly.md`, `open-questions.md`, `integration-state.md`, and `integrator-handoff-2026-10-30-exhausted.md`.
+- Reconciliation: 28 named candidate files / 34 cumulative headings; prior candidate parity audit covers the file-level text-safe A/B set. No new WIKI reader gap surfaced and no duplicate prose was added. WIKI reader paths changed: none. No build or Pages deployment was triggered because reader content did not change.
+- Remaining inventory: 2 aggregate handoffs still require subclaim-level reconciliation; 3 source/provenance-blocked items; 1 superseded heading; accepted A/B remainder remains `unknown_not_certified_not_zero`. Do not mark the Photo Submissions family exhausted or consumed as a family.
+- Holds retained: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` and `872535327926009928`; uninspected original media `835598011547516950` and `850373606083919892`; Type-X context/media `897041554089332737`; Mërcy identity/context/media `907472763281887304`; event-channel visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Main site also had no reader change in this pass. Main integration-state census/review record committed as `3c9225752c80174986a6a966288cbdeaa5295363`; this is bookkeeping, not a reader publication.
+- Branch census: fresh name enumeration returned 30 matching miner refs (26 slash-style, 4 hyphen-style); exact HEAD values were retained from the prior 22:56Z exact-head census and were not independently re-resolved in this pass.
