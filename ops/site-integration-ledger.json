@@ -12602,5 +12602,51 @@
     "accepted_ab_remainder": "unknown_not_certified_not_zero",
     "consumed_sha_advanced": false,
     "notes": "MAIN adds a reader-facing narrative section; WIKI enriches its existing structured STALKER deadline Episode. June20 Anthos/Mugen corpse-repositioning subdetail remains omitted pending exact IDs. WIKI artifact generated but not independently extracted in this runtime. BACKROOM remains open and last_consumed_sha remains null."
+  },
+  {
+    "id": "backroom-run34-pass22-34-48-56-cross-surface-no-gap-2026-12-06",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_files": [
+      "checkpoint.md",
+      "manifest.md",
+      "rabbit-holes.md",
+      "site-candidates-pass-22.md through site-candidates-pass-34.md",
+      "site-candidates-pass-48.md through site-candidates-pass-56.md"
+    ],
+    "source_receipt_ids": [
+      "696939165996286005",
+      "700174946088779787",
+      "700175025906384916",
+      "758766111209553922",
+      "758766304860700733",
+      "758766412796919869",
+      "721831213098205224",
+      "760569498104627251",
+      "760569584234659881",
+      "760570105221873727",
+      "760564322182023111",
+      "760571781034672170",
+      "858064680127037481",
+      "858064810973724702",
+      "858064887895687178"
+    ],
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_baseline_and_source_recovery",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "main_reader_paths": [],
+    "wiki_reader_paths": [],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-07T01:31:40Z",
+    "consumed_sha_advanced": false,
+    "files": [
+      "checkpoint.md",
+      "manifest.md",
+      "rabbit-holes.md",
+      "site-candidates-pass-22.md through pass-34.md",
+      "site-candidates-pass-48.md through pass-56.md"
+    ],
+    "notes": "Targeted cross-surface check found inspected text-safe candidate owners already present: Suzi healer chase/multitasking and Illien lunch/scheduling; Tumbleweed/Illien/RV-Zoshaa; Pride lost-body distinct from Mugen Corpse.Inc; Crystalia/Noether-HamitteY/Hishiro; Noether/HamitteY/Hishiro Pass34. No duplicate WIKI prose or Episode. No reader build/deploy triggered. Club-Only checkpoint skimmed for anti-starvation; 11 A/B findings remain delegated. BACKROOM full null-baseline remains incomplete, last_consumed_sha null, accepted A/B remainder unknown_not_certified_not_zero. Media, unavailable War Room ZIP, and Officers Only holds remain."
   }
 ]
