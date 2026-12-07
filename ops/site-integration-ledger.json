@@ -12640,13 +12640,14 @@
     "reader_paths_changed": [],
     "reviewed_at": "2026-12-07T01:31:40Z",
     "consumed_sha_advanced": false,
-    "files": [
-      "checkpoint.md",
-      "manifest.md",
-      "rabbit-holes.md",
-      "site-candidates-pass-22.md through pass-34.md",
-      "site-candidates-pass-48.md through pass-56.md"
-    ],
-    "notes": "Targeted cross-surface check found inspected text-safe candidate owners already present: Suzi healer chase/multitasking and Illien lunch/scheduling; Tumbleweed/Illien/RV-Zoshaa; Pride lost-body distinct from Mugen Corpse.Inc; Crystalia/Noether-HamitteY/Hishiro; Noether/HamitteY/Hishiro Pass34. No duplicate WIKI prose or Episode. No reader build/deploy triggered. Club-Only checkpoint skimmed for anti-starvation; 11 A/B findings remain delegated. BACKROOM full null-baseline remains incomplete, last_consumed_sha null, accepted A/B remainder unknown_not_certified_not_zero. Media, unavailable War Room ZIP, and Officers Only holds remain."
+    "files": [],
+    "notes": "Targeted cross-surface check found inspected text-safe candidate owners already present: Suzi healer chase/multitasking and Illien lunch/scheduling; Tumbleweed/Illien/RV-Zoshaa; Pride lost-body distinct from Mugen Corpse.Inc; Crystalia/Noether-HamitteY/Hishiro; Noether/HamitteY/Hishiro Pass34. No duplicate WIKI prose or Episode. No reader build/deploy triggered. Club-Only checkpoint skimmed for anti-starvation; 11 A/B findings remain delegated. BACKROOM full null-baseline remains incomplete, last_consumed_sha null, accepted A/B remainder unknown_not_certified_not_zero. Media, unavailable War Room ZIP, and Officers Only holds remain. Initial WIKI validation failed only because `files` incorrectly listed source-branch handoff names as WIKI-local files; corrected to `files: []` and retained explicit source provenance in `source_files`. Astro build itself completed; validation rerun required.",
+    "source_files": [
+      "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:archive-intake/chat-2026-08-24-backroom-batch-miner/manifest.md",
+      "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md",
+      "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:site-candidates-pass-22.md through site-candidates-pass-34.md",
+      "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24:site-candidates-pass-48.md through site-candidates-pass-56.md"
+    ]
   }
 ]
