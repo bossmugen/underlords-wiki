@@ -12982,5 +12982,33 @@
     "anti_starvation_head": "4028088205d34ac1bfcc24e1c474e340fa5a5836",
     "anti_starvation_review": "Checkpoint-first partial continuation. Current checkpoint says quarry exhausted at current source boundary; findings and candidate handoffs contain person-level material and unresolved source-custody rails. The full null-baseline merge-base reconciliation remains incomplete; no consumed SHA movement.",
     "notes": "No WIKI reader source changed. This run repaired the pre-existing schema defect in the prior Run42 ledger row by adding files: [], and recorded this review with files: [] so the site audit can validate the ledger. The 2026-12-07 current-main Astro build had completed npm install and Astro generation but audit:site failed because the Run42 row lacked files; this metadata correction is intended to restore validation. It does not claim reader publication or production deployment."
+  },
+  {
+    "id": "ul-integrator-run11-aug-reunion-tae-parity-2026-12-07",
+    "family": "AUGUST_REUNION + MAIN_HQ",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_files": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md"
+    ],
+    "source_receipt_ids": [
+      "1536935166122008636"
+    ],
+    "finding": "Tae's Aug. 11 2026 search-crash callback was checked against the WIKI Cast surface and is already present in the Running Gags / Wall section of character-biographies-tae.ts. No duplicate WIKI reader edit or Episode is appropriate. MAIN filled the missing person-first Petty Crimes paragraph and verified it live.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "existing_cast_narrative_already_present",
+    "clearance": "PUBLIC",
+    "files": [],
+    "main_reader_paths": [
+      "src/content/people/tae.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-tae.ts"
+    ],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-07T21:36:00Z",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "notes": "MAIN reader commit 881c331981aa47bfd2933b5c7a263f1801b2a124 passed production workflow 47924096669/job 146994662501; verify:dist and 309-page Astro build succeeded; Cloudflare live marker matched exact commit. WIKI reader surface already had the same scene; no WIKI reader path changed. The WIKI integration-state and ledger updates are metadata-only; no new Pages deployment is claimed."
   }
 ]
