@@ -13054,3 +13054,12 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 ### Run 11 final WIKI workflow result — 2026-12-07
 
 - WIKI Build Underlords Wiki run `47907616300` completed SUCCESS. Deploy Underlords Wiki Preview run `47907616160` completed SUCCESS (preview only). No WIKI reader content changed, and no production deployment is claimed.
+
+
+## Integrator run — 2026-12-07 — public club-closing handoff Episode
+
+- Added `only-the-in-game-club-is-shutting-down-2025` to `src/data/integrator-episodes.ts` in commit `c7d1adbef5a00f996e0632faed206d3bdab7bfed`.
+- Source: BACKROOM `site-candidates-pass-56.md`, `findings-pass-56.md`, `receipts-pass-56.md`; public Club-Only receipts `1389671013374820455`, `1390122898029613148`, `1390132618357215262`, `1390547681876148227`. Only the public July 1 announcement and July 2–3 public aftermath are used. The private June 29–30 DR GAME HQ deliberation, August 4 implementation details, and Yassr officer-room onboarding remain withheld because they originate in officers-only material.
+- MAIN comparison: `src/content/records-2025-2026.json` already covers the in-game-club/Discord distinction and public aftermath; no duplicate MAIN prose.
+- WIKI Build run `47911887132` SUCCESS. Pages run `47911886927` SUCCESS (build, deploy, report jobs all SUCCESS); status context `wiki-preview` says deployed. Artifact `16099269137` exists (SHA-256 `0a19dd2d5996740a41d4cca19bea2212dcc5d196fb28081af25b8d61144fdc63`). The runtime cannot inspect the artifact ZIP or fetch the live Pages route, so exact built-output content and production marker remain unverified. Keep this candidate `pending_verification` until artifact/live-route inspection is possible.
+- No WIKI production deployment is claimed. No WIKI consumed-SHA change; no miner branch merge.
