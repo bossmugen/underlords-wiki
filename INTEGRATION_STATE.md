@@ -12831,3 +12831,10 @@
 - Club-Only 2021–2026 checkpoint and cumulative site candidates were re-read for anti-starvation; its eleven locked A/B findings and RH-001–010 remain delegated to the separate publication owner. No cross-family publication or consumed-SHA update.
 - BACKROOM `last_consumed_sha` remains `null`; the complete null-baseline review is still outstanding. No miner branch was merged.
 - Main-site Run36 state/inventory commits: state `74e46853c159e43dc5591d1b29659c61570c6ef4`; inventory commit recorded separately. WIKI ledger row: `backroom-run36-pass57-61-cross-surface-no-gap-2026-12-07`.
+
+
+### Run36 metadata validation follow-up
+
+- WIKI ledger commit `ac08b73c902a3089429d7f710022180a36a6ddb8`: Astro build `47736979292` completed SUCCESS. Its overlapping preview run `47736979246` was cancelled when the subsequent state commit superseded it.
+- WIKI state commit `0b98d50fac896c0ce3587dcff16fd58006001a52`: Astro build `47736989149` SUCCESS; Pages preview `47736989155` SUCCESS, `preview=true`, artifact `16024031674`, SHA-256 `57e3d036e1a0004144502aca94facf1ff4aef1c09b6abc89ae6b9b8fe6f6a849`. This is metadata validation / preview only, not a production reader deployment. Artifact was generated but not extracted for independent HTML inspection.
+- No WIKI reader files changed. No new production reader deployment was required or claimed.
