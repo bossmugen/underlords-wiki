@@ -357,3 +357,5 @@ The September 18, 2020 *Keep Talking and Nobody Explodes* session gave Snow one 
 ## Petty Crimes
 
 Anayss names Snow alongside Nhou in the same **“stripper’s knowledge UL has”** joke, then asks Mugen whether she is proud. It is one of those Wall sentences where the two tags are already the punchline.
+
+Snow also explained why his best material stayed off the Wall. When ShiyaX suggested he type so the room could screenshot him, he replied, **`That is why i leave my best material in vc 😛`**. Anthos's assessment was that he mostly went to VC to **`monch`**; Zoshaa then prosecuted the inconsistency of Snow policing her for eating **ONE(1) FREEZIE**. The gag gives Snow a second performance channel: typed material could be filed, but the really good nonsense was apparently delivered live—and the snack court was still in session.
