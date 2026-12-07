@@ -37,6 +37,16 @@ upsertRelationship(
   "/characters/mugen",
 );
 upsertRelationship(
+  "Ren",
+  "Ren recognizes Shimoko in the Lobby with SHI!!!!!! and six happy emotes, then asks whether she is an adult. Shimoko answers with the wish to stay a child and the unavoidable Yeah i am; Ren’s greeting is the room’s first cue that this is a familiar arrival.",
+  "/characters/ren",
+);
+upsertRelationship(
+  "Gabu",
+  "After the adulthood exchange, Gabu posts Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:. The assigned Discord role stays unnamed; the warmth of the handoff is unmistakable.",
+  "/characters/gabu",
+);
+upsertRelationship(
   "Korea",
   "When Korea says `wait til i find the pineapple buttplug ss :v_sip:`, Shimoko true-replies with two spit emotes. It is one exact reply-level shared-absurdity beat, enough for easy joke pickup but not enough to invent a broader relationship hierarchy.",
 );
@@ -51,7 +61,7 @@ const next: ExtendedCharacter = {
   role: previous?.role ?? "Archive-era Wall cast",
   era: previous?.era ?? "2020–2021",
   logline:
-    "Queen Shimoko barely needs words to stay inside a Wall bit. Mugen can file her with a warm `My koi`, Shimoko answers later with a tiny `:Hehe:`, and two days afterward she is already looking at another screenshot pocket and contributing the only review that matters: `Crab booty omgsh:Laugh:`. Low volume does not make her detached; her surviving Wall voice is mostly compact delight, emotes, and the occasional perfectly timed absurdity.",
+    "Queen Shimoko can be greeted like a returning celebrity and still keep her own footprint small: Ren meets her with `SHI!!!!!!`, Gabu handles the warm role/map handoff, and two weeks later Shimoko quietly submits one captionless RELAX photo. On the Wall she stays in the bit with `:Hehe:`, a crab-booty review, and perfectly timed spit emotes. Low-volume does not mean detached; she can be the target of a joke and a contributor to the room without changing registers.",
   tags: appendUnique(previous?.tags, [
     "Archive cast",
     "Wall",
@@ -62,12 +72,19 @@ const next: ExtendedCharacter = {
     "Mugen",
     "Korea",
     "Petty Crimes",
+    "Lobby",
+    "Photo Submissions",
+    "RELAX",
   ]),
   relationships,
   quotes: appendUnique(previous?.quotes, [
     ":Hehe:",
     "Crab booty omgsh:Laugh:",
     ":EmoJi_Spit: :EmoJi_Spit:",
+    "SHI!!!!!!",
+    "Wish to not be adult uwu",
+    "Yeah i am",
+    "Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:",
   ]),
   claims: appendUnique(previous?.claims, [
     "Stable Discord account 825953265430691860 is the reviewed Queen Shimoko owner in the current Wall handoff.",
@@ -82,6 +99,8 @@ const next: ExtendedCharacter = {
     "The Mugen screenshots were not visually inspected. POSTED BY Mugen plus a direct Shimoko mention makes Shimoko a probable filing target; it does not establish MADE BY, CAPTURED BY, or visually certified FEATURING.",
     "`Crab booty omgsh:Laugh:` is close same-pocket adjacency without a structured reply edge. Preserve the distinction.",
     "The Korea exchange supports one exact joke-pickup beat, not a broad friendship, romance, family, governance, or closeness hierarchy.",
+    "The April 2021 Discord role assigned by Gabu is unnamed and does not establish an in-game admission date.",
+    "The May RELAX entry is POSTED BY Shimoko only. Do not infer MADE BY, CAPTURED BY, FEATURING, or contest placement from the uninspected attachment.",
     "Three authored Wall messages are enough for a compact WIKI micro-profile under the project's lower evidence threshold, but not enough to manufacture a rich MAIN biography or a universal personality claim.",
   ]),
 };
