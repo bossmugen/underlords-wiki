@@ -39,15 +39,14 @@ export function applyRun1632BackroomShimoko(
       },
       {
         name: "Gabu",
-        note: "Gabu laughed at Shimoko's adulthood answer, then welcomed them with `Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`. The Discord role remains unnamed; the warm handoff is direct.",
+        note: "Gabu handled the practical welcome after Ren's greeting, laughing at Shimoko's adulthood answer before assigning Discord access and pointing toward the server tour.",
         href: "/characters/gabu",
       },
     ],
-    quotes: ["Wish to not be adult uwu", "Yeah i am", "Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:"],
+    quotes: ["Wish to not be adult uwu", "Yeah i am"],
     claims: [
       "Stable Discord account 825953265430691860 / shimok05290 is Shimoko.",
       "On April 28, 2021, Ren greeted Shimoko with `SHI!!!!!!` and six happy emotes, then asked whether Shimoko was an adult; Shimoko answered `Wish to not be adult uwu` and `Yeah i am`.",
-      "On April 28, 2021, Gabu welcomed Shimoko with `Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`; the Discord role itself remains unnamed.",
       "On May 12, 2021, the same account posted a captionless image entry in the May RELAX Photoshoot round.",
     ],
     antiFanon: [
