@@ -1421,4 +1421,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "On April 28, Ren recognizes stable account 825953265430691860 with `SHI!!!!!!` and six happy emotes, then asks whether Shimoko is an adult. Shimoko answers `Wish to not be adult uwu` and then `Yeah i am`. Gabu follows with `Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`; the assigned Discord role remains unnamed. Two weeks later, the same account posts a captionless entry in the May RELAX Photoshoot round. The episode is about recognition, a warm practical handoff, and a quiet contribution—not an inferred in-game admission date or a description of the uninspected image. Receipt IDs: 837175777647656970, 837175792260743170, 837176866535768066, 837176953839681566, 837176965944573963, 837176998501679134, 837177425271324712, 842198227088179202.",
     cast: ["Queen Shimoko", "Ren", "Gabu"]
   },
-]; 
+  {
+    id: "only-the-in-game-club-is-shutting-down-2025",
+    title: "Only the In-Game Club Is Shutting Down",
+    season: "2025",
+    date: "July 1–3, 2025",
+    kind: "Club-Only / public announcement / closing handoff",
+    logline: "On July 1, Sye tells Club-Only that Underlords will not merge into another Dragon Raja club: the in-game club is being disbanded, and members have the rest of July to return and make amends. A companion message makes the boundary unmistakable: Discord is staying; only the in-game club is shutting down (1389671013374820455). Two days later Dean writes `I miss all of u` (1390122898029613148), and Ren answers `DEAN BEAN` (1390132618357215262). On July 3, Gabu says she will log in that weekend (1390547681876148227). The announcement is not a Discord shutdown notice, and July 1 is the public handoff—not a proven date for the game's final deletion or the last time anyone logged in.",
+    cast: ["Sye", "Dean", "Ren", "Gabu"]
+  },
+];
