@@ -164,6 +164,13 @@ claims:
         href: "/archive/wall"
     note: "One name-pairing joke, not romance, attraction, relationship status, or a closeness ranking. The Deleted User account remains unresolved."
 
+  - text: "On April 28, 2021, after Ren recognized Shimoko, Gabu welcomed the same account with `Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`."
+    evidence: "archive-confirmed"
+    date: "2021-04-28"
+    sources:
+      - label: "Backroom Pass 55 · Lobby · 837177425271324712"
+        href: "/channels/lobby"
+    note: "The assigned Discord role remains unnamed; no in-game admission chronology is inferred."
 antiFanon:
   - "Gabu is a woman. Use she/her consistently. Earlier assistant he/him wording is non-canon."
   - "Brazilian, ethnically Japanese, taiko, and coding-professional background are user-confirmed; do not infer additional nationality/citizenship, employer, exact technical specialty, or Japanese language fluency without receipts."
@@ -248,3 +255,16 @@ The Underboss title fits the version of Gabu the room remembers: the woman who k
 ## Lobby — the paperwork came with uwu
 
 Cen arrived to the standard IGN/club/age prompt. Gabu followed up herself with **`Heeya @Cen uwu`** and **`plsss tks!`**. Once Cen answered, she assigned the role and pointed them toward the server map. The access gets sorted, but it never sounds like a help-desk ticket. Gabu can do the paperwork and still make the door feel like somebody is home.
+
+Shimoko gets a different little version of the same service. Ren recognizes them before the paperwork is done; after the adulthood exchange, Gabu posts **`Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`**. The role remains unnamed, but the welcome is unmistakably warm.
+
+
+## Episodes
+
+| Date | Episode | What happened |
+| --- | --- | --- |
+| 2021-04-28 | Shimoko's warm handoff | After Ren's recognition and the adulthood exchange, Gabu welcomes Shimoko with `Welcome bb!!!` and the server map |
+
+## Relationships
+
+**Shimoko:** Gabu handles the practical welcome after Ren's excited recognition, keeping the access handoff warm without turning the unnamed Discord role into a formal title.
