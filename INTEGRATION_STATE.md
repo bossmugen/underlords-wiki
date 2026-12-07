@@ -12811,3 +12811,12 @@
 - Specifically confirmed Pass30 Suzi and Illien, Pass31 Tumbleweed/Illien/RV-Zoshaa, Pass32 Pride's lost-body scene versus separate Mugen `Corpse.Inc`, Pass33 Crystalia/Noether-HamitteY/Hishiro, and Pass34 Noether/HamitteY/Hishiro are represented. Other spot-checked candidates were already represented or source-held.
 - No Astro build or Pages deployment triggered because no WIKI reader files changed. This is not a family-exhaustion result.
 - BACKROOM remains review-overdue and unconsumed (`last_consumed_sha: null`); accepted A/B remainder remains unknown/not certified/not zero. Uninspected media, unavailable War Room raw ZIP, and Officers Only material remain blocked/withheld.
+
+
+## Run 35 — August Reunion + Main HQ parity audit
+
+- Full two-page GitHub branch census: 138 repository branches; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`). All 30 current HEADs match persisted `last_seen_sha`; no missing, newly discovered, or advanced refs. Main-site branch state records the exact census and this review.
+- Reviewed directly on miner branches: August Reunion `checkpoint.md`, Run28 overlay and cumulative `site-candidates.md`; Main HQ `checkpoint.md` and all 16 candidate headings; anti-starvation Club-Only 2021 `checkpoint.md` and cumulative `site-candidates.md`.
+- No new WIKI reader gap identified. August reunion's Momo/Anansa/Fire Legacy prehistory is already represented in MAIN and WIKI. Main HQ's 15/16 candidate headings have reader owners; Gabu Health Mafia remains blocked pending exact receipt/speaker-chain recovery. No WIKI reader path changed; no build/deploy triggered by this audit.
+- Holds: August count discrepancy remains 25/27 in central inventory versus 26/27 in branch note; exact remaining A/B count is not certified. Visual-only website screenshot awaits exact binary inspection; Fire Legacy→UL transition remains source-blocked. Main HQ raw transcript retrieval remains unavailable; no derivative-summary substitution. Club-Only 2021's eleven locked A/B findings and RH-001–010 remain with its separate publication owner behind the retrieval-locality barrier.
+- No consumed-SHA movement; all reviewed assigned-family branches were already consumed through their current HEAD. No reader publication was made because all text-safe candidates checked were already covered and remaining candidates have explicit source dependencies.
