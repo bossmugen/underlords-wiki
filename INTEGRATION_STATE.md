@@ -12858,3 +12858,12 @@
 - WIKI reader paths changed: none. No build/deploy triggered. Latest recorded production Pages deployment for the reviewed reader surface remains run 47739629440 (build 47739629466). This is a parity/state review, not a new production publication.
 - Consumed SHA changes: none. Birthday/PR remains null-baseline and review-overdue; checkpoint continuation only. No miner branches merged.
 - Detailed MAIN run report: `INTEGRATION_FINAL_2026-12-07_RUN38_AUGUST_MAIN_HQ.md`.
+
+
+## Run 39 — 2026-12-07 — BACKROOM privacy and parity review
+
+- BACKROOM Pass52 Gabu/Ceen text is already present on the canonical MAIN and WIKI person pages; no duplicate prose or Episode was added.
+- Pass53 officer-selection material is from `DR GAME HQ (Officers Only)` and remains withheld under the explicit privacy boundary. No reader-facing Chubi/Chuutan or Noether content was published from that source.
+- WIKI reader paths changed: none (net). The current Pages preview build `47750223886` and deploy `47750223901` succeeded on `0911a14019a2d4e57446fc9ae3a026932f409037`; artifact `16030051961` was inspected (686 HTML pages). The workflow marked this deployment `preview=true`, so it is not claimed as a production `preview=false` deployment.
+- MAIN production exact-live verification succeeded on `2df9ea2aab6e74a44f81e320605b4e04b38595b7` (run `47750213744`, job `146401162656`). No net reader paths changed.
+- BACKROOM remains open/unconsumed: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder `unknown_not_certified_not_zero`; no miner branch merged.
