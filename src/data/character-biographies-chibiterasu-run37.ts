@@ -21,15 +21,6 @@ export const chibiterasuRun37NarrativeCharacterBios: Record<string, CharacterNar
           "The scene also keeps the Parterre Gardener title in its proper box. We now have an actual Game Officer consequence. We still do **not** have the gardening verb—what Chibi did as Gardener, how she talked about it, whether anybody teased her about it, or what she enjoyed or hated. No ficus-based personality will be issued just because one role finally acquired a door."
         ]
       },
-      {
-        period: "December 19, 2023 – May 27, 2024",
-        title: "The room asks whether she wants the work; later it forgets she already has it",
-        paragraphs: [
-          "On December 19, Snow raises Chu and Ame for officer consideration because he has been seeing them help and stay active. Sye likes Chu, but remembers that she visits other clubs and may have said no the previous time. Noether does not treat that as a disqualification. She says to ask whether they want the role now and whether they can stay longer. Two days later Snow welcomes Chubi into the officer room.",
-          "That exchange gives the role a human shape without pretending to know the exact appointment timestamp. Chubi’s club-visiting is not framed as disloyalty; it is a practical question about whether the commitment fits her life. Noether’s contribution is small but telling: a nomination is not the same thing as consent.",
-          "On May 27, 2024, Anayss proposes Chuutan for officer. Sye answers that she was already officer. Anayss goes through `Sheeeee isnt?`, `Is she?`, and finally admits `I really need to sleep, my brain is tired. Yes she is XD`. The stable account and the user-confirmed Chuutan = Chubi bridge keep this in the same biography. It is a tired repeat nomination, not a second promotion."
-        ]
-      },
       ...base.sections.slice(3)
     ]
   }
