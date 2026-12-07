@@ -20,3 +20,7 @@ No miner cursor advanced. WIKI reader paths changed: none. Latest WIKI build [47
 
 ## Anti-starvation review — all-characters HR
 The integrator read the latest Run109 checkpoint-first handoff on `archive-miner/all-characters-hr-20260828` (HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`). Eos and Ansun pass their final stability checks; the late Wall tails do not reopen HamitteY or Jas. The miner's own site-candidate handoff recommends no new public biography mutation. No WIKI reader change was warranted. The branch remains review-overdue with `last_consumed_sha=null` because the one-time merge-base recovery is incomplete: the prior comparison was capped at 300 files across 1,209 commits. No raw archive re-mining or branch merge.
+
+
+## Recovery continuation — Club-Only 2021–2026
+The integrator re-read the intake checkpoint, `site-candidates.md`, and `rabbit-holes.md` directly on `archive-miner/club-only-2021-2026-hourly` at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B families and the existing retrieval holds are unchanged. Those candidates belong to the separate Club-Only publication owner; no WIKI change was made and no miner branch was merged.
