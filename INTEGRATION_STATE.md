@@ -12783,8 +12783,58 @@
     ],
     "consumedShaAdvanced": false,
     "notes": "Pass57–61 text-safe candidate owners checked against both actual reader surfaces. Nelphie/Kahoot, Ephxs/Reiinnaa/BobaReii, Panda/Eos, Candy, and Akariel are already represented; no missing text-safe candidate certified. Akariel≠Zyrcant hard identity split preserved. Exact media remains uninspected; War Room 2022–23 raw backing remains unavailable; Officers Only Pass53/55/56 remain withheld. BACKROOM is still 57/60 file-level handoffs dispositioned, with accepted A/B remainder unknown_not_certified_not_zero. Targeted review only; null consumed SHA retained pending complete merge-base baseline."
+  },
+  {
+    "id": "backroom-run41-pass61-and-snow-jag-parity-2026-12-07",
+    "finding": "Pass61 Panda/Eos WALTZ and Candy Lobby-to-WINTER are already represented in the current Cast narratives; Snow's active Cast narrative already carries the person-first JAG rulebook scene. No new reader gap or duplicate prose.",
+    "source": "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-07",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "publicRoutes": [
+      "/characters/snow/",
+      "/characters/panda/",
+      "/characters/candy/"
+    ],
+    "files": [],
+    "receiptIds": [
+      "864701966230880266",
+      "834467359061311498",
+      "834467816999616563",
+      "834467865012076604",
+      "919512145027301406",
+      "741429418500685874",
+      "741444022408708219",
+      "741453146529857618",
+      "741476655830401114",
+      "741653180705669126"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/snow.md",
+      "src/content/people/panda.md",
+      "src/content/people/candy.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "mainLiveCommit": "f20ea196d97bbf075f6693ce656f5bb88799caa9",
+    "mainProductionRun": 47751713143,
+    "wikiReaderPaths": [
+      "src/data/character-biographies-run75-000-run354-snow.ts",
+      "src/data/character-biographies-panda.ts",
+      "src/data/character-biographies-candy.ts"
+    ],
+    "wikiReaderStatus": "already_reader_covered",
+    "wikiReaderCommit": "467c17f45c5c66bd7898ce1b3e343f090491bea9",
+    "wikiBuildRun": 47756947216,
+    "wikiPagesRun": 47756947180,
+    "wikiPagesArtifactId": 16032296659,
+    "wikiPagesArtifactDigest": "sha256:1cad4b4648dee058ad789e767ef8893531eaacb301c1b6e01862f0a375c117a4",
+    "wikiPagesPreview": true,
+    "wikiBuiltOutputVerified": true,
+    "verifiedAt": "2026-12-07T05:32:31Z",
+    "notes": "No reader files changed. The active Snow narrative already has a person-first JAG treatment with the tea-time, public-record, child-endangerment and Charge 24 beats; the rendered page contains those details and no archive-report phrasing. The similarly named legacy character-biographies-snow.ts was confirmed not to drive the current rendered route and restored to its original blob; active reader owner is character-biographies-run75-000-run354-snow.ts. Pass61 Panda/Eos and Candy are already covered on both surfaces. WIKI build and GitHub Pages preview deployment succeeded; no separate preview=false production workflow is present in the current workflow set. BACKROOM remains open and unconsumed."
   }
 ]
+
 
 
 ## Run 32 — 2026-12-06T23:59Z — Photo Submissions checkpoint-first reconciliation
