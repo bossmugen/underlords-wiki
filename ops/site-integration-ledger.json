@@ -12898,5 +12898,15 @@
     ],
     "verifiedAt": "2026-12-07T05:32:31Z",
     "notes": "No reader files changed. The active Snow narrative already has a person-first JAG treatment with the tea-time, public-record, child-endangerment and Charge 24 beats; the rendered page contains those details and no archive-report phrasing. The similarly named legacy character-biographies-snow.ts was confirmed not to drive the current rendered route and restored to its original blob; active reader owner is character-biographies-run75-000-run354-snow.ts. Pass61 Panda/Eos and Candy are already covered on both surfaces. WIKI build and GitHub Pages preview deployment succeeded; no separate preview=false production workflow is present in the current workflow set. BACKROOM remains open and unconsumed."
+  },
+  {
+    "id": "ul-integrator-run42-2026-12-07",
+    "finding": "BACKROOM Pass61 already has MAIN/WIKI reader owners; All Characters Run109 adds no reader mutation and retains a 100-vs-90 manifest denominator conflict.",
+    "source": "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24; archive-miner/all-characters-hr-20260828",
+    "status": "reviewed_no_public_change",
+    "reviewedAt": "2026-12-07T06:31:20Z",
+    "readerPathsChanged": [],
+    "consumedShaUpdates": [],
+    "notes": "See INTEGRATION_STATE.md Run42. BACKROOM root checkpoint stale through Pass12; checkpoint-pass-61 is latest. Full baseline remains incomplete; exact media/War Room/Officers Only holds retained. All Characters Run109: Eos/Ansun exhausted, Hami/Jas no reopen; checkpoint says 100 while manifest says 90. No build/deploy triggered."
   }
 ]
