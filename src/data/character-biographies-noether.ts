@@ -47,14 +47,6 @@ export const noetherNarrativeCharacterBios: Record<string, CharacterNarrative> =
         ]
       },
       {
-        period: "December 2023",
-        title: "The room asks whether the work is wanted",
-        paragraphs: [
-          "When Snow reopens the Raja officer discussion, Noether’s nomination comes with specific reasons from the people watching her: she helps when others are AFK, handles event callouts and reward reminders, and posts tips or smaller events that might otherwise go unnoticed. Snow says the majority supports her, then says he will ask whether she wants the role before adding her on December 7.",
-          "Later that month, when Ame and Chu are discussed, Noether is on the other side of the question. She says to ask whether they want it now and whether they can stay longer. She does not treat activity as automatic consent. The same courtesy she was offered is what she extends to the next people being considered."
-        ]
-      },
-      {
         period: "2023 and later",
         title: "The old register still fits even when dessert is not the subject",
         paragraphs: [
