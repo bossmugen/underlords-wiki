@@ -12867,3 +12867,14 @@
 - WIKI reader paths changed: none (net). The current Pages preview build `47750223886` and deploy `47750223901` succeeded on `0911a14019a2d4e57446fc9ae3a026932f409037`; artifact `16030051961` was inspected (686 HTML pages). The workflow marked this deployment `preview=true`, so it is not claimed as a production `preview=false` deployment.
 - MAIN production exact-live verification succeeded on `2df9ea2aab6e74a44f81e320605b4e04b38595b7` (run `47750213744`, job `146401162656`). No net reader paths changed.
 - BACKROOM remains open/unconsumed: 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder `unknown_not_certified_not_zero`; no miner branch merged.
+
+
+## Run 39 correction — temporary source-history exposure and restoration
+
+The Pass53 Officers Only boundary was not followed during an attempted WIKI source edit. The affected source files were restored in the current tree; no history rewrite was performed. The intermediate commits remain in public Git history.
+
+- Temporary source commits included `2e854ef52e4f`, `8d0ff718d038`, `71522d2932fe`, `af3266eaea26`, `a0b2b6dee9fd`, and `25fe228a1061`. The Chubi duplicate and Chibiterasu/Noether edits were restored/deleted in `b601c0e86fad`, `8ece97dbfca9`, `fa23a6ac0a58`, `0911a14019a2`, and `7a9e678b9bd4`.
+- Preview run `47750661008` deployed commit `a881b270e47e` (`preview=true`). Artifact `16030092616` was searched across every built file; none of the restricted text or receipt IDs appeared in rendered output. However, `src/data/dossier-snapshots/noether.md` was temporarily present in the public GitHub source tree at that commit.
+- Current source restoration commit `7a9e678b9bd4` passed WIKI build `47751108083` and preview deploy `47751108188`. Artifact `16029959219` (686 HTML pages) was inspected: no restricted text/receipt IDs, canonical Chibiterasu route present, no separate Chubi route.
+- This current Pages workflow is `preview=true`; no new `preview=false` production deployment was made. The prior production reader tree was unchanged by the final restored tree.
+- Reverts do not remove old public commits. No force-push/history rewrite was attempted because project rules prohibit it. Repository-owner action is required if historical commits must be purged. Current WIKI source tree and built preview artifact are clean.
