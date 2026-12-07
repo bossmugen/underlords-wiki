@@ -12937,3 +12937,13 @@ The Pass53 Officers Only boundary was not followed during an attempted WIKI sour
 - Anti-starvation: `archive-miner/all-characters-hr-20260828` at `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`: checkpoint, Run109 findings, receipts, rabbit holes, site candidates, coverage delta and manifest reviewed. Eos/Ansun stability close; Hami/Jas remain exhausted. No public mutation. Unresolved checkpoint/manifest denominator conflict: 100 canonical non-Mugen HRs in checkpoint vs 90 in manifest.
 - No reader-facing files changed on MAIN or WIKI. No build/deploy triggered or claimed. No miner branches merged. No consumed SHA updates.
 - Publication debt: BACKROOM remains open; 57/60 file handoffs last recorded, three exact-media holds; accepted A/B remainder remains `unknown_not_certified_not_zero`. No unrepresented Pass61 text-safe candidate was found. Exact source dependencies and incomplete baseline are retained in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json` and site-integration ledger.
+
+
+## UL Integrator Run43 — 2026-12-07
+
+- MAIN full branch census refreshed: 138 repository refs; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); no new, advanced, or missing refs. Current HEADs match persistent state.
+- BACKROOM Pass35 cross-surface check: Ren/Tae bestie/publication-dare scene is already present in MAIN Ren and WIKI Ren/Tae Cast narratives; Tae's roach casualty is already in MAIN Tae and WIKI's existing roach Episode; Celeana reverse-Marie-Kondo is already represented. No duplicate prose or Episode.
+- Hami mock-price/cooking-state continuation remains held because the underlying game mechanic is unresolved; Wall joke language is not literal conduct. Exact media remains uninspected.
+- Pass57–61 parity is already documented in Run36. BACKROOM root checkpoint is stale through Pass12; Pass61 overlay is current. Full null-baseline/merge-base reconciliation remains incomplete and BACKROOM stays open/unconsumed.
+- Anti-starvation Club-Only 2021–2026 checkpoint and cumulative site-candidates reviewed directly. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner; target-room source-locality barrier persists. No cross-family publication.
+- No WIKI reader paths changed; no build or Pages deployment triggered. No consumed SHA advanced. MAIN durable inventory records exact candidate receipts and blockers in Run43.
