@@ -12848,3 +12848,13 @@
 - MAIN production reader commit `504dc542a9bbcf631ab3843e4fa77c6a0c9656ce` remains exact-live verified by run `47736694002` / job `146358276207`; later MAIN commits are archive-intake state/inventory metadata only.
 - BACKROOM remains open/unconsumed: 57/60 file handoffs dispositioned; three exact-media holds remain; Pass36/40/41 visual holds, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder remains `unknown_not_certified_not_zero`; no miner branch was merged.
 - Anti-starvation: Daycare final checkpoint/handoffs reviewed; its quarry is exhausted at current source boundary. Gilli's probable paid voice-effect tinkering remains with the separate Daycare integrator; no cross-family publication.
+
+
+## Run 38 — 2026-12-07 — MAIN/WIKI assigned-family parity
+
+- MAIN's Run38 branch census resolved 138 repository branches and all 30 miner refs (26 slash-style, 4 hyphen-style); no new, missing, or advanced miner refs.
+- Direct branch review: August Reunion base checkpoint + Run28 overlay + cumulative site candidates; Main HQ checkpoint + all 16 candidate headings; Birthday/PR checkpoint for anti-starvation.
+- No WIKI Cast/dossier/Episode gap surfaced. Momo/Fire Legacy, Eos corpse exchange, Snow OLD MAN callbacks, Ren RAJA POLICE, and Gabu NIGHTLIFE scheduler correction already have reader coverage. Main HQ's sole uncovered item is Gabu Health Mafia, held for exact receipt IDs/speaker chain. August visual screenshot and Fire Legacy→UL transition remain source-blocked; aggregate 25/27 vs 26/27 count remains unresolved.
+- WIKI reader paths changed: none. No build/deploy triggered. Latest recorded production Pages deployment for the reviewed reader surface remains run 47739629440 (build 47739629466). This is a parity/state review, not a new production publication.
+- Consumed SHA changes: none. Birthday/PR remains null-baseline and review-overdue; checkpoint continuation only. No miner branches merged.
+- Detailed MAIN run report: `INTEGRATION_FINAL_2026-12-07_RUN38_AUGUST_MAIN_HQ.md`.
