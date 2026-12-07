@@ -93,6 +93,9 @@ const next: ExtendedCharacter = {
     "Two days later, after Mugen posts another Dragon Raja screenshot captioned `crabs on the menu tonight`, Shimoko answers `Crab booty omgsh:Laugh:` 5m46s later. There is no structured reply edge; treat it as a probable same-pocket riff, not a mechanically linked reply.",
     "On May 11, 2021, Korea writes `wait til i find the pineapple buttplug ss :v_sip:` and Shimoko TRUE-REPLIES 4m33s later with `:EmoJi_Spit: :EmoJi_Spit:`. That is the strongest surviving reply edge for Shimoko and supports quick shared-absurdity pickup.",
     "The cumulative contradiction is target / gallery: Shimoko can be made the subject of a Wall filing and then show up as a laughing observer inside somebody else's screenshot joke without needing to change registers.",
+    "On April 28, 2021, Ren recognized stable account 825953265430691860 in the Lobby with SHI!!!!!! and six happy emotes, then asked whether Shimoko was an adult. Shimoko replied Wish to not be adult uwu and then Yeah i am.",
+    "After Ren’s recognition, Gabu welcomed the same account with Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:. The Discord role itself is unnamed.",
+    "On May 12, 2021, the same account posted a captionless image entry in the May RELAX Photoshoot round. POSTED BY Shimoko is known; creator, capturer, depicted people, and contest outcome remain unassigned.",
   ]),
   antiFanon: appendUnique(previous?.antiFanon, [
     "Mugen's `My koi` is affectionate social wording in one Wall filing. Do not turn it into romance, literal family, ownership, exclusivity, or a ranked-closeness claim.",
