@@ -9,7 +9,7 @@ export const shimokoNarrativeCharacterBios: Record<string, CharacterNarrative> =
       {
         title: "Adulthood, unfortunately",
         paragraphs: [
-          "Ren's next question was whether Shimoko was an adult. Shimoko answered `Wish to not be adult uwu`, then three seconds later `Yeah i am`. Gabu laughed, then posted `Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`. The role itself stays unnamed; the warmth does not. Recognition first, admin second, adulthood against everyone's wishes. Recognition first, admin second, adulthood against everyone's wishes.",
+          "Ren's next question was whether Shimoko was an adult. Shimoko answered `Wish to not be adult uwu`, then three seconds later `Yeah i am`. Gabu laughed, welcomed Shimoko, and sent them toward the server tour. Recognition first, admin second, adulthood against everyone's wishes.",
         ],
       },
       {
