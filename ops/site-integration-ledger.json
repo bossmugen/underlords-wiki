@@ -12907,6 +12907,80 @@
     "reviewedAt": "2026-12-07T06:31:20Z",
     "readerPathsChanged": [],
     "consumedShaUpdates": [],
-    "notes": "See INTEGRATION_STATE.md Run42. BACKROOM root checkpoint stale through Pass12; checkpoint-pass-61 is latest. Full baseline remains incomplete; exact media/War Room/Officers Only holds retained. All Characters Run109: Eos/Ansun exhausted, Hami/Jas no reopen; checkpoint says 100 while manifest says 90. No build/deploy triggered."
+    "notes": "See INTEGRATION_STATE.md Run42. BACKROOM root checkpoint stale through Pass12; checkpoint-pass-61 is latest. Full baseline remains incomplete; exact media/War Room/Officers Only holds retained. All Characters Run109: Eos/Ansun exhausted, Hami/Jas no reopen; checkpoint says 100 while manifest says 90. No build/deploy triggered.",
+    "files": []
+  },
+  {
+    "id": "ul-integrator-run44-photo-submissions-louvre-parity-2026-12-07",
+    "family": "PHOTO_SUBMISSIONS + ANTI_STARVATION_LOUVRE",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-27-0010-early-repeat-entry-context.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/people-index-addendum-2026-08-27-0010.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/receipts-2026-08-27-0010.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/open-questions.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/integrator-handoff-2026-10-30-exhausted.md"
+    ],
+    "source_receipt_ids": [
+      "800632681950871552",
+      "800632847504769055",
+      "819966871330750494",
+      "798420339910377504",
+      "800197418440327239",
+      "769955847752777728",
+      "805668415489835008",
+      "805686930972737556",
+      "805842449753833482",
+      "812055517882613810",
+      "812025598058561578",
+      "818519188774977577",
+      "818481503155650623",
+      "819449931655807026"
+    ],
+    "finding": "Rechecked the latest named Photo Submissions candidate family against both public reader surfaces. HamitteY/Wichita, LEXI's LoliParadise/S8 boundary and three-round return, Laila's welcome-desk/three-round return, and Miihi's Lobby-to-three-round chronology already exist in MAIN person pages and WIKI Cast narratives/dossiers. No duplicate public text or media credits added. The aggregate site-candidates.md and site-candidates-hourly.md handoffs remain open for subclaim-level reconciliation.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_aggregate_handoff_reconciliation_and_source_blocks",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "files": [],
+    "main_reader_paths": [
+      "src/content/people/hamittey.md",
+      "src/content/people/lexi.md",
+      "src/content/people/laila.md",
+      "src/content/people/miihi.md",
+      "src/content/records-2021.json"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-hamittey.ts",
+      "src/data/character-biographies-lexi.ts",
+      "src/data/character-biographies-laila.ts",
+      "src/data/character-biographies-miihi.ts",
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/dossier-snapshots/laila.md",
+      "src/data/dossier-snapshots/miihi.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-07T08:00:00Z",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "candidate_inventory": {
+      "named_files": 28,
+      "cumulative_headings": 34,
+      "unrepresented_text_safe_file_level_ab": 0,
+      "aggregate_handoffs_open": 2,
+      "source_provenance_blocked": 3,
+      "superseded": 1,
+      "accepted_ab_remainder": "unknown_not_certified_not_zero"
+    },
+    "anti_starvation_branch": "archive-miner/louvre-ai-art-athenaeum-other-games-hourly",
+    "anti_starvation_head": "4028088205d34ac1bfcc24e1c474e340fa5a5836",
+    "anti_starvation_review": "Checkpoint-first partial continuation. Current checkpoint says quarry exhausted at current source boundary; findings and candidate handoffs contain person-level material and unresolved source-custody rails. The full null-baseline merge-base reconciliation remains incomplete; no consumed SHA movement.",
+    "notes": "No WIKI reader source changed. This run repaired the pre-existing schema defect in the prior Run42 ledger row by adding files: [], and recorded this review with files: [] so the site audit can validate the ledger. The 2026-12-07 current-main Astro build had completed npm install and Astro generation but audit:site failed because the Run42 row lacked files; this metadata correction is intended to restore validation. It does not claim reader publication or production deployment."
   }
 ]
