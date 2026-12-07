@@ -16,3 +16,7 @@ The Photo publication family remains open:
 Outstanding source holds remain the winner-to-poster bridge (`795646309440815114`), missing reply parents (`835940038549569627`, `872535327926009928`), inaccessible originals (`835598011547516950`, `850373606083919892`), Type-X context (`897041554089332737`), Mërcy identity/context (`907472763281887304`), event visibility, and unsupported maker/captor/featured credits.
 
 No miner cursor advanced. WIKI reader paths changed: none. Latest WIKI build [47827844971](https://github.com/bossmugen/underlords-wiki/actions/runs/47827844971) and preview deployment [47827844834](https://github.com/bossmugen/underlords-wiki/actions/runs/47827844834) both succeeded for current main `eeb37a35fb570750aa59d92c1b7a61ad8ff7a95e`. No new deployment was requested because there was no reader-content change.
+
+
+## Anti-starvation review — all-characters HR
+The integrator read the latest Run109 checkpoint-first handoff on `archive-miner/all-characters-hr-20260828` (HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`). Eos and Ansun pass their final stability checks; the late Wall tails do not reopen HamitteY or Jas. The miner's own site-candidate handoff recommends no new public biography mutation. No WIKI reader change was warranted. The branch remains review-overdue with `last_consumed_sha=null` because the one-time merge-base recovery is incomplete: the prior comparison was capped at 300 files across 1,209 commits. No raw archive re-mining or branch merge.
