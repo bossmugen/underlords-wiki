@@ -12796,3 +12796,10 @@
 - Holds retained: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` and `872535327926009928`; uninspected original media `835598011547516950` and `850373606083919892`; Type-X context/media `897041554089332737`; Mërcy identity/context/media `907472763281887304`; event-channel visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Main site also had no reader change in this pass. Main integration-state census/review record committed as `3c9225752c80174986a6a966288cbdeaa5295363`; this is bookkeeping, not a reader publication.
 - Branch census: fresh name enumeration returned 30 matching miner refs (26 slash-style, 4 hyphen-style); exact HEAD values were retained from the prior 22:56Z exact-head census and were not independently re-resolved in this pass.
+
+
+### Run 32 anti-starvation continuation — BACKROOM
+
+- Branch: `archive-miner/backroom-deals-2026-08-24`; directly read `archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md` (blob `e49a114817606fb14a15742f2e6c233f5490a9c1`).
+- This was a checkpoint-only continuation, not a full changed-intake baseline review. The checkpoint directs the next reviewer to enumerate/read the manifest, all findings/receipts pass files, rabbit-holes, and all site-candidate pass files. War Room 2022–2023 raw assigned transcript remains unavailable; do not substitute public announcements.
+- `last_consumed_sha` remains null. Branch remains review-overdue/backlog; no WIKI reader change or build/deploy. The full baseline must continue on a later pass.
