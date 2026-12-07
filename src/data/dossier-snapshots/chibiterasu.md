@@ -77,6 +77,12 @@ A year later, Chubi appears somewhere more social than paperwork. Mugen's March 
 
 Two years after the first stable-account check-in, the same account is carded again. This time the answer begins **`Chuu~tan, Underlords`** and ends with a Cat_Drool emote. Sye follows with **`chu chu`**. The exchange is tiny, but it does exactly enough: Chuu~tan is not an unrelated new person created by punctuation, and the human response carries a little familiarity that the generic Bouncer card cannot. The form is asking for identity; the room is already playing with the name.
 
+## The officer room asked before it assigned
+
+In December 2023, Snow put Chu and Ame on the agenda because they were active and helping in the club. Sye liked Chu, but remembered that she visited other clubs and might have declined an earlier offer. Noether did not turn that into a veto. She suggested asking whether Chu wanted the role now and whether she could stay longer. Snow welcomed Chubi into the officer room two days later.
+
+The distinction matters: the room did not treat a useful person as an automatic volunteer. It discussed whether the work suited her, then opened the door. Five months later, Anayss proposed Chuutan for officer again. Sye reminded her that Chuutan was already an officer; Anayss tried to reconstruct the fact in real time before admitting she needed sleep. It is a tiny, very human confirmation that the appointment had become ordinary enough to forget.
+
 That is currently the honest progression. Chubi self-identifies as Chibiterasu in 2022; the same social name is publicly recognized in a 2023 anniversary ritual; the same account later presents Chuu~tan in 2024; the room answers in familiar shorthand; current roster canon places all of those names under one Game Officer / Parterre Gardener file. None of that tells us when either appointment began, and the gardening title is not permission to invent a flower obsession, a real-world hobby, or a personality made out of horticultural metaphors.
 
 So Chibiterasu remains one of the intentionally restrained biographies. The quirks that survive are the ones actually present in the language — the alias drift, the Cat_Drool punctuation, Sye's little **`chu chu`**, and the fact that UL can temporarily call her a Nitro Sniper without the archive losing track of her real shelf — rather than traits reverse-engineered from a badge. More ordinary-life scenes can deepen the person later. Until then, keeping one person intact across several names and several systems is already worthwhile archive work.
