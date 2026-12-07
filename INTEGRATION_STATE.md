@@ -13089,3 +13089,9 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - MAIN added the missing person-first Petty Crimes callback to `src/content/people/tae.md` (source candidate: August Reunion `site-candidates.md`, heading 6; receipt `1536935166122008636`). MAIN workflow `47924096669` was still in progress at last check, so this is not yet marked deployed/verified.
 - Main HQ Gabu Health Mafia remains blocked pending exact receipt IDs and full speaker chain; Mugen/Sye Plutonian remains pending its exact carrier receipt. Raw Main HQ transcript/ZIP is unavailable in this runtime. No unsupported attribution or chronology added.
 - No WIKI reader paths changed. Existing WIKI build/live artifact remains the last verified version; no claim of a new WIKI deployment.
+
+
+### Run 11 verification update — 2026-12-07 21:36 UTC
+
+- MAIN's Tae Petty Crimes repair is deployed and live: commit `881c331981aa47bfd2933b5c7a263f1801b2a124`; production run `47924096669` / job `146994662501` SUCCESS; exact live marker matched; deployed URL `https://1996100c.underlords.pages.dev`.
+- WIKI remains no-reader-change for this candidate because the Tae Cast narrative already contains the August 2026 search-crash scene. No new Pages deployment or WIKI reader commit is claimed.
