@@ -1412,4 +1412,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "SCARY opened with a prompt asking members to show the judges what gave them a scare, encouraging dark or ominous work and noting that lighting mattered (900068070364684408). A few hours later, Syveon captioned an entry \"-Sometimes the darkness takes over-\" (900109479109095494); the message was edited about sixteen seconds after posting, but the earlier wording is unavailable. Later that afternoon Ghost submitted two custom worried-shrug emotes and nothing else in the caption (900159114997530644). Same theme, two very different ways of introducing the work: Syveon supplied a miniature gothic title card; Ghost let the paired shrugs do the talking. Both attachments remain visually uninspected, so this episode describes their captions, not the images.",
     cast: ["Syveon", "Ghost"]
   },
-];
+  {
+    id: "shimoko-lobby-welcome-relax-2021",
+    title: "Ren Yelled SHI!!!!!!, Gabu Said Welcome bb!!!, and Shimoko Quietly Entered RELAX",
+    season: "2021",
+    date: "April 28 – May 12, 2021",
+    kind: "Lobby / Photo Submissions / recognition and newcomer handoff",
+    logline: "On April 28, Ren recognizes stable account 825953265430691860 with `SHI!!!!!!` and six happy emotes, then asks whether Shimoko is an adult. Shimoko answers `Wish to not be adult uwu` and then `Yeah i am`. Gabu follows with `Welcome bb!!! Role assigned, server map: #🎫｜ul-discord-tour :loveuwu:`; the assigned Discord role remains unnamed. Two weeks later, the same account posts a captionless entry in the May RELAX Photoshoot round. The episode is about recognition, a warm practical handoff, and a quiet contribution—not an inferred in-game admission date or a description of the uninspected image. Receipt IDs: 837175777647656970, 837175792260743170, 837176866535768066, 837176953839681566, 837176965944573963, 837176998501679134, 837177425271324712, 842198227088179202.",
+    cast: ["Queen Shimoko", "Ren", "Gabu"]
+  },
+]; 
