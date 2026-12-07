@@ -135,6 +135,12 @@ The automated Lobby greetings were less emotionally intelligent than the humans.
 
 Noether's warmth could be tiny as well as theatrical. In a later Wall exchange she posted a Cheer sticker and wrote `He said plz so cute` with a heart. Who the `he` was isn't clear, but the reaction is unmistakably hers: the same woman who could condemn a friend with one word could be delighted by somebody saying please.
 
+## The job is still a choice
+
+When Snow reopened the Raja officer discussion in December 2023, Noether's nomination came with specific reasons: helping when others were AFK, event callouts, reward reminders, tips, and smaller events that could otherwise go unnoticed. Snow said the majority supported her, then said he would ask whether she wanted the role before adding her on December 7.
+
+Later that month, when Ame and Chu were discussed, Noether applied the same courtesy from the other side of the table. She wanted somebody to ask whether they wanted the work now and whether they could stay longer. The role mattered, but so did the person being asked. It is a small piece of her officer style: notice useful work, then leave room for an actual yes.
+
 ## Petty Crimes
 
 - Turns other people's food jokes into a full vocabulary, then volunteers as the defendant.
