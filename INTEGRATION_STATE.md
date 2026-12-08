@@ -13124,3 +13124,9 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - MAIN repaired the missing person-first treatment by folding the caption scene into `src/content/people/ansun.md` (MAIN commit `9be45686d19c4d7fee402cf9a3a3f7babdf5c85a`; production run `47958851848` pending at the time of this entry). WIKI prose was intentionally not mirrored; the Episode remains the structured event reference.
 - WIKI reader paths changed: none. No WIKI build/deploy triggered or claimed. Current WIKI reader commit remains `main` HEAD as fetched for this review; no WIKI consumed-SHA change.
 - Photo family remains open: 2 aggregate handoffs, 3 source/provenance-blocked headings, 1 superseded; accepted A/B remainder remains `unknown_not_certified_not_zero`. No candidate-family closure or miner consumed-SHA advance.
+
+
+### Run 13 verification update — 2026-12-08
+
+- MAIN commit `9be45686d19c4d7fee402cf9a3a3f7babdf5c85a` passed production workflow `47958851848`: 309 pages built, 10,651 internal hrefs across 310 generated HTML pages, story-first/canon checks passed, Cloudflare production deployment `https://ef0740bb.underlords.pages.dev` completed, and the live production marker matched exact commit `9be4568`.
+- The MAIN Ansun biography now folds in the WolfPhenix STALKER caption scene. WIKI already had the structured Episode `wolfphenix-ansun-uwu-stalker-entry-2021`; no WIKI reader files changed, so no WIKI reader build or production deployment was required or claimed.
