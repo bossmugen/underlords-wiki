@@ -13154,3 +13154,9 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - The WIKI's existing `src/data/dossier-snapshots/gabu.md` already records the shared `Drink Water/ Eat Food Reminder` role as a separate exported Discord role from Gabu's `Drink water reminder` nickname, with no creation/assignment chronology or duty claim. No WIKI reader edit or duplicate Cast paragraph was warranted.
 - MAIN filled the remaining person-story gap in `src/content/people/gabu.md`; final MAIN commit `c57076c8f0312859b094e79b4c57e43149cfbae4` passed production workflow `47999243213`, built 309 pages / 10,652 internal hrefs across 310 generated HTML pages, and deployed to `https://b020d59f.underlords.pages.dev` with exact live marker matched.
 - WIKI reader paths unchanged; this was an existing-content parity confirmation, not a new WIKI publication. No WIKI build/deploy is claimed for this pass.
+
+
+### WIKI verification update — 2026-12-08
+
+- The WIKI metadata/state commit `c24578e08c8ad77c3accfa2b26061d115a6e8760` passed Build Underlords Wiki run `47999509977` (SUCCESS). Deploy Underlords Wiki Preview run `47999509974` also completed SUCCESS, including preview build, upload, deployment, and report jobs. This is preview-only; no WIKI production deployment is claimed.
+- No WIKI reader files changed for this candidate. The existing Gabu dossier already contains the structured hydration-role fact; the ledger update records parity only.
