@@ -99,7 +99,7 @@ export function applyRun1617AugustReunionPeople(
         "One animal-preference answer is not evidence of a larger animal-themed persona.",
       ],
     },
-    ,{
+    {
       id: "mariamoon",
       name: "MariaMoon<3",
       aliases: ["_seishi_"],
