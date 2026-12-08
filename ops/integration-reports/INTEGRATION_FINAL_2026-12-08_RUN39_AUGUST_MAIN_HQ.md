@@ -16,7 +16,7 @@
 
 ## Reader surfaces
 - MAIN paths changed: none. Build/deploy: not triggered; no reader source changed.
-- WIKI paths changed: none. Build/Pages deploy: not triggered; no reader source changed.
+- WIKI reader paths changed: none. Metadata report triggered wiki-build run `48004475068` and wiki-preview run `48004475029`; both were **in progress** at last check. No production Pages deployment was triggered; no reader source changed.
 - Published to one surface only: none.
 - Consumed SHA updates: none; both assigned branches were already consumed through current HEAD. Birthday/PR remains untouched because its root checkpoint is absent.
 - **Remaining assigned-family work:** August has unresolved aggregate/source holds; Main HQ has exactly 1/16 candidate pending (Gabu Health Mafia). Neither family is exhausted.
