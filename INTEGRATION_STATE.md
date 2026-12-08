@@ -13136,3 +13136,13 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 
 - The ledger-only WIKI commit `b4b55d0bd76af5d69dd05b653aacdcb33f388c69` triggered Build Underlords Wiki run `47959223715`: SUCCESS. Astro built 688 pages; the built-site audit passed with 28,071 internal references. The audit reported 3 warnings, not a build failure.
 - Preview run `47959223637` built and uploaded its Pages artifact successfully; the separate deploy job was queued at the time of this update. This is preview only, not a production deployment. No WIKI reader files changed.
+
+
+## UL Integrator Run 14 — 2026-12-08 — Photo Submissions no-gap audit
+
+- Directly re-read the assigned Photo miner checkpoint, exhaustion handoff, integration state, manifest, cumulative candidates, and the named HamitteY / early-repeat candidates at branch HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. Branch HEAD equals `last_consumed_sha`; no miner delta.
+- MAIN Gilli biography already contains the June 1 BEACH Example Photos setup and August shared Gilli/Ren preflight; WIKI Gilli narrative and Episode `beach-example-photos-five-minute-launch-2021` already carry the six-minute launch and Anayss return. MAIN Ansun biography contains the WolfPhenix STALKER caption (receipt `857726839391518722`), and WIKI Episode `wolfphenix-ansun-uwu-stalker-entry-2021` already structures the scene. No duplicate reader prose or unsupported media credits were added.
+- No reader files changed on either surface. The prior MAIN Ansun repair is verified by production workflow `47958851848` (SUCCESS; exact live marker was confirmed in the prior verification entry). No WIKI reader build/deploy was required for this no-change pass.
+- Inventory remains 28 named candidate files / 34 headings; 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder `unknown_not_certified_not_zero`. Do not mark the family exhausted or advance the miner consumed SHA.
+- Exact source dependencies remain: winner→poster bridge `795646309440815114`; missing reply parents `835940038549576627` / `872535327926009928`; uninspected originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Anti-starvation: bounded checkpoint-first review also sampled `archive-miner/backroom-deals-2026-08-24` (Pass 1–12 checkpoint, manifest, findings, receipts, rabbit-holes, candidates). It remains a separate publication family; null-baseline merge-base reconciliation is incomplete and no consumed SHA was advanced.
