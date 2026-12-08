@@ -13223,3 +13223,9 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Build Underlords Wiki run `48045918880` succeeded. `npm run audit:site`, Astro build, and `npm run audit:built` passed; built-site audit reports 688 HTML files and 28,071 internal references. Generated output includes `episodes/corpse-inc-mugs-lost-body-2021/index.html`.
 - GitHub Pages deployment run `48045918772` succeeded. Deploy log explicitly reports `preview: false`, `pages_build_version: 20a08a014c5e149fc6a3146fdd9aad2915548d11`, artifact `16158934873`, and production URL `https://bossmugen.github.io/underlords-wiki/`.
 - This closes verification debt only; no WIKI reader files changed in this pass. BACKROOM remains open and unconsumed.
+
+
+## BACKROOM Pass12 cross-surface review — 2026-12-08
+
+- Reconciled `site-candidates-pass-12.md`, `findings-pass-12.md`, and `receipts-pass-12.md` against current MAIN and WIKI reader owners. Ren/RV Example Photos and Anthos examples-to-submissions staging/STALKER opening pack are already represented in the Ren Cast/dossier and structured Photoshoot episodes; Anayss battle dress-code is already present in MAIN biography and WIKI structured treatment.
+- No reader files changed; no duplicate prose. Anthos is credited only as poster/pack poster, not maker/captor. Source holds remain: three exact-media handoffs, unavailable War Room 2022–2023 ZIP, and withheld Officers Only material. BACKROOM remains open and unconsumed.
