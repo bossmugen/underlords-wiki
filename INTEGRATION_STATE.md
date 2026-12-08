@@ -13245,3 +13245,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - MAIN Snow reader commit `a5f1ad9b7d21c7522fe156ee9208d5ba72152132` passed exact-master production workflow `48071829661` (job `147496386308`): checkout, dependency install, verification/build/deploy, and live-commit confirmation steps all completed successfully. The Snow person-first biography, including the OLD MAN SNOW middle-mutation chain and VC/freezie scene, is live on MAIN.
 - WIKI Snow reader commit `0c9ba951332a3a28b6ca60e5b0febbd6fd9fce5e` passed Astro build workflow `48071835985` (job `147496406307`) and preview deployment workflow `48071835936` (build/upload/deploy/report jobs all SUCCESS). The available deployment is the preview workflow, not a verified production Pages deployment. Keep WIKI Snow publication status `pending_production_verification`; do not claim production live parity yet.
 - No additional reader files changed in this verification pass. No miner consumed SHA advanced. August Reunion / Main HQ remain open; the Snow candidate is verified on MAIN and build/preview-verified on WIKI, not a closure of either intake family.
+
+
+### Snow Cast production verification correction — 2026-12-08
+
+- The earlier Run 11 note described workflow `48071835936` as preview-only. That label was incorrect: the repository's `.github/workflows/pages.yml` workflow uses `actions/deploy-pages@v4` against the production GitHub Pages environment at `https://bossmugen.github.io/underlords-wiki/`.
+- Workflow `48071835936` completed successfully; its build, Pages artifact upload, and deploy jobs all succeeded for reader commit `0c9ba951332a3a28b6ca60e5b0febbd6fd9fce5e`.
+- Current WIKI main `d55b553366b680037fe7d370e8f1c5414fa5ce24` is five commits ahead of that reader commit with no divergence. Its own Pages workflow `48094011194` also completed successfully, including production `Deploy to GitHub Pages`. The Snow biography commit is therefore included in the deployed descendant.
+- Snow's WIKI candidate is now `integrated_verified`; this closes verification debt only. August Reunion and Main HQ remain open, and no miner consumed SHA is advanced by this correction.
