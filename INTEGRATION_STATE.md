@@ -13265,3 +13265,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Anti-starvation: Club-Only 2021–2026 checkpoint reviewed at its already-consumed HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; its 11 locked A/B findings and RH-001–010 remain unchanged. Daycare checkpoint and final 2026-09-22 handoffs reviewed at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; Daycare is explicitly exhausted at the current boundary. Its Gilli voice-effect Petty Crimes candidate belongs to the separate Daycare owner and was not imported here.
 - No new finding integrated; no consumed SHA advanced. BACKROOM remains open and review-overdue: 57/60 file-level handoffs previously dispositioned, three exact-media holds, unavailable `6 war room.zip` backing bytes, Pass53/55/56 Officers Only material withheld, and accepted A/B remainder unknown/not certified/not zero. Exact holds and receipts are in MAIN report `archive-intake/integration-reports/2026-12-08T1635Z-run11-backroom-no-safe-text-plus-census.md`.
 - This is intentionally a no-reader-change reconciliation: all latest text-safe BACKROOM candidates were already present; remaining candidates require approved accessible media/raw source or are withheld. Do not mark the BACKROOM family consumed or exhausted.
+
+
+## UL Integrator Run 11 — 2026-12-08 — August Reunion Wall throwback cross-surface disposition
+
+- MAIN added Woohyuk's 2021-03-13 `are we doing throwback shames` to Key's existing biography, before Key's 2022 Wall self-audit. Reader commit: `c4349720f140b400c5de87c5a4617899aa03cdb1`; path `src/content/people/key.md`.
+- This is intentionally MAIN-only: the phrase adds lived chronology to Key's person-first biography. A single retrospective prompt does not warrant a separate WIKI Episode; no duplicate WIKI prose was added.
+- MAIN commit-specific workflow lookup and combined status returned no runs/checks at inspection time. Build and live Cloudflare deployment remain pending verification; do not mark this candidate integrated_verified.
+- WIKI reader paths, main commit, build, and production Pages deployment were unchanged by this candidate. No miner consumed SHA advanced.
