@@ -13116,3 +13116,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - No WIKI reader content changed. The repair commit currently has no Actions run or status checks; verification remains pending. No WIKI production deployment is claimed.
 
 - Verification update: WIKI Build Underlords Wiki run `47950012112` completed SUCCESS on repair commit `84cd6488c3935116b08489a45566ac2d5d31db4e`; npm install, Astro build, site graph audit, and built-output audit all passed. The parallel Preview run `47950011781` built the preview successfully but its artifact upload/deploy was cancelled during concurrent run handling. Since no reader routes/content changed, no production deployment was required or claimed. Live production route was not independently reachable from this runtime.
+
+
+## UL Integrator Run 13 — 2026-12-08 — Photo Submissions / Ansun STALKER parity
+
+- Rechecked the structured WIKI owner for Photo Submissions candidate receipt `857726839391518722`: Episode `wolfphenix-ansun-uwu-stalker-entry-2021` already exists in `src/data/integrator-episodes.ts`. It records WolfPhenix's June 24, 2021 caption `Ansun uwu`, the two-avatar image, and seven `fatlaugh` reactions without assigning avatar identity.
+- MAIN repaired the missing person-first treatment by folding the caption scene into `src/content/people/ansun.md` (MAIN commit `9be45686d19c4d7fee402cf9a3a3f7babdf5c85a`; production run `47958851848` pending at the time of this entry). WIKI prose was intentionally not mirrored; the Episode remains the structured event reference.
+- WIKI reader paths changed: none. No WIKI build/deploy triggered or claimed. Current WIKI reader commit remains `main` HEAD as fetched for this review; no WIKI consumed-SHA change.
+- Photo family remains open: 2 aggregate handoffs, 3 source/provenance-blocked headings, 1 superseded; accepted A/B remainder remains `unknown_not_certified_not_zero`. No candidate-family closure or miner consumed-SHA advance.
