@@ -99,6 +99,35 @@ export function applyRun1617AugustReunionPeople(
         "One animal-preference answer is not evidence of a larger animal-themed persona.",
       ],
     },
+    ,{
+      id: "mariamoon",
+      name: "MariaMoon<3",
+      aliases: ["_seishi_"],
+      billing: "guest",
+      role: "Archive-era UL member",
+      era: "2021 / 2026 return",
+      logline: "Came through Lobby half-asleep, named Underlords as her club with a tiny question mark, then returned five years later and had to ask which game had brought everyone together.",
+      tags: ["Lobby", "Reunion", "2021", "2026", "Archive Cast"],
+      stableDiscordIds: ["610294957378371608"],
+      relationships: [
+        {
+          name: "Anthos",
+          note: "Anthos greeted Maria enthusiastically at the 2021 Lobby door, handled the welcome and pointed her toward the tour and rules.",
+          href: "/characters/anthos",
+        },
+      ],
+      quotes: ["i’m literally half awake o-o", "underlords? right? 😅"],
+      claims: [
+        "The stable account 610294957378371608 entered the July 22, 2021 Lobby onboarding sequence under the historical username _seishi_ and supplied MariaMoon<3 as its IGN and Underlords as its club (867890680642797598, 867890705761435649, 867891154288902185, 867891190304997376, 867891224056823858, 867891447445192754).",
+        "During the August 2026 reunion, the same stable account returned and asked which game the group had originally played before Dragon Raja came back to mind.",
+      ],
+      antiFanon: [
+        "MariaMoon<3 is a self-supplied historical IGN/handle, not a verified legal name.",
+        "This account is distinct from the separate member Moon.",
+        "The July 2021 Lobby onboarding does not establish first in-game admission or continuous membership.",
+        "Do not publish the account's exact historical minor age.",
+      ],
+    }
   ];
 
   const archiveGroup = groups.find((group) => group.id === "archive-cast");
