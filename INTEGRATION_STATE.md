@@ -13273,3 +13273,10 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - This is intentionally MAIN-only: the phrase adds lived chronology to Key's person-first biography. A single retrospective prompt does not warrant a separate WIKI Episode; no duplicate WIKI prose was added.
 - MAIN commit-specific workflow lookup and combined status returned no runs/checks at inspection time. Build and live Cloudflare deployment remain pending verification; do not mark this candidate integrated_verified.
 - WIKI reader paths, main commit, build, and production Pages deployment were unchanged by this candidate. No miner consumed SHA advanced.
+
+
+### MAIN verification close — Key / early Wall throwback phrase (2026-12-08)
+
+- MAIN exact-master push workflow `48109029557` completed SUCCESS for `c4349720f140b400c5de87c5a4617899aa03cdb1`; job `147628626129` reports **Verify, build, deploy, and confirm live commit** SUCCESS. The Key biography addition is live on MAIN.
+- No WIKI reader change was warranted: this single 2021 prompt enriches the MAIN biography's Wall chronology but does not create a standalone WIKI Episode. WIKI main remains unchanged for this candidate; no WIKI build/deployment is claimed.
+- August Reunion and Main HQ remain open; no miner consumed SHA advanced.
