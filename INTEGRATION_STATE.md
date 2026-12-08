@@ -13146,3 +13146,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Inventory remains 28 named candidate files / 34 headings; 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder `unknown_not_certified_not_zero`. Do not mark the family exhausted or advance the miner consumed SHA.
 - Exact source dependencies remain: winner→poster bridge `795646309440815114`; missing reply parents `835940038549576627` / `872535327926009928`; uninspected originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Anti-starvation: bounded checkpoint-first review also sampled `archive-miner/backroom-deals-2026-08-24` (Pass 1–12 checkpoint, manifest, findings, receipts, rabbit-holes, candidates). It remains a separate publication family; null-baseline merge-base reconciliation is incomplete and no consumed SHA was advanced.
+
+
+## 2026-12-08 — Photo Submissions hydration-role cross-surface disposition
+
+- Source: `archive-miner-photo-submissions-2021` · `site-candidate-2026-08-25-0745-hydration-role-metadata.md` · role ID `830076779921145921`.
+- The WIKI's existing `src/data/dossier-snapshots/gabu.md` already records the shared `Drink Water/ Eat Food Reminder` role as a separate exported Discord role from Gabu's `Drink water reminder` nickname, with no creation/assignment chronology or duty claim. No WIKI reader edit or duplicate Cast paragraph was warranted.
+- MAIN filled the remaining person-story gap in `src/content/people/gabu.md`; final MAIN commit `c57076c8f0312859b094e79b4c57e43149cfbae4` passed production workflow `47999243213`, built 309 pages / 10,652 internal hrefs across 310 generated HTML pages, and deployed to `https://b020d59f.underlords.pages.dev` with exact live marker matched.
+- WIKI reader paths unchanged; this was an existing-content parity confirmation, not a new WIKI publication. No WIKI build/deploy is claimed for this pass.
