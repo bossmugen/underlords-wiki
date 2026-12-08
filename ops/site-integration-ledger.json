@@ -13156,5 +13156,19 @@
     "mainReaderCommit": "a5f1ad9b7d21c7522fe156ee9208d5ba72152132",
     "wikiReaderCommit": "0c9ba951332a3a28b6ca60e5b0febbd6fd9fce5e",
     "notes": "Distinct surface treatment: MAIN folds mutations into Snow's public bio; WIKI adds them to the existing Cast narrative. No new Episode."
+  },
+  {
+    "id": "backroom-run11-pass61-hr109-cross-surface-review-2026-12-08",
+    "finding": "BACKROOM Pass 61 cross-surface no-gap review: Panda/Eos WALTZ and Candy Lobby-to-WINTER chronology already represented; All Characters HR Run109 stability check produces no new reader mutation.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/{checkpoint.md,site-candidates-pass-61.md,findings-pass-61.md,receipts-pass-61.md}; archive-miner/all-characters-hr-20260828 · Run109 checkpoint/site-candidates",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-08",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/panda/",
+      "/characters/candy/"
+    ],
+    "files": [],
+    "notes": "Current MAIN Panda/Candy pages and WIKI dossiers/Cast owners already contain the Pass61 person-level material. No duplicate reader prose or Episode. Panda WALTZ attachment 864701965925220382 and Candy WINTER attachment 919512144494608424 remain uninspected; no creator/captor/featured attribution. BACKROOM null baseline remains incomplete; do not advance consumed SHA. Related All Characters HR Run109 review: no new reader mutation; 100/100 checkpoint/exhaustion vs 90 manifest discrepancy remains unresolved. See MAIN report archive-intake/integration-reports/2026-12-08T1425Z-run11-backroom-pass61-hr109.md."
   }
 ]
