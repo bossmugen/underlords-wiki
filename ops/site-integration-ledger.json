@@ -13131,5 +13131,30 @@
       "910329276786692116"
     ],
     "notes": "MAIN Ren already narrates the repeated reference-table behavior and shared Gilli/Ren handoffs; MAIN Anayss folds the Battle Dress Code into her person-first biography. WIKI Ren Cast/dossier carries the repeated pattern and shared labor; structured Episodes preserve related Photoshoot scenes. Anthos' opening-pack attribution is POSTED BY/curated by only, not maker/captor. No duplicate prose. BACKROOM remains open/unconsumed."
+  },
+  {
+    "id": "august-reunion-old-man-snow-cast-progression-2026-12-08",
+    "finding": "Structured Cast narrative now carries the old-man joke's progression from MySpace Grandpa through the memory-loss mutations to the 2026 Mesozoic/Babylon upgrade.",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md",
+    "status": "pending_verification",
+    "integratedDate": "2026-12-08",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "receiptIds": [
+      "2020-10-15 MySpace Grandpa",
+      "2022-04-14 misplacing things",
+      "2022-11-20 forgetting IGNs"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/snow.md"
+    ],
+    "mainReaderCommit": "a5f1ad9b7d21c7522fe156ee9208d5ba72152132",
+    "wikiReaderCommit": "0c9ba951332a3a28b6ca60e5b0febbd6fd9fce5e",
+    "notes": "Distinct surface treatment: MAIN folds mutations into Snow's public bio; WIKI adds them to the existing Cast narrative. No new Episode."
   }
 ]
