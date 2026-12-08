@@ -13130,3 +13130,9 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 
 - MAIN commit `9be45686d19c4d7fee402cf9a3a3f7babdf5c85a` passed production workflow `47958851848`: 309 pages built, 10,651 internal hrefs across 310 generated HTML pages, story-first/canon checks passed, Cloudflare production deployment `https://ef0740bb.underlords.pages.dev` completed, and the live production marker matched exact commit `9be4568`.
 - The MAIN Ansun biography now folds in the WolfPhenix STALKER caption scene. WIKI already had the structured Episode `wolfphenix-ansun-uwu-stalker-entry-2021`; no WIKI reader files changed, so no WIKI reader build or production deployment was required or claimed.
+
+
+### Run 13 WIKI metadata workflow update — 2026-12-08
+
+- The ledger-only WIKI commit `b4b55d0bd76af5d69dd05b653aacdcb33f388c69` triggered Build Underlords Wiki run `47959223715`: SUCCESS. Astro built 688 pages; the built-site audit passed with 28,071 internal references. The audit reported 3 warnings, not a build failure.
+- Preview run `47959223637` built and uploaded its Pages artifact successfully; the separate deploy job was queued at the time of this update. This is preview only, not a production deployment. No WIKI reader files changed.
