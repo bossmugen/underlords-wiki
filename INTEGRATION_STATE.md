@@ -13114,3 +13114,5 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Repair commit: `84cd6488c3935116b08489a45566ac2d5d31db4e`.
 - Prior Build run `47944787601` / job `147067343173`: npm install succeeded and Astro build succeeded; `scripts/audit-site-graph.mjs` then failed because the Run45 row lacked `id/status/files` schema. The three orphan-page messages were warnings, not the failure.
 - No WIKI reader content changed. The repair commit currently has no Actions run or status checks; verification remains pending. No WIKI production deployment is claimed.
+
+- Verification update: WIKI Build Underlords Wiki run `47950012112` completed SUCCESS on repair commit `84cd6488c3935116b08489a45566ac2d5d31db4e`; npm install, Astro build, site graph audit, and built-output audit all passed. The parallel Preview run `47950011781` built the preview successfully but its artifact upload/deploy was cancelled during concurrent run handling. Since no reader routes/content changed, no production deployment was required or claimed. Live production route was not independently reachable from this runtime.
