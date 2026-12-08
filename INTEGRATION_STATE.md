@@ -13106,3 +13106,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Anti-starvation: Backroom Pass61 checkpoint and candidate file reviewed at `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Panda/Eos WALTZ and Candy Lobby-to-WINTER already have reader owners. Full null-baseline reconciliation remains incomplete; `last_consumed_sha` remains null and the branch remains overdue.
 - Reader paths changed: none on MAIN or WIKI. WIKI Build Underlords Wiki run `47941120425` succeeded on metadata commit `5fa6bac6828193c61f98bc0f439d0f8d8d11ab8a`; no Pages deployment was triggered because no reader files changed. MAIN production run `47941112651` was in progress at the time of this entry; exact live deployment remains pending verification.
 - No consumed SHA updates; no miner branches merged. Full report: `integration-reports/2026-12-07T2304Z-run14-photo-submissions-no-safe-gap.md`.
+
+
+## Integrator Run 12 — 2026-12-08 — WIKI ledger validation repair
+
+- Repaired the Run45 row in `ops/site-integration-ledger.json` by adding the required `files: []` field. Its source handoff paths remain in `source_candidate_files`; they are not WIKI-local files.
+- Repair commit: `84cd6488c3935116b08489a45566ac2d5d31db4e`.
+- Prior Build run `47944787601` / job `147067343173`: npm install succeeded and Astro build succeeded; `scripts/audit-site-graph.mjs` then failed because the Run45 row lacked `id/status/files` schema. The three orphan-page messages were warnings, not the failure.
+- No WIKI reader content changed. The repair commit currently has no Actions run or status checks; verification remains pending. No WIKI production deployment is claimed.
