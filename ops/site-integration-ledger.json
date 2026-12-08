@@ -13082,5 +13082,54 @@
       "src/data/dossier-snapshots/miihi.md"
     ],
     "notes": "No reader write: the January 2021 onboarding/status chronology is already visible in MAIN biographies and WIKI Cast/dossiers. LEXI's LoliParadise/S8 self-report remains distinct from UL in-game membership; Laila and Miihi's missing self-ID replies remain unresolved; HamitteY's Wichita/Underlords statement is scene-specific and Flowers is POSTED BY only. Two aggregate handoffs remain open; source/provenance holds are not promoted. No new build or deployment is claimed."
+  },
+  {
+    "id": "backroom-pass12-ren-anthos-photoshoot-no-gap-run11",
+    "finding": "Pass12 Ren/RV Example Photos, Anthos examples-to-submissions staging and STALKER opening-pack provenance, and Anayss battle dress-code were reconciled against both reader surfaces; all text-safe material is already represented.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-12.md; findings-pass-12.md; receipts-pass-12.md",
+    "status": "reviewed_no_public_change",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/ren",
+      "/characters/anthos",
+      "/characters/anayss",
+      "/events/photo-submissions"
+    ],
+    "files": [],
+    "mainReaderPaths": [
+      "src/content/people/ren.md",
+      "src/content/people/anayss.md",
+      "src/content/people/anthos.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/ren.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "receiptIds": [
+      "796489628907208704",
+      "796493388856688670",
+      "796495347044057098",
+      "805667822440153108",
+      "810917283755982878",
+      "810917505274347530",
+      "833465934517501963",
+      "841462092493881364",
+      "854028905735520266",
+      "854028993870954508",
+      "854029437342056510",
+      "871516826079731712",
+      "849376960701792276",
+      "849377891698606110",
+      "849378136923832320",
+      "890022112847355905",
+      "890757214166483025",
+      "892559436030300170",
+      "893281612089921566",
+      "895110804741980160",
+      "895827982428553308",
+      "910320565007552542",
+      "910329276786692116"
+    ],
+    "notes": "MAIN Ren already narrates the repeated reference-table behavior and shared Gilli/Ren handoffs; MAIN Anayss folds the Battle Dress Code into her person-first biography. WIKI Ren Cast/dossier carries the repeated pattern and shared labor; structured Episodes preserve related Photoshoot scenes. Anthos' opening-pack attribution is POSTED BY/curated by only, not maker/captor. No duplicate prose. BACKROOM remains open/unconsumed."
   }
 ]
