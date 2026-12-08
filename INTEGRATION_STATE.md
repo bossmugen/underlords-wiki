@@ -13171,3 +13171,12 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Anti-starvation: BACKROOM checkpoint read directly at `archive-miner/backroom-deals-2026-08-24` HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. This was checkpoint-only; full null-baseline/merge-base reconciliation remains incomplete, so it stays `review_overdue` with `last_consumed_sha=null`. Its publication family remains with its assigned integrator.
 - WIKI reader paths changed: none. No new reader build or production Pages deployment was triggered. Current main commit `118205a9a308dfd60b937d5d83751a85fc11aa6f` has Build run `48015326467` SUCCESS and Preview run `48015326465` SUCCESS; preview is not production deployment. No new WIKI production deployment is claimed.
 - No consumed-SHA updates; no miner branches merged. MAIN reader deployment was not re-triggered because no `src/content` / public reader paths changed; this run did not independently verify a new live production marker.
+
+
+## Integrator run — 2026-12-08 — BACKROOM privacy boundary correction
+
+- BACKROOM source reviewed directly on `bossmugen/underlords@archive-miner/backroom-deals-2026-08-24`: `checkpoint.md`, Pass56 checkpoint/findings/site-candidates, and Pass61 checkpoint/findings/receipts/site-candidates. Pass61 Panda/Eos WALTZ and Candy Lobby→WINTER already have WIKI reader owners; no duplicate Cast narrative or Episode was needed.
+- Pass56 Yassr Club Clash coverage receipt `1306293049982455870` comes from DR GAME HQ (Officers Only). The MAIN biography had previously surfaced it; it was removed from `src/content/people/yassr.md` in MAIN commit `227b7ba9f3ef8fa34f46b9510871b189d9f57ec5`, then exact-master production workflow `48030566060` / job `147354195529` passed and confirmed live commit `227b7ba` at `https://001e130f.underlords.pages.dev`.
+- No matching public Yassr Cast/dossier owner was found on WIKI, so no WIKI reader path changed. This is an intentional MAIN-only privacy redaction, not a mirrored publication.
+- BACKROOM remains open and unconsumed: 3 exact-media file handoffs remain; accepted A/B remainder is `unknown_not_certified_not_zero`; War Room 2022–2023 raw ZIP backing remains unavailable. No miner branch was merged and no consumed SHA advanced.
+- Anti-starvation checkpoint skim: `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`; 11 A/B findings and RH-001–010 remain with its separate publication owner.
