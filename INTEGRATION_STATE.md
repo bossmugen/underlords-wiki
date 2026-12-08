@@ -13300,3 +13300,14 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Anti-starvation: read BACKROOM `archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md` directly on `archive-miner/backroom-deals-2026-08-24`. It confirms 2022–2023 War Room raw transcript remains inaccessible and Photoshoot broad sampling remains partial. This is checkpoint review only, not null-baseline completion; branch stays `review_overdue` / `last_consumed_sha=null`.
 - No WIKI reader paths changed; no duplicate prose. Current WIKI main was `76a7e6b8f00a76db0462cc670ad9f89717c58b79`; commit-specific Build and Preview runs `48120926136` and `48120925864` succeeded, but the Preview run is not a production Pages deployment. No new WIKI production deployment is claimed. MAIN had no workflow runs for the metadata-only census commit; no public source path changed, so no new Cloudflare deployment is claimed.
 - No miner branch merged; no miner consumed SHA advanced. Photo family remains open pending aggregate-handoff reconciliation and listed source/provenance dependencies.
+
+
+## Integrator review — 2026-12-08T22:02:50Z
+
+- MAIN master: 29d7e9e1240f7bb2f49f15be9e427bd5f6dd4e02; WIKI main: f24fc4db76e9d20db8cd6b149fd161d19a335b7a. Full census: 138 repository branches, 30 miner branches (26 slash-style, 4 hyphen-style); both branch-list pages exhausted; no new, missing, or advanced refs.
+- Photo Submissions candidate audit: 28 named files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; zero unrepresented text-safe file-level A/B; two aggregate handoffs remain open; accepted A/B remainder unknown/not-certified/not-zero.
+- Ren's seven-date Example Photos/shared visual-reference beat is already present in MAIN `src/content/people/ren.md` and WIKI `src/data/character-biographies-ren.ts`; no duplicate prose or Episode. Panda/Eos and Candy Pass 61 material is also already covered on both surfaces.
+- Exact Photo holds: winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported creator/capture/featured credits. Do not close the family.
+- Anti-starvation: Club-Only checkpoint re-read; 11 locked A/B findings and RH-001–010 unchanged. BACKROOM checkpoint/Pass 61 re-read; null consumed cursor remains null because full baseline is incomplete; War Room 2022–2023 transcript unavailable.
+- No WIKI reader files changed. Build 48166297235 and preview 48166297470 succeeded for current main, but no production Pages deployment was verified. No miner consumed SHA advanced.
+- Full report and durable inventory: MAIN `archive-intake/integration-reports/2026-12-08T2202Z-run11-photo-submissions-no-gap.md` and `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
