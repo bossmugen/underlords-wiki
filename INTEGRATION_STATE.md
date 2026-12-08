@@ -13190,3 +13190,10 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Verification: GitHub Actions lookup for push runs on this commit returned no workflow runs at the time of recording. Build / built-output / Pages production verification remains **pending**; do not mark integrated_verified or claim deployment until the current build and live production version are confirmed.
 - MAIN reader parity: existing `src/content/people/mariamoon.md` already contains the person-first 2021/2026 arc and the privacy-safe `underlords? right?` callback. No MAIN reader change or new production build required for this item.
 - August Reunion intake remains open. This is one Cast parity repair, not a branch-wide consumption or exhaustion claim.
+
+
+### MariaMoon WIKI verification update — 2026-12-08
+
+- Build Underlords Wiki run `48042224731` / build job `147394202406` completed **SUCCESS** on reader commit `4492438d16722cd2997dc8483b8ae43ab4ad6d0a`; npm install and Astro build both passed.
+- Preview workflow `48042224659` was **CANCELLED** during npm install; its preview build and deploy steps were skipped. This is not a reader-build failure, but it leaves Pages output/live production verification outstanding.
+- Keep the MariaMoon Cast candidate **pending_verification** for live publication. No WIKI production deployment or live marker match is claimed. No miner consumed SHA advances.
