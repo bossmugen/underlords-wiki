@@ -13180,3 +13180,13 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - No matching public Yassr Cast/dossier owner was found on WIKI, so no WIKI reader path changed. This is an intentional MAIN-only privacy redaction, not a mirrored publication.
 - BACKROOM remains open and unconsumed: 3 exact-media file handoffs remain; accepted A/B remainder is `unknown_not_certified_not_zero`; War Room 2022–2023 raw ZIP backing remains unavailable. No miner branch was merged and no consumed SHA advanced.
 - Anti-starvation checkpoint skim: `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`; 11 A/B findings and RH-001–010 remain with its separate publication owner.
+
+
+## 2026-12-08 — August Reunion / MariaMoon WIKI Cast parity repair
+
+- Source reviewed: MAIN miner branch `archive-miner/aug-2026-living-ensemble-hourly`, intake `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/`; root checkpoint plus Run 28 overlay and cumulative `site-candidates.md`. The MariaMoon<3 candidate is already fully represented in MAIN `src/content/people/mariamoon.md`; this pass did not duplicate or rewrite that biography.
+- WIKI gap: `src/data/cast-run1617-august-reunion-people.ts` did not include stable account `610294957378371608` / historical handle `_seishi_` / self-supplied IGN `MariaMoon<3`. Added a structured Archive Cast entry with Anthos relationship, 2021 Lobby entry, 2026 reunion return, and explicit identity/age boundaries. No exact historical minor age published; no merge with Moon.
+- WIKI reader commit: `4492438d16722cd2997dc8483b8ae43ab4ad6d0a`; changed path: `src/data/cast-run1617-august-reunion-people.ts`. The file is imported by `src/data/cast.ts` through existing `applyRun1617AugustReunionPeople` wiring.
+- Verification: GitHub Actions lookup for push runs on this commit returned no workflow runs at the time of recording. Build / built-output / Pages production verification remains **pending**; do not mark integrated_verified or claim deployment until the current build and live production version are confirmed.
+- MAIN reader parity: existing `src/content/people/mariamoon.md` already contains the person-first 2021/2026 arc and the privacy-safe `underlords? right?` callback. No MAIN reader change or new production build required for this item.
+- August Reunion intake remains open. This is one Cast parity repair, not a branch-wide consumption or exhaustion claim.
