@@ -13215,3 +13215,11 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Reader commit `4492438d16722cd2997dc8483b8ae43ab4ad6d0a` passed Astro build run `48042224731`. The first preview run for that commit was cancelled, so it was not treated as deployed.
 - Current WIKI main advanced to `20a08a014c5e149fc6a3146fdd9aad2915548d11`; the MariaMoon entry was re-read on that current branch. Current-head build run `48045918880` and GitHub Pages deploy run `48045918772` both completed SUCCESS. The latter uses `actions/deploy-pages@v4` and publishes `https://bossmugen.github.io/underlords-wiki/`; this verifies the MariaMoon Cast entry is included in the current deployed descendant, not merely accepted by GitHub.
 - Status: `integrated_verified`. No duplicate MAIN biography was added; MAIN `src/content/people/mariamoon.md` already carries the 2021/2026 person-first arc. No miner consumed SHA changed.
+
+
+## BACKROOM Corpse.Inc — production verification close (2026-12-08)
+
+- Closed the pending verification item `backroom-corpse-inc-2026-12-04`. Its WIKI reader commit `d940c207a108b0cfbf18cf4e506619f36c45972d` is an ancestor of current production Pages version `20a08a014c5e149fc6a3146fdd9aad2915548d11` (236 commits ahead, no divergence).
+- Build Underlords Wiki run `48045918880` succeeded. `npm run audit:site`, Astro build, and `npm run audit:built` passed; built-site audit reports 688 HTML files and 28,071 internal references. Generated output includes `episodes/corpse-inc-mugs-lost-body-2021/index.html`.
+- GitHub Pages deployment run `48045918772` succeeded. Deploy log explicitly reports `preview: false`, `pages_build_version: 20a08a014c5e149fc6a3146fdd9aad2915548d11`, artifact `16158934873`, and production URL `https://bossmugen.github.io/underlords-wiki/`.
+- This closes verification debt only; no WIKI reader files changed in this pass. BACKROOM remains open and unconsumed.
