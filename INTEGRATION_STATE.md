@@ -13401,3 +13401,14 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Anti-starvation: directly read `archive-miner/all-characters-hr-20260828` checkpoint. Run109 says 100/100 canonical non-Mugen quarries exhausted at current archive boundary; no public bio mutation warranted. This is checkpoint-only triage, not full baseline review; `last_consumed_sha` remains null and branch stays overdue.
 - MAIN reader paths unchanged; WIKI reader paths unchanged. No new build/deploy was triggered. Latest WIKI main head before this ledger write: `f5fd22a72186ce318de370e7dd753836d1c5b795`; latest available WIKI Build/Preview for commit `f5fd22a72186ce318de370e7dd753836d1c5b795` succeeded (preview only; no production deploy claim). MAIN latest prior production workflow was not returned by commit-scoped run lookup; no new production deployment claim.
 - No miner branch merged; no consumed SHA advanced. MAIN branch-state ledger updated in commit `44c7869b42c5caa89821f71f3808fc0bae8a944f`.
+
+
+## Integrator cross-surface note — 2026-12-09 10:30Z — BACKROOM Pass 29 / Panda witness repair
+
+- WIKI reader repair: added Panda's immediate `jesus fucking christ` reaction to the Sep. 20, 2021 Wall screenshot filing in `src/data/character-biographies-panda.ts`, commit `0fa7f4dd0c6414d2227eb575ab00e4a97402ce45`. Existing Petty Crimes paragraph extended; screenshot contents remain undescribed.
+- MAIN companion repair: `src/content/people/panda.md`, commit `ad49100f0f6ec32de34bc70c3e88eef78d2edda1`.
+- Direct BACKROOM Pass 26–29 review: Yoza/Akariel, Ghoulie/Baby Lyssa, Panda's panda-dream, Illien's secret-cat and UL-greetings material, Anthos/Sota Bee Movie callback, and Tofu's recidivist response are already represented; no duplicate prose. Panda's witness timing was the next text-safe gap.
+- MAIN and WIKI files were re-fetched after commit and contain the new text. Commit-scoped workflow lookup immediately after push returned no runs; builds/deployments are pending, not claimed successful.
+- Full census: 138 total branches; 30 miner names (26 slash-style, 4 hyphen-style). Exact tips not returned by branch-search; existing SHA cursors unchanged.
+- Anti-starvation Club-Only 2021–2026 checkpoint reread: eleven locked A/B and RH-001–010 unchanged; no raw archive re-mining or cursor advance.
+- BACKROOM remains null-consumed / review_overdue; full intake-only merge-base delta reconciliation remains open. No miner branches merged and no consumed SHA advanced.
