@@ -13419,3 +13419,8 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - MAIN Panda biography commit `ad49100f0f6ec32de34bc70c3e88eef78d2edda1` passed production workflow `48281968165`; exact-master job completed successfully, including the live-commit confirmation step.
 - WIKI Panda narrative commit `0fa7f4dd0c6414d2227eb575ab00e4a97402ce45` passed Astro build workflow `48281974499` (Build Underlords Wiki).
 - WIKI state/report follow-up commit triggered current main build `48282088843`; Astro build step completed successfully. Preview deployment `48282088916` was still running at the last check. No WIKI Pages preview or production deployment is claimed.
+
+
+### Final WIKI preview disposition — 2026-12-09
+
+- Preview workflow `48282088916`: build, `Build GitHub Pages preview`, Configure Pages, and Upload Pages artifact all succeeded; the separate deploy job concluded `cancelled`. Therefore the preview artifact was built, but no preview URL deployment is claimed. The WIKI main Astro build `48282088843` completed successfully. Production Pages deployment was not triggered/verified.
