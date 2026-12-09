@@ -1,4 +1,4 @@
-import type { Gag } from "./wiki";
+type Gag = { id: string; name: string; logline: string };
 
 export const backroomRoachGags: Gag[] = [
   {
