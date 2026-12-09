@@ -13339,3 +13339,13 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Anti-starvation: `archive-miner/all-characters-hr-20260828` checkpoint reviewed. Run 109 reports 100/100 exhausted while manifest denominator 90 conflicts. This was checkpoint-only; null baseline remains incomplete, `last_consumed_sha` remains null, and the branch remains review_overdue.
 - No WIKI reader paths changed and no WIKI content build/Pages deployment is claimed. No new safe text-only reader gap was found. No miner branch merged and no consumed SHA advanced.
 - Detailed report: MAIN `archive-intake/integration-reports/2026-12-09T0338Z-run12-august-reunion-main-hq-no-gap.md`.
+
+
+## UL Integrator Run 11 — 2026-12-09 04:57Z — Photo Submissions assigned-family no-gap review
+
+- Full MAIN branch census: 138 repository branches across two pages; 30 miner refs (26 slash-style, 4 hyphen-style). All 30 exact heads matched stored `last_seen_sha`; no new, advanced, or missing miner refs.
+- Assigned branch `archive-miner-photo-submissions-2021` remains at `d45d441feca0110e9495f49b13df9666982bb45c`. Re-read checkpoint and candidate handoffs; cross-checked current MAIN and WIKI reader owners. HamitteY, LEXI, Laila, Miihi, and Nhou's Lonely self-💩 scene are already represented. 28/28 named candidate files and 34/34 cumulative headings remain dispositioned; 0 unrepresented text-safe file-level A/B.
+- Photo remains open: 2 aggregate handoffs, 3 source/provenance-blocked headings, 1 superseded; accepted A/B remainder remains `unknown_not_certified_not_zero`. Exact dependencies remain winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility and unsupported media credits.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 unchanged. All Characters HR checkpoint re-read at `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`; Run 109 says 100/100 non-Mugen quarries exhausted at current archive boundary. Both were checkpoint-only; no null-baseline cursor advanced.
+- No WIKI reader paths changed and no build/Pages deployment is claimed. No duplicate prose, no new Episode, no miner merge, no consumed-SHA advance. The exact no-publication reason is that every named text-safe candidate already has a canonical reader owner; further progress needs aggregate subclaim reconciliation and/or approved accessible source recovery.
+- Detailed report: MAIN `archive-intake/integration-reports/2026-12-09T0457Z-run11-photo-submissions.md`.
