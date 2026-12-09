@@ -45,7 +45,7 @@ claims:
       - label: "Photo Submissions · Ren/Anthos setup sequence · 796489628907208704 / 796493388856688670 / 796495347044057098 / 810917283755982878 / 810917505274347530"
         href: "/events/photo-submissions"
     note: "Photo miner site-candidates-hourly.md, 'Ren and Anthos have a tiny repeat assembly line'; receipt-index.md confirms Anthos's earlier January 6 Example Photos post. The later Ren-to-Anthos sequence is chronological adjacency, not Discord reply linkage. No claim of sole ownership, image creation or historical appointment."
-  - text: "Anthos condensed the Photoshoot launch routine over spring 2021: on March 8 she combined the FLOWERS opening and March 8–14 official-submissions window; on June 14 she posted an Example Photos header, followed by three reference images, and opened STALKER less than two minutes later."
+  - text: "Anthos condensed the Photoshoot launch routine over spring 2021: on March 8 she combined the FLOWERS opening and March 8–14 official-submissions window; on June 14 she posted an Example Photos header, followed by three reference images, and opened STALKER less than two minutes later. STALKER itself asked members to photograph a judge without the judge knowing; officers later discussed going AFK around Raja as bait, and Mugen joked about members using auto-follow/pickup to reposition officer corpses for the shot."
     evidence: "archive-confirmed"
     date: "2021-03-08 – 2021-06-14"
     sources:
