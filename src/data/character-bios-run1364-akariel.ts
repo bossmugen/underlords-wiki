@@ -40,6 +40,7 @@ export const characterBiosRun1364Akariel: Record<string, CharacterBio> = {
       { title: "No reform", text: "When Tofu jokingly asks her to stop taking souls and calls her Satan, Akariel's answer is simply `naaah`." },
       { title: "Co-signed her own exhibit", text: "When Anayss directly filed her under `mortfeet`, Akariel reacted to the same post with `mortfeet` too. Screenshot Court may proceed; the defendant is helping." },
       { title: "Blank exhibit habit", text: "Several direct filings arrive with little or no caption. Artifact first; paperwork optional." },
+      { title: "Blush on the partner entry", text: "Yoza names Akariel in a July 2021 WALTZ pairing; Akariel is among the fourteen `blush` reactors on the entry. A small public acknowledgment, not a romance label." },
     ],
     roleNotes: [
       "This dossier treats Akariel as an archive-era Wall participant. No formal UL office or appointment chronology is inferred from room activity or export-time role arrays.",
