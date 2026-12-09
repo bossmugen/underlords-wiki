@@ -13194,5 +13194,18 @@
     ],
     "files": [],
     "notes": "Current MAIN Panda/Candy pages and WIKI dossiers/Cast owners already contain the Pass61 person-level material. No duplicate reader prose or Episode. Panda WALTZ attachment 864701965925220382 and Candy WINTER attachment 919512144494608424 remain uninspected; no creator/captor/featured attribution. BACKROOM null baseline remains incomplete; do not advance consumed SHA. Related All Characters HR Run109 review: no new reader mutation; 100/100 checkpoint/exhaustion vs 90 manifest discrepancy remains unresolved. See MAIN report archive-intake/integration-reports/2026-12-08T1425Z-run11-backroom-pass61-hr109.md."
+  },
+  {
+    "id": "ul-integrator-run11-photo-aggregate-handoff-2026-12-09T0600Z",
+    "finding": "Photo Submissions aggregate-handoff review found no unrepresented text-safe file-level A/B; remaining aggregate items require missing source parents, approved media, context/visibility, or attribution. Club-Only 2021–2026 checkpoint continued for anti-starvation.",
+    "source": "archive-miner-photo-submissions-2021 · checkpoint.md; integrator-handoff-2026-10-30-exhausted.md; integrator-handoff-2026-08-27.md; integrator-handoff-2026-08-26.md; site-candidates.md; site-candidates-hourly.md; archive-miner/club-only-2021-2026-hourly · checkpoint.md; findings.md",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-09",
+    "clearance": "PUBLIC",
+    "publicRoutes": [],
+    "files": [],
+    "mainReaderPaths": [],
+    "wikiReaderPaths": [],
+    "notes": "28 named candidate files / 34 headings remain dispositioned (16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero. Exact holds: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. No reader change or deployment claimed; no miner consumed SHA advanced."
   }
 ]
