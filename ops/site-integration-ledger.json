@@ -13146,16 +13146,27 @@
       "src/data/character-biographies-snow.ts"
     ],
     "receiptIds": [
-      "2020-10-15 MySpace Grandpa",
-      "2022-04-14 misplacing things",
-      "2022-11-20 forgetting IGNs"
+      "753491841483145307",
+      "753492658810257429",
+      "766323018020421653",
+      "766323848081047562",
+      "771530818840428565",
+      "771535923720617994",
+      "771537597285007007",
+      "771537597285007345",
+      "964167557240201216",
+      "1043941218108850268",
+      "1536925794960416850",
+      "1536925837104775231",
+      "1536925919162277928",
+      "1536925950854307911"
     ],
     "mainReaderPaths": [
       "src/content/people/snow.md"
     ],
     "mainReaderCommit": "a5f1ad9b7d21c7522fe156ee9208d5ba72152132",
     "wikiReaderCommit": "0c9ba951332a3a28b6ca60e5b0febbd6fd9fce5e",
-    "notes": "Distinct surface treatment: MAIN folds mutations into Snow's public bio; WIKI adds them to the existing Cast narrative. No new Episode. Verified on current WIKI main a6ef85eb036e96a8b54f7101177dabfe6c70d8e3: Astro build 48236725899 and GitHub Pages deployment 48236725857 succeeded; artifact 16252955839 uploaded. This closes the reader publication; no new Episode.",
+    "notes": "Distinct surface treatment: MAIN folds mutations into Snow's public bio; WIKI adds them to the existing Cast narrative. No new Episode. Verified on current WIKI main a6ef85eb036e96a8b54f7101177dabfe6c70d8e3: Astro build 48236725899 and GitHub Pages deployment 48236725857 succeeded; artifact 16252955839 uploaded. This closes the reader publication; no new Episode. Exact message IDs are enumerated in receiptIds; April 2020 GIF lead remains unresolved as origin and uninspected media is not described.",
     "verifiedAt": "2026-12-09T05:37:32Z",
     "wikiBuildRun": 48236725899,
     "wikiBuildConclusion": "success",
@@ -13164,7 +13175,11 @@
     "wikiPagesBuildVersion": "a6ef85eb036e96a8b54f7101177dabfe6c70d8e3",
     "wikiPagesArtifactId": 16252955839,
     "wikiPagesArtifactDigest": "sha256:61f0b70f380184605940fdb6f0bf0b71e9e554dda5837228371893f19a90cb1d",
-    "wikiPreview": false
+    "wikiPreview": false,
+    "sourceFiles": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#1-OLD-MAN-SNOW",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run01-receipts.md#OLD-MAN-SNOW"
+    ]
   },
   {
     "id": "backroom-run11-pass61-hr109-cross-surface-review-2026-12-08",
