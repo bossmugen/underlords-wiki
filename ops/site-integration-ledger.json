@@ -13136,7 +13136,7 @@
     "id": "august-reunion-old-man-snow-cast-progression-2026-12-08",
     "finding": "Structured Cast narrative now carries the old-man joke's progression from MySpace Grandpa through the memory-loss mutations to the 2026 Mesozoic/Babylon upgrade.",
     "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "integratedDate": "2026-12-08",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -13155,7 +13155,16 @@
     ],
     "mainReaderCommit": "a5f1ad9b7d21c7522fe156ee9208d5ba72152132",
     "wikiReaderCommit": "0c9ba951332a3a28b6ca60e5b0febbd6fd9fce5e",
-    "notes": "Distinct surface treatment: MAIN folds mutations into Snow's public bio; WIKI adds them to the existing Cast narrative. No new Episode."
+    "notes": "Distinct surface treatment: MAIN folds mutations into Snow's public bio; WIKI adds them to the existing Cast narrative. No new Episode. Verified on current WIKI main a6ef85eb036e96a8b54f7101177dabfe6c70d8e3: Astro build 48236725899 and GitHub Pages deployment 48236725857 succeeded; artifact 16252955839 uploaded. This closes the reader publication; no new Episode.",
+    "verifiedAt": "2026-12-09T05:37:32Z",
+    "wikiBuildRun": 48236725899,
+    "wikiBuildConclusion": "success",
+    "wikiPagesRun": 48236725857,
+    "wikiPagesConclusion": "success",
+    "wikiPagesBuildVersion": "a6ef85eb036e96a8b54f7101177dabfe6c70d8e3",
+    "wikiPagesArtifactId": 16252955839,
+    "wikiPagesArtifactDigest": "sha256:61f0b70f380184605940fdb6f0bf0b71e9e554dda5837228371893f19a90cb1d",
+    "wikiPreview": false
   },
   {
     "id": "backroom-run11-pass61-hr109-cross-surface-review-2026-12-08",
