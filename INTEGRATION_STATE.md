@@ -13424,3 +13424,13 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 ### Final WIKI preview disposition — 2026-12-09
 
 - Preview workflow `48282088916`: build, `Build GitHub Pages preview`, Configure Pages, and Upload Pages artifact all succeeded; the separate deploy job concluded `cancelled`. Therefore the preview artifact was built, but no preview URL deployment is claimed. The WIKI main Astro build `48282088843` completed successfully. Production Pages deployment was not triggered/verified.
+
+
+## Integrator assigned-family parity — 2026-12-09 11:36Z
+
+- Full MAIN branch census: 138 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); all 30 exact tip SHAs refreshed; 0 new, missing, or advanced refs.
+- August reunion branch `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: read root checkpoint and Run28 findings/receipts/report/site-candidates. Momo's Dec. 9, 2020 Anansa / Fire Legacy prehistory is already in MAIN `src/content/people/momo.md` and WIKI `src/data/dossier-snapshots/momo.md`; do not duplicate. Reunion aggregate 25/27 vs 26/27 handoff discrepancy remains unresolved; exact visual binary/source identity holds remain open.
+- Main HQ branch `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: read checkpoint and cumulative `site-candidates.md`. 15/16 headings already have canonical reader owners. Daya's Mugen operating-cycle caricature is already in MAIN Mugen biography and WIKI Mugen Cast narrative. Remaining Gabu Health Mafia candidate is withheld pending exact message IDs/speaker chain; raw HQ ZIP/transcript is not mounted. No derivative summary substituted.
+- Anti-starvation: Club-Only 2021–2026 checkpoint/candidates rechecked; eleven locked A/B findings and RH-001–010 remain delegated; retrieval-locality barrier persists. Backroom checkpoint reviewed as one additional pending/null-baseline branch; separate integrator owns its publication family; cursor remains null.
+- No MAIN/WIKI reader paths changed; no new reader build or deploy triggered by this parity review. Existing latest MAIN Panda production run `48281968165` succeeded; latest WIKI main build `48282266793` succeeded. WIKI preview deployment was cancelled; no preview or production deploy is claimed from that run.
+- No miner branch merged. No consumed SHA advanced: assigned August/Main HQ branches are already at recorded consumed HEAD; Club-Only review remains incomplete; Backroom null-baseline remains overdue.
