@@ -13513,3 +13513,12 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - WIKI reader file re-fetched after write and contains the new entry. Commit-scoped workflow lookup immediately after push returned no runs and no status checks; build/deployment are pending and not claimed successful.
 - MAIN branch census search returned 30 matching miner names (26 `archive-miner/*`, 4 `archive-miner-*`), matching the persisted 30-name census. This pass did not retrieve fresh exact commit tips for all 30 refs; no last_seen_sha values were changed or falsely refreshed.
 - BACKROOM remains unconsumed/null-baseline and review_overdue. This is a single-candidate publication repair, not a full merge-base baseline review or family exhaustion. No miner branch merged; no consumed SHA advanced.
+
+
+## 2026-12-09 — Anayss dossier parity repair (verification pending)
+
+- Folded the March–April 2024 Dragonbreath mobilization (`CLAIM DRAGONBREATH GUYS`; `DB NOW GUYS LETS GO!!!!!!`) into the existing Anayss character overview in `src/data/character-bios-officers-anayss-deep.ts`. This extends the existing “turning uncertainty into a next move” read; it is not a new chronology/event-ledger paragraph.
+- Source handoff: `archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md`; message IDs `1214766421045936148` and `1232514423550115891`. MAIN already contains the same beat in `src/content/people/anayss.md`; WIKI's structured dossier was the missing surface.
+- Reader commit: `da56ab5b356f476769461c9d74090e4e695a7eb7`. Post-write fetch confirms the new text.
+- Astro build `48364004555` and Pages preview workflow `48364004546` were still running at the last check. Build/deployment are pending; no production Pages deployment is claimed.
+- Assigned August/Main HQ comparison remains: 1 Main HQ text candidate blocked (Gabu Health Mafia exact receipt IDs/speaker chain; raw HQ ZIP/transcript inaccessible); August has no currently identified unrepresented text-safe candidate, but remains open on aggregate and media/provenance holds. No consumed SHA advanced.
