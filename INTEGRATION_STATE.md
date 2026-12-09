@@ -13527,3 +13527,12 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Assigned August/Main HQ comparison remains: 1 Main HQ text candidate blocked (Gabu Health Mafia exact receipt IDs/speaker chain; raw HQ ZIP/transcript inaccessible); August has no currently identified unrepresented text-safe candidate, but remains open on aggregate and media/provenance holds. No consumed SHA advanced.
 
 - Verification update: WIKI Astro build `48364004555` completed successfully. Preview build/artifact upload in `48364004546` succeeded, but its Pages deploy job `148518322741` was cancelled; no preview URL or production Pages deployment is claimed. The reader repair remains build-verified, deployment-pending.
+
+
+## 2026-12-09 — August Reunion / Main HQ no-gap audit
+
+- Source branches checked directly: `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`.
+- Cross-checked current WIKI Cast dossiers and structured episode owners against the corresponding MAIN person pages. Snow's Facebook-meme roast, pokeofficer proposal, Wall self-filing loophole and VC/monch sequence; Ren's RAJA POLICE DEPARTMENT dossiers; and Noether's return/Hamcito story are already represented. No reader copy added to avoid duplication.
+- Additional anti-starvation reviews: `archive-miner/club-only-2021-2026-hourly` checkpoint (11 locked A/B findings and RH-001–010 remain delegated); `archive-miner/all-characters-hr-20260828` checkpoint (100/100 HR files exhausted at current archive boundary).
+- No WIKI reader paths changed; no build or production deployment triggered. MAIN reader paths likewise unchanged. MAIN branch census/report commit: `664264a2413f421f454cd8f4030e57941d0b3e5d`.
+- Open dependencies: Gabu Health Mafia lacks exact message IDs/speaker chain; Mugen/Sye Plutonian lacks exact message ID. August Reunion central inventory remains 25/27 while branch checkpoint says 26/27; preserve discrepancy. Accepted A/B remainder for both assigned families remains unknown, not zero. No miner consumed SHA advanced.
