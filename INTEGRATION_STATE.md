@@ -12835,8 +12835,42 @@
     "wikiBuiltOutputVerified": true,
     "verifiedAt": "2026-12-07T05:32:31Z",
     "notes": "No reader files changed. The active Snow narrative already has a person-first JAG treatment with the tea-time, public-record, child-endangerment and Charge 24 beats; the rendered page contains those details and no archive-report phrasing. The similarly named legacy character-biographies-snow.ts was confirmed not to drive the current rendered route and restored to its original blob; active reader owner is character-biographies-run75-000-run354-snow.ts. Pass61 Panda/Eos and Candy are already covered on both surfaces. WIKI build and GitHub Pages preview deployment succeeded; no separate preview=false production workflow is present in the current workflow set. BACKROOM remains open and unconsumed."
+  },
+  {
+    "id": "backroom-roach-taxonomy-wiki-2026-12-09",
+    "finding": "Roach / roachy / roachable vocabulary mutation documented as a WIKI Running Gag; MAIN Gilli biography already carries the person-first synthesis",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Roach / Roachy / Roachable; findings.md Pass 1",
+    "status": "pending_verification",
+    "integratedDate": "2026-12-09",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/gags#roach-taxonomy-2021"
+    ],
+    "files": [
+      "src/data/integrator-gags-backroom-roach.ts"
+    ],
+    "sourceReceiptIds": [
+      "799355381540192266",
+      "874104057244033024",
+      "874106117586812938",
+      "874839397281968138",
+      "874839536767750224",
+      "874839632334954547",
+      "890757214166483025"
+    ],
+    "mainReaderStatus": "already_integrated",
+    "mainReaderPaths": [
+      "src/content/people/gilli.md"
+    ],
+    "mainReaderCommit": "96b2aa07503a5155d38a60a0ab41d1de82ebb846",
+    "wikiReaderCommit": "3c395fbe8f20eb2f171d9c569db9577377cb6014",
+    "wikiBuildRun": 48338429498,
+    "wikiBuildJob": 148425822654,
+    "wikiPreviewRun": 48338429676,
+    "notes": "MAIN Gilli's THE ROACH TAXONOMIST already synthesizes the tactical vocabulary into her person story; WIKI adds a searchable Running Gag entry rather than mirroring the prose. Astro build passed. Preview workflow remains in progress; no production Pages deployment or live route verification claimed. BACKROOM branch consumption remains null because this is a bounded candidate review, not the one-time merge-base baseline."
   }
 ]
+
 
 
 
