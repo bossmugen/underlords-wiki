@@ -13373,3 +13373,13 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Handoff discrepancies preserved: August 25/27 central vs 26/27 branch-note; Main HQ 14/47 vs 15/47. These are not accepted A/B totals. Family-wide accepted A/B remainder remains unknown/not certified/not zero.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read at consumed HEAD; BACKROOM checkpoint re-read at HEAD, but its null-baseline review remains incomplete and status remains review_overdue. No raw archives re-mined.
 - No miner branch merged; no consumed SHA advanced.
+
+
+## Integrator cross-surface note — 2026-12-09 06:29Z
+
+- MAIN production repair: accepted Anayss Vokunteer copy was already present on both surfaces; MAIN build had been blocked by invalid Anayss frontmatter tags. MAIN `src/content/people/anayss.md` was repaired and commit `a2a626f59354e66e6f53229aa7e92cae9c3e930f` passed production run `48243973901`, including exact live-commit marker verification.
+- WIKI reader files were not changed in this pass. The Vokunteer structured dossier remains in `src/data/character-bios-officers-anayss-deep.ts`; prior WIKI workflow `47790740693` succeeded.
+- BACKROOM direct-branch review: Pass60 Gilli visitor pattern is already represented by the current WIKI Gilli Cast/dossier changes; Pass61 Panda/Eos and Candy text-safe material already has current reader owners. No duplicate prose, no unsupported romance or image-provenance claims.
+- BACKROOM remains open/review-overdue; `last_consumed_sha` remains null pending full merge-base intake reconciliation. Exact media, inaccessible 2022–2023 War Room ZIP, and withheld Officers Only material remain blocked.
+- Anti-starvation Club-Only 2021–2026 checkpoint re-read; no new delta or consumed-SHA advance.
+- MAIN branch census: 138 repository branches, 30 miner refs (26 slash-style, 4 hyphen-style); all exact heads matched persistent state. No new, missing, or advanced miner refs.
