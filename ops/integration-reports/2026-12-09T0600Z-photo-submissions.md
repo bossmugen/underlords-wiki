@@ -23,3 +23,11 @@
 - MAIN reader: no paths changed. Photo inventory and branch-state metadata updated; this is not reader-facing publication.
 - WIKI reader: no paths changed. WIKI integration ledger records the no-gap/source-blocked disposition; no build/Pages deployment claimed.
 - No candidates marked integrated by this run. Photo family remains open; no consumed SHA advanced.
+
+
+## Verification follow-up — 2026-12-09T06:04Z
+
+- The MAIN production workflow on pre-repair commit `34ca352d02523fb8792e96a8c8835dd3b805b9f4` failed at `verify:deploy`: `SITE INTEGRATION BLOCKED: august-reunion-old-man-snow-middle-mutations-2026-12-08 is integrated without an integration date`. This was a pre-existing Snow ledger metadata defect, not a Photo reader issue.
+- Repaired `src/data/site-integration-ledger.json` by adding `integratedOn: 2026-12-09` to that already-published Snow entry. Repair commit: `7269850ab3108e1a5f1c0f95152ceb44de2536f8`.
+- MAIN production verification run `48240660660` is in progress; no success or live deployment is claimed yet. Earlier run `48211051718` succeeded before the broken Snow ledger metadata reached the exact-master verifier.
+- WIKI build run `48240607655` completed SUCCESS on metadata-only commit `c06b3531fbf4f68f0e38a6baae477e40a09f3a27`; no Pages deployment or reader-content change is claimed.
