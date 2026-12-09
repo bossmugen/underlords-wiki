@@ -1468,10 +1468,13 @@
     "live_url": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-11-29T17:49:08Z",
     "main_reader_status": "existing_main_reader_verified_no_reader_change",
-    "main_reader_live_commit": "035ecfc893f61f6516d65f4261876e6058ce2aad",
+    "main_reader_live_commit": "64bf015f378ca1fbee5fa0eae171c5882d9fa8f5",
+    "main_reader_previous_live_commit": "035ecfc893f61f6516d65f4261876e6058ce2aad",
+    "main_bio_fold_path": "src/content/people/mugen.md",
+    "main_bio_fold_note": "Expanded the existing Mugen story to fold the Sewer Ten morning into her planner/personally-chaotic contradiction; MAIN production commit 64bf015 was verified live by workflow 48399233842.",
     "main_reader_build_run": 46288969322,
     "main_reader_build_job": 141427969595,
-    "note": "MAIN already carries the public poster pitch and schedule. The WIKI Episode now connects them to the Jan. 14 meeting. The final poster remains unseen; no final-artifact or creator/captor/featured-person claim is made."
+    "note": "MAIN carries the public poster pitch and schedule plus the fuller Mugen person-first account of the Jan. 14 morning. The WIKI Episode connects the scene to the judging window. MAIN exact production commit 64bf015f378ca1fbee5fa0eae171c5882d9fa8f5 passed workflow 48399233842 and the live marker matched. The final poster remains unseen; no final-artifact or creator/captor/featured-person claim is made."
   },
   {
     "id": "backroom-pass49-corpse-inc-main-lore-owner-run223",
