@@ -13541,3 +13541,14 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 ## 2026-12-09 — August Reunion / Main HQ parity review
 
 The assigned August and Main HQ source checkpoints and cumulative candidate handoffs were read directly from their miner branches. Existing text-safe candidate coverage was cross-checked against MAIN person pages and WIKI Cast/dossier owners; no unrepresented safe reader item was identified in the reviewed base handoffs. Gabu Health Mafia remains blocked on exact May 2024 HQ message IDs and full speaker chain; Mugen/Sye Plutonian remains blocked on its exact carrier receipt. Raw HQ ZIP/transcript is inaccessible. August's 25/27 vs 26/27 discrepancy and Main HQ's 14/47 vs 15/47 handoff discrepancy remain unresolved; neither is an accepted A/B candidate total. No reader files changed, no build/deployment was triggered, and no miner consumed SHA advanced. The family remains open; accepted A/B remainder is unknown/not certified/not zero.
+
+
+## 2026-12-09 15:25 PST — BACKROOM STALKER mechanics / Anthos reader-completeness repair
+
+- Direct miner handoff review: `archive-miner/backroom-deals-2026-08-24`, manifest through Pass 61; read checkpoint, manifest, root findings/site-candidates/rabbit-holes, and Pass61 findings/site-candidates. Panda/Eos and Candy are already represented on both surfaces.
+- MAIN biography repair: `src/content/people/anthos.md`, commit `76ee43c612e7001bb5ec12867ec58211a3410617`. Added the STALKER mechanic (secretly photograph a judge), officers' AFK-as-bait discussion, and Mugen's auto-follow/pickup corpse-prop joke to Anthos's existing narrative/claim.
+- WIKI repair: `src/data/character-biographies-anthos.ts`, commit `300f360d35c33add312910e534a01a9f540944f9`; `src/data/dossier-snapshots/anthos.md`, commit `6b51a6270871867d904260012c61c16d96e2eb77`. Structured reference remains distinct from MAIN biography prose.
+- MAIN production workflow `48430404786` was in progress; WIKI build `48430419832` was in progress; WIKI preview `48430419994` pending. No successful deployment claimed at report time.
+- Anti-starvation: Club-Only 2021–2026 checkpoint read directly on its miner branch; eleven locked A/B findings/RH-001–010 and retrieval-locality barrier remain with separate publication owner. No raw archive re-mining.
+- Full branch-name census: 138 repository branches / 30 miner branches (26 slash, 4 hyphen); no new names/missing refs. Exact tip SHAs not refreshed in this pass; preserve prior exact census snapshot rather than inventing new tips.
+- BACKROOM remains null-consumed/review_overdue; baseline incomplete; 6 war room.zip backing unavailable; Officers Only Pass53/55/56 withheld; media holds remain. No miner merged; no consumed SHA advanced.
