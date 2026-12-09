@@ -28,3 +28,10 @@ Re-read `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoin
 - Pass28 Suzi mustard-watermelon tasting remains held; Pass29 Tofu screenshot contents remain held; raw War Room 2022–2023 ZIP remains unavailable; Officers Only material remains withheld.
 - Seven overdue families remain in the project-wide inventory: All Characters HR, BACKROOM, Birthdays/PR/VC, Club-Only 2021–2026, Daycare, Louvre/Athenaeum/Other Games, Whiskey Longitudinal.
 - No miner branch merged. No miner consumed SHA advanced.
+
+
+### Verification update — 2026-12-09 10:43Z
+
+- MAIN Panda biography commit `ad49100f0f6ec32de34bc70c3e88eef78d2edda1` passed production workflow `48281968165`; exact-master job completed successfully, including the live-commit confirmation step.
+- WIKI Panda narrative commit `0fa7f4dd0c6414d2227eb575ab00e4a97402ce45` passed Astro build workflow `48281974499` (Build Underlords Wiki).
+- WIKI state/report follow-up commit triggered current main build `48282088843`; Astro build step completed successfully. Preview deployment `48282088916` was still running at the last check. No WIKI Pages preview or production deployment is claimed.
