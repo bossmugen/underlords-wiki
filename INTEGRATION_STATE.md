@@ -13451,3 +13451,13 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 
 
 - Anti-starvation additional pending branch: directly read `archive-intake/all-characters-hr-comprehensive-20260828/checkpoint.md` on `archive-miner/all-characters-hr-20260828` at HEAD `c3286ce44de49c8bfc9c779da4f09ee353c5d5c3`. Run109 qualifies all 100 canonical non-Mugen quarries as exhausted at the current archive boundary; Eos/Ansun stability reads and Hami/Jas checks did not reveal a new person mechanism. No public bio mutation warranted. This was checkpoint-only triage; `last_consumed_sha` remains null and branch remains review_overdue pending full baseline reconciliation.
+
+
+## 2026-12-09 — August Reunion / Main HQ parity review
+
+- Reviewed assigned August branch `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: root checkpoint, Run 28 overlay/candidate/report, and cumulative site candidates. Momo's Anansa / Fire Legacy prehistory is already in the structured Momo dossier; Snow, Key, MariaMoon and other previously integrated candidates were not duplicated.
+- Reviewed assigned Main HQ branch `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: 15/16 candidate headings already have reader owners. The sole named text candidate still blocked is Gabu Health Mafia; exact message IDs/full speaker chain are unavailable and the raw HQ ZIP/transcript is not mounted.
+- No WIKI reader files changed and no new build/deployment was triggered. Existing structured Cast/dossier material was retained; no duplicate Episode was warranted.
+- August Reunion remains open: aggregate 25/27 vs 26/27 discrepancy and item-specific media/provenance holds remain unresolved. No media credits inferred.
+- MAIN durable run report: `archive-intake/integration-reports/2026-12-09T1236Z-run11-august-main-hq-parity.md` (commit `f4f660c02fa3fb184c36b5b640dd703c31ba652a`).
+- No miner branch merged; no consumed SHA advanced.
