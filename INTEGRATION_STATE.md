@@ -13522,3 +13522,5 @@ The Run47 ledger commit `37ae875dcfea01def77e373479522f19fa662063` completed Bui
 - Reader commit: `da56ab5b356f476769461c9d74090e4e695a7eb7`. Post-write fetch confirms the new text.
 - Astro build `48364004555` and Pages preview workflow `48364004546` were still running at the last check. Build/deployment are pending; no production Pages deployment is claimed.
 - Assigned August/Main HQ comparison remains: 1 Main HQ text candidate blocked (Gabu Health Mafia exact receipt IDs/speaker chain; raw HQ ZIP/transcript inaccessible); August has no currently identified unrepresented text-safe candidate, but remains open on aggregate and media/provenance holds. No consumed SHA advanced.
+
+- Verification update: WIKI Astro build `48364004555` completed successfully. Preview build/artifact upload in `48364004546` succeeded, but its Pages deploy job `148518322741` was cancelled; no preview URL or production Pages deployment is claimed. The reader repair remains build-verified, deployment-pending.
