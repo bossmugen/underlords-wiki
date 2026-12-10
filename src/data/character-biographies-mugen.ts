@@ -147,7 +147,8 @@ export const mugenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         title: "Don't burn the house down, I have a meeting",
         paragraphs: [
           "The reunion produces one of the best collisions between Boss, Mugs and ordinary adult life. Mugen has been helping reanimate a server, finding people, checking on people, making old references boot again, and generally behaving like somebody discovered necromancy in the Discord settings. Then she has to leave for an actual meeting.",
-          "Her instruction to the room is `Don't burn the house down`. She tags Wolf, Gilli and Gabu: `babysit halp`. The replies are not reassuring. Mugen can be central without believing the room ceases to exist when she leaves. She can hand the house sideways. She can go do her real job while everybody else continues whatever regrettable experiment was already underway. Her calendar does not care that a six-year digital séance is in progress."
+          "Her instruction to the room is `Don't burn the house down`. She tags Wolf, Gilli and Gabu: `babysit halp`. The replies are not reassuring. Mugen can be central without believing the room ceases to exist when she leaves. She can hand the house sideways. She can go do her real job while everybody else continues whatever regrettable experiment was already underway. Her calendar does not care that a six-year digital séance is in progress.",
+          "A resurfaced Wall screenshot gives the same easy familiarity a smaller, sharper shape. Oyasumi's line is `Stfu I'm typing`; four visible minutes later Mugs answers `aww true luv`. She does not ask Oya to soften the delivery. She takes the bluntness in the register they already share and answers by making the affection explicit. The original screenshot date and room are unidentified, so this stays a two-line glimpse of their social ease—not a romance claim or a ranking of closeness."
         ]
       },
       {
