@@ -13694,3 +13694,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Exact holds: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; uninspected originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - No reader paths changed on either surface. No safe publication was available: the next text-safe material is already represented, while the remaining items require source objects, media inspection, or provenance/visibility resolution. Do not invent credits or close the aggregate handoffs. Photo consumed SHA remains unchanged.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly on its miner branch; eleven locked A/B findings and RH-001–010 remain delegated with the documented target-room retrieval-locality barrier. No raw archive re-mining or cursor change.
+
+
+## 2026-12-10 06:27 PST — BACKROOM Pass61 parity + Club-Only anti-starvation
+
+- MAIN branch census names re-enumerated: 138 total refs / 30 miner refs (26 slash-style, 4 hyphen-style); no new/missing branch names. Exact tip list retained from the prior 05:58 exact-head census; this pass did not independently refresh all 30 exact commit SHAs.
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24` reviewed directly at known HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`: checkpoint first, then manifest, Pass61 site-candidates/findings/receipts/rabbit-holes and definitive miner instructions. Panda/Eos WALTZ receipt `864701966230880266` and Candy Lobby→WINTER receipt `919512145027301406` are already represented on MAIN and WIKI. No duplicate reader prose.
+- Remaining known blockers: three exact-media holds (Cen NightLife/SCARY; Celeana trigger; Tae roach screenshot), separate Pass36 `IMG_8410.png`, unavailable raw `6 war room.zip` backing (re-upload required), and Officers Only Pass53/55/56 withheld. No safe missing text candidate certified in this slice. Candidate inventory remains open; accepted A/B remainder is not certified/unknown.
+- BACKROOM `last_consumed_sha` remains null; full null-baseline intake-only merge-base reconciliation is incomplete. No reader paths changed, so no reader build/deploy is claimed.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly; eleven locked A/B findings and RH-001–010 unchanged; target-room retrieval-locality barrier persists. Separate publication owner retains this family; no cursor movement.
+- MAIN branch-state metadata commit: `7aa96b45f78b84c3bafaa49e7b86b7c177c6bc0f`. WIKI reader unchanged; this entry records parity/review only.
