@@ -13682,3 +13682,5 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Momo Run-28 prehistory, Yelik, MariaMoon, Key/Woohyuk, Tae search crash, Anayss coffee, Noether/Hami hamcito, Rummy BLING/stink-off, and Kaede return were parity-checked and already represented; no duplicate copy.
 - All-Characters HR checkpoint re-read as anti-starvation work: 100/100 non-Mugen HR quarries marked exhausted at current archive boundary. Checkpoint-only review is not full null-baseline reconciliation; consumed SHA remains null and branch remains overdue.
 - No miner consumed SHA advanced; August family remains open, not exhausted. MAIN census state refreshed in ff2ff3150c15219865b0929c55a7ba10f6df0be4. No miner branches merged.
+
+- Final MAIN verification: production run 48547307107 succeeded for exact commit b2bd7c0b70d9e5539ce65114315a2756510aaaf3; source/dist checks passed and the live production marker matched. MAIN report: archive-intake/integration-reports/2026-12-10T0438PST-run12-aug-mainhq.md. August Reunion family remains open; no WIKI reader build/deploy was needed.
