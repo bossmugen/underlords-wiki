@@ -13644,3 +13644,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 
 - Additional anti-starvation: BACKROOM checkpoint/root candidate handoffs were read directly on `archive-miner/backroom-deals-2026-08-24`. Pass1/2 candidates already have reader owners; War Room 2022–2023 transcript backing bytes remain unavailable and null-baseline intake-only reconciliation is incomplete. BACKROOM stays `review_overdue` / `last_consumed_sha: null`; no cursor advance.
 - Updated MAIN run report commit: `4bce6b734c6750f6008e291625f414ef550d991c`; MAIN branch-state follow-up commit: `e197382caa595d11338b501c84c5a12a7b90def7`.
+
+
+## 2026-12-10 02:27 PST — BACKROOM Pass61 candidate verification
+
+- Full exact-ref census refreshed: 30 miner refs (26 slash-style, 4 hyphen-style); missing tracked refs 0; advanced tips 0.
+- BACKROOM reviewed directly at 9c143a7c146af4fc90de4b258bee1c848a2818a0: manifest, root checkpoint, cumulative site-candidates, and Pass61 checkpoint/findings/receipts/people/site-candidates. Noted stale root checkpoint says Pass12 while manifest and numbered overlays extend through Pass61; root checkpoint is not a valid saturation/consumption signal.
+- Pass61 Panda/Eos WALTZ (`864701966230880266`) already exists in MAIN `src/content/people/panda.md` and WIKI `src/data/character-biographies-panda.ts`; Candy arrival reassurance and WINTER (`919512145027301406`) already exist in MAIN `src/content/people/candy.md` and WIKI `src/data/character-biographies-candy.ts` plus dossier snapshot. These are integrated-existing, not new publication debt. No duplicate reader copy.
+- War Room 2022–2023 remains source-blocked because raw `6 war room.zip` backing bytes are unavailable; re-upload is the reopen trigger. Officers Only material remains withheld. Pass61 attachments remain uninspected; no image interpretation or credits.
+- No reader files changed on either surface; therefore no reader build or production deployment is claimed. BACKROOM remains `review_overdue`, `last_consumed_sha: null`; do not advance until full null-baseline intake-only merge-base review and accepted-candidate inventory reconciliation are complete.
+- MAIN/WIKI are complementary; existing prose is not mirrored. No miner branch merged.
