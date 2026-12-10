@@ -13580,3 +13580,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Build `48472284151` and preview deployment `48472284190` were in progress at report time. Preview is not production; no production deployment claimed.
 - Full miner branch-name census: 30 refs (26 slash, 4 hyphen), no new names; exact heads not refreshed across all refs. BACKROOM remains null-baseline / review_overdue; no consumed SHA advanced. Club-Only 2021–2026 checkpoint rechecked for anti-starvation; eleven locked A/B findings and RH-001–010 remain with separate integrator; retrieval-locality barrier persists.
 - Accepted A/B remainder remains unknown/not certified/not zero. Media/source holds and withheld Officers Only material remain blocked. No miner branch merged.
+
+
+## Verification follow-up — 2026-12-10 04:30Z
+
+- WIKI reader commit `2360725d64ce403469601299d1c29ae6cb83f309` passed Astro build `48472284151` (success). Preview workflow `48472284190` was queued behind subsequent branch activity; no preview completion or production deployment is claimed.
+- WIKI ledger-only descendant `5021ced3bc28715c7fb008349d7ae83a2c8bffd9` build `48472353504` is still in progress and preview `48472353521` is pending. These runs include integration-ledger text only, not a change to the reader paragraph.
+- MAIN latest production workflow remains successful at reader commit `76ee43c612e7001bb5ec12867ec58211a3410617` (run `48430404786`); this run made no MAIN reader edit and did not trigger a new production deployment.
