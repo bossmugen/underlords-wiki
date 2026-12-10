@@ -13552,3 +13552,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly on its miner branch; eleven locked A/B findings/RH-001–010 and retrieval-locality barrier remain with separate publication owner. No raw archive re-mining.
 - Full branch-name census: 138 repository branches / 30 miner branches (26 slash, 4 hyphen); no new names/missing refs. Exact tip SHAs not refreshed in this pass; preserve prior exact census snapshot rather than inventing new tips.
 - BACKROOM remains null-consumed/review_overdue; baseline incomplete; 6 war room.zip backing unavailable; Officers Only Pass53/55/56 withheld; media holds remain. No miner merged; no consumed SHA advanced.
+
+
+## 2026-12-09 16:27 PST — BACKROOM / Club-Only continuation and Anthos verification
+
+- Repeated the full branch-name census: 30 miner refs (26 slash-style, 4 hyphen-style); slash pagination exhausted and no new branch names. Exact tip SHAs were not refreshed in this continuation; previous exact census snapshot retained.
+- BACKROOM Pass61 findings/site-candidates and root checkpoint read directly on miner branch. Panda/Eos WALTZ and Candy are already integrated; Anthos STALKER mechanics repair is already present. No duplicate WIKI Cast prose added. BACKROOM remains null-consumed/review_overdue pending full merge-base intake reconciliation.
+- Anti-starvation Club-Only 2021–2026 checkpoint and cumulative site-candidates reread; eleven locked A/B findings/RH-001–010 remain delegated and target-room locality barrier persists. No raw archive re-mining or cursor advance.
+- MAIN Anthos reader commit `76ee43c612e7001bb5ec12867ec58211a3410617` passed exact-master production workflow `48430404786`, including live-commit confirmation.
+- WIKI Anthos reader commit `6b51a6270871867d904260012c61c16d96e2eb77` passed Astro build `48430419832`. Preview run `48430419994` was cancelled at deploy; cancelled deploy job was rerun as `148788437023` and remained in progress at report time. No preview/production deployment claim yet.
+- No reader paths changed in this continuation; no miner branch merged; no consumed SHA advanced.
