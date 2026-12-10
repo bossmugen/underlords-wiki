@@ -13207,5 +13207,30 @@
     "mainReaderPaths": [],
     "wikiReaderPaths": [],
     "notes": "28 named candidate files / 34 headings remain dispositioned (16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero. Exact holds: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event-channel audience/visibility; unsupported MADE BY/CAPTURED BY/FEATURING credits. No reader change or deployment claimed; no miner consumed SHA advanced."
+  },
+  {
+    "id": "backroom-pass59-61-cross-surface-review-2026-12-10-1527",
+    "finding": "BACKROOM Pass59 Kahoot, Pass60 Moments Submission Side Door, and Pass61 Panda/Eos WALTZ plus Candy WINTER already have their appropriate WIKI Episode/Cast/dossier owners. No new WIKI reader gap was found in the reviewed slice.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/{checkpoint.md,manifest.md,site-candidates-pass-59.md,site-candidates-pass-60.md,site-candidates-pass-61.md,findings-pass-61.md,people-index-pass-61.md}",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-10",
+    "clearance": "PUBLIC",
+    "files": [],
+    "receiptIds": [
+      "850534904475418655",
+      "851168710680379422",
+      "864921845160214528",
+      "865313236172537866",
+      "873628678809088010",
+      "873686056938123284",
+      "873686072561926144",
+      "873686142720024686",
+      "887271925544546344",
+      "879237597300408341",
+      "895299124923080754",
+      "864701966230880266",
+      "919512145027301406"
+    ],
+    "notes": "Pass59's series is already the structured Episode ul-kahoot-2021-three-rounds; MAIN owns the History chronology and the canonical Nelph person page. Pass60's visitor-side-door episode/Cast/dossier and Pass61 Panda/Eos and Candy Cast/dossier are already present. No duplicate prose. Attachments remain uninspected. Separate Photo Submissions pending_publication inventory is owned by another integrator and was not reassigned. BACKROOM remains review_overdue with last_consumed_sha null; 57/60 file-level handoffs are dispositioned, 3 exact-media holds remain, plus separate Pass36 IMG_8410, inaccessible War Room 2022–2023 raw ZIP backing, and withheld Officers Only material. Accepted A/B remainder remains unknown/not certified/not zero. No WIKI reader files changed; no build or Pages deployment triggered."
   }
 ]
