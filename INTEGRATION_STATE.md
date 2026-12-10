@@ -13756,3 +13756,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN report: `archive-intake/integration-reports/2026-12-10T1337PST-run11-aug-mainhq.md`. No miner branch merged; no miner consumed SHA advanced.
 
 - Verification follow-up: MAIN workflow [48653765217](https://github.com/bossmugen/underlords/actions/runs/48653765217) succeeded for exact commit `6ca7123400479af3736ddc2766caf36bbbb28482`; the workflow's combined build/deploy/live-commit confirmation step and final job both concluded success. MAIN candidate is now `integrated_verified`. WIKI remains intentionally unchanged; no WIKI reader build/deploy.
+
+
+## 2026-12-10 14:31 PST — BACKROOM parity + MAIN verification follow-up
+
+- Fresh branch-name census found 30 miner refs (26 slash-style / 4 hyphen-style), all already represented in MAIN branch state. Exact tip SHAs were not refreshed in this pass; prior 12:34 PST exact-head snapshot retained.
+- BACKROOM Pass 61 Panda/Eos WALTZ and Candy WINTER candidates are already covered on both surfaces. Pass 60 Ephxs, Reiinnaa and BobaReii cards are present on MAIN. Mugen Phantom/Sewer Ten/Vokunteer and Snow JAG person-story material are also already present on MAIN; no duplicate copy.
+- Two previously pending MAIN Snow biography deployments now verified: commits `4383c60b5050e64f86eb573c9a1399fcc3f75fb0` / workflow `48570521454`, and `6bb023c022e4e798c6af55d35d061e274114b4bb` / workflow `48583258545`. Both exact-master deploy/live-commit confirmation steps succeeded.
+- No WIKI reader change or build/deploy. No BACKROOM consumed-SHA advance: null-baseline intake-only merge-base reconciliation remains incomplete; family remains open, not exhausted. War Room raw ZIP, uninspected Photoshoot media and Officers Only withheld material remain blocked.
