@@ -13722,3 +13722,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Source holds unchanged: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; uninspected originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits. No safe reader publication was available; no reader path changed and no Photo consumed SHA advanced. Family remains open/review_overdue, not exhausted.
 - MAIN's previously pending Snow biography publication commit `4383c60b5050e64f86eb573c9a1399fcc3f75fb0` now has successful exact-commit Cloudflare workflow `48570521454` (job conclusion: success). This resolves the workflow verification state; no independent live-page fetch was available, so no separate live HTML inspection is claimed.
 - No WIKI reader path changed; no WIKI build/deploy was triggered. No miner branch merged.
+
+
+## 2026-12-10 — August Reunion + Main HQ cross-surface disposition
+
+- MAIN received a narrowly scoped person-first Snow biography addition in `src/content/people/snow.md` (commit `6bb023c022e4e798c6af55d35d061e274114b4bb`): Ansun's August 2020 Facebook-meme-aesthetic roast and Snow's `FINE`, folded into the existing Old Man Snow arc. Receipts: `748575587022536726`, `748575666202476615`, `748575770275741727`.
+- WIKI intentionally unchanged: existing Snow Cast dossier owns the broader age/Wall arc; this brief prehistory is best retained in MAIN's biography and does not justify a new Episode. No WIKI build/deploy claimed.
+- MAIN commit workflow lookup returned no run and live page verification was inaccessible; MAIN candidate remains pending_verification. No deployment claim. No miner consumed SHA advanced; both assigned families remain open.
