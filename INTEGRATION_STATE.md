@@ -13704,3 +13704,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - BACKROOM `last_consumed_sha` remains null; full null-baseline intake-only merge-base reconciliation is incomplete. No reader paths changed, so no reader build/deploy is claimed.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly; eleven locked A/B findings and RH-001–010 unchanged; target-room retrieval-locality barrier persists. Separate publication owner retains this family; no cursor movement.
 - MAIN branch-state metadata commit: `7aa96b45f78b84c3bafaa49e7b86b7c177c6bc0f`. WIKI reader unchanged; this entry records parity/review only.
+
+
+## 2026-12-10 — August Reunion + Main HQ cross-surface parity (Automation turn 11)
+
+- MAIN Snow self-shaming / Wall self-filing behavior was missing from the current MAIN person page and has been folded into `src/content/people/snow.md` as one continuous behavior pattern. Source: Main HQ `site-candidates.md#Snow — the self-shaming loophole`; receipts `771866252250578945`, `814343511250829352`, `890297461095141456`, `890297467734724608`, `890297649884966923`.
+- WIKI `src/data/character-biographies-snow.ts` already contains this same arc in its Cast narrative; no WIKI reader edit was warranted and no prose was mirrored.
+- MAIN reader commit: `4383c60b5050e64f86eb573c9a1399fcc3f75fb0`. No commit-associated workflow run was returned and the Cloudflare live page could not be fetched by the available verifier. MAIN publication remains pending_verification; no deployment claim.
+- August base and Run-28 candidate checks found no new duplicate-worthy reader gap in the checked items. Main HQ Anayss coffee and Rummy BL/stink-off treatments are already on MAIN; Gabu Health Mafia remains receipt/speaker-chain blocked and Mugen/Sye Plutonian remains exact-message-ID blocked.
+- No WIKI reader files changed; no WIKI build/deployment was triggered. Both assigned families remain open; no miner consumed SHA advanced. Full report is in MAIN at `archive-intake/integration-reports/2026-12-10T0638PST-run11-aug-mainhq.md`.
