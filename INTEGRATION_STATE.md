@@ -13672,3 +13672,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Current classified inventory remains 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder unknown/not certified/not zero. Holds: winner→poster 795646309440815114; reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported media credits.
 - Club-Only 2021–2026 checkpoint rechecked for anti-starvation; eleven A/B findings and RH-001–010 remain delegated, retrieval-locality barrier persists. BACKROOM remains null-baseline/review_overdue; full intake-only reconciliation incomplete.
 - No reader paths changed; no reader build/deployment claimed. No miner branch merged; no consumed SHA advanced. Photo family remains open, not exhausted.
+
+## 2026-12-10 04:38 PST — August Reunion + Main HQ assigned-family review
+
+- MAIN full branch census: 138 refs / 30 miner refs (26 slash, 4 hyphen); all tracked heads exact, no newly discovered or advanced branches.
+- Directly reviewed August Reunion checkpoint, Run-28 overlay, cumulative site-candidates and Run-28 candidate/receipt handoffs; Main HQ checkpoint, cumulative site-candidate index and 2026-10-30 candidate delta.
+- MAIN Snow biography received one person-level PETTY CRIMES callback: Zoshaa's 2020-11-04 'Throwback to snows emo, raining nude bush hours', with Illien/Gilli laughter. Source receipt 773641063256424498 plus replies 773641924220813332 / 773641947466039316. MAIN commit b2bd7c0b70d9e5539ce65114315a2756510aaaf3; production workflow 48547307107 was still running at report time.
+- No WIKI reader edit: current Snow Cast narrative already covers the Old Man progression and self-filing loophole; this callback is a small biography-side detail, not a distinct Episode. WIKI build/deploy not run.
+- Momo Run-28 prehistory, Yelik, MariaMoon, Key/Woohyuk, Tae search crash, Anayss coffee, Noether/Hami hamcito, Rummy BLING/stink-off, and Kaede return were parity-checked and already represented; no duplicate copy.
+- All-Characters HR checkpoint re-read as anti-starvation work: 100/100 non-Mugen HR quarries marked exhausted at current archive boundary. Checkpoint-only review is not full null-baseline reconciliation; consumed SHA remains null and branch remains overdue.
+- No miner consumed SHA advanced; August family remains open, not exhausted. MAIN census state refreshed in ff2ff3150c15219865b0929c55a7ba10f6df0be4. No miner branches merged.
