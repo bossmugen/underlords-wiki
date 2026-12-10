@@ -13562,3 +13562,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN Anthos reader commit `76ee43c612e7001bb5ec12867ec58211a3410617` passed exact-master production workflow `48430404786`, including live-commit confirmation.
 - WIKI Anthos reader commit `6b51a6270871867d904260012c61c16d96e2eb77` passed Astro build `48430419832`. Preview run `48430419994` was cancelled at deploy; cancelled deploy job was rerun as `148788437023` and remained in progress at report time. No preview/production deployment claim yet.
 - No reader paths changed in this continuation; no miner branch merged; no consumed SHA advanced.
+
+## 2026-12-09 19:28 PST — BACKROOM parity / anti-starvation continuation
+
+- Full miner branch-name census remains 30 refs (26 slash-style, 4 hyphen-style); no new branch names were returned. Exact tip SHAs were not refreshed; no cursor changes were inferred from branch names alone.
+- BACKROOM root checkpoint, root site-candidates, and root findings were read directly from `archive-miner/backroom-deals-2026-08-24`. The latest text-safe named candidates checked here are already represented on MAIN/WIKI: Panda/Eos WALTZ, Candy WINTER, Anthos STALKER mechanics, Anayss Battle Dress Code, and Vokunteer. No duplicate prose or reader edit.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative site-candidates read directly from `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain delegated; target-room retrieval locality remains the blocker. No raw archive re-mining.
+- Publication debt: no safe unrepresented reader item was identified in this reviewed BACKROOM slice. Remaining dependencies are the full null-baseline intake-only merge-base reconciliation, per-candidate waiting/integrated/blocked inventory, inaccessible `6 war room.zip` backing bytes for War Room 2022–2023, exact-media holds, and withheld Officers Only material. Accepted A/B remainder remains unknown/not certified/not zero; 57/60 is not an exhaustion count.
+- MAIN integration report: `archive-intake/integration-reports/2026-12-09T1928Z-run11-backroom-status.md`, commit `b27b0e293647e0da315e1c76ad65b24826bbbe54`.
+- No MAIN or WIKI reader files changed; no reader build/deployment is claimed. BACKROOM remains `last_consumed_sha: null`, `review_overdue`; no miner branch merged and no consumed SHA advanced.
