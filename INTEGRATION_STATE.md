@@ -13571,3 +13571,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Publication debt: no safe unrepresented reader item was identified in this reviewed BACKROOM slice. Remaining dependencies are the full null-baseline intake-only merge-base reconciliation, per-candidate waiting/integrated/blocked inventory, inaccessible `6 war room.zip` backing bytes for War Room 2022–2023, exact-media holds, and withheld Officers Only material. Accepted A/B remainder remains unknown/not certified/not zero; 57/60 is not an exhaustion count.
 - MAIN integration report: `archive-intake/integration-reports/2026-12-09T1928Z-run11-backroom-status.md`, commit `b27b0e293647e0da315e1c76ad65b24826bbbe54`.
 - No MAIN or WIKI reader files changed; no reader build/deployment is claimed. BACKROOM remains `last_consumed_sha: null`, `review_overdue`; no miner branch merged and no consumed SHA advanced.
+
+
+## 2026-12-10 04:28Z — BACKROOM Sewer Ten cross-surface repair
+
+- Read the BACKROOM root checkpoint and cumulative site-candidates directly on `archive-miner/backroom-deals-2026-08-24`. Candidate `The Sewer Ten Morning`; receipts `799298612009369620`, `799298708260519976`, `799299656525938708`, `799299686207848509`, `799299808409288745`, `799302512766746625`, `799305288981151744`, `799305510452461588`, `799305737062187029`, `799306348461293589`, `799306447850045502`, `799306744500584518`.
+- MAIN already carries the full scene in `src/content/people/mugen.md`; no duplicate. WIKI had no Sewer Ten / Alabamour text in the current Mugen narrative or dossier. Folded the scene into existing section `The Boss is probably asleep right now` in `src/data/character-biographies-mugen.ts`, commit `2360725d64ce403469601299d1c29ae6cb83f309`; post-write fetch verified exact phrase.
+- Build `48472284151` and preview deployment `48472284190` were in progress at report time. Preview is not production; no production deployment claimed.
+- Full miner branch-name census: 30 refs (26 slash, 4 hyphen), no new names; exact heads not refreshed across all refs. BACKROOM remains null-baseline / review_overdue; no consumed SHA advanced. Club-Only 2021–2026 checkpoint rechecked for anti-starvation; eleven locked A/B findings and RH-001–010 remain with separate integrator; retrieval-locality barrier persists.
+- Accepted A/B remainder remains unknown/not certified/not zero. Media/source holds and withheld Officers Only material remain blocked. No miner branch merged.
