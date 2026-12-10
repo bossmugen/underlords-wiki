@@ -13663,3 +13663,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI commit: `a2c71e2627db8d77461aa6b95c3b3197e97e58f4`. Astro build run `48526673979` succeeded. GitHub Pages deployment run `48526674135` succeeded; build and deploy jobs `149083116874` / `149083433868` succeeded; deployed commit is the exact WIKI commit above.
 - Provenance boundary: Mugen POSTED the 2026 resurfacing. Original screenshot date, original channel and CAPTURED BY remain unresolved. No romance or closeness-ranking claim.
 - Reunion inventory remains open; this one integration does not consume the full candidate family.
+
+
+## 2026-12-10 03:59 PST — Photo Submissions assigned-family parity
+
+- Full MAIN branch census refreshed: 138 refs / 30 miner refs (26 slash, 4 hyphen); all exact tips match tracked entries, no missing/new/advanced refs.
+- Photo Submissions checkpoint, hourly checkpoint, cumulative hourly site-candidates, integration-state and 2026-08-27 handoff reviewed directly on the miner branch at d45d441feca0110e9495f49b13df9666982bb45c. Grimlee's four-round WALTZ/DUSK TIL DAWN/POPSTAR/WINTER read is already present as a person-first MAIN biography (`src/content/people/grimlee.md`) and distinct WIKI Cast narrative (`src/data/character-biographies-grimlee.ts`). No duplicate prose.
+- Current classified inventory remains 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder unknown/not certified/not zero. Holds: winner→poster 795646309440815114; reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported media credits.
+- Club-Only 2021–2026 checkpoint rechecked for anti-starvation; eleven A/B findings and RH-001–010 remain delegated, retrieval-locality barrier persists. BACKROOM remains null-baseline/review_overdue; full intake-only reconciliation incomplete.
+- No reader paths changed; no reader build/deployment claimed. No miner branch merged; no consumed SHA advanced. Photo family remains open, not exhausted.
