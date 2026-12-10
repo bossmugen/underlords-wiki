@@ -13729,3 +13729,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN received a narrowly scoped person-first Snow biography addition in `src/content/people/snow.md` (commit `6bb023c022e4e798c6af55d35d061e274114b4bb`): Ansun's August 2020 Facebook-meme-aesthetic roast and Snow's `FINE`, folded into the existing Old Man Snow arc. Receipts: `748575587022536726`, `748575666202476615`, `748575770275741727`.
 - WIKI intentionally unchanged: existing Snow Cast dossier owns the broader age/Wall arc; this brief prehistory is best retained in MAIN's biography and does not justify a new Episode. No WIKI build/deploy claimed.
 - MAIN commit workflow lookup returned no run and live page verification was inaccessible; MAIN candidate remains pending_verification. No deployment claim. No miner consumed SHA advanced; both assigned families remain open.
+
+
+## 2026-12-10 10:31 PST — BACKROOM Pass 58/60/61 parity check
+
+- Compared the assigned BACKROOM slice against WIKI's structured Cast/Episode surface. No new WIKI reader change was justified: Panda/Eos WALTZ and Candy WINTER treatments are already present; Ephxs, Reiinnaa, and BobaReii remain MAIN person-page owners; Pass 58's Akariel↔Zyrcant join is blocked by hard user-confirmed identity canon and must not be imported into WIKI.
+- Source holds remain: Photoshoot media uninspected; War Room 2022–2023 raw `6 war room.zip` backing unavailable; Officers Only material withheld. No provenance fields inferred.
+- WIKI `main` reader paths unchanged; no WIKI build or production deployment triggered. MAIN's audit report: `archive-intake/integration-reports/2026-12-10T1031PST-run11-backroom-parity.md`.
+- No BACKROOM consumed-SHA advance: full null-baseline intake-only merge-base reconciliation remains incomplete. No miner branch merged.
