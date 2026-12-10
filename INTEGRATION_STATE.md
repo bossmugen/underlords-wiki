@@ -13764,3 +13764,8 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - BACKROOM Pass 61 Panda/Eos WALTZ and Candy WINTER candidates are already covered on both surfaces. Pass 60 Ephxs, Reiinnaa and BobaReii cards are present on MAIN. Mugen Phantom/Sewer Ten/Vokunteer and Snow JAG person-story material are also already present on MAIN; no duplicate copy.
 - Two previously pending MAIN Snow biography deployments now verified: commits `4383c60b5050e64f86eb573c9a1399fcc3f75fb0` / workflow `48570521454`, and `6bb023c022e4e798c6af55d35d061e274114b4bb` / workflow `48583258545`. Both exact-master deploy/live-commit confirmation steps succeeded.
 - No WIKI reader change or build/deploy. No BACKROOM consumed-SHA advance: null-baseline intake-only merge-base reconciliation remains incomplete; family remains open, not exhausted. War Room raw ZIP, uninspected Photoshoot media and Officers Only withheld material remain blocked.
+
+
+## 2026-12-10 14:31 PST — Club-Only anti-starvation continuation
+
+- Re-read the Club-Only 2021–2026 controlling checkpoint directly on its miner branch. Eleven A/B findings and RH-001–010 remain locked; later target-room retrieval locality still blocks fresh verification. No raw archive re-mining, no reader edit, no cursor movement. This family remains delegated to its separate publication owner.
