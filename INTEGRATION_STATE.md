@@ -13746,3 +13746,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - BACKROOM Pass61 comparison found Panda/Eos WALTZ receipt `864701966230880266` and Candy Lobby/WINTER receipt `919512145027301406` already represented in their distinct MAIN biographies and WIKI Cast narratives. No duplicate copy.
 - No BACKROOM reader change in this pass. Null-baseline intake-only merge-base reconciliation remains incomplete; BACKROOM is still review_overdue and last_consumed_sha remains null. War Room raw ZIP and uninspected media remain source-held; Officers Only material remains withheld.
 - MAIN report: `archive-intake/integration-reports/2026-12-10T1234PST-run11-backroom-verification.md`. No miner branch merged and no consumed SHA advanced.
+
+
+## 2026-12-10 13:37 PST — August Reunion + Main HQ parity
+
+- MAIN's Eos biography now names the August 2026 reunion callback to the 2021 corpse-language scene: WolfPhenix's `de corpses are aliiive` and Rummy's `Reanimate the whole server fr`. MAIN commit `6ca7123400479af3736ddc2766caf36bbbb28482`; its exact push workflow had not appeared at first lookup, so publication remains pending verification.
+- WIKI intentionally unchanged: this is a small person-biography connective beat, not a new Episode. No duplicate Cast prose, build, or deployment.
+- The existing WIKI Momo biography already contains Anansa / Fire Legacy prehistory; no duplicate. Snow's self-shaming and Fountain-of-Youth material are also already present in the WIKI Snow Cast narrative.
+- MAIN report: `archive-intake/integration-reports/2026-12-10T1337PST-run11-aug-mainhq.md`. No miner branch merged; no miner consumed SHA advanced.
