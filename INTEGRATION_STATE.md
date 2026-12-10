@@ -13641,3 +13641,6 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Holds remain: winner/poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547016950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy identity/context `907472763281887304`; event visibility and unsupported media credits.
 - Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative candidates read directly at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain delegated; no raw re-mining or cursor movement.
 - MAIN report: `archive-intake/integration-reports/2026-12-10T0155PST-run11-photo-submissions.md`; MAIN report commit `8426dfd85677d812fcf9e55cec732068c4c8a584`.
+
+- Additional anti-starvation: BACKROOM checkpoint/root candidate handoffs were read directly on `archive-miner/backroom-deals-2026-08-24`. Pass1/2 candidates already have reader owners; War Room 2022–2023 transcript backing bytes remain unavailable and null-baseline intake-only reconciliation is incomplete. BACKROOM stays `review_overdue` / `last_consumed_sha: null`; no cursor advance.
+- Updated MAIN run report commit: `4bce6b734c6750f6008e291625f414ef550d991c`; MAIN branch-state follow-up commit: `e197382caa595d11338b501c84c5a12a7b90def7`.
