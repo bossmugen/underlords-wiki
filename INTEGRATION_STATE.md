@@ -13654,3 +13654,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - War Room 2022–2023 remains source-blocked because raw `6 war room.zip` backing bytes are unavailable; re-upload is the reopen trigger. Officers Only material remains withheld. Pass61 attachments remain uninspected; no image interpretation or credits.
 - No reader files changed on either surface; therefore no reader build or production deployment is claimed. BACKROOM remains `review_overdue`, `last_consumed_sha: null`; do not advance until full null-baseline intake-only merge-base review and accepted-candidate inventory reconciliation are complete.
 - MAIN/WIKI are complementary; existing prose is not mirrored. No miner branch merged.
+
+## 2026-12-10 — August Reunion: Oyasumi / Mugen relationship beat
+
+- Source: `archive-miner/aug-2026-living-ensemble-hourly` → `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run14-site-candidates.md#Oyasumi`; receipt R14-01, current Wall resurfacing message `1536968281473294357`.
+- Integrated into WIKI Cast narrative: `src/data/character-biographies-mugen.ts`. The paragraph records Oyasumi's `Stfu I'm typing` and Mugs's `aww true luv` four visible minutes later as a relationship-specific example of Mugen translating bluntness into affection.
+- MAIN comparison: `src/content/people/mugen.md` already contains its own character-story treatment; no MAIN change or duplicate prose.
+- WIKI commit: `a2c71e2627db8d77461aa6b95c3b3197e97e58f4`. Astro build run `48526673979` succeeded. GitHub Pages deployment run `48526674135` succeeded; build and deploy jobs `149083116874` / `149083433868` succeeded; deployed commit is the exact WIKI commit above.
+- Provenance boundary: Mugen POSTED the 2026 resurfacing. Original screenshot date, original channel and CAPTURED BY remain unresolved. No romance or closeness-ranking claim.
+- Reunion inventory remains open; this one integration does not consume the full candidate family.
