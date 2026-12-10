@@ -13754,3 +13754,5 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI intentionally unchanged: this is a small person-biography connective beat, not a new Episode. No duplicate Cast prose, build, or deployment.
 - The existing WIKI Momo biography already contains Anansa / Fire Legacy prehistory; no duplicate. Snow's self-shaming and Fountain-of-Youth material are also already present in the WIKI Snow Cast narrative.
 - MAIN report: `archive-intake/integration-reports/2026-12-10T1337PST-run11-aug-mainhq.md`. No miner branch merged; no miner consumed SHA advanced.
+
+- Verification follow-up: MAIN workflow [48653765217](https://github.com/bossmugen/underlords/actions/runs/48653765217) succeeded for exact commit `6ca7123400479af3736ddc2766caf36bbbb28482`; the workflow's combined build/deploy/live-commit confirmation step and final job both concluded success. MAIN candidate is now `integrated_verified`. WIKI remains intentionally unchanged; no WIKI reader build/deploy.
