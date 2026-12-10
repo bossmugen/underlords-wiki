@@ -13737,3 +13737,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Source holds remain: Photoshoot media uninspected; War Room 2022–2023 raw `6 war room.zip` backing unavailable; Officers Only material withheld. No provenance fields inferred.
 - WIKI `main` reader paths unchanged; no WIKI build or production deployment triggered. MAIN's audit report: `archive-intake/integration-reports/2026-12-10T1031PST-run11-backroom-parity.md`.
 - No BACKROOM consumed-SHA advance: full null-baseline intake-only merge-base reconciliation remains incomplete. No miner branch merged.
+
+
+## 2026-12-10 12:34 PST — BACKROOM parity + MAIN verification repair
+
+- MAIN's Pass56 Yassr / Club Clash person-biography candidate (receipt `1306293049982455870`, reader `src/content/people/yassr.md`, final commit `651b206d152945c7a5bf8aa6deb06a8b9386d7ee`) is now verified: Cloudflare workflow [47987436528](https://github.com/bossmugen/underlords/actions/runs/47987436528) and its exact-live-commit confirmation step succeeded. This closes the earlier pending_verification item.
+- Yassr is intentionally MAIN-only: a small operational handoff in a person biography, not a standalone structured WIKI Episode. No WIKI reader path changed or build/deploy triggered.
+- BACKROOM Pass61 comparison found Panda/Eos WALTZ receipt `864701966230880266` and Candy Lobby/WINTER receipt `919512145027301406` already represented in their distinct MAIN biographies and WIKI Cast narratives. No duplicate copy.
+- No BACKROOM reader change in this pass. Null-baseline intake-only merge-base reconciliation remains incomplete; BACKROOM is still review_overdue and last_consumed_sha remains null. War Room raw ZIP and uninspected media remain source-held; Officers Only material remains withheld.
+- MAIN report: `archive-intake/integration-reports/2026-12-10T1234PST-run11-backroom-verification.md`. No miner branch merged and no consumed SHA advanced.
