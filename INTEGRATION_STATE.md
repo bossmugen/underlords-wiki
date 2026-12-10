@@ -13630,3 +13630,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN/WIKI are complementary: MAIN already carries person-first Mugen/Ansun/Anayss/Snow material and lore pages; WIKI carries its own Cast/Episode treatments, including the Sewer Ten Cast fold and Phantom Cast repair. No identical prose was copied.
 - BACKROOM remains `last_consumed_sha: null`, `review_overdue`: complete intake-only merge-base reconciliation is not done. No miner branch merged. No reader build/deployment is claimed because there were no reader edits.
 - Anti-starvation checkpoint: Club-Only 2021–2026 remains at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain delegated with target-room retrieval-locality barrier. No raw archive re-mining or cursor change.
+
+
+## 2026-12-10 01:55 PST — Automation turn 11 Photo Submissions review
+
+- Assigned Photo miner branch `archive-miner-photo-submissions-2021` reviewed directly at `d45d441feca0110e9495f49b13df9666982bb45c`; checkpoint, both cumulative candidate handoffs, manifest, integration-state, open questions, 2026-08-27 handoff, and people addendum read. No miner delta.
+- 30 miner branch names enumerated (26 slash-style, 4 hyphen-style); all 30 names have tracked entries. Branch-name search does not return exact tip SHAs, so no `last_seen_sha` values were refreshed in this run.
+- Photo inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented text-safe A/B; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. LEXI, Laila, Miihi, and HamitteY treatments were spot-checked against MAIN/WIKI owners; no duplicate prose or new Episode.
+- No reader paths changed on WIKI. No WIKI build or production deploy was triggered. This ledger entry is not a reader publication.
+- Holds remain: winner/poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547016950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy identity/context `907472763281887304`; event visibility and unsupported media credits.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative candidates read directly at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain delegated; no raw re-mining or cursor movement.
+- MAIN report: `archive-intake/integration-reports/2026-12-10T0155PST-run11-photo-submissions.md`; MAIN report commit `8426dfd85677d812fcf9e55cec732068c4c8a584`.
