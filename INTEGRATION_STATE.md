@@ -14127,3 +14127,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN reader commit `1109ba0c75efb01b383e96604231d66cd56b9e60`; production workflow `48837369700` remained in progress at ledger write. WIKI reader commit `05a1b28c2f04adc131f69e9be9b3ecfc4f9a147f`; build `48837375285` succeeded for the prior reader commit `9b91068d21546474a488b46e65bc431e7db32ab5`, not the corrected current commit; preview run `48837375373` remained in progress. Keep candidate pending verification.
 - Additional anti-starvation review: All Characters HR checkpoint Run109 re-read; 100/100 exhaustion close, no reader mutation; preserve 100-vs-90 manifest discrepancy. Null-baseline recovery remains incomplete.
 - BACKROOM remains 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero; `last_consumed_sha` remains null.
+
+
+## 2026-12-11 09:36 PST — August Reunion + Main HQ parity / anti-starvation review
+
+- Read August root checkpoint, Run 28 overlay, and cumulative site-candidates directly on `archive-miner/aug-2026-living-ensemble-hourly` @ `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; read Main HQ checkpoint and cumulative site-candidates directly on `archive-miner/main-hq-hourly` @ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`.
+- All six August base candidates (Snow, MariaMoon/_seishi_, Key/Woohyuk, Throwback Shames, Ren breaststroke, Tae search crash) and Run 28 Momo prehistory already have MAIN/WIKI reader owners. No duplicate WIKI dossier or Episode was added.
+- Main HQ remains 15/16 base candidate headings represented; Gabu Health Mafia is blocked on exact IDs/speaker chain and inaccessible raw HQ transcript; Mugen/Sye Plutonian exact receipt remains held. Officers-only material and uninspected media remain withheld.
+- Anti-starvation: Club-Only 2021–2026 checkpoint reviewed first (11 locked A/B findings, RH-001–010 delegated; target-room retrieval-locality barrier unchanged); Photo Submissions checkpoint reviewed first (quarry exhausted at current boundary; existing missing-parent/media/result-source triggers remain with its owner).
+- Full miner-name census: 30 refs (26 slash / 4 hyphen), all 30 represented. Latest exact SHA census is 09:31 PST (30/30 matched); this invocation's prefix search returned names only, so no SHAs were guessed. No miner consumed SHA advanced.
+- No WIKI reader paths changed. The WIKI Snow Wall-to-Whiskey dossier item remains pending production verification: commit `153b8ec6272929c4b61d5f40e974e82664e2bceb` has successful build/preview only; no production Pages marker was found. Current WIKI workflows are preview, not production.
+- August remains 25/27 central handoffs vs 26/27 branch note; Main HQ 14/47 remaining. Accepted A/B remainder unknown/not certified/not zero. Report: `https://github.com/bossmugen/underlords/blob/master/archive-intake/integration-reports/2026-12-11T0936PST-run11-august-main-hq-parity.md`.
