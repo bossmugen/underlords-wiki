@@ -387,9 +387,11 @@ Mugen gave the officers’ room a mock border in three 2022 Wall captions: **`Wh
 
 On September 22, 2020, Snow used Saber to create a repeating Saturday event titled **`Spank Mugs Booty`**. The bot gave it the event ID **`m1k2w9`**. The same event ID later appears in inherited bot/control state maintained by Sye and Gabu, and the title was still turning up in staff-facing bot announcements in 2025.
 
-The gag acquired an administrative life of its own: Snow made the bit, later officers kept the calendar object alive, and Saber continued announcing it as if this were a perfectly ordinary club obligation. The record establishes persistence of the scheduled object and its title, not that it executed every Saturday or that the joke mapped to a particular in-game activity.
+Saber's cursed title was not a separate mystery event. On October 17 and October 24, 2020, Saber announced **`Spank Mugs Booty`** while Sota's staff call in the same time window said **Defend Boss**; the October 24 pair landed 0.705 seconds apart. The mapping is Defend Boss. Snow kept correcting the event's date and start time while leaving its title untouched. A June 2021 announcement pair supplies a later callback to the same Saturday block.
 
-*Receipts:* `757993679255240704`, `757993679792111766`, `772903199639601152`, `837109365457682432`, `952194192162033685`, `1064690346036035695`, `1355719467455479971`.
+The joke therefore had two lives at once: a real Dragon Raja activity and a bot title that made the staff announcement sound like a disciplinary order against the Boss. The recovered schedule and later inherited state do not prove that it executed every single Saturday.
+
+*Receipts:* creation and stable object `757993679255240704`, `757993679792111766`; direct Defend Boss mapping `767200325483626496`, `767201648535142410`, `767202945371734056`, `767204478512136213`, `769739581917495306`, `769739584874479616`; later continuity `850915698108661780`, `850918812748218368`; inherited state/maintenance `772903199639601152`, `837109365457682432`, `952194192162685`, `1064690346036035695`, `1355719467455479971`.
 
 ## Mugs according to Mugs
 
