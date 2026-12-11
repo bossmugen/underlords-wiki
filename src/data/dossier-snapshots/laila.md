@@ -18,7 +18,7 @@ claims:
         href: "/channels/lobby"
   - text: "The same account posted in the LOVE, Lonely, and Flowers Photoshoot rounds during February and March 2021."
     evidence: "archive-confirmed"
-    date: "2021-02–03"
+    date: "2021-02 – 2021-03"
     sources:
       - label: "Photo Submissions · 805686930972737556 / 812055517882613810 / 818481503155650623"
         href: "/events/photo-submissions"
