@@ -14146,3 +14146,33 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Pass21 candidates 1–3 already have reader owners; candidates 5–7 remain held. BACKROOM remains open: 57/60 handoffs dispositioned, 3 exact-media holds, inaccessible War Room ZIP, Officers Only material withheld, accepted A/B remainder unknown/not certified/not zero, and last_consumed_sha=null.
 - Anti-starvation: Daycare root checkpoint and manifest reviewed directly at 8817bf01eb43a2d0553bae20bf8339b76cc2cd5c; quarry exhausted, Gilli voice-effect candidate remains delegated to its owner. Checkpoint-only review; no cursor advance.
 - Full census: 138 repository branches across two pages; 30 miner branches (26 slash, 4 hyphen), all exact SHAs matched MAIN branch-state last_seen_sha. No new/advanced miner branch. WIKI build and preview checks were still running at the time of this entry; no production Pages run for the corrected reader commit was exposed.
+
+
+---
+
+## Integration review — 2026-12-11 10:35 PST
+
+## Census
+- MAIN repository branches: 138 across two pages (100 + 38).
+- Miner branches: 30 total (26 `archive-miner/*`, 4 `archive-miner-*`); all 30 exact tip SHAs matched persisted `last_seen_sha`.
+- Newly discovered / advanced / missing tracked refs: none.
+- Updated `archive-intake/INTEGRATOR_BRANCH_STATE.json` at commit `b0096f4faba5af1061f0c8ac2d36c8d3257d505f`. No `last_consumed_sha` moved because selected heads already equal their consumed SHAs.
+
+## Assigned August reunion + Main HQ
+- August branch `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: read root checkpoint, Run 28 overlay, findings and site candidates directly from the miner branch. Momo's 2020 Anansa / Fire Legacy prehistory is already reader-covered in MAIN `src/content/people/momo.md` and WIKI `src/data/character-biographies-momo.ts`; no duplicate paragraph. Aggregate handoff count remains inconsistent (25/27 central vs 26/27 branch note); distinct accepted A/B remainder is unknown, not certified zero.
+- Main HQ branch `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: read checkpoint and cumulative site candidates. 15/16 base headings have MAIN/WIKI reader owners. Gabu Health Mafia remains blocked on exact message IDs and full speaker chain, with raw HQ ZIP/transcript inaccessible. Mugen/Sye Plutonian exact message ID remains a separate attribution hold. 14/47 file-level handoffs remain incompletely dispositioned; accepted A/B remainder is not certified.
+- No safe new reader gap was established in this slice. Text-safe Momo is already integrated; source-blocked items remain individually withheld. No media, private/officers-only material, or uncertain attribution was published.
+
+## Anti-starvation
+- Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`: eleven promoted A/B findings and RH-001–010 remain locked; target-room raw-chunk retrieval locality is still the blocker. Checkpoint-only, not full accumulated handoff reconciliation; recovery remains open/overdue.
+- Daycare checkpoint re-read at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`: quarry exhausted at current archive boundary; no new delta. Gilli older-account/voice-effect material remains with its assigned publication owner.
+
+## Surface status
+- MAIN reader paths changed: none. No content build/deployment was triggered by this review. Latest observed MAIN production workflow before this review: run 48847909130 succeeded for commit `f1dbe7c56bc2bf87af4ecf982a6b8ecc0b18326e`; not a deployment for this review.
+- WIKI reader paths changed: none. Latest observed WIKI build and preview succeeded at run 48848270370 / 48848270273 for main `ab5037f67ea87c710768c090e8864575359b1b07`; this is preview, not production deployment.
+- No branch consumed SHA advanced. This is a parity/backlog review, not publication completion.
+
+## Remaining publication debt
+- August reunion: 25/27 vs 26/27 aggregate handoff discrepancy; distinct accepted A/B remainder unknown/not certified/not zero.
+- Main HQ: 14/47 file-level handoffs remain incompletely dispositioned; Gabu Health Mafia exact receipt/speaker chain unavailable; Plutonian exact message ID unresolved; source-only visuals remain uninspected; officers-only operational material remains withheld.
+- No candidate was marked integrated by this review. Do not treat the assigned family as exhausted.
