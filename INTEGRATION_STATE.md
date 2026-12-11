@@ -13812,3 +13812,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates and rabbit-holes re-read; eleven A/B locks and RH-001–010 unchanged, target-room retrieval-locality barrier persists. BACKROOM checkpoint re-read; raw 2022–2023 War Room ZIP unavailable, media uninspected, Officers Only withheld, null-baseline reconciliation incomplete.
 - No WIKI reader path changed. The metadata-only ledger update triggered Build 48702750282 and Preview 48702750266; both were still in progress at the final check. No production deployment is claimed.
 - No Photo or anti-starvation consumed SHA advanced. No miner branch merged. The family remains waiting, not exhausted.
+
+
+## 2026-12-10 19:32 PST — August Reunion + Main HQ parity
+
+- MAIN full census refreshed: 138 repository branches / 30 miner refs (26 slash, 4 hyphen), all exact heads match tracked `last_seen_sha`; 0 new/missing/advanced. No miner consumed SHA advanced.
+- Reviewed assigned August and Main HQ checkpoints/cumulative candidates directly on their miner branches. Eos corpse genealogy, Anayss coffee routine, Kaede/Ren return, Rummy BLING exam and Momo Anansa/Fire Legacy are already represented in WIKI Cast/narrative owners; no duplicate copy or new Episode warranted.
+- Main HQ Gabu Health Mafia remains blocked on missing exact message IDs/full speaker chain and inaccessible raw HQ ZIP/transcript; Mugen/Sye Plutonian exact carrier receipt remains absent. No public reader change. No WIKI build/Pages deployment triggered or claimed.
+- Anti-starvation Club-Only 2021–2026 checkpoint re-read; target-room retrieval-locality barrier persists. No consumed SHA advanced; no miner branch merged. Assigned family remains open and accepted A/B remainder remains unknown/not certified/not zero.
