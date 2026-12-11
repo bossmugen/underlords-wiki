@@ -358,6 +358,12 @@ Snow gave Saber a recurring Saturday job in September 2020: **`Spank Mugs Booty`
 
 The September 18, 2020 *Keep Talking and Nobody Explodes* session gave Snow one of his best accidental postmortems: everyone could see the bomb, and they still failed. Anayss remembered looking over only to find another **boom**. Ren performed the fire warning as a punchline ending in **KA BOOM**, while Ansun had been pointing Anthos toward the manual in `gameroom`. The instructions were not the missing ingredient. The room had those; what it lacked was a successful bomb disposal. Snow's line works because it does not absolve him or appoint a culprit. Everybody was looking. Everybody still got the explosion.
 
+## THE OFFICERS WERE ABOUT TO BECOME COLLECTIBLE
+
+In January 2022 Snow shared his Snowfyre business/officer card, then immediately proposed **`pokeofficer` cards**: collectible Officer portraits that members could catch and turn in for prizes. The pitch takes the management team from paperwork to loot drops in about one breath. It is a proposal in the surviving exchange; there is no claim here that a complete card set or prize system actually launched.
+
+**Source:** Main HQ, January 6, 2022 — `928733566488174643`, `928733629021032589`, `928739116928098304`.
+
 ## Petty Crimes
 
 Anayss names Snow alongside Nhou in the same **“stripper’s knowledge UL has”** joke, then asks Mugen whether she is proud. It is one of those Wall sentences where the two tags are already the punchline.
