@@ -14032,3 +14032,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI structured dossier: `src/data/dossier-snapshots/mugen.md` reader commit `43d8459edf026ab0367039d8fb9887de54202717`; Astro build `48792982561` succeeded. WIKI ledger commit `08a83e601780f75c76184cd830c229912ef094af` was deployed by Pages run `48793858876`, build job `150013708972`, deploy job `150014062056`, report job `150014300504`. Deploy log confirms `preview=false`, Pages build version exactly `08a83e601780f75c76184cd830c229912ef094af`, and live URL `https://bossmugen.github.io/underlords-wiki/`.
 - Downloaded and inspected Pages artifact `16526637442` (`sha256:5e3da625f43e8660f0f071c68051cdb308c9bd06e03351b55b4333a71f29ad67`); `characters/mugen/index.html` contains the December 6 anniversary → December 21 conditional endpoint passage.
 - This is a candidate-level integration, not family exhaustion. BACKROOM remains open, 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero, and `last_consumed_sha` null pending full null-baseline reconciliation. No miner branch merged.
+
+
+## 2026-12-11 05:37 PST — Club-Only active recovery checkpoint
+
+- Continued the assigned Club-Only recovery without taking publication ownership from its separate integrator. Read checkpoint first, then site candidates, findings, rabbit holes, receipt index, and open questions directly on `archive-miner/club-only-2021-2026-hourly` @ `e45fb11c9239e236231bb65645dfd0285bc0078b`.
+- Eleven A/B findings and RH-001–010 remain the current frontier. SC-001 Fish Revolution/Fishjail is a distinct Snow/Ren/Acoryuie episode but is delegated to the Club-Only publication owner. The receipt index requires exact ID reacquisition for several longitudinal scenes. No raw archive re-mining and no WIKI reader change.
+- MAIN persisted the recovery continuation in branch-state commit `bf759924fc732936d10a5395e726b52d942c6ad9` and run report commit `f6cbeb57ad95d54cc2069de7541ec2a92351f55f`. No consumed SHA advanced.
