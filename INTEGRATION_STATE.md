@@ -13910,3 +13910,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI build workflow run `48750713904` / #6466 succeeded.
 - WIKI Pages preview workflow run `48750714111` / #6459 succeeded, including build, preview deploy, and report jobs. This was a preview deployment, not a claim of production Pages deployment.
 - No WIKI reader content changed in this pass; the successful build validates the integration-ledger update only.
+
+
+## 2026-12-11 01:28 PST — BACKROOM publication-debt / anti-starvation review
+
+- Full branch-name census: 30 miner refs (26 slash-style, 4 hyphen-style), no new names. The persisted exact-head refresh remains the prior 01:00 PST 30/30 census; this run did not independently refresh exact commit SHAs.
+- BACKROOM `archive-miner/backroom-deals-2026-08-24`: read root checkpoint first, then Pass 12 findings/receipts/site-candidates and Pass 55–61 candidate overlays directly on the miner branch. Pass 12 Ren/Anthos visual-reference work is already on MAIN Ren/Anthos and WIKI Ren/Anthos. Shimoko, Yoza/Qin-Mu, Akariel/Zyrcant, Nelph/Nelphie, Ephxs/Reiinnaa, Panda/Eos, and Candy already have reader owners. No duplicate prose.
+- Pass 55 JAG privacy/consent text and Pass 56 Yassr/decommissioning material are Officers Only sources and remain withheld. Uninspected media, missing Moments process receipt, and unavailable War Room 2022–2023 raw transcript remain blocked.
+- Anti-starvation: Club-Only 2021–2026 checkpoint read directly; eleven A/B locks and RH-001–010 unchanged; target-room retrieval-locality barrier remains. Checkpoint-only, not full handoff consumption.
+- No MAIN/WIKI reader paths changed; no builds/deployments triggered; no miner merged; no consumed SHA advanced. BACKROOM null baseline remains null and `review_overdue`; accepted A/B remainder remains unknown/not certified/not zero.
+- Exact MAIN report: `archive-intake/integration-reports/2026-12-11T0128PST-run11-backroom-publication-debt.md`.
