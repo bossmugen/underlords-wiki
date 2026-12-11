@@ -13967,3 +13967,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI was missing the structured running-gag treatment. Added **“The Saturday event that outlived the joke”** under `RUNNING GAGS` in `src/data/dossier-snapshots/mugen.md`. It records Snow creating recurring Saturday event ID `m1k2w9`, later Sye/Gabu maintenance, and 2025 staff-facing announcements. Explicitly does not claim uninterrupted weekly execution or identify the underlying game activity.
 - WIKI reader commit: `401dfeaec7173beb06d0aa4afe1b80d478c97de8`; file reread confirms the new subsection is present. Workflow lookup immediately after the push returned no runs yet; build/Pages deployment and production verification are **pending**, so candidate status is pending_verification, not integrated_verified.
 - No new Episode was needed: the wiki surface is a searchable Running Gags entry, while MAIN retains the richer Mugen/Snow relationship treatment. No miner branch merged; BACKROOM `last_consumed_sha` remains null because the one-time baseline is still incomplete.
+
+
+### Source correction — Defend Boss mapping resolved
+
+- Re-read BACKROOM root checkpoint's Pass 7 locks and `receipts-pass-07.md`. The provisional wording in the 03:26 note above was too cautious: `Spank Mugs Booty` maps to **Defend Boss**, resolved by contemporaneous Saber/Sota announcements on October 17 and October 24, 2020. The October 24 pair is 0.705 seconds apart. Snow repeatedly adjusted the schedule while retaining the title.
+- WIKI dossier now states the mapping and distinguishes the separate September 18 *Keep Talking and Nobody Explodes* bomb-duty joke from Dragon Raja Defend Boss. Correct source receipts: `767200325483626496`, `767201648535142410`, `767202945371734056`, `767204478512136213`, `769739581917495306`, `769739584874479616`; later callback `850915698108661780` / `850918812748218368`.
+- The prior 03:26 subsection's one malformed inherited-state receipt was corrected to `952194192162033685` in reader commit `a959fa026757a2769c6b13e4261f889d9babfbc7`.
