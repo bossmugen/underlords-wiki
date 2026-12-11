@@ -14186,3 +14186,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Exact unresolved Photo dependencies: winner→poster `795646309440815114`; missing parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility; unsupported maker/captor/featured credits. Keep pending_publication; do not advance the Photo consumed SHA.
 - Anti-starvation: All Characters HR Run109 checkpoint/finding/candidate review remains no-reopen; Club-Only 2021–2026 checkpoint/candidate continuation retains eleven locked A/B findings and RH-001–010 behind the target-room retrieval-locality barrier. Neither cursor advanced.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build/deploy triggered by this review.
+
+
+### Verification follow-up — 2026-12-11T10:57:54-08:00
+
+- The WIKI metadata/state/ledger push triggered Build Underlords Wiki run **48854064621**, which completed successfully.
+- Deploy Underlords Wiki Preview run **48854064682** was queued at last check. It is a preview workflow, not production Pages deployment.
+- No WIKI reader source changed. No production Pages deployment is claimed for this run.
+- MAIN had no GitHub Actions run associated with its archive-intake/ledger-only commits; no public reader source changed and no Cloudflare production deployment was triggered.
