@@ -13920,3 +13920,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only 2021–2026 checkpoint read directly; eleven A/B locks and RH-001–010 unchanged; target-room retrieval-locality barrier remains. Checkpoint-only, not full handoff consumption.
 - No MAIN/WIKI reader paths changed; no builds/deployments triggered; no miner merged; no consumed SHA advanced. BACKROOM null baseline remains null and `review_overdue`; accepted A/B remainder remains unknown/not certified/not zero.
 - Exact MAIN report: `archive-intake/integration-reports/2026-12-11T0128PST-run11-backroom-publication-debt.md`.
+
+
+## 2026-12-11 01:36 PST — assigned-family parity review
+
+- Full census: **138 repository branches / 30 miner branches** (26 slash-style, 4 hyphen-style); exact current tips match all 30 tracked `last_seen_sha` values. No new or advanced miner refs.
+- Direct intake review: August Reunion `checkpoint.md`, Run 28 overlay, and `hourly-2026-10-30-run28-site-candidates.md`; Main HQ `checkpoint.md` and cumulative `site-candidates.md` on their miner branches.
+- August: Momo's Anansa / Fire Legacy prehistory is already represented in MAIN `src/content/people/momo.md`; no duplicate. Previously sampled Snow, MariaMoon, Key/Woohyuk, Wall genealogy, breaststroke, Tae and Oyasumi scenes already have reader owners. Aggregate remains **25/27 central vs 26/27 branch-note**, accepted A/B remainder unknown / not certified / not zero.
+- Main HQ: **15/16 base headings represented**. Gabu Health Mafia remains held for exact message IDs and full speaker chain; raw HQ ZIP/transcript is unavailable. Plutonian, Anayss coffee, Noether/hamcito, Daya/Mugen, Oyasumi/Ansun and selected other scenes already have reader owners.
+- No new finding integrated; duplicates suppressed; no unresolved identity or privacy boundary relaxed. No reader files changed and no consumed SHA advanced.
+- MAIN current head at review: `5b4bf8c040d4e3476384d8c8da29d0d0cc68d61c`; no new Cloudflare run associated with this no-reader-change pass. WIKI current head: `651495210c5c140e9e0bedd46023a75425e2a0a6`; build run **48755288987** and preview run **48755288965** succeeded, but preview is not production deployment.
+- Remaining assigned-family debt is not zero: August aggregate count discrepancy and uncounted accepted A/B remainder; Main HQ Gabu exact-speaker-chain blocker and incomplete 47-file handoff inventory. Continue next candidate review; do not mark either branch consumed or exhausted.
