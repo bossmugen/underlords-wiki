@@ -13974,3 +13974,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Re-read BACKROOM root checkpoint's Pass 7 locks and `receipts-pass-07.md`. The provisional wording in the 03:26 note above was too cautious: `Spank Mugs Booty` maps to **Defend Boss**, resolved by contemporaneous Saber/Sota announcements on October 17 and October 24, 2020. The October 24 pair is 0.705 seconds apart. Snow repeatedly adjusted the schedule while retaining the title.
 - WIKI dossier now states the mapping and distinguishes the separate September 18 *Keep Talking and Nobody Explodes* bomb-duty joke from Dragon Raja Defend Boss. Correct source receipts: `767200325483626496`, `767201648535142410`, `767202945371734056`, `767204478512136213`, `769739581917495306`, `769739584874479616`; later callback `850915698108661780` / `850918812748218368`.
 - The prior 03:26 subsection's one malformed inherited-state receipt was corrected to `952194192162033685` in reader commit `a959fa026757a2769c6b13e4261f889d9babfbc7`.
+
+
+## 2026-12-11 03:57 PST — Photo Submissions no-gap parity review
+
+- Full miner census refreshed from the first 100 repository branch refs: all 30 matching miner branches present (26 slash-style, 4 hyphen-style), all 30 exact tip SHAs matched persistent `last_seen_sha`; no missing/new/mismatched refs. Six null-baseline branches remain overdue; no consumed cursor was advanced.
+- Assigned Photo Submissions branch `archive-miner-photo-submissions-2021` rechecked checkpoint-first at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`. Lilly, Ten, Crystalia, HamitteY and the Han/DarkAsrai/NightLife/Grimlee scenes already have reader owners on MAIN and WIKI. No new reader gap; no duplicate prose.
+- Candidate inventory remains 28 named files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero.
+- Remaining source dependencies: winner→poster `795646309440815114`; missing parents `835940038549569627` / `872535327926009928`; uninspected media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported media credits.
+- Anti-starvation: Club-Only checkpoint re-read; BACKROOM checkpoint re-read as an additional pending branch, but its null baseline remains incomplete. Six overdue null-baseline branches remain named in MAIN state.
+- MAIN reader paths changed: none; no new Cloudflare reader build. Latest recorded production marker remains successful for `f0fccd4e081d4730a5f3fd434beb11d8d9612695` / run `48773347767`. WIKI reader paths changed: none; Astro build `48773416952` and preview `48773416466` succeeded for the immediately preceding metadata commit, but this is not a production deployment.
+- Detailed report: `archive-intake/integration-reports/2026-12-11T0357PST-run11-photo-parity-no-gap.md`.
