@@ -13876,3 +13876,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Main HQ remains 15/16 base candidates represented; Gabu Health Mafia is blocked on exact message IDs/full speaker chain and inaccessible raw HQ ZIP/transcript. August remains open at 27 file-level handoffs with 25/27 vs 26/27 inventory discrepancy; accepted A/B remainder unknown/not certified/not zero; aggregate/media/provenance holds remain.
 - Latest WIKI current-main commit before this ledger note was `edb9037f568f9e560ff1c6c4062ca822840f3b26`; build run `48725528571` and preview run `48725528634` succeeded. These do not constitute a new production reader deployment. This pass made no reader change, triggered no reader build, and makes no production-deployment claim.
 - No miner branch merged; no consumed SHA advanced. Club-Only remains review-overdue pending complete null-baseline intake reconciliation.
+
+## 2026-12-10 23:39 PST — August Reunion + Main HQ bounded publication-debt review
+
+- Full MAIN census: 138 refs / 30 miner refs (26 slash, 4 hyphen); exact HEADs refreshed 30/30; 0 new, missing, or advanced.
+- Direct miner review: August Run28 checkpoint/overlay/findings/receipts/site candidates; Main HQ checkpoint/findings/site candidates; Club-Only 2021–2026 checkpoint and All-Characters HR Run109 checkpoint for anti-starvation.
+- MAIN/WIKI candidate parity: Momo Anansa/Fire Legacy, Snow progression and naked-bush scene, Key/Woohyuk, Tae search crash, Eos corpse/reanimation, Anayss coffee, Kaede/Ren return, Rummy BLING, Noether returns/hamcito, Daya/Mugen, Oyasumi/Nelph/Yelik, Officer Country/RAJA Police already have canonical reader owners. No duplicate prose.
+- No reader paths changed on either surface; no reader build or deployment triggered. This is a bounded no-gap review, not family exhaustion.
+- Main HQ Gabu Health Mafia remains blocked on exact message IDs/full speaker chain and inaccessible raw HQ ZIP/transcript; Mugen/Sye Plutonian exact carrier receipt/attribution is absent. August exact media binaries remain inaccessible/uninspected; 25/27 vs 26/27 handoff discrepancy preserved, accepted A/B remainder unknown/not certified/not zero.
+- No miner consumed SHA advanced. Club-Only remains review_overdue; All-Characters HR remains null-baseline/review_overdue after checkpoint-only Run109 exhaustion confirmation. No miner branch merged.
