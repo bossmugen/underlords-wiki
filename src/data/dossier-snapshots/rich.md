@@ -87,6 +87,14 @@ claims:
         href: "/channels/wall"
     note: "Rich's line is SAID BY Rich; Ren's message is a true Reply to it. No claim is made about any neighboring image or the reason for Ren's question."
 
+  - text: "On March 25, 2023, Mugen replied to Xuseio's three-image Wall post tagging Rich, Mugen and Ren: `I only do this to dead accounts` and `I thought Rich wasn't coming back`; the exact action remains unidentified."
+    evidence: "archive-confirmed"
+    date: "2023-03-24 – 2023-03-25"
+    sources:
+      - label: "👅 Wall · Xuseio post 1089078883174862900 / Mugen reply 1089207785553661986"
+        href: "/locations#the-wall"
+    note: "The attached images are uninspected. Do not claim Mugen cleared Rich's inventory or describe the action."
+
 antiFanon:
   - "Rich = DragonRich. Ricochet / `dragonrichard` is a separate person by user-confirmed canon. The May 2020 'dw he legal' / 'Rich privileges' and December 2022 Fight Club couch messages are attributed to Ricochet, not Rich."
   - "The May 31, 2022 Tumbleweed reply is displayed as `Rich/Ricochet`; the stable account bridge is unresolved. Do not assign that speaker to either Rich / DragonRich or Ricochet / `dragonrichard`."
