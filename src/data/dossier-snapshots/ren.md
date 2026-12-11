@@ -454,6 +454,12 @@ On January 19, 2023, the Lobby bot started processing FuentesKaede. Ren was alre
 
 ## RUNNING GAGS
 
+### Officer Country
+
+Mugs periodically treated the Officers' room like a foreign country and the Wall like its press office: **`What goes on in officer country`**, then **`What really happens in officer country:`**, then **`Meanwhile in officer country`**. Ren's November 2022 review of the leaked workplace was **`As you can see it’s a very professional workplace`**. The joke is the straight-faced dispatch: the room's nonsense gets presented as an official report from somewhere just beyond public jurisdiction.
+
+**Receipts:** Wall `957947080104611840`, `957947523253800970`, `957969068550397992`, `1005263354853589032`, `1041439204514725968`, `1041439492512415764`.
+
 ### Raja Police Department
 
 Ren's fake Officer dossiers turned the house's private jokes into mock criminal warnings. Gabu's height feud, Mugen's Plutonian nonsense, Sye's small-but-deadly reputation, and Ren's own warning to avoid her all became form fields. The 2025 reposts brought the jokes back into circulation.
