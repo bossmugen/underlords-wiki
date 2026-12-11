@@ -13985,3 +13985,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only checkpoint re-read; BACKROOM checkpoint re-read as an additional pending branch, but its null baseline remains incomplete. Six overdue null-baseline branches remain named in MAIN state.
 - MAIN reader paths changed: none; no new Cloudflare reader build. Latest recorded production marker remains successful for `f0fccd4e081d4730a5f3fd434beb11d8d9612695` / run `48773347767`. WIKI reader paths changed: none; Astro build `48773416952` and preview `48773416466` succeeded for the immediately preceding metadata commit, but this is not a production deployment.
 - Detailed report: `archive-intake/integration-reports/2026-12-11T0357PST-run11-photo-parity-no-gap.md`.
+
+
+## 2026-12-11 04:36 PST — August Reunion + Main HQ assigned-family parity
+
+- Read Run 28 August checkpoint/site-candidate and Main HQ checkpoint/cumulative candidates directly from their miner branches; no miner branch was merged.
+- Momo's 2020 Anansa / Fire Legacy prehistory is already present in MAIN `src/content/people/momo.md` and WIKI `src/data/dossier-snapshots/momo.md`; no duplicate text.
+- Main HQ remains 15/16 base candidates represented. Gabu Health Mafia is the next text-safe candidate but remains receipt-pending: exact message IDs/full speaker chain and accessible raw HQ transcript are missing. Mugen/Sye Plutonian carrier also lacks its exact message ID.
+- Club-Only 2021–2026 and BACKROOM checkpoints were re-read for anti-starvation; neither was treated as fully consumed. Six null-baseline branches remain overdue in MAIN state.
+- No WIKI reader file changed, no build/deploy triggered, and no production deployment claim made. MAIN likewise had no reader change. Full report: `archive-intake/integration-reports/2026-12-11T0436PST-run11-august-main-hq-review.md` in MAIN.
+- The 30-branch exact-head census matched all persisted `last_seen_sha` values; no new or advanced refs. No consumed SHA advanced.
