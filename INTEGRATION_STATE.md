@@ -13844,3 +13844,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits. No inferred identity or media credits.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 unchanged; target-room locality barrier persists.
 - No reader paths changed, no build/deployment triggered, no miner merged, and no consumed SHA advanced. Photo family remains open, not exhausted. MAIN report: `archive-intake/integration-reports/2026-12-10T2000PST-run11-photo-submissions.md`.
+
+
+## 2026-12-10 21:01 PST — Photo Submissions exact-candidate reconciliation
+
+- Full MAIN branch census: 138 repository refs / 30 miner refs (26 slash-style, 4 hyphen-style); exact heads refreshed 30/30; no new, missing, or advanced miner tips.
+- Photo Submissions branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint, cumulative site candidates, hourly candidates, and the two 2026-08-27 00:10 candidate files were checked directly. HamitteY, LEXI, Laila and Miihi entry/status chronology already appears in the corresponding MAIN person files and WIKI dossier snapshots. No duplicate reader copy.
+- Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain; target-room retrieval-locality barrier persists. No raw archive re-mining.
+- Backroom checkpoint and Pass 61 candidates checked. Panda/Eos WALTZ and Candy WINTER remain with their separate publication owner; no overlap with this assigned Photo family. Prior bot-servants publication remains recorded in the 19:32 report.
+- Photo inventory remains 28/28 named candidate files and 34/34 headings dispositioned; two aggregate handoffs open, three source/provenance-blocked, one superseded; accepted A/B remainder unknown/not certified/not zero. Holds include winner→poster 795646309440815114, missing reply parents 835940038549569627 / 872535327926009928, inaccessible original media 835598011547516950 / 850373606083919892, Type-X 897041554089332737, Mërcy 907472763281887304, event visibility, and unsupported media credits.
+- No reader files changed on either surface; no builds or deployments triggered; no production claim. No miner branch merged and no consumed SHA advanced. MAIN state/report commit is pending final verification; see `archive-intake/integration-reports/2026-12-10T2101PST-run11-photo-submissions.md`.
