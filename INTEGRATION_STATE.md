@@ -14013,3 +14013,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN commit `119c29c6c5aa7c8677e27abe0419200e021a1599`; exact-master production workflow `48792883192` succeeded.
 - The wording remains conditional: revival by popular demand was explicitly left open. No internal decision date/reason or permanent ending is inferred.
 - BACKROOM `last_consumed_sha` remains null; this single publication does not complete the null-baseline reconciliation. No miner branch merged and no consumed SHA advanced.
+
+
+## 2026-12-11 05:37 PST — August Reunion + Main HQ parity review
+
+- Source branches were read directly, not merged: August `archive-miner/aug-2026-living-ensemble-hourly` @ `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; Main HQ `archive-miner/main-hq-hourly` @ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`.
+- August base candidates checked against structured Cast/episode owners: Snow, MariaMoon/_seishi_, Key/Woohyuk, Wall throwback genealogy, Ren breaststroke, Tae search crash. Momo's Anansa/Fire Legacy prehistory is present in `src/data/dossier-snapshots/momo.md`. No duplicate dossier or episode.
+- Main HQ base candidates: 15/16 have canonical MAIN/WIKI owners; Gabu Health Mafia remains receipt/source-blocked on exact message IDs, full speaker chain, and unavailable raw HQ transcript. Mugen/Sye Plutonian exact ID remains a separate attribution hold. Officers-only material and uninspected media remain withheld.
+- No WIKI reader paths changed and no build/deploy triggered for this pass. Latest WIKI Actions run `48793858876` succeeded for a separate Mugen dossier metadata publication; it is not a build of new August/Main HQ content. No new production deployment claimed for this family.
+- Full miner census: 30 refs, 30/30 exact tips refreshed and matched persisted `last_seen_sha`; 0 new/advanced. MAIN branch-state census/report updated in commit `a307554cc0aabe51b07758710049b3302d20ecd1`; MAIN publication inventory appended in commit `cf16eeb81a6ad53c9a67b504a7b4566c95634f70`.
+- No miner `last_consumed_sha` advanced. August aggregate remains 25/27 vs 26/27 handoff discrepancy with accepted A/B remainder unknown/not certified/not zero. Main HQ 47-file family remains incomplete; the next safe text candidate is blocked as above.
