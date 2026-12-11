@@ -14081,3 +14081,9 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - A small factual metadata defect was corrected in WIKI `src/data/dossier-snapshots/laila.md`: date range `2021-02–03` now reads `2021-02 – 2021-03`, matching the visible prose and source chronology. MAIN `src/content/people/laila.md` already has the person-first account and was left unchanged. No new scene, role, identity, or media attribution was added.
 - WIKI reader commit: `ce6a7c22170f68b650fb38858b46c971ed849871`; exact file reread confirms the corrected date field. No GitHub Actions run was returned for this push at the time of ledger update; build/deploy remains pending verification. Do not call this integrated_verified or production-published yet.
 - Photo Submissions remains open: previous inventory 28 named candidate files / 34 headings, 2 aggregate handoffs open, 3 source/provenance-blocked headings, 1 superseded; accepted A/B remainder unknown/not certified/not zero. No miner consumed SHA advanced. Outstanding dependencies remain winner→poster `795646309440815114`, missing parents `835940038549569627` / `872535327926009928`, uninspected originals `835598011547516950` / `850373606083919892`, Type-X `897041554089332737`, Mërcy `907472763281887304`, event visibility, and unsupported media credits.
+
+
+### Laila date metadata — verification update
+
+- Reader commit `ce6a7c22170f68b650fb38858b46c971ed849871` passed WIKI Build Underlords Wiki run `48808936220` (success) and Deploy Underlords Wiki Preview run `48808936306` (success). Combined checks `wiki-build` and `wiki-preview` are green.
+- Preview Pages deployment is not production (`preview=true` workflow); no production Pages run or live-production marker was returned. Keep this small metadata correction pending production verification, not `integrated_verified`.
