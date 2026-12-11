@@ -14087,3 +14087,15 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 
 - Reader commit `ce6a7c22170f68b650fb38858b46c971ed849871` passed WIKI Build Underlords Wiki run `48808936220` (success) and Deploy Underlords Wiki Preview run `48808936306` (success). Combined checks `wiki-build` and `wiki-preview` are green.
 - Preview Pages deployment is not production (`preview=true` workflow); no production Pages run or live-production marker was returned. Keep this small metadata correction pending production verification, not `integrated_verified`.
+
+
+## 2026-12-11 07:37 PST — BACKROOM Dora visitor-to-Photoshoot parity check
+
+- Source: `archive-miner/backroom-deals-2026-08-24` · `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-18.md` and companion findings/receipts. Receipts: `857726839391518722`, `864076757408808980`, `872535327926009928`, `879227238904647712`.
+- WIKI already has the structured Episodes `dora-waltz-two-partners-2021` and `dora-sentence-edit-repair-2021`; Ren's dossier also preserves the exact rule correction. No WIKI reader change was warranted. MAIN was missing the joined visitor-to-contest narrative and now has it in `src/content/records-events.json`.
+- This is a no-change WIKI disposition, not a duplicate Episode or a claim that Dora joined UL. The WIKI and MAIN use the same source differently.
+
+## 2026-12-11 07:37 PST — Snow Wall-to-Whiskey dossier follow-up status
+
+- The WIKI reader change in `src/data/dossier-snapshots/snow.md` is present on `main` (reader commit `153b8ec6272929c4b61d5f40e974e82664e2bceb`); Build Underlords Wiki run `48804013456` and Preview run `48804013544` succeeded.
+- A subsequent state commit's Build run `48804645723` succeeded, but its Preview run `48804645713` was cancelled. No production Pages deploy run or exact live-production marker for the Snow reader commit was returned in this check. Keep this reader item pending production verification; do not claim it is live.
