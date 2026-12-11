@@ -13268,5 +13268,46 @@
     ],
     "wikiReaderStatus": "already_reader_covered",
     "notes": "Nhou's own 💩 reaction on Lonely, Lena's Feb.16 Lobby self-ID followed by Mar.11 Flowers, Tamika's Mar.9 Lobby self-ID followed by Mar.14 Flowers, and Crystalia's Feb.9 welcome followed by Feb.18 Lonely are already represented. HamitteY/Wichita, LEXI, Laila and Miihi were previously cross-surface verified. No reader file changed; no Astro build/deployment claimed. Photo inventory remains open: 28 named candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 2 aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. Holds: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; inaccessible media 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported maker/captor/featured credits. Club-Only checkpoint continued; All-Characters HR Run109 checkpoint independently re-read for anti-starvation. No miner cursor advanced."
+  },
+  {
+    "id": "backroom-pass15-photoshoot-anniversary-conditional-finale-run11",
+    "finding": "Photoshoot first-anniversary announcement → conditional last-shoot statement (Dec. 6–21, 2021); structured chronology in Mugen dossier.",
+    "source": "bossmugen/underlords archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-15.md / findings-pass-15.md / receipts-pass-15.md",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-11",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/mugen/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "receiptIds": [
+      "917558535850692649",
+      "922775957285257247"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/mugen.md"
+    ],
+    "mainReaderStatus": "integrated_verified",
+    "mainReaderCommit": "119c29c6c5aa7c8677e27abe0419200e021a1599",
+    "mainProductionWorkflowRun": 48792883192,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/mugen.md"
+    ],
+    "wikiReaderCommit": "43d8459edf026ab0367039d8fb9887de54202717",
+    "wikiBuildRun": 48792982561,
+    "wikiBuildJob": 150010642409,
+    "wikiPagesRun": 48792982373,
+    "wikiPagesDeployJob": 150010906649,
+    "wikiPagesReportJob": 150011208037,
+    "wikiPagesBuildVersion": "43d8459edf026ab0367039d8fb9887de54202717",
+    "wikiPagesArtifactId": 16525493589,
+    "wikiPagesArtifactDigest": "sha256:5e3da625f43e8660f0f071c68051cdb308c9bd06e03351b55b4333a71f29ad67",
+    "wikiPagesPreview": false,
+    "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/mugen/",
+    "verifiedAt": "2026-12-11T05:27:03-08:00",
+    "notes": "WIKI Astro build succeeded; GitHub Pages deployment log confirms preview=false, Pages build version exactly 43d8459edf026ab0367039d8fb9887de54202717, and reported success at https://bossmugen.github.io/underlords-wiki/. Distinct structured chronology; no identical MAIN prose copied. Conditional revival wording preserved."
   }
 ]
