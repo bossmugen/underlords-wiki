@@ -14060,3 +14060,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Additional anti-starvation branch: `archive-miner-photo-submissions-2021`, root `checkpoint.md` read. Existing inventory remains 28 named files / 34 headings, with 3 media/provenance holds, 2 aggregate handoffs, and unresolved accepted A/B remainder.
 - Full miner branch-name census: 30 refs (26 `archive-miner/`, 4 `archive-miner-`); all names already represented in MAIN branch state. Exact SHAs were not independently refreshed in this invocation; retained last verified tips without guessing. BACKROOM recorded HEAD remains `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
 - BACKROOM remains `review_overdue`, `last_consumed_sha: null`; this is candidate-level partial reconciliation, not completion of the null-baseline review. 57/60 file-level handoffs dispositioned; three exact-media holds remain; Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, and Officers Only Pass53/55/56 remain held/withheld. Accepted A/B remainder unknown, not certified zero.
+
+
+## 2026-12-11 06:35 PST — Main HQ Snow pokeofficer parity repair
+
+- Assigned Main HQ handoff reviewed directly on `archive-miner/main-hq-hourly` @ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; cumulative candidate file `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md`, heading **“Snow / Officer ensemble — pokeofficer”**. Receipts: `928733566488174643`, `928733629021032589`, `928739116928098304`.
+- MAIN already contains this candidate in `src/content/people/snow.md` under Petty Crimes; no duplicate MAIN edit.
+- WIKI was missing the structured dossier treatment. Added **“THE OFFICERS WERE ABOUT TO BECOME COLLECTIBLE”** to `src/data/dossier-snapshots/snow.md`, explicitly preserving this as a proposal and not claiming a completed card set or prize system.
+- WIKI reader commit: `172a26c8261869d6e16becbcf652c8060daf79ae`. Exact file reread confirms the new section. Astro build run `48804423759` succeeded. Preview deployment run `48804423863` was still in progress at last check; this is not production deployment. Candidate remains `pending_verification` until production build/deploy is verified.
+- No WIKI prose copied from MAIN; MAIN retains the person-level Petty Crimes anecdote, WIKI supplies the structured dossier note. No miner branch merged; no consumed SHA advanced.
