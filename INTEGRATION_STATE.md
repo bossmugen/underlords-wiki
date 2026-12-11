@@ -14109,3 +14109,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI `src/data/dossier-snapshots/eos.md` already contains the May 2, 2021 dead-corpse / pretty-corpses / ded-corpse scene with the three primary message IDs. It remains a Cast-level personal scene; no duplicate Episode or copied MAIN reunion prose was added.
 - WIKI reader paths unchanged; no new WIKI build or production deployment triggered. MAIN reader commit `1a763e447be3353d7b6c1178fef7072062934482` is pending exact-master production verification at the time of this ledger entry.
 - Assigned August + Main HQ family remains open; no miner branch consumed SHA advanced.
+
+## 2026-12-11 08:29 PST — BACKROOM watermelon-mustard tribunal parity
+
+- Source: `archive-miner/backroom-deals-2026-08-24` · `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-21.md`, `findings-pass-21.md`, `receipts-pass-21.md`. Receipts: `860633616211116072`, `860633671379320862`, `860706792131264534`, `860707527230357514`, `860707042544320523`, `860707118825603082`, `860707128837537853`, `860707618045296688`, `860725911074111508`, `860725938974228522`, `860726027821908061`.
+- WIKI already owns the structured Episode `watermelon-mustard-tribunal-2021` in `src/data/integrator-episodes.ts`; no WIKI reader edit was needed. MAIN lacked the event-history entry and added it to `src/content/records-events.json` in commit `9e87d39eeabb2bdc2e43c250b9029b7368fb2fa6`.
+- The episode preserves distinct opinions from Tofu, Baby Lyssa, Mob, RV and Woohyuk. Anthos's `he ATE watermelon x mustard` referent remains unresolved; no member is claimed to have eaten the combination.
+- This is WIKI-existing / MAIN-new parity, not duplicate WIKI copy. MAIN production workflow `48825354019` succeeded; exact live production marker matched commit `9e87d39`. No WIKI build or deployment was triggered by this no-reader-change review.
