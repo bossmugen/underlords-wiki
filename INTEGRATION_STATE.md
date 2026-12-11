@@ -13885,3 +13885,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - No reader paths changed on either surface; no reader build or deployment triggered. This is a bounded no-gap review, not family exhaustion.
 - Main HQ Gabu Health Mafia remains blocked on exact message IDs/full speaker chain and inaccessible raw HQ ZIP/transcript; Mugen/Sye Plutonian exact carrier receipt/attribution is absent. August exact media binaries remain inaccessible/uninspected; 25/27 vs 26/27 handoff discrepancy preserved, accepted A/B remainder unknown/not certified/not zero.
 - No miner consumed SHA advanced. Club-Only remains review_overdue; All-Characters HR remains null-baseline/review_overdue after checkpoint-only Run109 exhaustion confirmation. No miner branch merged.
+
+
+## 2026-12-11 00:38 PST — August Reunion + Main HQ assigned-family reader repair
+
+- Added the Main HQ `Officer Country` running gag to the WIKI Ren dossier under `RUNNING GAGS`, using its structured/searchable role there rather than copying the MAIN biography prose. Source: `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md`; receipts `957947080104611840`, `957947523253800970`, `957969068550397992`, `1005263354853589032`, `1041439204514725968`, `1041439492512415764`. Reader path: `src/data/dossier-snapshots/ren.md`. Commit: `c15ea2b84403341b47ba7b9a028e9f3867a55c3c`.
+- Build workflow `48746734448` succeeded. GitHub Pages preview workflow `48746734517` built and deployed successfully. This is a preview deployment, not a claim of production Pages deployment.
+- MAIN already contains the fuller Officer Country character treatment; no duplicate MAIN prose was added. August Reunion and Main HQ remain open: Gabu Health Mafia needs exact message IDs/full speaker chain and readable raw HQ transcript; August retains the 27-file inventory and 25/27 vs 26/27 discrepancy, with accepted A/B remainder unknown/not certified/not zero.
+- No miner branch was merged and no consumed SHA advanced. The 30-name miner census was refreshed by both prefix searches; exact HEAD SHA refresh was not performed in this pass.
