@@ -14069,3 +14069,6 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI was missing the structured dossier treatment. Added **“THE OFFICERS WERE ABOUT TO BECOME COLLECTIBLE”** to `src/data/dossier-snapshots/snow.md`, explicitly preserving this as a proposal and not claiming a completed card set or prize system.
 - WIKI reader commit: `172a26c8261869d6e16becbcf652c8060daf79ae`. Exact file reread confirms the new section. Astro build run `48804423759` succeeded. Preview deployment run `48804423863` was still in progress at last check; this is not production deployment. Candidate remains `pending_verification` until production build/deploy is verified.
 - No WIKI prose copied from MAIN; MAIN retains the person-level Petty Crimes anecdote, WIKI supplies the structured dossier note. No miner branch merged; no consumed SHA advanced.
+
+
+- Final preview verification: run `48804423863` completed successfully (build, Pages deploy, and report jobs all green); artifact `16533815830` was produced for head `172a26c8261869d6e16becbcf652c8060daf79ae`. This is a successful preview deployment only. No production Pages run for the reader commit was returned; keep the candidate `pending_verification` for production.
