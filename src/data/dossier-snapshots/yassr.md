@@ -43,6 +43,12 @@ claims:
   - text: "The surviving 2024 sequence supports a narrow recurring read: Yassr repeatedly routes time-sensitive or newly actionable game information to the group. It does not establish exclusive ownership of event reminders or a Party Director / Event Director appointment."
     evidence: "archive-supported-synthesis"
     date: "2024-10-22 – 2024-11-21"
+  - text: "On October 22, 2024, Wolf welcomed Yassr into a room explicitly described as being `for active in game officers`; on November 13, Sye tagged Yassr and Wolf to run Club Clash because she could not be online. This establishes active-officer treatment and delegated event coverage by those dates, not an exact promotion date."
+    evidence: "archive-confirmed"
+    date: "2024-10-22 – 2024-11-13"
+    sources:
+      - label: "DR GAME HQ · 1298350903354593280 / 1298350976092340304 / 1306293049982455870"
+    note: "The room welcome and event-coverage request establish responsibility by these dates, not the precise appointment date."
 antiFanon:
   - "Do not infer current Sniper status from the `Sniperwolfxx` / `sniperr_wolfxx` alias. Current corrected roster canon places Yassr under Game Officers."
   - "The surviving reminders do not establish a formal Event Director, Party Director, notification officer, or exclusive event-broadcast appointment."
@@ -77,6 +83,8 @@ The exchange does not justify a sweeping adjective like humble, obedient, or aut
 A month later the same account is back with a notice Saber cannot reduce to a normal countdown: **`you can now do scourge project as a 5 man team!! Take advantage of it!! And kick some butt!`**. Something in the game has become newly usable, and Yassr immediately translates the change into the part the room needs — this is available now, go use it.
 
 That recurrence is enough to give the late-period file a real shape. Conquest is approaching. Demo Club is approaching. Scourge has changed. Yassr notices that information has become actionable and pushes it toward the group before the opportunity passes. The current Game Officer title fits the behavior, but the biography does not backdate the appointment from three notices or invent a Party Director job because the messages involve events.
+
+By October 22, 2024, Wolf has welcomed Yassr into a room explicitly reserved **for active in-game officers**. On November 13, Sye tags him and Wolf to run Club Clash while she cannot be online. That is the role in motion: not a guessed promotion date, but a person brought into the working room and then trusted to help cover a live event.
 
 Earlier material identifies him as **～Yakko～**, records Gilli inviting him into UL by late 2020, and catches his practical streak in a February 2021 ISEKAI-Mafia exchange: asked what role he wanted, he answered **“Anything is fine. Just something useful.”** This is an earlier scene, not a promotion date. His pronouns are **he/him**, confirmed by Mugs; the older uncertainty in this dossier was outdated. For now Yassr is allowed to be specific and incomplete: current Game Officer, late stable-account bridge, recurring opportunity alerts, and one clean Sye handoff where UL's eternal solution to duplicated human labor is apparently **we already made a bot for that, bb**.
 ## Earlier identity and ordinary life
