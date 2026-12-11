@@ -12871,9 +12871,24 @@
     "wikiBuildJob": 148425822654,
     "wikiPreviewRun": 48338429676,
     "notes": "MAIN Gilli's THE ROACH TAXONOMIST already synthesizes the tactical vocabulary into her person story; WIKI adds a searchable Running Gag entry rather than mirroring the prose. Astro build passed. Preview workflow remains in progress; no production Pages deployment or live route verification claimed. BACKROOM branch consumption remains null because this is a bounded candidate review, not the one-time merge-base baseline."
+  },
+  {
+    "id": "backroom-photoshoot-bot-servants-2026-12-10",
+    "finding": "August 2021 Photoshoot late-submission → Saber reminder workflow / Gabu operational follow-through",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates.md · receipts 874455187438325770, 876575613429895208, 876575752756293664, 881725614728544276",
+    "status": "pending_verification",
+    "integratedDate": "2026-12-10",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/photoshoot-bot-servants-middle-management",
+      "/events/photo-submissions"
+    ],
+    "files": [
+      "src/data/wiki.ts"
+    ],
+    "note": "Reader commit 17a63f42298cbfc1eb3a72304dec9017c858d117; build run 48706913350 in progress. Do not mark integrated_verified until build and deployment verification."
   }
 ]
-
 
 
 
