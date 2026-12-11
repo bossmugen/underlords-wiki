@@ -14219,3 +14219,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN already carries the 2021 Eos corpse scene in `src/content/people/eos.md`; no duplicate bio paragraph or second motif exposition was added. The MAIN surface remains unchanged this pass.
 - The episode preserves the 2021 thread as an earlier echo, not proof of continuous 2021–2026 usage or a 2021 origin. No pronoun inference or uninspected image description was added.
 - August family remains open: aggregate handoff count is inconsistent (25/27 vs 26/27), and distinct accepted A/B remainder is not certified zero. No miner consumed SHA advanced.
+
+
+## 2026-12-11 12:28 PST — BACKROOM Pass 40 Rich dead-account text-safe repair
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `site-candidates-pass-40.md#Rich — presumed dead account incident`; findings `findings-pass-40.md`; receipts `1089078883174862900` (Xuseio post) and `1089207785553661986` (Mugen reply). Mugen says she only does this to dead accounts and thought Rich was not coming back. The exact action is not identified. Three screenshots remain uninspected; do not claim inventory clearing or describe them.
+- WIKI source paths changed: `src/data/dossier-snapshots/rich.md` and `src/data/character-biographies-rich.ts`. Dossier commit `83aaf8a32bbe7f4f408d49ed60974bbfb7775b18`; final biography commit `47cb3ec4e5b0f76a446dfada5e303c0194b83289`.
+- Build + Pages preview run `48869806077` succeeded. Artifact `16566227685`, digest `sha256:cef20eae9c843beeca80f98bb6d7d0d92e7170bcd4bfe4c07678353e01627835`; inspected `characters/rich/index.html` and confirmed the added Cast paragraph. This workflow is preview, not production Pages. Keep the WIKI candidate `reader_source_present_pending_production_verification`; no production marker is claimed.
+- MAIN counterpart: `src/content/people/rich.md`, commit `c20d9cffdcb9d830674253cb5308a989ceba5e07`, exact production verification succeeded in run `48869790619`; this is the richer person-first scene, not copied WIKI prose.
+- Dedupe: Pass 23 Korea/Woohyuk, Pass 24 ShiyaX/DarkAsrai/Aizzy, Pass 36 Shame Ranking/Panda/Ansun/Milo and Pass 61 Panda/Eos/Candy already have reader owners; no duplicate prose added.
+- BACKROOM remains open/unconsumed (`last_consumed_sha=null`); full null-baseline reconciliation incomplete. Distinct accepted A/B remainder unknown/not certified/not zero. No miner branch merged or consumed SHA advanced.
