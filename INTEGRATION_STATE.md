@@ -14116,3 +14116,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI already owns the structured Episode `watermelon-mustard-tribunal-2021` in `src/data/integrator-episodes.ts`; no WIKI reader edit was needed. MAIN lacked the event-history entry and added it to `src/content/records-events.json` in commit `9e87d39eeabb2bdc2e43c250b9029b7368fb2fa6`.
 - The episode preserves distinct opinions from Tofu, Baby Lyssa, Mob, RV and Woohyuk. Anthos's `he ATE watermelon x mustard` referent remains unresolved; no member is claimed to have eaten the combination.
 - This is WIKI-existing / MAIN-new parity, not duplicate WIKI copy. MAIN production workflow `48825354019` succeeded; exact live production marker matched commit `9e87d39`. No WIKI build or deployment was triggered by this no-reader-change review.
+
+
+## 2026-12-11 09:31 PST — BACKROOM Zoshaa / Snow visual-evidence callback
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `site-candidates-pass-21.md` Candidate 4 and `receipts-pass-21.md`; receipts `953797557476294776` and `953797706525057074`.
+- MAIN adds the brief person-first callback in `src/content/people/snow.md`; WIKI adds structured Episode `nintendoshitcube-demands-answers-from-snow-2022` in `src/data/integrator-episodes.ts`. Public cast name is canonical **Zoshaa** per `CANON_LOCKS.md`.
+- The interaction is a recurring visual-evidence summons: Zoshaa posts `IMG_2377.jpg` with `WHAT DOES IT MEAN`, then tags Snow `I NEED ANSWERS` 35 seconds later. The image is uninspected; no description or answer is inferred.
+- Pass21 Snow self-shame and Fountain-of-Youth candidates are already present on both surfaces and were not duplicated.
+- MAIN reader commit `1109ba0c75efb01b383e96604231d66cd56b9e60`; production workflow `48837369700` remained in progress at ledger write. WIKI reader commit `05a1b28c2f04adc131f69e9be9b3ecfc4f9a147f`; build `48837375285` succeeded for the prior reader commit `9b91068d21546474a488b46e65bc431e7db32ab5`, not the corrected current commit; preview run `48837375373` remained in progress. Keep candidate pending verification.
+- Additional anti-starvation review: All Characters HR checkpoint Run109 re-read; 100/100 exhaustion close, no reader mutation; preserve 100-vs-90 manifest discrepancy. Null-baseline recovery remains incomplete.
+- BACKROOM remains 57/60 file handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero; `last_consumed_sha` remains null.
