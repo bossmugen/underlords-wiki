@@ -14194,3 +14194,17 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Deploy Underlords Wiki Preview run **48854064682** was queued at last check. It is a preview workflow, not production Pages deployment.
 - No WIKI reader source changed. No production Pages deployment is claimed for this run.
 - MAIN had no GitHub Actions run associated with its archive-intake/ledger-only commits; no public reader source changed and no Cloudflare production deployment was triggered.
+
+
+---
+
+## 2026-12-11 11:31 PST — BACKROOM Pass 22 reconciliation
+
+- Read BACKROOM root checkpoint first, then Pass 22 site-candidates/findings/receipts directly on `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0` (compare status identical).
+- Celeana STALKER caption and seven-date Photoshoot participation are already integrated in WIKI `src/data/dossier-snapshots/celeana.md`; MAIN `src/content/people/cele.md` also contains the caption and recurring participation. No duplicate text or formal role inferred.
+- Snow's Oct. 16, 2020 archivist-bait scene is already present in WIKI `src/data/dossier-snapshots/snow.md` and MAIN `src/content/people/snow.md`. `Kuki` remains unresolved; no identity merge.
+- Grasshopper Fight remains HOLD: only the known Nov. 4 callback was recovered; no screenshot/origin/direct referent. Do not attribute the fight to Ansun.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site-candidates, open-questions, and findings re-read at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b` (compare status identical). Eleven A/B locks and RH-001–010 remain; target-room raw-chunk retrieval locality is still the blocker. Bounded handoff review only.
+- No WIKI reader path changed. Current main descendant Build run `48854314279` and Preview run `48854314341` succeeded. Preview is not production Pages deployment. Pass 21 visual-hold withdrawal commit `16acf8c50573237d5fdbeaedae7e55efea26a1f0` had Build `48847914275` and Preview `48847914292` success; no production Pages run surfaced.
+- BACKROOM remains 57/60 file-level handoffs dispositioned; 3 exact-media holds; War Room 2022–2023 raw transcript inaccessible; Officers Only Pass53/55/56 withheld; accepted A/B remainder unknown/not certified/not zero. `last_consumed_sha` remains null because the full merge-base/null-baseline review is incomplete. No miner branch merged or cursor advanced.
+- MAIN report: `archive-intake/integration-reports/2026-12-11T1131PST-backroom-pass22-reconciliation.md`. No reader changes on either surface.
