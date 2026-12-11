@@ -1430,13 +1430,4 @@ export const integratedEpisodes: Episode[] = [
     logline: "On July 1, Sye tells Club-Only that Underlords will not merge into another Dragon Raja club: the in-game club is being disbanded, and members have the rest of July to return and make amends. A companion message makes the boundary unmistakable: Discord is staying; only the in-game club is shutting down (1389671013374820455). Two days later Dean writes `I miss all of u` (1390122898029613148), and Ren answers `DEAN BEAN` (1390132618357215262). On July 3, Gabu says she will log in that weekend (1390547681876148227). The announcement is not a Discord shutdown notice, and July 1 is the public handoff—not a proven date for the game's final deletion or the last time anyone logged in.",
     cast: ["Sye", "Dean", "Ren", "Gabu"]
   },
-  {
-    id: "nintendoshitcube-demands-answers-from-snow-2022",
-    title: "NintendoShitcube Needed Answers from Snow.",
-    season: "2022",
-    date: "March 16, 2022",
-    kind: "Wall / visual-evidence callback / NintendoShitcube and Snow",
-    logline: "Zoshaa posts a 2.6 MB attachment named IMG_2377.jpg with the caption `WHAT DOES IT MEAN` (953797557476294776), then tags Snow thirty-five seconds later: `@Snow I NEED ANSWERS` (953797706525057074). It echoes the November 2020 Wall callback in which Nintendo recalled the `raining nude bush hours` and said pictures had been taken with Snow present. The recurring interaction is clear: Zoshaa brings the visual exhibit; Snow gets called to account. IMG_2377 itself has not been visually inspected, so its contents and the reason for the demand remain unidentified.",
-    cast: ["Zoshaa", "Snow"]
-  },
 ];
