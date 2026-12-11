@@ -13769,3 +13769,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 ## 2026-12-10 14:31 PST — Club-Only anti-starvation continuation
 
 - Re-read the Club-Only 2021–2026 controlling checkpoint directly on its miner branch. Eleven A/B findings and RH-001–010 remain locked; later target-room retrieval locality still blocks fresh verification. No raw archive re-mining, no reader edit, no cursor movement. This family remains delegated to its separate publication owner.
+
+
+## 2026-12-10 17:38 PST — August Reunion + Main HQ parity review
+
+- MAIN full census: 138 branches / 30 miner refs (26 slash, 4 hyphen); all exact tips refreshed, 0 new/missing/advanced. MAIN state commits: census `6cfc1de6bc42558654f31a5f0fcb46b2a7e6767c`, review notes `fa9b5353d154422f810304bcb6a60c289196587f`.
+- August Run28 and Main HQ cumulative handoffs were compared against current MAIN person/story owners and WIKI Cast/dossier/Episode owners. Named text-safe candidates checked were already represented; no duplicate WIKI prose or Episode was warranted. Gabu Health Mafia speaker chain and Mugen/Sye Plutonian exact receipt remain held; raw HQ ZIP unavailable; officers-only material withheld.
+- Anti-starvation Club-Only checkpoint unchanged; Backroom Pass61 Panda/Eos and Candy candidates already represented, media uninspected, null-baseline review still open.
+- WIKI `main` current head `4bc4506582fcb2e4e7b7ac7cac3ea1cc7260ae`; Build `48685912333` and Pages preview `48685912352` succeeded for exact head. No production Pages deployment is claimed. No WIKI reader files changed or new build triggered by this parity pass.
+- No miner consumed SHA advanced; no miner branch merged. Assigned publication family remains open; no safe missing text candidate was certified in the reviewed slice.
