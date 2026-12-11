@@ -14004,3 +14004,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Re-read Club-Only 2021–2026 checkpoint and BACKROOM checkpoint for anti-starvation. Club-Only RH-001–010 and 11 A/B locks remain; target-room retrieval locality is still the blocker. BACKROOM confirms 2022–2023 War Room raw transcript gap and targeted Photoshoot sampling still partial.
 - No reader paths changed; no build/deploy triggered; no miner branch merged; no consumed SHA advanced. Exact outstanding Photo Submissions dependencies: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; uninspected media 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and media-credit attribution.
 - Fresh prefix searches enumerate 30 miner refs (26 slash-style, 4 hyphen-style). Search results expose names only; exact SHA comparison remains the 04:36 PST census, 30/30 matches. Six null-baseline branches remain overdue. No production deployment claim.
+
+## 2026-12-11 05:27 PST — BACKROOM Pass15 anniversary / conditional endpoint
+
+- MAIN `src/content/people/mugen.md` now includes the missing Dec. 6 WINTER first-anniversary / “another year” opening and Dec. 21 Mugen conditional last-shoot statement (receipts `917558535850692649` / `922775957285257247`).
+- WIKI `src/data/dossier-snapshots/mugen.md` adds the same source chronology in structured dossier form; not copied as MAIN prose.
+- WIKI commit `43d8459edf026ab0367039d8fb9887de54202717`; Astro build `48792982561` succeeded. Preview deploy run `48792982373` was still in progress at this ledger update; keep candidate pending_verification until it finishes.
+- MAIN commit `119c29c6c5aa7c8677e27abe0419200e021a1599`; exact-master production workflow `48792883192` succeeded.
+- The wording remains conditional: revival by popular demand was explicitly left open. No internal decision date/reason or permanent ending is inferred.
+- BACKROOM `last_consumed_sha` remains null; this single publication does not complete the null-baseline reconciliation. No miner branch merged and no consumed SHA advanced.
