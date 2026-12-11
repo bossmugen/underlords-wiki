@@ -163,13 +163,13 @@ claims:
       - label: "August Reunion checkpoint Runs 14–15 · Wall messages 773643330105245717, 773643428893556746, 773643501048168448, 773644023415046194"
         href: "/channels/wall"
     note: "These are joking descriptions of voice-chat behavior, not a formal privacy policy or an eating rule. The voice session itself is not recovered."
-  - text: "Snow's Wall defense began with his October 30, 2020 claim that nobody could shame him if he posted his own shame first. In February 2021 he insisted the Wall be reserved for screenshots; on September 22, 2021 he announced he would file his own material before Ana and Hami could, posted an attachment about 1.6 seconds later, and received HamitteY's true reply to that attachment: `wow you are fast`."
+  - text: "Snow's Wall defense began with his October 30, 2020 claim that nobody could shame him if he posted his own shame first. On February 24, 2021 he clarified that the Wall was for screenshots and moved live conversation to Whiskey; by September 8, Lyssa and Marian had accidentally made the Wall itself the exhibit, and Snow thanked them for saving the screenshot work. On September 22 he announced he would file his own material before Ana and Hami could, posted an attachment about 1.6 seconds later, and received HamitteY's true reply: `wow you are fast`."
     evidence: "archive-confirmed"
     date: "2020-10-30 – 2021-09-22"
     sources:
-      - label: "Main HQ site-candidates-2026-08-25-0645.md · Wall receipts 771866252250578945, 814343511250829352, 814343593782542376, 890297461095141456, 890297467734724608, 890297649884966923"
+      - label: "Main HQ site-candidates-2026-08-25-0645.md · Wall receipts 771866252250578945, 814343511250829352, 814343593782542376, 885359004728049695, 885359019974340638, 885359256193364009, 885359302043103232, 890297461095141456, 890297467734724608, 890297649884966923"
         href: "/channels/wall"
-    note: "HamitteY's true reply confirms the speed of Snow's self-file. The attachment is POSTED BY Snow; its visual content and original maker/capturer remain uninspected. This is a recurring self-filing joke, not a formal Wall immunity rule."
+    note: "The February instruction distinguishes the Wall's screenshot/evidence function from live conversation in Whiskey. The September Lyssa/Marian exchange is summarized without reproducing explicit wording; Snow's thanks is a joke, not a formal filing policy. His later attachment is POSTED BY Snow; visual content and original maker/capturer remain uninspected. No formal Wall immunity rule is implied."
   - text: "On April 9, 2023, Xuseio posted `Proof, Ren is a childe`; HicUUOOOOGH / etharzii called RV `the fountain of youth itself`; and Moon joked that Snow had given the fountain to RV."
     evidence: "archive-confirmed"
     date: "2023-04-09"
@@ -345,6 +345,10 @@ Before the room put Snow on trial for being approximately as old as civilization
 
 That August 2020 roast belongs beside the later Old Man Snow jokes, not as their invented birthday. The particular image Ansun was judging is still unidentified. The exchange itself is plenty: Snow could draft twenty-four charges and still lose a three-message case about Facebook memes.
 
+
+## THE WALL HAS A FRONT DESK
+
+Snow did not leave the Wall's purpose to guesswork. In February 2021 he said to keep it to screenshots, then moved the live conversation to Whiskey **for that purpose**: talk in one room, file the exhibit in the other. By September, Lyssa and Marian had managed to turn the Wall itself into the exhibit. Lyssa noticed the location problem; Marian decided the conversation fit perfectly; Lyssa made it worse, and Snow thanked them for saving the screenshot work. The man who helped define the filing cabinet was now watching people submit their own paperwork. The Wall had become self-service.
 
 ## SABER'S LONGEST-RUNNING BAD IDEA
 
