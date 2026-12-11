@@ -14049,3 +14049,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - BACKROOM checkpoint re-read: 2022–2023 War Room raw transcript unavailable; targeted Photoshoot sampling incomplete. No raw archive re-mining or cursor advance.
 - No MAIN/WIKI reader paths changed; no new reader builds or deployments triggered. No miner branch merged; no consumed SHA advanced. Photo family remains open, not exhausted.
 - Detailed report: `archive-intake/integration-reports/2026-12-11T0555PST-run11-photo-submissions-parity.md`.
+
+
+## 2026-12-11 06:29 PST — BACKROOM Pass20 Snow Wall cross-surface repair
+
+- Source: `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-20.md`, `findings-pass-20.md`, `receipts-pass-20.md`; receipts `814343511250829352`, `814343593782542376`, `885359004728049695`, `885359019974340638`, `885359256193364009`, `885359302043103232`.
+- MAIN `src/content/people/snow.md` already carries the Wall screenshot-only instruction, move to Whiskey, and later self-archiving behavior; no duplicate MAIN edit.
+- WIKI `src/data/dossier-snapshots/snow.md` expanded the existing Wall-defense claim and added a distinct Cast narrative section. Reader commit `153b8ec6272929c4b61d5f40e974e82664e2bceb`.
+- WIKI Astro build `48804013456` succeeded; preview Pages build `48804013544` succeeded. Production Pages deployment/live marker is not yet verified; candidate remains pending verification.
+- Additional anti-starvation branch: `archive-miner-photo-submissions-2021`, root `checkpoint.md` read. Existing inventory remains 28 named files / 34 headings, with 3 media/provenance holds, 2 aggregate handoffs, and unresolved accepted A/B remainder.
+- Full miner branch-name census: 30 refs (26 `archive-miner/`, 4 `archive-miner-`); all names already represented in MAIN branch state. Exact SHAs were not independently refreshed in this invocation; retained last verified tips without guessing. BACKROOM recorded HEAD remains `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- BACKROOM remains `review_overdue`, `last_consumed_sha: null`; this is candidate-level partial reconciliation, not completion of the null-baseline review. 57/60 file-level handoffs dispositioned; three exact-media holds remain; Pass36 `IMG_8410.png`, unavailable `6 war room.zip` bytes, and Officers Only Pass53/55/56 remain held/withheld. Accepted A/B remainder unknown, not certified zero.
