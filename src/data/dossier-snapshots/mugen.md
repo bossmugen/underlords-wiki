@@ -335,6 +335,16 @@ tags:
       - label: "Backroom Pass 1 · Phantom tutoring"
     note: "Backroom site-candidates.md; message IDs 799351580167766064, 799576366256226311, 799578319946252288, 799579695254601778, 799697262925840385. Mugen's request for help is not evidence of general game incompetence; Ansun's comparison is his own joke."
 
+  - text: "Photoshoot's WINTER round opened on December 6, 2021 with Gabu calling it the event's first successful year and looking forward to another year; on December 21 Mugen described the current shoot as the last unless popular demand revived it."
+    evidence: "archive-confirmed"
+    date: "2021-12-06 – 2021-12-21"
+    sources:
+      - label: "BACKROOM Pass 15 · WINTER opening · 917558535850692649"
+        href: "/events/photo-submissions"
+      - label: "BACKROOM Pass 15 · Mugen endpoint · 922775957285257247"
+        href: "/events/photo-submissions"
+    note: "A public chronology, not the date or reason for an internal decision. The conditional wording leaves revival open; it does not establish permanent closure or rule out later activity."
+
 ---
 
 # Mugen
