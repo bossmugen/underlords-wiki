@@ -14101,3 +14101,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - A subsequent state commit's Build run `48804645723` succeeded, but its Preview run `48804645713` was cancelled. No production Pages deploy run or exact live-production marker for the Snow reader commit was returned in this check. Keep this reader item pending production verification; do not claim it is live.
 
 - Final metadata-only preview verification: WIKI state commit `767f2b0b26f637bd9cb98b54d5c4163ffd87eea5` passed Build run `48815515219` and preview deployment run `48815515197` (build/deploy/report completed successfully). This verifies the state document update only; it is not a production Pages deployment for the Snow reader change.
+
+
+## 2026-12-11 07:38 PST — August Reunion corpse-language parity
+
+- MAIN added a short 2021-to-reunion callback ghost to `src/content/records-events.json` / `august-reunion-2026`, source candidate `hourly-2026-08-26-run16-site-candidates.md`, receipts `838649091336437800`, `838651365168775169`, `838658011504836621`, `838658352267264100`.
+- WIKI `src/data/dossier-snapshots/eos.md` already contains the May 2, 2021 dead-corpse / pretty-corpses / ded-corpse scene with the three primary message IDs. It remains a Cast-level personal scene; no duplicate Episode or copied MAIN reunion prose was added.
+- WIKI reader paths unchanged; no new WIKI build or production deployment triggered. MAIN reader commit `1a763e447be3353d7b6c1178fef7072062934482` is pending exact-master production verification at the time of this ledger entry.
+- Assigned August + Main HQ family remains open; no miner branch consumed SHA advanced.
