@@ -14250,3 +14250,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B locks and RH-001–010 remain behind target-room retrieval locality. Backroom Deals checkpoint re-read; root remains stale through Pass 12 while newer pass files remain with its assigned integrator. No miner consumed SHA advanced.
 - No WIKI reader paths changed; no new build/preview or production deployment triggered. Latest observed WIKI Build `48874937156` and Preview `48874936989` succeeded for the prior integration commit; preview is not production Pages deployment.
 - MAIN integration report: `archive-intake/integration-reports/2026-12-11T1357PST-photo-submissions-parity.md` (MAIN metadata commit `7f2fe62b3fe46c8205942db032c703f77337e499`). No public reader path changed on either surface; this is a review record, not publication completion.
+
+
+## 2026-12-11 14:30 PST — BACKROOM parity check (bounded Passes 59–61)
+
+- MAIN miner-name census: 30 matching refs (26 slash-style, 4 hyphen-style); the latest persisted exact-tip SHA comparison remains 13:00 PST (30/30). No new exact-SHA refresh is claimed from this pass.
+- BACKROOM checkpoint and cumulative handoff plus Pass 59, 60, and 61 candidate/finding/receipt files were read directly from `archive-miner/backroom-deals-2026-08-24`. Pass 61 Panda/Eos + Candy, Pass 60 Ephxs/Reiinnaa/BobaReii, and Pass 59 Kahoot/Nelphie already have MAIN and WIKI reader owners. No duplicate prose or episode was added.
+- Club-Only 2021–2026 checkpoint continued as anti-starvation; eleven locked A/B findings and RH-001–010 remain behind the target-room raw-chunk retrieval-locality barrier. Checkpoint-only; no cursor advance.
+- BACKROOM remains `last_consumed_sha=null`, overdue, and not exhausted. Three exact-media holds, Rich/Mugen-Tofu uninspected visuals, inaccessible `6 war room.zip`, and Officers Only Pass53/55/56 remain held. Accepted A/B remainder is unknown/not certified/not zero.
+- MAIN reader paths changed: none; no content build/deployment. WIKI reader paths changed: none; no build/preview/production deployment. No miner branch merged; no consumption SHA advanced.
+- Bounded no-public-change reason: the latest directly inspected text-safe candidates in Passes 59–61 are already represented on both surfaces. Full BACKROOM null-baseline reconciliation and remaining-candidate count are still open.
