@@ -14208,3 +14208,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - No WIKI reader path changed. Current main descendant Build run `48854314279` and Preview run `48854314341` succeeded. Preview is not production Pages deployment. Pass 21 visual-hold withdrawal commit `16acf8c50573237d5fdbeaedae7e55efea26a1f0` had Build `48847914275` and Preview `48847914292` success; no production Pages run surfaced.
 - BACKROOM remains 57/60 file-level handoffs dispositioned; 3 exact-media holds; War Room 2022–2023 raw transcript inaccessible; Officers Only Pass53/55/56 withheld; accepted A/B remainder unknown/not certified/not zero. `last_consumed_sha` remains null because the full merge-base/null-baseline review is incomplete. No miner branch merged or cursor advanced.
 - MAIN report: `archive-intake/integration-reports/2026-12-11T1131PST-backroom-pass22-reconciliation.md`. No reader changes on either surface.
+
+
+
+## 2026-12-11 12:30 PST — August Reunion corpse-language Episode
+
+- Source: `archive-miner/aug-2026-living-ensemble-hourly`, intake `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/`, Run 16 candidate `hourly-2026-08-26-run16-site-candidates.md`; receipts `838649091336437800`, `838651365168775169`, `838658011504836621` plus the 2026 reunion reanimation endpoint.
+- WIKI added structured Episode `eos-dead-corpse-pretty-corpses-reanimation-2021-2026` to `src/data/integrator-episodes.ts`, commit `bcbd6c90c8e2763b351ac89eeefeb3cd07ba73fa`.
+- Build Underlords Wiki run `48869783090` passed (Astro build success). Deploy Underlords Wiki Preview run `48869783099` was cancelled. This repository's current verification path is preview, not production Pages; no production deployment/live-production marker is claimed. Keep the item pending production verification.
+- MAIN already carries the 2021 Eos corpse scene in `src/content/people/eos.md`; no duplicate bio paragraph or second motif exposition was added. The MAIN surface remains unchanged this pass.
+- The episode preserves the 2021 thread as an earlier echo, not proof of continuous 2021–2026 usage or a 2021 origin. No pronoun inference or uninspected image description was added.
+- August family remains open: aggregate handoff count is inconsistent (25/27 vs 26/27), and distinct accepted A/B remainder is not certified zero. No miner consumed SHA advanced.
