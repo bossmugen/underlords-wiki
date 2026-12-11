@@ -13903,3 +13903,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Inventory remains 28 candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded, 2 aggregate handoffs open. Accepted A/B remainder remains unknown, not zero.
 - No new WIKI reader change, build, or deployment in this pass. Do not mark the Photo Submissions family exhausted.
 - Outstanding holds remain: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and maker/capturer/featured attribution.
+
+
+### Verification follow-up — 2026-12-11
+
+- WIKI build workflow run `48750713904` / #6466 succeeded.
+- WIKI Pages preview workflow run `48750714111` / #6459 succeeded, including build, preview deploy, and report jobs. This was a preview deployment, not a claim of production Pages deployment.
+- No WIKI reader content changed in this pass; the successful build validates the integration-ledger update only.
