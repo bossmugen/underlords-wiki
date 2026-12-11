@@ -1436,7 +1436,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2022",
     date: "March 16, 2022",
     kind: "Wall / visual-evidence callback / NintendoShitcube and Snow",
-    logline: "NintendoShitcube posts a 2.6 MB attachment named IMG_2377.jpg with the caption `WHAT DOES IT MEAN` (953797557476294776), then tags Snow thirty-five seconds later: `@Snow I NEED ANSWERS` (953797706525057074). It echoes the November 2020 Wall callback in which Nintendo recalled the `raining nude bush hours` and said pictures had been taken with Snow present. The recurring interaction is clear: Nintendo brings the visual exhibit; Snow gets called to account. IMG_2377 itself has not been visually inspected, so its contents and the reason for the demand remain unidentified.",
-    cast: ["NintendoShitcube", "Snow"]
+    logline: "Zoshaa posts a 2.6 MB attachment named IMG_2377.jpg with the caption `WHAT DOES IT MEAN` (953797557476294776), then tags Snow thirty-five seconds later: `@Snow I NEED ANSWERS` (953797706525057074). It echoes the November 2020 Wall callback in which Nintendo recalled the `raining nude bush hours` and said pictures had been taken with Snow present. The recurring interaction is clear: Zoshaa brings the visual exhibit; Snow gets called to account. IMG_2377 itself has not been visually inspected, so its contents and the reason for the demand remain unidentified.",
+    cast: ["Zoshaa", "Snow"]
   },
 ];
