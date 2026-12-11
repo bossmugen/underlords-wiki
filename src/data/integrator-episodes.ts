@@ -1430,4 +1430,14 @@ export const integratedEpisodes: Episode[] = [
     logline: "On July 1, Sye tells Club-Only that Underlords will not merge into another Dragon Raja club: the in-game club is being disbanded, and members have the rest of July to return and make amends. A companion message makes the boundary unmistakable: Discord is staying; only the in-game club is shutting down (1389671013374820455). Two days later Dean writes `I miss all of u` (1390122898029613148), and Ren answers `DEAN BEAN` (1390132618357215262). On July 3, Gabu says she will log in that weekend (1390547681876148227). The announcement is not a Discord shutdown notice, and July 1 is the public handoff—not a proven date for the game's final deletion or the last time anyone logged in.",
     cast: ["Sye", "Dean", "Ren", "Gabu"]
   },
+
+  {
+    id: "eos-dead-corpse-pretty-corpses-reanimation-2021-2026",
+    title: "Eos Was a Dead Corpse Before the Server Needed Reanimating",
+    season: "2021–2026",
+    date: "May 2, 2021 – August 14, 2026",
+    kind: "Wall / Whiskey / recurring language / reunion callback",
+    logline: "On May 2, 2021, Eos wrote that they were so tired they were a `dead corpse` (838649091336437800). Mugen replied directly with a Tenor titled `cheers-to-our-pretty-corpses` (838651365168775169), and Eos returned later as `this ded corpse always around for the taking` (838658011504836621). Five years later, the reunion's Whiskey room was talking about `de corpses are aliiive` and reanimating the whole server. The old exchange gives the later resurrection language a specific earlier echo: Eos supplied the corpse, Mugs pluralized it, and Eos came back to the same wording. The intervening years are not established as one continuous running gag, and May 2021 is the earliest surviving relevant scene found here, not a claimed origin.",
+    cast: ["Eos", "Mugen", "Rummy", "WolfPhenix"]
+  },
 ];
