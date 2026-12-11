@@ -14099,3 +14099,5 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 
 - The WIKI reader change in `src/data/dossier-snapshots/snow.md` is present on `main` (reader commit `153b8ec6272929c4b61d5f40e974e82664e2bceb`); Build Underlords Wiki run `48804013456` and Preview run `48804013544` succeeded.
 - A subsequent state commit's Build run `48804645723` succeeded, but its Preview run `48804645713` was cancelled. No production Pages deploy run or exact live-production marker for the Snow reader commit was returned in this check. Keep this reader item pending production verification; do not claim it is live.
+
+- Final metadata-only preview verification: WIKI state commit `767f2b0b26f637bd9cb98b54d5c4163ffd87eea5` passed Build run `48815515219` and preview deployment run `48815515197` (build/deploy/report completed successfully). This verifies the state document update only; it is not a production Pages deployment for the Snow reader change.
