@@ -14039,3 +14039,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Continued the assigned Club-Only recovery without taking publication ownership from its separate integrator. Read checkpoint first, then site candidates, findings, rabbit holes, receipt index, and open questions directly on `archive-miner/club-only-2021-2026-hourly` @ `e45fb11c9239e236231bb65645dfd0285bc0078b`.
 - Eleven A/B findings and RH-001–010 remain the current frontier. SC-001 Fish Revolution/Fishjail is a distinct Snow/Ren/Acoryuie episode but is delegated to the Club-Only publication owner. The receipt index requires exact ID reacquisition for several longitudinal scenes. No raw archive re-mining and no WIKI reader change.
 - MAIN persisted the recovery continuation in branch-state commit `bf759924fc732936d10a5395e726b52d942c6ad9` and run report commit `f6cbeb57ad95d54cc2069de7541ec2a92351f55f`. No consumed SHA advanced.
+
+
+## 2026-12-11 05:55 PST — Photo Submissions parity / BACKROOM anti-starvation
+
+- Assigned miner candidates reviewed directly: Nhou self-💩 (`site-candidate-2026-08-26-2210-nhou-self-poop-reaction.md`, receipt `812921630560092200`) and Dean/Support Tech (`site-candidate-2026-08-26-2310-dean-support-tech-bridge.md`, receipts `826306036632649749`, `826306043750907914`, `826306057352642591`, `828856418080653342`, `835356396219269200`, `849485682870583316`). Both are already represented in MAIN person-first biographies and WIKI dossiers; no duplicate reader prose.
+- Photo inventory remains 28 named files / 34 headings dispositioned; 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. Holds: winner→poster `795646309440815114`; missing reply parents `835940038549516950` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported media credits.
+- Fresh branch-name census: 30 refs (26 slash, 4 hyphen), no new names. Exact tips remain last refreshed 05:37 PST (30/30 match); current invocation did not independently refresh SHAs. Six null-baseline branches remain overdue.
+- BACKROOM checkpoint re-read: 2022–2023 War Room raw transcript unavailable; targeted Photoshoot sampling incomplete. No raw archive re-mining or cursor advance.
+- No MAIN/WIKI reader paths changed; no new reader builds or deployments triggered. No miner branch merged; no consumed SHA advanced. Photo family remains open, not exhausted.
+- Detailed report: `archive-intake/integration-reports/2026-12-11T0555PST-run11-photo-submissions-parity.md`.
