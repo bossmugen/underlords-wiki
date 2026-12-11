@@ -391,7 +391,7 @@ Saber's cursed title was not a separate mystery event. On October 17 and October
 
 The joke therefore had two lives at once: a real Dragon Raja activity and a bot title that made the staff announcement sound like a disciplinary order against the Boss. The recovered schedule and later inherited state do not prove that it executed every single Saturday.
 
-*Receipts:* creation and stable object `757993679255240704`, `757993679792111766`; direct Defend Boss mapping `767200325483626496`, `767201648535142410`, `767202945371734056`, `767204478512136213`, `769739581917495306`, `769739584874479616`; later continuity `850915698108661780`, `850918812748218368`; inherited state/maintenance `772903199639601152`, `837109365457682432`, `952194192162685`, `1064690346036035695`, `1355719467455479971`.
+*Receipts:* creation and stable object `757993679255240704`, `757993679792111766`; direct Defend Boss mapping `767200325483626496`, `767201648535142410`, `767202945371734056`, `767204478512136213`, `769739581917495306`, `769739584874479616`; later continuity `850915698108661780`, `850918812748218368`; inherited state/maintenance `772903199639601152`, `837109365457682432`, `952194192162033685`, `1064690346036035695`, `1355719467455479971`.
 
 ## Mugs according to Mugs
 
