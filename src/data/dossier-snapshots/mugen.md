@@ -383,6 +383,14 @@ The guild's founding and the current Discord's origin are two different stories.
 
 Mugen gave the officers’ room a mock border in three 2022 Wall captions: **`What goes on in officer country`** (March 28), **`What really happens in officer country:`** (August 5), and **`Meanwhile in officer country`** (November 13). Ren’s November reply supplied the official review: **`As you can see it’s a very professional workplace`**. The room had acquired a foreign ministry; the Wall was where its dispatches escaped.
 
+### The Saturday event that outlived the joke
+
+On September 22, 2020, Snow used Saber to create a repeating Saturday event titled **`Spank Mugs Booty`**. The bot gave it the event ID **`m1k2w9`**. The same event ID later appears in inherited bot/control state maintained by Sye and Gabu, and the title was still turning up in staff-facing bot announcements in 2025.
+
+The gag acquired an administrative life of its own: Snow made the bit, later officers kept the calendar object alive, and Saber continued announcing it as if this were a perfectly ordinary club obligation. The record establishes persistence of the scheduled object and its title, not that it executed every Saturday or that the joke mapped to a particular in-game activity.
+
+*Receipts:* `757993679255240704`, `757993679792111766`, `772903199639601152`, `837109365457682432`, `952194192162033685`, `1064690346036035695`, `1355719467455479971`.
+
 ## Mugs according to Mugs
 
 When Mugen describes herself, she is less grand than the title suggests.
