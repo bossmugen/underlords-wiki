@@ -13802,3 +13802,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 
 
 - Verification follow-up: MAIN Snow biography commit `5b388346c689c619bddca0e8539011e86c6f1b88` completed Cloudflare production workflow [48699555129](https://github.com/bossmugen/underlords/actions/runs/48699555129) successfully. The exact live production marker matched. Built output verified 310 HTML pages / 10,652 internal hrefs, Club-Only systematic checks, archive images and historical-reader checks. The Snow naked-bush scene is now integrated and live on MAIN; WIKI remains unchanged because its Cast narrative already contains the scene.
+
+
+## 2026-12-10 18:55 PST — Photo Submissions publication-debt continuation
+
+- Recounted the complete miner branch-name census: 30 refs (26 slash-style, 4 hyphen-style), no newly discovered or missing names. The branch-name search did not expose commit SHAs, so this pass does not claim an exact 30-branch tip refresh; previous exact-tip snapshot remains 17:38 PST.
+- Re-read the Photo Submissions checkpoint, both cumulative candidate handoffs, the 00:10 HamitteY and early-repeat candidate files, exhaustion handoff, and integration-state directly on archive-miner-photo-submissions-2021. All 28 named candidate files / 34 headings retain prior dispositions; no unrepresented text-safe A/B candidate was found. HamitteY, LEXI, Laila, and Miihi are already in MAIN and WIKI Cast/dossier owners. Lilly/Ten quiet-profile narrative already exists in src/data/character-biographies-photo-submissions-quiet-profiles.ts.
+- Two aggregate handoffs remain open; three source/provenance-blocked items and one superseded item remain. Accepted A/B remainder is unknown, not zero. Holds: winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates and rabbit-holes re-read; eleven A/B locks and RH-001–010 unchanged, target-room retrieval-locality barrier persists. BACKROOM checkpoint re-read; raw 2022–2023 War Room ZIP unavailable, media uninspected, Officers Only withheld, null-baseline reconciliation incomplete.
+- No WIKI reader path changed and no WIKI build/deployment triggered. Current-main workflow runs 48699773058 (Build) and 48699773082 (Preview) succeeded; preview only, not production.
+- No Photo or anti-starvation consumed SHA advanced. No miner branch merged. The family remains waiting, not exhausted.
