@@ -13893,3 +13893,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Build workflow `48746734448` succeeded. GitHub Pages preview workflow `48746734517` built and deployed successfully. This is a preview deployment, not a claim of production Pages deployment.
 - MAIN already contains the fuller Officer Country character treatment; no duplicate MAIN prose was added. August Reunion and Main HQ remain open: Gabu Health Mafia needs exact message IDs/full speaker chain and readable raw HQ transcript; August retains the 27-file inventory and 25/27 vs 26/27 discrepancy, with accepted A/B remainder unknown/not certified/not zero.
 - No miner branch was merged and no consumed SHA advanced. The 30-name miner census was refreshed by both prefix searches; exact HEAD SHA refresh was not performed in this pass.
+
+
+## Photo Submissions reconciliation — 2026-12-11
+
+- Source branch: `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c` (equal to recorded consumed SHA).
+- Re-read `checkpoint.md`, `site-candidates.md`, `site-candidates-hourly.md`, and `integration-state.md` directly on the miner branch.
+- Cross-checked the latest HamitteY, LEXI, Laila, and Miihi candidates against existing WIKI dossier/narrative owners; no duplicate copy added. Grimlee's four-round/caption-free arc already exists in `src/data/character-biographies-grimlee.ts`; DarkAsrai's Aizzy ferris-wheel scene is already represented on MAIN.
+- Inventory remains 28 candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded, 2 aggregate handoffs open. Accepted A/B remainder remains unknown, not zero.
+- No new WIKI reader change, build, or deployment in this pass. Do not mark the Photo Submissions family exhausted.
+- Outstanding holds remain: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and maker/capturer/featured attribution.
