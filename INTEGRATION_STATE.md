@@ -13950,3 +13950,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 unchanged; target-room retrieval-locality barrier persists. Checkpoint-only; no raw archive re-mining.
 - No safe reader edit this pass: selected accepted text candidates already exist on their canonical surfaces; remaining candidates have explicit source/privacy dependencies. This is not an exhaustion claim.
 - MAIN/WIKI reader paths changed: none. Builds/deployments: none triggered. No miner branches merged. Consumed SHAs unchanged; both assigned families remain open.
+
+
+## 2026-12-11 03:05 PST — Photo Submissions parity + All Characters anti-starvation
+
+- Main branch state census refreshed: 30 miner refs, 26 slash-style and 4 hyphen-style; exact SHA values match all tracked `last_seen_sha` entries; no new, missing, or advanced refs.
+- Photo Submissions checkpoint-first no-gap review: NightLife hot-patch sequence is already present in MAIN Mugen biography/photo override and WIKI Mugen Cast/dossier; Momo's Anansa/Fire Legacy prehistory is already present in MAIN and WIKI. Han, Grimlee and DarkAsrai/Aizzy remain reader-covered. No duplicate text; 28 named candidate files / 34 headings remain dispositioned, 2 aggregate handoffs open, accepted A/B remainder unknown/not certified/not zero. Exact source holds remain winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; original media 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported creator/capture/featured credits.
+- Anti-starvation: Club-Only checkpoint re-read; target-room retrieval-locality barrier unchanged. All-Characters HR checkpoint, Run109 candidate and manifest reviewed from null baseline; Eos/Ansun stability and HamitteY/Jas corroboration produce no reader change. Full 292-path intake baseline reconciliation remains incomplete; consumed SHA remains null.
+- No MAIN/WIKI reader paths changed, no consumed SHA advanced, no miner merged. MAIN reader build/deploy not triggered. WIKI Build 48765814673 and preview 48765814931 succeeded on preceding metadata commit; preview is not production deployment. Photo family remains open.
