@@ -14347,3 +14347,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 
 
 - No WIKI reader paths changed; no new build, preview, or production deployment triggered. Prior verified Pages production commit remains the Laila date-range repair. No new production claim.
+
+
+## 2026-12-12 03:28 PST — BACKROOM Pass 60–61 cross-surface parity
+
+- Read Pass60/61 checkpoints, candidate/findings/receipt/people/Petty Crimes/rabbit handoffs directly from BACKROOM miner branch at known HEAD 9c143a7c146af4fc90de4b258bee1c848a2818a0.
+- WIKI Cast dossiers already present: src/data/dossier-snapshots/ephxs.md, reiinnaa.md, bobareii.md, panda.md, candy.md. The Moments Submission Side Door Episode already exists at src/data/integrator-episodes.ts#moments-submission-side-door-2021. No duplicate Cast prose or Episode added.
+- MAIN parity: src/content/people/ephxs.md, reiinnaa.md, bobareii.md, panda.md, candy.md already contains the person-first material. No reader paths changed on either surface.
+- BACKROOM ledger now reports 70 integrated, 3 visual-only withheld, 0 pending rows; this is not a certified total candidate count. Pass61 Panda/Candy media remain uninspected. Raw War Room 2022–23 ZIP backing remains unavailable; Pass53–54 Officers Only material remains withheld. Accepted A/B remainder unknown/not certified/not zero; BACKROOM remains null-consumed and overdue.
+- Anti-starvation: Daycare final 2026-09-22 handoff declares quarry exhausted; Gilli's probable paid voice-effect tinkering remains with its separate owner. Club-Only checkpoint and site-candidate handoff re-read; eleven A/B / RH-001–010 remain behind target-room retrieval-locality barrier.
+- No WIKI reader build or production Pages deployment triggered. Latest previously verified production reader remains 5caa097c37b33b74b9912b7c7cd45674456a78bf / run 48961197020.
+- Detailed MAIN report: archive-intake/integration-reports/2026-12-12T0328PST-backroom-pass60-61-and-daycare-review.md.
