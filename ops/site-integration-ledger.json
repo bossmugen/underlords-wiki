@@ -13309,5 +13309,46 @@
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/mugen/",
     "verifiedAt": "2026-12-11T05:27:03-08:00",
     "notes": "WIKI Astro build succeeded; GitHub Pages deployment log confirms preview=false, Pages build version exactly 43d8459edf026ab0367039d8fb9887de54202717, and reported success at https://bossmugen.github.io/underlords-wiki/. Distinct structured chronology; no identical MAIN prose copied. Conditional revival wording preserved."
+  },
+  {
+    "id": "backroom-automation-turn-11-2026-12-12T1133PST",
+    "finding": "BACKROOM bounded cross-surface review: Sewer Ten and Vokunteer already reader-covered; no new safe reader gap in reviewed legacy/Pass61 slice. Full historical null-baseline reconciliation remains open.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md; site-candidates.md; findings.md; receipts.md; Pass61 handoffs",
+    "source_receipt_ids": [
+      "799298612009369620",
+      "799305288981151744",
+      "799305737062187029",
+      "799306348461293589",
+      "917568868753481869",
+      "917582223761371217",
+      "917582458592055336",
+      "917583531457273886",
+      "921871845274308709"
+    ],
+    "status": "reviewed_no_change_partial",
+    "clearance": "PUBLIC_TEXT_REVIEWED; MEDIA_AND_PRIVATE_SOURCE_HOLDS_RETAINED",
+    "main_reader_paths": [
+      "src/content/people/mugen.md"
+    ],
+    "main_reader_status": "existing_reader_coverage_verified_no_change",
+    "wiki_reader_paths": [
+      "src/data/integrator-episodes.ts",
+      "src/data/dossier-snapshots/ren.md"
+    ],
+    "wiki_reader_status": "existing_reader_coverage_verified_no_change",
+    "wiki_verification": {
+      "ledger_commit": "2d7078bf0824ad025fde1dc265f22167f44c8d70",
+      "build_run": 49005241544,
+      "pages_run": 49005241541,
+      "build": "success",
+      "deployment": "success"
+    },
+    "exact_holds": [
+      "uninspected exact image/media binaries",
+      "expired 6 war room.zip backing bytes",
+      "Officers Only DR GAME HQ Pass53/55/56 excluded from public publication"
+    ],
+    "consumed_sha_advanced": false,
+    "notes": "Sewer Ten scene is already represented in MAIN Mugen biography and WIKI sewer-ten-photoshoot-morning-2021 Episode. Vokunteer is already represented in WIKI Ren dossier with exact receipts and in MAIN Ren biography. No duplicate prose added. This is a bounded no-gap review, not completion of the full BACKROOM null-baseline reconciliation; accepted A/B remainder remains unknown_not_certified_not_zero."
   }
 ]
