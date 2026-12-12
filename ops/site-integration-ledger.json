@@ -13535,5 +13535,32 @@
     "paths": [],
     "notes": "No reader gap or safe unrepresented text candidate in this bounded review. Three BACKROOM visual-only subcandidates remain withheld; raw 6 war room.zip backing unavailable; Officers Only Pass53/55/56 remain withheld. Full BACKROOM null-baseline reconciliation remains incomplete; last_consumed_sha stays null. Club-Only HEAD equals consumed SHA; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier.",
     "files": []
+  },
+  {
+    "id": "photo-backroom-automation-turn-11-2026-12-12T1558PST",
+    "finding": "Photo Submissions text-safe candidate parity rechecked; existing MAIN and WIKI owners already contain the assigned candidate material. Repaired the malformed BACKROOM review ledger entry that had caused the current WIKI audit/build failure.",
+    "source": "bossmugen/underlords@archive-miner-photo-submissions-2021 · checkpoint.md/site-candidates.md/integrator-handoff-2026-10-30-exhausted.md; WIKI ops/site-integration-ledger.json",
+    "status": "pending_verification",
+    "files": [
+      "ops/site-integration-ledger.json"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/nhou.md",
+      "src/content/people/lexi.md",
+      "src/content/people/miihi.md",
+      "src/content/people/lena.md",
+      "src/content/people/tamika.md",
+      "src/content/people/crystalia.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/nhou.md",
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/dossier-snapshots/miihi.md",
+      "src/data/dossier-snapshots/lena.md",
+      "src/data/dossier-snapshots/tamika.md",
+      "src/data/dossier-snapshots/crystalia.md"
+    ],
+    "consumed_sha_advanced": false,
+    "notes": "Cross-surface parity: the reviewed text-safe Photo Submissions candidates (HamitteY, LEXI, Laila, Miihi, Nhou, Lena, Tamika, Crystalia, Sye/Ansun visual-culture beats) already have reader representation; no duplicate prose added. Three source/provenance blockers remain: missing reply parents 835940038549569627 and 872535327926009928; inaccessible original media 835598011547516950 and 850373606083919892; unresolved creator/captor/featured attribution, winner→poster bridge 795646309440815114, Type-X 897041554089332737, Mërcy 907472763281887304, and two aggregate handoffs. Accepted A/B remainder remains unknown/not certified zero. WIKI run 49040445398 failed because this ledger's prior BACKROOM entry omitted required files []; fixed that entry in commit e9bfb1ca1ea1889d2642435894e67397403e01ec. The repair commit has no associated workflow run/status yet, so verification remains pending. No miner consumed SHA advanced."
   }
 ]
