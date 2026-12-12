@@ -14358,3 +14358,12 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Daycare final 2026-09-22 handoff declares quarry exhausted; Gilli's probable paid voice-effect tinkering remains with its separate owner. Club-Only checkpoint and site-candidate handoff re-read; eleven A/B / RH-001–010 remain behind target-room retrieval-locality barrier.
 - No WIKI reader build or production Pages deployment triggered. Latest previously verified production reader remains 5caa097c37b33b74b9912b7c7cd45674456a78bf / run 48961197020.
 - Detailed MAIN report: archive-intake/integration-reports/2026-12-12T0328PST-backroom-pass60-61-and-daycare-review.md.
+
+
+## 2026-12-12 — BACKROOM Pass 1 person-level running-gag parity
+
+- MAIN `src/content/people/ren.md` already folds the December 2021 `vokunteer` origin → group adoption → Ren's December 18 callback into Ren's biography. WIKI Cast dossier had no corresponding searchable Running Gags entry.
+- Added `### Vokunteer — one typo, a whole volunteer corps` to `src/data/dossier-snapshots/ren.md`, preserving the distinction between the main-site biography and the wiki's structured running-gag index. No duplicate Episode created.
+- Source: BACKROOM `findings.md` Pass 1 and `site-candidates.md` Pass 1; receipt family is the December 6 recruiting thread plus Ren's December 18 callback. Exact IDs remain in the miner's receipts handoff.
+- WIKI reader commit: `35b6a9e4fc9b5e52867de6b347f59a4d3fd0c79a`. Workflow lookup immediately after commit returned no runs; build/Pages deployment are therefore pending verification, not claimed successful.
+- BACKROOM remains `last_consumed_sha: null`, `review_overdue`; baseline reconciliation is incomplete. The three exact-media holds, unavailable War Room 2022–23 ZIP, and Officers Only exclusions remain unchanged. Accepted A/B remainder remains unknown, not zero.
