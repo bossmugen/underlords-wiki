@@ -14409,3 +14409,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - WIKI reader commit: `8cea9cad37dfb2238696a8d6c92e61d5849bd67c`. Build Underlords Wiki run `48988291636` and Pages Preview run `48988291548` were in progress at the last check. Build/deployment not yet verified; candidate remains pending verification until both current reader build and intended deployment are confirmed. No production deployment claimed.
 - Anti-starvation: re-read Club-Only 2021–2026 checkpoint directly from `archive-miner/club-only-2021-2026-hourly`; checkpoint blob `20fa13993ab326831d3131dc2049263a3b90692c`. Eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier; no raw archive re-mining and no new public-safe delta.
 - No miner `last_consumed_sha` advanced. Photo family remains open/overdue; source inventory remains 28 named candidate files / 34 aggregate headings, with 3 source/provenance blocks, 1 superseded, 2 aggregate handoffs open, and accepted A/B remainder unknown/not certified zero. No branch merged.
+
+
+### Verification follow-through — 2026-12-12 06:55 PST
+
+- Reader commit `8cea9cad37dfb2238696a8d6c92e61d5849bd67c`: Build Underlords Wiki run `48988291636` completed successfully; the `Build Astro wiki` step and job both concluded success.
+- Pages Preview run `48988291548`: preview build step completed successfully, but Configure Pages/deploy were cancelled. This is not a production deployment. No live production commit was verified.
+- Candidate remains build-verified but deployment-pending; do not increment the workflow-verified candidate count or mark integrated until the intended production surface is confirmed.
