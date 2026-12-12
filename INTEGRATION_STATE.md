@@ -14367,3 +14367,9 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Source: BACKROOM `findings.md` Pass 1 and `site-candidates.md` Pass 1; receipt family is the December 6 recruiting thread plus Ren's December 18 callback. Exact IDs remain in the miner's receipts handoff.
 - WIKI reader commit: `35b6a9e4fc9b5e52867de6b347f59a4d3fd0c79a`. Workflow lookup immediately after commit returned no runs; build/Pages deployment are therefore pending verification, not claimed successful.
 - BACKROOM remains `last_consumed_sha: null`, `review_overdue`; baseline reconciliation is incomplete. The three exact-media holds, unavailable War Room 2022–23 ZIP, and Officers Only exclusions remain unchanged. Accepted A/B remainder remains unknown, not zero.
+
+
+### Run 11 source-ID correction
+
+- BACKROOM `receipts.md` confirms exact `vokunteer` IDs: Mugen `917568868753481869`; Gilli `917582223761371217`; Anayss `917582458592055336`; Ren `917583531457273886`; Ren callback `921871845274308709`.
+- WIKI dossier follow-up commit `ea3cfee1add5e2526ccdd5d967c69c9fcfdfeb92` replaces the provisional source description with those exact IDs. Build run `48979906117` succeeded for the initial reader commit `35b6a9e4fc9b5e52867de6b347f59a4d3fd0c79a`; the exact-ID follow-up has no workflow run returned at final check. No production Pages deployment verified.
