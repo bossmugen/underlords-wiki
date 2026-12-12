@@ -14511,3 +14511,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Remaining holds: Cen NightLife/SCARY, Celeana trigger, Tae roach-casualty image, separate Pass36 IMG_8410, unavailable raw 6 war room.zip bytes, and Officers Only Pass53/55/56 material. Three principal exact-media holds remain; 57/60 handoffs previously dispositioned; accepted A/B remainder unknown/not certified zero.
 - BACKROOM last_consumed_sha remains null; full historical null-baseline reconciliation is incomplete. No miner branch merged.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or cursor advance.
+
+
+## 2026-12-12 10:55 PST — Photo Submissions verification repair + Club-Only anti-starvation
+
+- Full MAIN branch census: 30 refs (26 slash-style, 4 hyphen-style); exact current heads refreshed in MAIN branch state, all tracked names present.
+- Assigned Photo Submissions checkpoint and cumulative handoffs re-read directly on `archive-miner-photo-submissions-2021`. Grimlee's four-round blank-caption participation is already present in MAIN `src/content/people/grimlee.md` and WIKI `src/data/dossier-snapshots/grimlee.md`; corrected Gilli/Anthos/Anayss Beach sequence is already represented. No duplicate Cast prose or Episode.
+- Concrete older verification repair: Laila date-range correction in WIKI `src/data/dossier-snapshots/laila.md` at `5caa097c37b33b74b9912b7c7cd45674456a78bf` is included in current main (27 commits ahead) and was production Pages verified by run `48961197020`, `preview=false`, artifact `16611357013`; extracted `characters/laila/index.html` confirms corrected ranges and LOVE/Lonely/Flowers. MAIN counterpart `src/content/people/laila.md` at `b02ef2fa14c9e4a6cbfbf5553b5a8c0e89ffd4a4` is in current master (38 commits ahead), with Cloudflare production run `48961206361` and exact live marker.
+- Photo inventory remains 28/28 named files, 34/34 headings, 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder unknown/not certified zero. No consumed SHA advance.
+- Anti-starvation Club-Only checkpoint and cumulative site-candidates re-read at current miner HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind retrieval-locality barrier. No raw archive re-mining or cursor advance.
+- No WIKI reader path changed in this pass; current HEAD build/preview runs `49010825699` / `49010825720` succeeded, but no new production Pages deployment is claimed. Photo remains open/overdue; no miner branch merged.
