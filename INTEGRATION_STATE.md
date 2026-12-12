@@ -14373,3 +14373,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 
 - BACKROOM `receipts.md` confirms exact `vokunteer` IDs: Mugen `917568868753481869`; Gilli `917582223761371217`; Anayss `917582458592055336`; Ren `917583531457273886`; Ren callback `921871845274308709`.
 - WIKI dossier follow-up commit `ea3cfee1add5e2526ccdd5d967c69c9fcfdfeb92` replaces the provisional source description with those exact IDs. Build run `48979906117` succeeded for the initial reader commit `35b6a9e4fc9b5e52867de6b347f59a4d3fd0c79a`; the exact-ID follow-up has no workflow run returned at final check. No production Pages deployment verified.
+
+## 2026-12-12 — Snow dossier Wall self-filing completion (verification pending)
+
+- Reader path changed: `src/data/dossier-snapshots/snow.md`.
+- Added the October 2020 self-shaming loophole and September 2021 self-file callback to the existing Wall filing-cabinet entry; preserved the exact message IDs and the POSTED BY Snow / uninspected attachment boundary.
+- This is a WIKI-only structured running-gag/episode chronology completion. MAIN already carries the person-first synthesis in `src/content/people/snow.md`; no duplicate MAIN paragraph was added.
+- WIKI reader commit: `402f0dfa64d277203d7c139184d39c8ec2fe8060`.
+- Immediate push-workflow lookup returned no run and combined status returned no checks. Build and Pages deployment are **pending**, not verified. Do not mark this candidate integrated-verified until a successful current build and production deployment are confirmed.
