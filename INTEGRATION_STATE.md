@@ -14469,3 +14469,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: re-read Club-Only 2021–2026 `checkpoint.md` directly on `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier. No raw target-room chunk was recovered; no new finding or cursor advance.
 - Current WIKI main commit `a33e74d8535caadea27d0b68ccaba3b062afa37d` has Build Underlords Wiki run `48999746247` **success** and Preview run `48999746284` **success**. Preview success is not a production Pages deployment. No WIKI reader edit was made in this pass.
 - MAIN state commit: `a6ca0d235ce310a01af5a4733fc10c280e7defa8`. No WIKI reader path changed. Photo family remains open/overdue; no miner branch merged.
+
+
+## 2026-12-12 09:32 PST — Assigned-family no-gap review + anti-starvation
+
+- Full miner branch census: 30 refs (26 `archive-miner/*`, 4 `archive-miner-*`). Fresh searches exhausted both naming patterns; all names match the 30 persisted entries. Search exposes names, not tip SHAs, so no `last_seen_sha` was falsely refreshed and no consumed SHA advanced. MAIN state commit: `7ddee405e7d0bbd6be62dfbf31530ea541a54ff0`.
+- Main HQ checkpoint and cumulative `site-candidates.md` were read directly on `archive-miner/main-hq-hourly`. All 16 candidate headings remain represented on the appropriate MAIN person pages and/or WIKI dossiers. Specifically rechecked Daya's Mugen outburst/nap/silence caricature, Oyasumi's TankHead94 pre-Officer chronology, Nelph's Lobby/operations seed, and Anayss's coffee/front-door behavior; all are already present. No duplicate prose added.
+- Anti-starvation: read `archive-intake/main-hq-2022-2026-tail-20260819/checkpoint.md` directly on `archive-miner/main-hq-hourly-0745`; no new public-safe candidate or changed source frontier.
+- August Reunion latest direct cross-surface review remains the 08:39 PST pass: six base headings and Run 28 Momo already have reader owners. The 25/27 vs 26/27 discrepancy and uncertified accepted A/B remainder remain open; no candidate family is marked exhausted.
+- No safe reader edit remained. Exact next publication dependencies: Gabu Health Mafia needs exact message IDs, full speaker chain, and accessible raw HQ transcript; Mugen/Sye Plutonian needs its exact message ID. Fourteen of 47 Main HQ file-level handoffs remain incompletely dispositioned. August binary/provenance holds remain individually blocked.
+- MAIN reader paths changed: none; no build/deploy triggered. WIKI reader paths changed: none; no build/Pages deployment triggered. No miner branches merged; no `last_consumed_sha` advanced. Assigned family remains open, not exhausted.
