@@ -37,11 +37,6 @@ claims:
   - text: "Yassr answers Sye's reminder-automation note with `Thank you!` rather than arguing for ownership of the reminder job."
     evidence: "archive-confirmed"
     date: "2024-10-23"
-  - text: "On October 22, 2024, Wolf welcomes Yassr into the room for active in-game officers; on November 13, Sye asks Yassr and Wolf to cover Club Clash while she is unavailable."
-    evidence: "archive-confirmed"
-    date: "2024-10-22 – 2024-11-13"
-    sources:
-      - label: "BACKROOM Pass 56 · Club Only 1298350903354593280; DR GAME HQ 1306293049982455870"
   - text: "On November 21, 2024, Yassr posts `@everyone you can now do scourge project as a 5 man team!! Take advantage of it!! And kick some butt!`, relaying a newly usable game opportunity rather than merely counting down an event start."
     evidence: "archive-confirmed"
     date: "2024-11-21"
@@ -84,10 +79,6 @@ A month later the same account is back with a notice Saber cannot reduce to a no
 That recurrence is enough to give the late-period file a real shape. Conquest is approaching. Demo Club is approaching. Scourge has changed. Yassr notices that information has become actionable and pushes it toward the group before the opportunity passes. The current Game Officer title fits the behavior, but the biography does not backdate the appointment from three notices or invent a Party Director job because the messages involve events.
 
 Earlier material identifies him as **～Yakko～**, records Gilli inviting him into UL by late 2020, and catches his practical streak in a February 2021 ISEKAI-Mafia exchange: asked what role he wanted, he answered **“Anything is fine. Just something useful.”** This is an earlier scene, not a promotion date. His pronouns are **he/him**, confirmed by Mugs; the older uncertainty in this dossier was outdated. For now Yassr is allowed to be specific and incomplete: current Game Officer, late stable-account bridge, recurring opportunity alerts, and one clean Sye handoff where UL's eternal solution to duplicated human labor is apparently **we already made a bot for that, bb**.
-## Active in-game work
-
-On October 22, 2024, Wolf welcomed Yassr into the room for **active in-game officers**. The wording matters: this is how the working group treated him by that date, not a receipt for the exact day of appointment. On November 13, Sye asked Yassr and Wolf to cover **Club Clash** because she could not be there. The role is visible as a handoff — people expected him to be able to step in when the event needed running — rather than a new invented Event Director title.
-
 ## Earlier identity and ordinary life
 
 - **2020:** Historical in-game name **～Yakko～**; joined UL following Gilli’s invitation, without a confirmed exact admission date.
