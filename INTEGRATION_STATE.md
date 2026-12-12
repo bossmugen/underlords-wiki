@@ -14310,3 +14310,10 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - MAIN counterpart corrected in `src/content/people/laila.md`: `2021-02–03` → `2021-02 – 2021-03`. MAIN commit `b02ef2fa14c9e4a6cbfbf5553b5a8c0e89ffd4a4`; Cloudflare production run `48961206361` succeeded. Exact live production marker matched the commit. Astro built 310 pages; built checks verified 133 public person biographies and 10,681 internal links across 311 generated HTML pages.
 - This repairs date metadata on both surfaces; it does not add another biography paragraph or Episode. MAIN retains the fuller lived story; WIKI retains structured Cast chronology.
 - Photo inventory remains 28/28 named files and 34/34 headings dispositioned (16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. Family remains open; no miner consumed SHA advance.
+
+
+## 2026-12-12 02:03 PST — Club-Only recovery handoff continuation (no WIKI reader change)
+
+- Continued the assigned recovery branch `archive-miner/club-only-2021-2026-hourly` at HEAD / consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. After checkpoint, read the accumulated findings, open questions, receipt index, deep-mining findings/receipts, rabbit holes, and site candidates directly on that branch.
+- Eleven A/B findings and RH-001–010 remain locked; target-room retrieval locality still blocks later-neighborhood rechecks. No new branch delta or public-safe new claim was identified in this bounded pass. Publication ownership remains with the separate Club-Only integrator; no WIKI dossier/Episode duplicated.
+- No WIKI reader path changed. No consumed-SHA movement; the branch's consumed SHA already equals its HEAD.
