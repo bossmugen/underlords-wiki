@@ -14416,3 +14416,14 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Reader commit `8cea9cad37dfb2238696a8d6c92e61d5849bd67c`: Build Underlords Wiki run `48988291636` completed successfully; the `Build Astro wiki` step and job both concluded success.
 - Pages Preview run `48988291548`: preview build step completed successfully, but Configure Pages/deploy were cancelled. This is not a production deployment. No live production commit was verified.
 - Candidate remains build-verified but deployment-pending; do not increment the workflow-verified candidate count or mark integrated until the intended production surface is confirmed.
+
+
+## 2026-12-12 07:34 PST — BACKROOM Pass 61 parity and Club-Only anti-starvation
+
+- MAIN branch census names: 138 repository branches, 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`). Both naming searches returned no newly discovered or missing tracked names. Branch-name search does not expose tip SHAs; exact `last_seen_sha` values were not falsely refreshed.
+- Assigned BACKROOM branch `archive-miner/backroom-deals-2026-08-24`: checkpoint, manifest, definitive instructions, Pass 61 checkpoint/candidate/findings/receipts/people/incident overlays, and rabbit holes were read directly from the miner branch.
+- Pass 61's Panda/Eos WALTZ entry (receipt `864701966230880266`) is already integrated into MAIN `src/content/people/panda.md` and WIKI Panda dossier. Candy's April 21 arrival/reassurance and December 12 WINTER submission (receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) are already represented in MAIN `src/content/people/candy.md` and WIKI Candy dossier. No duplicate copy or new Episode.
+- No safe reader gap remained in the reviewed Pass 61 slice. Three exact-media holds remain uninspected; Pass53–54 DR GAME HQ material remains Officers Only and withheld; raw `6 war room.zip` backing bytes are unavailable for the 2022–2023 War Room gap. These are specific blockers, not publication-ready text.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative site-candidates were re-read directly from `archive-miner/club-only-2021-2026-hourly`. Eleven A/B locks and RH-001–010 remain behind target-room retrieval locality. Publication ownership remains with the separate Club-Only integrator; no cross-owner edit.
+- No WIKI reader paths changed; no build or Pages deployment triggered. No miner consumed SHA advanced. BACKROOM remains open/overdue with a null consumed baseline; accepted A/B remainder is unknown, not certified zero.
+- MAIN integration branch-state record updated in commit `397601ef69dd247b33b13fd9c929d7aba593316e`. This ledger entry records the no-publication disposition; it is not counted as reader-facing publication.
