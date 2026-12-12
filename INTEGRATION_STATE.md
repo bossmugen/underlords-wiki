@@ -14449,3 +14449,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Exact WIKI follow-up commit `ea3cfee1add5e2526ccdd5d967c69c9fcfdfeb92`: Build Underlords Wiki run **48979969044** completed successfully. Preview run **48979968985** was cancelled. The earlier base commit `35b6a9e4fc9b5e52867de6b347f59a4d3fd0c79a` also has successful build **48979906117**, but its preview **48979906000** was cancelled.
 - Build verification is complete; production Pages deployment/live commit is **not verified**. Keep the Vokunteer candidate pending deployment verification; do not count it as production-integrated.
 - No additional WIKI reader edit in this pass. Assigned BACKROOM null-baseline review remains open; this verification note does not consume the miner branch or certify the remaining candidate inventory as zero.
+
+
+## 2026-12-12 08:39 PST — Assigned August Reunion + Main HQ parity review
+
+- Reconciled August root checkpoint, Run 28 overlay, and cumulative site-candidates directly on the miner branch against MAIN person pages and WIKI Cast dossiers. All six base August candidate headings and Run 28 Momo prehistory already have reader owners; no duplicate dossier text or Episode added.
+- Reconciled Main HQ checkpoint and all 16 cumulative candidate headings against both surfaces. Snow pokeofficer/Facebook-meme taste, Ren Police dossiers, Noether return/hamcito, Snow self-Wall, Officer Country, Fountain of Youth, Kaede return, Anayss coffee, Rummy BLING/stink-off, and Yelik Lobby-to-Sniper chronology are already represented.
+- Remaining assigned-family holds are specific: Gabu Health Mafia lacks exact message IDs/full speaker chain and accessible raw HQ transcript; Mugen/Sye Plutonian lacks its exact message ID. Fourteen of 47 Main HQ file-level handoffs remain incompletely dispositioned. August still has the 25/27 vs 26/27 aggregate discrepancy and an uncertified accepted A/B remainder. No private Officers Only material or uninspected media was published.
+- Anti-starvation: reviewed the separate `archive-miner/main-hq-hourly-0745` checkpoint and continued the Club-Only 2021–2026 checkpoint review. No new public-safe delta; no miner cursor advanced.
+- WIKI reader paths changed: none. No build or Pages deployment triggered. This is a durable no-gap disposition, not reader publication. Full detailed cross-surface report: MAIN `archive-intake/integration-reports/2026-12-12T0839PST-august-reunion-main-hq-review.md`.
+- Assigned publication family remains open, not exhausted.
