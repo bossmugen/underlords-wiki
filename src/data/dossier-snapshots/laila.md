@@ -9,7 +9,7 @@ publication: "public"
 claims:
   - text: "Stable Discord account 800180110573174824 is Laila's account across the January 16 Lobby welcome and the LOVE, Lonely, and Flowers Photo Submissions posts."
     evidence: "archive-confirmed"
-    date: "2021-01–03"
+    date: "2021-01 – 2021-03"
   - text: "On January 16, 2021, MEE6 welcomed Laila; 1.637 seconds later Gilli replied, \"Welcome! One sec while I assign your roles hun,\" then pointed her toward the Discord tour and club rules."
     evidence: "archive-confirmed"
     date: "2021-01-16"
