@@ -41,7 +41,7 @@ claims:
     evidence: "archive-confirmed"
     date: "2024-10-22 – 2024-11-13"
     sources:
-      - label: "BACKROOM Pass 56 · Club Only 1298350903354593280; DR GAME HQ handoff"
+      - label: "BACKROOM Pass 56 · Club Only 1298350903354593280; DR GAME HQ 1306293049982455870"
   - text: "On November 21, 2024, Yassr posts `@everyone you can now do scourge project as a 5 man team!! Take advantage of it!! And kick some butt!`, relaying a newly usable game opportunity rather than merely counting down an event start."
     evidence: "archive-confirmed"
     date: "2024-11-21"
