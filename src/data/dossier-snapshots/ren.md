@@ -492,6 +492,12 @@ The September 2020 Organisation index had RV filed as **\`smol noodle\`**. In No
 
 **Cross-reference:** BACKROOM Pass 32 · Organisation Update (September 29, 2020) / Wall (November 4, 2020).
 
+### Vokunteer — one typo, a whole volunteer corps
+
+In December 2021, Mugs asked for a **`vokunteer`** while recruiting judges and helpers. Gilli immediately repeated the word; Anayss volunteered as tribute; Ren joined with **`We shall vokunteer`**. Twelve days later she brought it back unprompted: **`We vokunteer for you boss`**. Ren could make a small typo into a reusable group phrase, then keep the callback alive after the original scramble had passed.
+
+**Receipts:** Mugen's recruiting message and the Gilli / Anayss / Ren replies, December 6, 2021; Ren's callback, December 18, 2021. Exact message IDs are retained in BACKROOM Pass 1 findings/receipts.
+
 ## PETTY CRIMES
 
 - The favorite-topic rants are not little. Syv has amended the record.
