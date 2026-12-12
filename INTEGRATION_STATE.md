@@ -14459,3 +14459,13 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: reviewed the separate `archive-miner/main-hq-hourly-0745` checkpoint and continued the Club-Only 2021–2026 checkpoint review. No new public-safe delta; no miner cursor advanced.
 - WIKI reader paths changed: none. No build or Pages deployment triggered. This is a durable no-gap disposition, not reader publication. Full detailed cross-surface report: MAIN `archive-intake/integration-reports/2026-12-12T0839PST-august-reunion-main-hq-review.md`.
 - Assigned publication family remains open, not exhausted.
+
+
+## 2026-12-12 09:01 PST — Photo Submissions next-gap check + Club-Only anti-starvation
+
+- Fresh full census: 30 miner refs (26 slash-style, 4 hyphen-style); no new or missing tracked names. Exact Photo Submissions branch HEAD confirmed as `d45d441feca0110e9495f49b13df9666982bb45c`, equal to last_seen/last_consumed. Slash-style Club-Only branch tip could not be refreshed through the connector's encoded-ref endpoint; retained its recorded `e45fb11c9239e236231bb65645dfd0285bc0078b` without guessing.
+- Assigned Photo Submissions checkpoint and cumulative candidates re-read directly from `archive-miner-photo-submissions-2021`. The specific Nhou self-`💩` beat (receipt `812921630560092200`) is already present in MAIN `src/content/people/nhou.md` and this WIKI Nhou dossier. Sye's New Year hundred-tries / `sparks of life` scene is already present in both person dossiers. HamitteY, LEXI, Laila and Miihi entry/status chronology was cross-checked in the prior pass and remains covered.
+- No next safe, unrepresented text candidate was found in the inspected accepted set. Remaining Photo Submissions work is not certified complete: two aggregate handoffs remain open, three source/provenance-blocked headings remain, one item is superseded, and accepted A/B remainder is unknown/not certified zero. No exact-media claims or unresolved attribution were published. No reader files changed; no miner consumed SHA advanced.
+- Anti-starvation: re-read Club-Only 2021–2026 `checkpoint.md` directly on `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier. No raw target-room chunk was recovered; no new finding or cursor advance.
+- Current WIKI main commit `a33e74d8535caadea27d0b68ccaba3b062afa37d` has Build Underlords Wiki run `48999746247` **success** and Preview run `48999746284` **success**. Preview success is not a production Pages deployment. No WIKI reader edit was made in this pass.
+- MAIN state commit: `a6ca0d235ce310a01af5a4733fc10c280e7defa8`. No WIKI reader path changed. Photo family remains open/overdue; no miner branch merged.
