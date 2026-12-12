@@ -13440,5 +13440,38 @@
     ],
     "consumed_sha_advanced": false,
     "notes": "Reviewed direct Photo Submissions branch checkpoint, cumulative and hourly candidates, open questions, integration state, media index, and 2026-08-26/27/10-30 handoffs. Cross-surface checks confirm Lena, Tamika, Crystalia, LEXI, Lilly, Ten, ACORYUIE/Juniper, Dean/Beansprout, and Gabu/Anthos operations material already represented. The 2026-08-26 quiet-profile, newcomer, Dean bridge, Photoshoot Event commands, and revised Stalker/Family schedule candidate material is already present in person-first MAIN biographies and/or structured WIKI Cast/episodes. No reader paths changed. Photo family remains open: 28 named files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 2 aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. No consumed SHA advanced. Anti-starvation checkpoint review also performed on Club-Only 2021–2026 and BACKROOM; those families remain unconsumed/open as applicable."
+  },
+  {
+    "id": "backroom-automation-turn-11-2026-12-12T1330PST",
+    "finding": "BACKROOM Pass61 cross-surface review: Panda/Eos WALTZ and Candy's Lobby-to-WINTER participation are already represented on MAIN and WIKI; no new safe reader gap was found in this bounded review.",
+    "source": "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/{miner-definitive-instructions-2026-09-04.md,checkpoint-pass-61.md,site-candidates-pass-61.md,findings-pass-61.md,receipts-pass-61.md,rabbit-holes-pass-61.md}",
+    "source_receipt_ids": [
+      "864701966230880266",
+      "834467359061311498",
+      "834467816999616563",
+      "834467865012076604",
+      "919512145027301406"
+    ],
+    "status": "reviewed_no_change_partial",
+    "clearance": "PUBLIC_TEXT_REVIEWED; MEDIA_AND_PRIVATE_SOURCE_HOLDS_RETAINED",
+    "files": [],
+    "mainReaderPaths": [
+      "src/content/people/panda.md",
+      "src/content/people/candy.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/panda.md",
+      "src/data/dossier-snapshots/candy.md"
+    ],
+    "wikiReaderStatus": "already_reader_covered",
+    "exactHolds": [
+      "Panda WALTZ attachment 864701965925220382 uninspected",
+      "Candy WINTER attachment 919512144494608424 uninspected",
+      "raw 6 war room.zip backing unavailable; War Room 2022–2023 source-blocked",
+      "Officers Only DR GAME HQ Pass53/55/56 withheld"
+    ],
+    "consumed_sha_advanced": false,
+    "notes": "Panda's 2021-07-13 `with my only @Eos` WALTZ entry is already folded into the MAIN person-first Panda biography and WIKI structured dossier. Candy's direct Lobby self-ID/reassurance and same-account WINTER contribution are already in MAIN Candy biography and WIKI dossier/Cast treatment; the current identity lock `— Luna` remains user-confirmed, distinct from HyaLuna, and is not dated from exporter nickname snapshots. No duplicate prose or Episode added. This bounded review does not complete the BACKROOM null-baseline/merge-base candidate-family reconciliation; accepted A/B remainder remains unknown_not_certified_not_zero."
   }
 ]
