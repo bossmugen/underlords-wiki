@@ -14381,3 +14381,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - This is a WIKI-only structured running-gag/episode chronology completion. MAIN already carries the person-first synthesis in `src/content/people/snow.md`; no duplicate MAIN paragraph was added.
 - WIKI reader commit: `402f0dfa64d277203d7c139184d39c8ec2fe8060`.
 - Astro build succeeded: run `48980218048` (workflow `Build Underlords Wiki`, run 6542); commit status `wiki-build: success`. The parallel GitHub Pages preview run `48980218073` was cancelled before its build step. No production Pages deployment run or live production commit was returned for this reader commit, so production deployment remains **unverified**. Keep the candidate pending deployment verification.
+
+
+## 2026-12-12 — Run 11 verification follow-through
+
+- Rechecked the current WIKI `main` branch and both BACKROOM reader dossiers. Ren's searchable Running Gags entry for `vokunteer` is present in `src/data/dossier-snapshots/ren.md`; exact receipt IDs are now recorded. Snow's Wall self-filing chronology is present in `src/data/dossier-snapshots/snow.md`, with POSTED BY and uninspected-attachment boundaries retained.
+- Exact-ID follow-up commit `ea3cfee1add5e2526ccdd5d967c69c9fcfdfeb92`: Build Underlords Wiki run `48979969044` (run 6540) completed successfully. Preview workflow `48979968985` was cancelled; no production Pages deployment verified.
+- Snow dossier commit `402f0dfa64d277203d7c139184d39c8ec2fe8060`: Astro build run `48980218048` (run 6542) completed successfully. Preview workflow `48980218073` was cancelled before build; production Pages deployment/live commit remain unverified.
+- These are WIKI-only structured running-gag / filing-cabinet completions. MAIN already carries the person-first Ren and Snow synthesis, so no duplicate MAIN prose was added. No new BACKROOM miner SHA was consumed; its null baseline and earlier accepted-candidate reconciliation remain open.
