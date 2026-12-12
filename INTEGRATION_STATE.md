@@ -14326,3 +14326,24 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Pass55–61 remain covered/held as previously reconciled. BACKROOM ledger inventory: MAIN 61 rows / 58 integrated / 3 withheld / 0 pending; WIKI 75 rows / 64 integrated-verified / 5 prior-verification / 5 source-blocked-uninspected / 1 unavailable / 0 pending. 57/60 file-level handoffs dispositioned; 3 exact-media holds; accepted A/B remainder unknown/not certified zero. No consumed SHA advance; full null-baseline reconciliation remains incomplete.
 - Anti-starvation: Club-Only 2021–2026 checkpoint/findings/site-candidates rechecked; eleven A/B locks and RH-001–010 remain behind retrieval-locality barrier. All-Characters HR Run109 checkpoint/candidate reviewed; no public mutation warranted; preserve manifest 90 vs checkpoint/exhaustion 100 discrepancy.
 - WIKI reader paths changed: none. No reader build/deploy triggered. Latest verified Laila Pages deployment remains `5caa097c37b33b74b9912b7c7cd45674456a78bf` / run `48961197020`. The newer metadata commit's run `48961550291` is preview only, not production.
+
+
+## 2026-12-12 03:39 PST — Assigned-family parity / full census
+
+- MAIN repository: 138 branches; 30 miner branches (26 `archive-miner/*`, 4 `archive-miner-*`). Both branch API pages exhausted. All 30 exact heads match `last_seen_sha`; no new, advanced, or missing tracked refs.
+- Census persisted in `archive-intake/INTEGRATOR_BRANCH_STATE.json`; metadata commit `f165c3966d518dcd8b2743a8c2a65fab20b9ba5f`.
+- No consumption cursor advanced.
+
+## Assigned publication family: August reunion + Main HQ
+- Read August root checkpoint, Run 28 overlay, and cumulative `site-candidates.md` directly from `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. The six base candidate headings are already represented on reader surfaces; Run 28 Momo Anansa / Fire Legacy prehistory is already integrated in MAIN Momo and WIKI Momo. The Run 16 Eos corpse/reanimation scene is already present in MAIN Eos and WIKI Eos. No duplicate prose or episode added.
+- August inventory remains open: aggregate handoff discrepancy 25/27 vs 26/27; remaining distinct accepted A/B candidate count is unknown / not certified zero. Media/source blocks remain; do not mark the family exhausted.
+- Read Main HQ root checkpoint and cumulative `site-candidates.md` directly from `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Fifteen of sixteen base candidate headings have existing MAIN/WIKI reader owners. Gabu Health Mafia remains blocked by missing exact message IDs / full speaker chain and inaccessible raw HQ transcript; Mugen/Sye Plutonian remains held for its exact message ID. Fourteen of 47 file-level handoffs remain incompletely dispositioned; accepted A/B remainder is not certified zero.
+- Existing candidate checks confirmed: Anayss dawn coffee is in MAIN Anayss and WIKI Anayss; Noether/HamitteY food dialect and returns are in both biographies; Ren RAJA POLICE and Kaede/Ren recognition are represented; Oyasumi TankHead94 prehistory, Nelph's Lobby intake, and Yelik's Lobby welcome are already represented. No new reader-safe unrepresented scene was found in the inspected handoffs.
+
+## Anti-starvation reviews
+- Continued `archive-miner/club-only-2021-2026-hourly` at HEAD / consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint re-read; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No new delta; no cursor movement.
+- Additional pending branch: `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`; read its controlling checkpoint directly. NIGHTLIFE `2b0ljz` Oct. 18 → Oct. 11 scheduler retiming and Anayss Oct. 10 reminder remain already covered on MAIN/WIKI. Scheduler execution parity is source-blocked by deleted-channel mapping and absent raw Saber execution/audit history. Miner checkpoint says qualitatively saturated and disable after this run; no new reader mutation. Null consumed baseline remains incomplete; do not advance cursor.
+- Overdue/null-baseline queues remain, including BACKROOM, Birthdays, Daycare, Louvre, and Whiskey. Their full handoff reconciliation remains separate from this bounded anti-starvation pass.
+
+
+- No WIKI reader paths changed; no new build, preview, or production deployment triggered. Prior verified Pages production commit remains the Laila date-range repair. No new production claim.
