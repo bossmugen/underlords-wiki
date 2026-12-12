@@ -47,6 +47,13 @@ claims:
       - label: "Photo Submissions · 2021-04-25"
         href: "/events/photo-submissions"
     note: "Cookie's `why my editor dont edit full pic` message is 835940155058946059. Gilli's stored Discord reply parent is 835940038549569627, whose text remains unresolved. Do not portray her reply as directly attached to the quoted crop message; no intentional hand-cropping is established."
+  - text: "Twenty-four seconds after Cookie's crop complaint on April 25, an unidentified poster added `Yeah well mine sucks now not that it was good to begin with but`, turning the no-editing rule into a shared aesthetic grievance rather than a solo Cookie moment."
+    evidence: "archive-confirmed"
+    date: "2021-04-25"
+    sources:
+      - label: "Photo Submissions · pooled follow-up 836029867464065054"
+        href: "/events/photo-submissions"
+    note: "The follow-up is a separate Default message, not a Discord Reply. Its exported author is pooled Deleted User ID 456226577798135808; do not assign it to Cookie or any stable person. Gilli's true reply parent 835940038549569627 remains missing, so her `hun lol` reminder must not be attached to Cookie's quoted crop line."
   - text: "Earlier on April 25, 2021, an unidentified Photo Submissions poster wrote `So I don't have an uncop version of the original so I'm going to submit this one instead` and attached a substitute image."
     evidence: "archive-confirmed"
     date: "2021-04-25"
