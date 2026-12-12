@@ -14499,3 +14499,15 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly on its miner branch; eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier. No raw archive re-mining or cursor advance.
 - WIKI current main `1745597eec5ab6e0f7df3187a902f6f1f02026b7`: Build run `49004861352` success; Pages run `49004861388` success with build/upload/deploy/report jobs successful. Production URL: https://bossmugen.github.io/underlords-wiki/. This verifies existing reader content, not a new publication.
 - WIKI reader paths changed: none. This ledger append is metadata only. MAIN reader paths changed: none; no Cloudflare deployment triggered by this pass.
+
+
+---
+
+## 2026-12-12 10:33 PST — BACKROOM Pass 26–28 and 57–61 parity audit
+
+- Reviewed the assigned miner handoffs directly: root checkpoint; Pass26–28 checkpoint/findings/receipts/site-candidates; Pass57–61 checkpoint/site-candidates and Pass61 findings/receipts.
+- Cross-checked current MAIN and WIKI readers for Candy, Panda, Ephxs, Yoza/Qin-Mu, Akariel, Nelphie and Illien. The accepted text-safe material in this slice is already represented. No duplicate reader prose or Episodes were added.
+- No MAIN or WIKI reader path changed; no reader build/deployment triggered. This is a no-gap disposition for the reviewed slice, not a new publication.
+- Remaining holds: Cen NightLife/SCARY, Celeana trigger, Tae roach-casualty image, separate Pass36 IMG_8410, unavailable raw 6 war room.zip bytes, and Officers Only Pass53/55/56 material. Three principal exact-media holds remain; 57/60 handoffs previously dispositioned; accepted A/B remainder unknown/not certified zero.
+- BACKROOM last_consumed_sha remains null; full historical null-baseline reconciliation is incomplete. No miner branch merged.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or cursor advance.
