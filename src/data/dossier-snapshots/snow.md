@@ -348,6 +348,9 @@ That August 2020 roast belongs beside the later Old Man Snow jokes, not as their
 
 ## THE WALL HAS A FRONT DESK
 
+Snow did not just help define the filing cabinet; he worked out how to get his own paperwork in first. On October 30, 2020, he proposed the loophole **`you cant wall of shame me in the wall of shame room if I shamed myself first 😛`**. By September 22, 2021, he was acting on it: **`I will just do this myself so Ana and Hami don't`**, then posted his own exhibit about 1.6 seconds later. HamitteY's **`wow you are fast`** is the perfect review. Snow could be the defendant, the rule-enforcer, and the first person through the upload door.
+
+**Source:** Wall — October 30, 2020 (`771866252250578945`); February 24, 2021 screenshot-only room rule (`814343511250829352`); September 22, 2021 self-file (`890297461095141456`, attachment `890297467734724608`, reply `890297649884966923`). The attachment is posted by Snow; its visual contents are not described here.
 Snow did not leave the Wall's purpose to guesswork. In February 2021 he said to keep it to screenshots, then moved the live conversation to Whiskey **for that purpose**: talk in one room, file the exhibit in the other. By September, Lyssa and Marian had managed to turn the Wall itself into the exhibit. Lyssa noticed the location problem; Marian decided the conversation fit perfectly; Lyssa made it worse, and Snow thanked them for saving the screenshot work. The man who helped define the filing cabinet was now watching people submit their own paperwork. The Wall had become self-service.
 
 ## SABER'S LONGEST-RUNNING BAD IDEA
