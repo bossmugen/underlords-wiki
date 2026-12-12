@@ -496,7 +496,7 @@ The September 2020 Organisation index had RV filed as **\`smol noodle\`**. In No
 
 In December 2021, Mugs asked for a **`vokunteer`** while recruiting judges and helpers. Gilli immediately repeated the word; Anayss volunteered as tribute; Ren joined with **`We shall vokunteer`**. Twelve days later she brought it back unprompted: **`We vokunteer for you boss`**. Ren could make a small typo into a reusable group phrase, then keep the callback alive after the original scramble had passed.
 
-**Receipts:** Mugen's recruiting message and the Gilli / Anayss / Ren replies, December 6, 2021; Ren's callback, December 18, 2021. Exact message IDs are retained in BACKROOM Pass 1 findings/receipts.
+**Receipts:** `917568868753481869`, `917582223761371217`, `917582458592055336`, `917583531457273886`, `921871845274308709`.
 
 ## PETTY CRIMES
 
