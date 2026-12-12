@@ -14441,3 +14441,11 @@ The assigned August and Main HQ source checkpoints and cumulative candidate hand
 - Photo family remains open: 2 aggregate handoffs, 3 source/provenance-blocked headings, 1 superseded; accepted A/B remainder unknown/not certified/not zero. No miner consumed SHA advanced.
 - Anti-starvation: `archive-miner/club-only-2021-2026-hourly` checkpoint re-read; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or cursor advance.
 - Prior WIKI Cookie commit `8cea9cad37dfb2238696a8d6c92e61d5849bd67c` has successful build `48988291636`; Pages preview/deploy run `48988291548` was cancelled, so production deployment is not verified.
+
+
+## 2026-12-12 08:29 PST — Vokunteer follow-up verification
+
+- Reconciled the BACKROOM Pass 1 Vokunteer Cast running-gag addition against MAIN Ren biography and WIKI Ren dossier. MAIN already carries the person-first callback; WIKI carries the structured running-gag entry with exact receipt IDs 917568868753481869, 917582223761371217, 917582458592055336, 917583531457273886, and 921871845274308709.
+- Exact WIKI follow-up commit `ea3cfee1add5e2526ccdd5d967c69c9fcfdfeb92`: Build Underlords Wiki run **48979969044** completed successfully. Preview run **48979968985** was cancelled. The earlier base commit `35b6a9e4fc9b5e52867de6b347f59a4d3fd0c79a` also has successful build **48979906117**, but its preview **48979906000** was cancelled.
+- Build verification is complete; production Pages deployment/live commit is **not verified**. Keep the Vokunteer candidate pending deployment verification; do not count it as production-integrated.
+- No additional WIKI reader edit in this pass. Assigned BACKROOM null-baseline review remains open; this verification note does not consume the miner branch or certify the remaining candidate inventory as zero.
