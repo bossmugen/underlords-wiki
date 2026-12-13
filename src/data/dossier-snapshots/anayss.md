@@ -180,6 +180,13 @@ claims:
         href: "/channels/wall"
     note: "The post's text is used; its attached image is not described."
 
+  - text: "In late August and September 2020, Anayss repeatedly asked for coffee, posted the same Snow White 'all the coffee' GIF, and on September 22 sent a four-message request: 'i' → 'nneed' → 'coffee u.' → 'u'. Gabu sometimes answered with coffee and sometimes reminded her 'maam drink water too'."
+    evidence: "archive-confirmed"
+    date: "2020-08 – 2020-09"
+    sources:
+      - label: "Club-Only · coffee routine"
+        href: "/archive/club-only"
+    note: "The routine supports a recurring coffee joke and Gabu's counter-reminders; it does not establish a medical or formal hydration role."
 antiFanon:
   - "Anayss's September 1, 2021 missing-moo post has no stored reply edge to the morning cow-noise chain; keep it as a separate Wall alert, not its origin or conclusion."
   - "The September 2020 Gabu / Anayss mutual-confusion scene does not date either person's current Underboss appointment. Their two Deputy seats are present-day user-confirmed canon; the old scene is ensemble history, not a promotion record."
@@ -220,12 +227,6 @@ tags:
 # Anayss
 
 Anayss can get lost on a game map and still be the person everyone else asks for directions. She is one of UL's two Underbosses, its Battle Leader, and a Game Officer. The titles fit the woman who remembers returning members, keeps an eye on battle timers, and knows whom to chase when the weekly planner needs fixing. They have never cured her of being a complete menace before coffee.
-
-## Coffee before coherent spelling
-
-Late August and September 2020 Club-Only messages give Anayss a very specific morning routine: `Need coffee`, then `Need cogfee`, plus repeated appearances of the same Snow White `all the coffee` GIF. On September 22 the request came out in four installments — `i`, `nneed`, `coffee u.`, `u` — as if the sentence itself needed caffeine before it could finish. Gabu kept intersecting with the ritual, sometimes posting coffee and sometimes answering the all-coffee GIF with **`maam drink water too`**. It is a small, familiar exchange: Ana's caffeine campaign, Gabu's hydration intervention, and no sign that either expected the other to explain the joke.
-
-**Receipts:** Club-Only `749259018220077087`, `749259194531577856`, `749967471657615370`, `749969036678266901`, `751050916584489061`, `751051268377542687`, `751816722381537321`, `752847094477226026`, `752847113045671988`, `756131460749983859`, `757929930586587146`, `757929944067211385`, `757929954330804244`, `757929956956307526`.
 
 ## The door still had a person behind it
 
