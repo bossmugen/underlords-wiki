@@ -13123,3 +13123,10 @@
 - No new finding integrated and no reader paths changed. No duplicate prose. No consumed SHA advanced. No reader build/deployment triggered.
 - Existing WIKI `main-hq-anayss-coffee-boot-sequence-run12` remains `pending_verification`: the dossier detail exists in `src/data/character-bios-officers-anayss-deep.ts`, but the only workflow runs tied to its reader commit `9df587f` are Build success + Deploy Preview success; production Pages deployment/live marker is not verified. Do not close this row on preview evidence.
 - No safe unrepresented text candidate can ship in the reviewed assigned slice. Exact dependencies: Gabu message IDs/speaker chain + raw HQ ZIP/transcript; Mugen/Sye exact carrier receipt; source binaries/inspection for visual-only August candidates. Officers-only material remains withheld.
+
+
+### 2026-12-13 11:42 PST — MAIN duplicate rollback verified
+
+- The temporary MAIN `events/spank-mugs-booty` record was removed after cross-surface inspection confirmed the source scene already lives in MAIN `src/content/people/snow.md`, MAIN `/lore/spank-mugs-booty/`, and WIKI `spank-mugs-booty-defend-boss-2020`.
+- MAIN exact-master workflow [49154665335](https://github.com/bossmugen/underlords/actions/runs/49154665335) succeeded; job 151209289392 confirmed Cloudflare production live marker matched revert commit `7367457ea0be9a7dfc2b2581b4affa61dbbbf042`. The generated output retained `/lore/spank-mugs-booty/` and `/lore/jag/`; the duplicate `/events/spank-mugs-booty/` route was absent.
+- WIKI reader commit and Episode unchanged; no WIKI production build required for this no-reader-change run. This note records the shared cross-surface disposition only.
