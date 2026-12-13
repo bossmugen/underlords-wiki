@@ -13130,3 +13130,11 @@
 - The temporary MAIN `events/spank-mugs-booty` record was removed after cross-surface inspection confirmed the source scene already lives in MAIN `src/content/people/snow.md`, MAIN `/lore/spank-mugs-booty/`, and WIKI `spank-mugs-booty-defend-boss-2020`.
 - MAIN exact-master workflow [49154665335](https://github.com/bossmugen/underlords/actions/runs/49154665335) succeeded; job 151209289392 confirmed Cloudflare production live marker matched revert commit `7367457ea0be9a7dfc2b2581b4affa61dbbbf042`. The generated output retained `/lore/spank-mugs-booty/` and `/lore/jag/`; the duplicate `/events/spank-mugs-booty/` route was absent.
 - WIKI reader commit and Episode unchanged; no WIKI production build required for this no-reader-change run. This note records the shared cross-surface disposition only.
+
+
+## 2026-12-13 12:30 PST — August + Main HQ follow-up / full miner census
+
+- MAIN miner census refreshed: 30 refs (26 slash-style, 4 hyphen-style); 0 missing tracked refs and 0 changed tips. No miner branch was merged.
+- Re-read August Run28 checkpoint overlay/site-candidates and Main HQ checkpoint, cumulative site-candidates, findings, and open questions directly on their miner branches; also performed the required Club-Only 2021–2026 anti-starvation checkpoint/candidate review.
+- August Momo Anansa/Fire Legacy is already represented; no duplicate. Main HQ remains 15/16 base headings reader-covered. Gabu Health Mafia is blocked by missing exact message IDs/full speaker chain and unavailable raw HQ ZIP/transcript; Mugen/Sye Plutonian lacks exact carrier receipt. Preserve 14/47 vs 15/47 handoff discrepancy. Accepted A/B remainder remains unknown/not certified/not zero.
+- No reader paths changed on either surface; no build/deploy triggered; no miner consumed SHA advanced. No safe unrepresented text candidate was certified, so publication remains pending rather than manufacturing copy or duplicating prose. Officers-only and uninspected-media material remain excluded.
