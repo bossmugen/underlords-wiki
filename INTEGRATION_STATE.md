@@ -12919,3 +12919,14 @@
     ]
   }
 ]
+
+## 2026-12-12 — August Reunion: Slide Into DMs (pending verification)
+
+- Source: `archive-miner/aug-2026-living-ensemble-hourly`, `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/{checkpoint.md,site-candidates.md}`.
+- Candidate: phrase → literal sliding-person GIF → named `SlideInDms` custom emoji → 2026 reunion retrieval callback.
+- Receipts: `750388679264043120`, `750395812588158999`, `750395920809590894`, `750396821053763615`, `1537894329438445679`.
+- MAIN already owns the full narrative at `/lore/slide-into-dms/`; no duplicate MAIN prose was added.
+- WIKI reader file: `src/data/integrator-gags-august-slide-into-dms.ts`; commit `2ac6fad75d540d6f33ef4ea67110e62dcdea04f9`. The existing `all-content.ts` glob loads `integrator-gags*.ts`, so no registry edit was needed.
+- Build run `49077605820` and preview run `49077605757` were still in progress at the time of this entry. Do not mark integrated/verified until both finish and the rendered `/gags#slide-into-dms` entry is confirmed.
+- Cross-surface reconciliation: MAIN page already contains the fuller genealogy; WIKI receives a compact searchable Running Gag entry, not mirrored prose. The 2026 visual is not claimed to be the same binary as the 2020 GIF/emoji. No trustworthy 2021–2025 intermediate use was recovered.
+- August Reunion remains open (25/27 central vs 26/27 checkpoint handoff discrepancy; accepted A/B remainder unknown/not certified/not zero). Main HQ remains open (14/47 central vs 15/47 WIKI; exact Gabu Health Mafia speaker/message chain, Mugen/Sye Plutonian receipt, and raw HQ transcript remain blocked).
