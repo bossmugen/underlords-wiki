@@ -701,7 +701,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "July 31 – October 14, 2021",
     kind: "Photoshoot / outside-club visitors and staff-carried submissions",
-    logline: "Three named Moments submissions crossed into the public Photoshoot room through two officers. Gilli posted `Photo Moments Submission: Ephxs` on August 22 for an Ethereal visitor who had first walked into the Lobby asking `Who has my ghoulie?👀`; Anthos posted entries for Reiinnaa and BobaReii, both visitors from Forsaken. The same names kept turning up at the Lobby door: Ephxs got a plain `Welcome back`, Reiinnaa came back with a new login, and Anayss welcomed BobaReii after theirs died. Nobody made visitor status a barrier to being part of the event ledger. The side door was open.",
+    logline: "The `Moments submission` label kept turning up under more than one person's Discord account. Gilli posted `Photo Moments Submission: Ephxs` on August 22; Anthos later posted `Moments submission: Reiinnaa` and `Moments submissions: BobaReii`. Three named submissions, two posting accounts, and no explanation attached: by October the wording was familiar enough to appear without instructions. The distinction matters. Gilli and Anthos are the people who posted the Discord messages; Ephxs, Reiinnaa, and BobaReii are the people named on the submissions. The exact handoff is still unknown, so this episode does not pretend to know whether the image was supplied directly, collected in-game, or posted on someone's behalf. It records the recurring public convention without inventing its machinery.",
     cast: ["Gilli", "Anthos", "Ephxs", "Ghoulie", "Reiinnaa", "BobaReii", "Gabu", "Anayss"]
   },
   {
