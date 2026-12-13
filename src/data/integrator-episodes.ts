@@ -3,6 +3,17 @@ import type { Episode } from "./wiki";
 export const integratedEpisodes: Episode[] = [
 
   {
+    id: "vokunteer-typo-becomes-a-volunteer-ritual-2021",
+    title: "Mugs Asked for a Volunteer. UL Invented the Vokunteer.",
+    season: "2021",
+    date: "December 6–18, 2021",
+    kind: "Photoshoot / typo vocabulary / running gag",
+    logline: "On December 6, Mugen asked for a volunteer and typed “vokunteer” (917568868753481869). Gilli immediately picked up the word with “Ah yes vokunteer” (917582223761371217); Anayss volunteered “as tribute” (917582458592055336), and Ren declared “We shall vokunteer” (917583531457273886). Ren brought it back twelve days later: “We vokunteer for you boss” (921871845274308709). It began as a typo and became a tiny shared offer of help. Nobody stopped to correct it. They had work to do.",
+    cast: ["Mugen", "Gilli", "Anayss", "Ren"]
+  },
+
+
+  {
     id: "shiyax-gets-his-own-shiyax-in-game-2021",
     title: "The Wall Congratulated Shiya on Getting His Own ShiyaX in Game",
     season: "2021",
