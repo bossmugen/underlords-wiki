@@ -13562,5 +13562,56 @@
     ],
     "consumed_sha_advanced": false,
     "notes": "Cross-surface parity: the reviewed text-safe Photo Submissions candidates (HamitteY, LEXI, Laila, Miihi, Nhou, Lena, Tamika, Crystalia, Sye/Ansun visual-culture beats) already have reader representation; no duplicate prose added. Three source/provenance blockers remain: missing reply parents 835940038549569627 and 872535327926009928; inaccessible original media 835598011547516950 and 850373606083919892; unresolved creator/captor/featured attribution, winner→poster bridge 795646309440815114, Type-X 897041554089332737, Mërcy 907472763281887304, and two aggregate handoffs. Accepted A/B remainder remains unknown/not certified zero. WIKI run 49040445398 failed because this ledger's prior BACKROOM entry omitted required files []; fixed that entry in commit e9bfb1ca1ea1889d2642435894e67397403e01ec. The repair commit has no associated workflow run/status yet, so verification remains pending. No miner consumed SHA advanced."
+  },
+  {
+    "id": "main-hq-anayss-coffee-boot-sequence-run12",
+    "finding": "Anayss's repeated 2020 coffee routine and Gabu's hydration counter-reminder are now captured as a structured Cast claim; the visible Cast story already carries the scene.",
+    "source": "bossmugen/underlords@archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md#Anayss — coffee before language",
+    "source_receipt_ids": [
+      "749259018220077087",
+      "749259194531577856",
+      "749967471657615370",
+      "749969036678266901",
+      "751050916584489061",
+      "751051268377542687",
+      "751816722381537321",
+      "752847094477226026",
+      "752847113045671988",
+      "756131460749983859",
+      "757929930586587146",
+      "757929944067211385",
+      "757929954330804244",
+      "757929956956307526"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-12",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/anayss"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/anayss.md"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/anayss.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/anayss.md"
+    ],
+    "mainReaderCommit": "819296c7049cd39726c345bd3c20fbcdd19964d2",
+    "mainBuildRun": 49067279934,
+    "mainLiveVerification": "success_exact_master_build_deploy_live_marker",
+    "wikiReaderCommit": "9df587f927de99ddec3e03c870f0989b95c0e74d",
+    "wikiBuildRun": 49067513748,
+    "wikiBuildJob": 150933200066,
+    "wikiPreviewRun": 49067513691,
+    "wikiPreviewDeployJob": 150933330952,
+    "wikiArtifactId": 16656781027,
+    "wikiArtifactDigest": "sha256:409c41efee2cf10e97d49119cba4456ab7444cdd6ab0677bb8dfac762a347e01",
+    "wikiPreview": true,
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputPath": "characters/anayss/index.html",
+    "verifiedAt": "2026-12-12T20:30:00-08:00",
+    "notes": "MAIN's Anayss biography now folds the repeated coffee boot sequence into the existing Gabu relationship passage. WIKI's visible Cast narrative already contained the same scene in Petty Crimes; the structured dossier now has the matching source-backed claim. Current WIKI Astro build and preview deployment succeeded; extracted artifact 16656781027 and confirmed characters/anayss/index.html contains Need cogfee, maam drink water too, and the coffee campaign. Preview deployment is not represented as a new production Pages deployment; no new visible Cast copy was needed."
   }
 ]
