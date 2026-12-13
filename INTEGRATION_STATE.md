@@ -13059,3 +13059,6 @@
 - August remains open: 25/27 central vs 26/27 checkpoint handoff discrepancy; accepted A/B remainder unknown/not certified/not zero. Visual-only candidates remain source-blocked pending accessible approved binaries and inspection.
 - Anti-starvation: Club-Only 2021–2026 eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality constraints; BACKROOM Pass60/61 already has reader owners, while raw War Room 2022–2023 ZIP remains unavailable.
 - WIKI reader paths changed: none. No WIKI reader build or production Pages deployment was triggered by this review. No miner consumed SHA advanced. Both assigned families remain open.
+
+
+- Exact WIKI pending-verification retained: `main-hq-anayss-coffee-boot-sequence-run12` remains `pending_verification`. The visible Cast story is already present; the structured dossier claim built in a preview artifact, but no production Pages deployment/live marker is recorded for that dossier metadata change. No false verification closure.
