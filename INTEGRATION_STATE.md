@@ -13103,3 +13103,11 @@
 - Follow-up to the 10:34 PST review: MAIN exact-master workflow [49147774584](https://github.com/bossmugen/underlords/actions/runs/49147774584) completed **SUCCESS**. Astro generated `/channels/wall/index.html`; production verification confirmed live marker exactly matched commit `c8449e0`. The build also passed all distribution checks (310 Astro pages; 133 public person Markdown bodies; 10,681 internal hrefs across 311 generated pages; historical Wall/Core/Daycare checks) and deployed to Cloudflare Pages production.
 - MAIN inventory now records the channel-page completion as a reader-completeness repair, not a new Pass20 candidate. BACKROOM remains unconsumed/null-baseline; no miner cursor advanced.
 - WIKI remains intentionally unchanged: its structured `wall-self-filing-2021` Episode already owns the scene and was independently build/deploy verified in run `49128668129` / `49128668220`, with built HTML inspected in artifact `16681339796`.
+
+
+### 2026-12-13 11:35 PST — BACKROOM Pass 2 cross-surface dedupe
+
+- Read BACKROOM checkpoint first, then Pass 2 in the cumulative `site-candidates.md` handoff directly on `archive-miner/backroom-deals-2026-08-24`.
+- Checked `Spank Mugs Booty` / Saber event `m1k2w9` against MAIN `src/content/people/snow.md` and this WIKI's `spank-mugs-booty-defend-boss-2020` Episode. Both already contain the incident; the MAIN Snow biography also preserves the original Snow setup, later Sye/Gabu maintenance, and the 2025 announcement. A temporary duplicate MAIN event-page attempt was removed before completion; no lasting WIKI or MAIN duplicate is retained.
+- Other Pass 2 items checked against their canonical owners: Gabu's Photoshoot bot-servants arc is already in MAIN Gabu biography and the WIKI Episode; Lyssa's Eos/Wall witness-gap line is already in MAIN Baby Lyssa biography and WIKI reference. No new WIKI reader change justified.
+- WIKI reader commit unchanged. BACKROOM remains open/unconsumed; no miner cursor advanced. Full null-baseline reconciliation, raw War Room 2022–2023 ZIP, three exact-media holds, and withheld Officers Only Pass53–56 remain unresolved. Accepted A/B remainder remains unknown/not certified/not zero.
