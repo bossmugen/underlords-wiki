@@ -12876,7 +12876,7 @@
     "id": "backroom-photoshoot-bot-servants-2026-12-10",
     "finding": "August 2021 Photoshoot late-submission → Saber reminder workflow / Gabu operational follow-through",
     "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates.md · receipts 874455187438325770, 876575613429895208, 876575752756293664, 881725614728544276",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "integratedDate": "2026-12-10",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -12886,7 +12886,13 @@
     "files": [
       "src/data/wiki.ts"
     ],
-    "note": "Reader commit 17a63f42298cbfc1eb3a72304dec9017c858d117; build run 48706913350 in progress. Do not mark integrated_verified until build and deployment verification."
+    "note": "Production Pages run 49077605757 succeeded for commit 2ac6fad75d540d6f33ef4ea67110e62dcdea04f9; downloaded artifact 16660872047 and inspected ./episodes/photoshoot-bot-servants-middle-management/index.html (14,021 bytes). Rendered title: The Bot Servants Get Promoted; description/body contain the Gabu/Saber/Gilli reminder workflow and all four source receipt IDs. Current main d4d0df33fd5d666292285c633a71f76257131d13 is a 12-commit descendant; compare shows only INTEGRATION_STATE.md and src/data/wiki.ts changed, with wiki.ts additions unrelated to this episode.",
+    "wikiBuildRun": 49077605757,
+    "wikiProductionPagesRun": 49077605757,
+    "wikiProductionArtifact": 16660872047,
+    "wikiProductionCommit": "2ac6fad75d540d6f33ef4ea67110e62dcdea04f9",
+    "wikiRouteOutputVerified": true,
+    "verifiedAt": "2026-12-13T04:34:00-08:00"
   },
   {
     "id": "backroom-pass61-parity-automation-turn11-2026-12-12T2232PST",
