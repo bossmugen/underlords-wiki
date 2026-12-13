@@ -12946,3 +12946,12 @@
 - WIKI comparison remains against current structured Cast/Episodes; no new Photo Submissions reader gap was certified in this slice. Main and WIKI remain complementary, not mirrored.
 - Anti-starvation triage: Backroom Pass 12 checkpoint read directly at current branch HEAD; this was checkpoint-only, not a full intake delta review, so no consumption cursor was advanced. Its remaining broad Photoshoot/War Room work stays with the separately assigned integrator.
 - Full 30-branch census and exact SHA refresh are recorded in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json` commit `d01c6b176f6cdbc0e861461c87ccff84935bd2d6`. No miner branch merged. No public WIKI reader edit or deployment triggered by this ledger note.
+
+
+## 2026-12-12 23:59 PST — Integrator turn 11 Photo Submissions continuation
+
+- Full MAIN miner census refreshed: 30/30 matching branches (26 `archive-miner/*`, 4 `archive-miner-*`); all exact HEADs match `last_seen_sha`. No new branch names or advanced miner heads.
+- Assigned Photo Submissions branch `archive-miner-photo-submissions-2021` re-read directly at HEAD `d45d441feca0110e9495f49b13df9666982bb45c`: `checkpoint.md`, `site-candidates-hourly.md`, and `integrator-handoff-2026-10-30-exhausted.md`. Current indexed set remains 28 named files / 34 headings, with no unrepresented text-safe A/B candidate in this slice. Two aggregate handoffs remain open; accepted A/B remainder is unknown/not certified/not zero. The family remains overdue/open; no consumed SHA advanced.
+- Exact source holds retained: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Anti-starvation: Backroom checkpoint and Pass61 candidates read directly at `archive-miner/backroom-deals-2026-08-24` HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Panda/Eos WALTZ and Candy front-door→WINTER already have reader owners. This was checkpoint-only triage; full null-baseline reconciliation and consumed cursor remain open.
+- No MAIN or WIKI reader path changed. This is a durable review/census note only; no build or deployment is claimed for this metadata commit.
