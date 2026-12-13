@@ -12983,3 +12983,13 @@
 - Held: Gilli/Ephxs Photo Moments context unresolved; War Room 2022–2023 raw ZIP unavailable; exact media uninspected; Officers Only Pass53/55/56 withheld. BACKROOM's one-time null-baseline reconciliation remains incomplete; `last_consumed_sha` remains null. Club-Only consumed SHA unchanged.
 - No MAIN or WIKI reader paths changed; no reader build or deployment triggered. The public WIKI Bot Servants episode remains source/production-ancestry verified by the earlier production Pages deployment, but route-specific rendered-output inspection remains outstanding; no new claim of route verification is made.
 - MAIN branch-state review record: commit `5656bb8cdc9d34508606111146fcc30edaa2601c`. No miner branch merged.
+
+
+## 2026-12-13 01:55 PST — Photo Submissions / branch census parity
+
+- MAIN full miner census refreshed: 30 exact miner refs (26 slash-style, 4 hyphen-style); all 30 current tip SHAs match persisted `last_seen_sha`; no new/missing/advanced branches. MAIN state commit: `846087f42c56044fe694ff86207779d6ff73a344`.
+- Assigned Photo branch `archive-miner-photo-submissions-2021` reviewed directly at HEAD / consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`. Pass 12 STALKER opening-pack attribution is already represented in the current Anthos Cast narrative and dossier; no WIKI reader gap or duplicate Episode.
+- MAIN reader source: `src/content/people/anthos.md`. WIKI sources checked: `src/data/character-biographies-anthos.ts`, `src/data/dossier-snapshots/anthos.md`, `src/data/wiki.ts`. No WIKI reader path changed; no build/deployment triggered by this pass.
+- Candidate inventory remains 28 named files / 34 headings, 0 unrepresented file-level text-safe A/B, 2 aggregate handoffs open, 3 source/provenance-blocked, 1 superseded; accepted A/B remainder unknown/not certified/not zero. Exact media, missing-parent, identity/context, event-visibility, and maker/captor/featured-person attribution holds remain. Do not mark the Photo family exhausted or consumed.
+- Backroom Pass 61 was reviewed as anti-starvation work; Panda/Eos and Candy material already have reader owners. Its null-baseline review remains incomplete and its consumed cursor stays null. Club-Only checkpoint re-read; target-room retrieval barrier unchanged.
+- No public WIKI changes, build, or production deploy are claimed for this pass. Latest observed WIKI main build `49093938975` and preview `49093938636` succeeded independently of this review.
