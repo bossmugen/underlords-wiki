@@ -12930,3 +12930,10 @@
 - Build run `49077605820` and preview run `49077605757` were still in progress at the time of this entry. Do not mark integrated/verified until both finish and the rendered `/gags#slide-into-dms` entry is confirmed.
 - Cross-surface reconciliation: MAIN page already contains the fuller genealogy; WIKI receives a compact searchable Running Gag entry, not mirrored prose. The 2026 visual is not claimed to be the same binary as the 2020 GIF/emoji. No trustworthy 2021–2025 intermediate use was recovered.
 - August Reunion remains open (25/27 central vs 26/27 checkpoint handoff discrepancy; accepted A/B remainder unknown/not certified/not zero). Main HQ remains open (14/47 central vs 15/47 WIKI; exact Gabu Health Mafia speaker/message chain, Mugen/Sye Plutonian receipt, and raw HQ transcript remain blocked).
+
+### Verification follow-up — 2026-12-12
+
+- Reader commit: `2ac6fad75d540d6f33ef4ea67110e62dcdea04f9`.
+- Build run `49077605820`: success. Pages deployment run `49077605757`: success; deploy job `150965210891` explicitly used `preview: false`, deployed Pages build version `2ac6fad75d540d6f33ef4ea67110e62dcdea04f9`, and reported success at `https://bossmugen.github.io/underlords-wiki/`.
+- Artifact `16660872047`, SHA-256 `600fe9e2c3bc93548aee83859688ad93d6a6a63cc9c1ceeae7d57fb3789479fc`; built output contains 690 HTML pages. `gags/index.html` contains exactly one `id="slide-into-dms"` card titled `Slide Into DMs` with the complete compact genealogy.
+- Result: reader content build and production Pages deployment verified. The WIKI index entry is now published; MAIN remains the fuller narrative owner. The source candidate is integrated on both surfaces in their distinct formats.
