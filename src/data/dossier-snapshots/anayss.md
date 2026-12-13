@@ -221,6 +221,12 @@ tags:
 
 Anayss can get lost on a game map and still be the person everyone else asks for directions. She is one of UL's two Underbosses, its Battle Leader, and a Game Officer. The titles fit the woman who remembers returning members, keeps an eye on battle timers, and knows whom to chase when the weekly planner needs fixing. They have never cured her of being a complete menace before coffee.
 
+## Coffee before coherent spelling
+
+Late August and September 2020 Club-Only messages give Anayss a very specific morning routine: `Need coffee`, then `Need cogfee`, plus repeated appearances of the same Snow White `all the coffee` GIF. On September 22 the request came out in four installments — `i`, `nneed`, `coffee u.`, `u` — as if the sentence itself needed caffeine before it could finish. Gabu kept intersecting with the ritual, sometimes posting coffee and sometimes answering the all-coffee GIF with **`maam drink water too`**. It is a small, familiar exchange: Ana's caffeine campaign, Gabu's hydration intervention, and no sign that either expected the other to explain the joke.
+
+**Receipts:** Club-Only `749259018220077087`, `749259194531577856`, `749967471657615370`, `749969036678266901`, `751050916584489061`, `751051268377542687`, `751816722381537321`, `752847094477226026`, `752847113045671988`, `756131460749983859`, `757929930586587146`, `757929944067211385`, `757929954330804244`, `757929956956307526`.
+
 ## The door still had a person behind it
 
 When Zayvior came through Lobby in May 2022, Anayss did not lead with a form. She led with **`Haiii Zayvior! You made it!!`**, then handled the practical directions. By 2024 she was still explaining the house's safety rules and where newcomers needed to go, while also yelling **`DB NOW GUYS LETS GO!!!!!!`** at Staff when Dragonbreath needed attention. The greeting and the all-caps deadline are the same kind of work at different volumes: make sure people know where to be and what to do. Neither message dates her formal appointment.
