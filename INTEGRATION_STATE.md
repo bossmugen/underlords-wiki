@@ -13018,3 +13018,13 @@
 - MAIN and WIKI reader paths unchanged this run. No reader build/deploy triggered. MAIN branch-state metadata commit only; WIKI integration-state update only.
 - Anti-starvation: archive-miner/club-only-2021-2026-hourly checkpoint read directly at HEAD/consumed SHA e45fb11c9239e236231bb65645dfd0285bc0078b; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or cursor change.
 - Held: unavailable 6 war room.zip backing; three exact-media holds (Cen NightLife/SCARY, Celeana trigger, Tae roach screenshot); separate Pass36 IMG_8410 hold; Officers Only Pass53/55/56 withheld; Moments transfer mechanism unresolved. BACKROOM remains 57/60 file-level handoffs dispositioned, accepted A/B remainder unknown/not certified/not zero, and last_consumed_sha null. Null-baseline reconciliation remains incomplete.
+
+
+## 2026-12-13 04:01 PST — Photo Submissions + anti-starvation checkpoint
+
+- Full MAIN miner census: 30 refs (26 slash-style, 4 hyphen-style); 30/30 exact HEADs match stored last_seen_sha; no new/missing/advanced refs.
+- Assigned Photo Submissions branch `archive-miner-photo-submissions-2021` re-read directly at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint, cumulative site candidates, hourly candidate inventory, open questions, and exhausted-quarry handoff. Inventory remains 28 named files / 34 headings; 16 reader-covered, 14 workflow-verified, 0 unrepresented text-safe A/B in inspected inventory, 2 aggregate handoffs open, 3 source/provenance-blocked, 1 superseded. Accepted A/B remainder remains unknown/not certified/not zero. No new safe reader gap; no duplicate prose; no consumed-SHA advance.
+- Exact holds: winner→poster `795646309440815114`; missing parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and maker/capture/featured attribution.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at HEAD/consumed `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or cursor change.
+- MAIN metadata update only; no MAIN/WIKI reader paths changed, no reader build/deployment triggered. Current MAIN production build remains run `49089661042` success for source commit `780903aff8d2ece3bf0428ed1ae2f0b5716210c6`. WIKI main at review `2949a15c39d4dc6bffb88c3fac873b35a1e6d4d1`; no new WIKI deployment.
+- Null-baseline and overdue backlog remains open; Photo family is not declared exhausted/consumed.
