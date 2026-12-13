@@ -13164,3 +13164,10 @@
 - WIKI commit `661da48a8bb284425d45f953da51b608a1cd8321`; build [49166710931](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710931) queued and preview [49166710917](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710917) queued at review close. Production deployment/live verification not yet available.
 - Candidate status: `pending_verification_both_surfaces`; do not mark integrated until MAIN production and WIKI production verification succeed.
 - BACKROOM remains `review_overdue`, `last_consumed_sha=null`; the null-baseline reconciliation remains incomplete. No miner cursor advanced. Existing source holds remain: unavailable War Room 2022–2023 ZIP, uninspected exact media, and Officers Only Pass53–56 withheld.
+
+
+### 2026-12-13 13:36 PST — Vokunteer build checkpoint
+
+- WIKI build workflow [49166710931](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710931) completed SUCCESS for reader commit `661da48a8bb284425d45f953da51b608a1cd8321`.
+- WIKI preview workflow [49166710917](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710917) remained in progress; this is not production Pages verification. Candidate remains `pending_verification` pending production/live route check.
+- MAIN exact-master production workflow [49166703473](https://github.com/bossmugen/underlords/actions/runs/49166703473) remained in progress; candidate remains pending verification.
