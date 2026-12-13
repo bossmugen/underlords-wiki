@@ -13635,7 +13635,7 @@
     "id": "backroom-wall-self-filing-2021-run-turn11-2026-12-13",
     "finding": "Snow's screenshot-only Wall rule and September 2021 self-filed exchange folded into a structured Episode; MAIN Snow biography already carries the character-side treatment",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-20.md; findings-pass-20.md; receipts-pass-20.md",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "integratedDate": "2026-12-13",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -13656,15 +13656,25 @@
     ],
     "mainReaderStatus": "existing_person_first_Snow_treatment",
     "mainReaderPath": "src/content/people/snow.md",
-    "wikiReaderCommit": "a5461f10f0c7813c4992b0fb971ab9b6d0014f33",
-    "wikiBuildRun": 49115801912,
+    "wikiReaderCommit": "6441aa3ccfa4bfe04d62765573bf5d6ad8284c85",
+    "wikiBuildRun": 49128668129,
     "wikiBuildStatus": "success",
-    "wikiPagesRun": 49115801856,
+    "wikiPagesRun": 49128668220,
     "wikiPagesStatus": "success",
-    "wikiPagesArtifactId": 16676238628,
-    "wikiPagesArtifactDigest": "sha256:37d08ef31656ecd866bed14a5c573bc7e13cf0f7c05f7d922dd7d7be0f3702dd",
+    "wikiPagesArtifactId": 16681339796,
+    "wikiPagesArtifactDigest": "sha256:2c69a3c9112416103ec15aa878435d5f1a2590284ca44b25c3c335c86dc1c804",
     "wikiPagesPreview": false,
-    "wikiBuiltOutputVerified": false,
-    "notes": "Exact reader commit built and deployed successfully to GitHub Pages. Artifact route HTML has not yet been extracted/inspected, so retain pending_verification rather than claiming candidate-level output verification. MAIN already has the Wall screenshot-policy/self-filing character treatment, so no duplicate MAIN prose. Episode keeps the suggestive exchange non-explicit and does not infer romance."
+    "wikiBuiltOutputVerified": true,
+    "notes": "WIKI-only reader-completeness repair of the existing Pass20 Episode. MAIN Snow biography already carries the character-side treatment. Reader commit 6441aa3ccfa4bfe04d62765573bf5d6ad8284c85 passed Build run 49128668129 and GitHub Pages deploy run 49128668220 (preview=false). Artifact 16681339796, digest sha256:2c69a3c9112416103ec15aa878435d5f1a2590284ca44b25c3c335c86dc1c804, was extracted and episodes/wall-self-filing-2021/index.html inspected; it contains the Feb screenshot-only rule, Sept self-filing realization, Marian's response, Lyssa's callback, Snow's screen-capture punchline, and the July Eos witness-gap footnote. Suggestive banter remains non-romance canon. Candidate-level verification complete; this does not consume or close BACKROOM.",
+    "wikiBuiltOutputPath": "episodes/wall-self-filing-2021/index.html",
+    "wikiBuiltOutputContains": [
+      "please only put screen shots for wall of shame here",
+      "on de wall",
+      "why not? it fits perfectly",
+      "that’s what she said",
+      "saving us the trouble of screen capturing this lol",
+      "wall worthy",
+      "too vanilla to shame me"
+    ]
   }
 ]
