@@ -12843,7 +12843,7 @@
     "id": "backroom-roach-taxonomy-wiki-2026-12-09",
     "finding": "Roach / roachy / roachable vocabulary mutation documented as a WIKI Running Gag; MAIN Gilli biography already carries the person-first synthesis",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates.md#Roach / Roachy / Roachable; findings.md Pass 1",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "integratedDate": "2026-12-09",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -12870,7 +12870,12 @@
     "wikiBuildRun": 48338429498,
     "wikiBuildJob": 148425822654,
     "wikiPreviewRun": 48338429676,
-    "notes": "MAIN Gilli's THE ROACH TAXONOMIST already synthesizes the tactical vocabulary into her person story; WIKI adds a searchable Running Gag entry rather than mirroring the prose. Astro build passed. Preview workflow remains in progress; no production Pages deployment or live route verification claimed. BACKROOM branch consumption remains null because this is a bounded candidate review, not the one-time merge-base baseline."
+    "notes": "Production artifact 16660872047 from Pages run 49077605757 (preview=false) inspected: ./gags/index.html contains #roach-taxonomy-2021 with the To Roach or Not to Roach entry and all seven receipt IDs. Production commit 2ac6fad is 188 commits ahead of original candidate commit 3c395fbe8f20eb2f171d9c569db9577377cb6014, zero behind; later source-file change only adds separate Vokunteer gag and retains Roach entry. MAIN Gilli person story already carries synthesis. Production-deployed and output-verified.",
+    "wikiProductionPagesRun": 49077605757,
+    "wikiProductionArtifact": 16660872047,
+    "wikiProductionCommit": "2ac6fad75d540d6f33ef4ea67110e62dcdea04f9",
+    "wikiRouteOutputVerified": true,
+    "verifiedAt": "2026-12-13T04:34:00-08:00"
   },
   {
     "id": "backroom-photoshoot-bot-servants-2026-12-10",
@@ -12886,7 +12891,7 @@
     "files": [
       "src/data/wiki.ts"
     ],
-    "note": "Production Pages run 49077605757 succeeded for commit 2ac6fad75d540d6f33ef4ea67110e62dcdea04f9; downloaded artifact 16660872047 and inspected ./episodes/photoshoot-bot-servants-middle-management/index.html (14,021 bytes). Rendered title: The Bot Servants Get Promoted; description/body contain the Gabu/Saber/Gilli reminder workflow and all four source receipt IDs. Current main d4d0df33fd5d666292285c633a71f76257131d13 is a 12-commit descendant; compare shows only INTEGRATION_STATE.md and src/data/wiki.ts changed, with wiki.ts additions unrelated to this episode.",
+    "note": "Production Pages run 49077605757 succeeded with preview=false for commit 2ac6fad75d540d6f33ef4ea67110e62dcdea04f9. Artifact 16660872047 inspected at ./episodes/photoshoot-bot-servants-middle-management/index.html (14,021 bytes): rendered title, description/body and all four receipts confirm Gabu/Saber/Gilli reminder workflow. Current main descends from deployed commit; subsequent wiki.ts additions are unrelated episodes.",
     "wikiBuildRun": 49077605757,
     "wikiProductionPagesRun": 49077605757,
     "wikiProductionArtifact": 16660872047,
