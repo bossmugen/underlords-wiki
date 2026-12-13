@@ -12955,3 +12955,14 @@
 - Exact source holds retained: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Anti-starvation: Backroom checkpoint and Pass61 candidates read directly at `archive-miner/backroom-deals-2026-08-24` HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Panda/Eos WALTZ and Candy front-door→WINTER already have reader owners. This was checkpoint-only triage; full null-baseline reconciliation and consumed cursor remain open.
 - No MAIN or WIKI reader path changed. This is a durable review/census note only; no build or deployment is claimed for this metadata commit.
+
+
+## 2026-12-13 — BACKROOM Bot Servants verification follow-up
+
+- Candidate: `backroom-photoshoot-bot-servants-2026-12-10` — August 2021 Photoshoot late-submission → Saber reminder workflow / Gabu operational follow-through.
+- Source: `archive-miner/backroom-deals-2026-08-24`; site-candidates.md; receipts `874455187438325770`, `876575613429895208`, `876575752756293664`, `881725614728544276`.
+- Reader commit: `17a63f42298cbfc1eb3a72304dec9017c858d117`, `src/data/wiki.ts`.
+- Build run [48706913350](https://github.com/bossmugen/underlords-wiki/actions/runs/48706913350), run 6457: **success**; build job completed successfully.
+- Preview run [48706913201](https://github.com/bossmugen/underlords-wiki/actions/runs/48706913201), run 6450: **success**; build, deploy, and report jobs succeeded.
+- **Still pending production verification:** the deployment was a preview, not a production Pages deployment. No live production commit is claimed for this candidate. Keep status `pending_verification`; do not mark integrated_verified until a production deployment/build version and rendered route are verified.
+- This closes the stale “build in progress” status only. It does not consume the BACKROOM miner branch or clear other pending candidates.
