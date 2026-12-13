@@ -1440,4 +1440,14 @@ export const integratedEpisodes: Episode[] = [
     logline: "On May 2, 2021, Eos wrote that they were so tired they were a `dead corpse` (838649091336437800). Mugen replied directly with a Tenor titled `cheers-to-our-pretty-corpses` (838651365168775169), and Eos returned later as `this ded corpse always around for the taking` (838658011504836621). Five years later, the reunion's Whiskey room was talking about `de corpses are aliiive` and reanimating the whole server. The old exchange gives the later resurrection language a specific earlier echo: Eos supplied the corpse, Mugs pluralized it, and Eos came back to the same wording. The intervening years are not established as one continuous running gag, and May 2021 is the earliest surviving relevant scene found here, not a claimed origin.",
     cast: ["Eos", "Mugen", "Rummy", "WolfPhenix"]
   },
+
+  {
+    id: "wall-self-filing-2021",
+    title: "The Wall Started Filing Its Own Evidence",
+    season: "2021",
+    date: "February 24 – September 8, 2021",
+    kind: "Wall / screenshot policy / self-filing",
+    logline: "Snow had to spell out the arrangement first: the Wall was for screenshots, while the live conversation should move to Whiskey. Months later Baby Lyssa and Marian Kage managed to skip the screenshot step entirely by having their suggestive exchange directly in the Wall. Lyssa noticed the location problem after the fact; Marian argued that it fit perfectly; Lyssa supplied one more double entendre instead of retreating. Snow eventually thanked them for saving him the trouble of capturing it. The Wall had become so familiar as an evidence machine that its members could accidentally submit the exhibit themselves. Lyssa's July complaint that Eos was too vanilla to shame her adds the smaller footnote: even a Wall regular's record depended on whether a nearby witness felt like filing the material.",
+    cast: ["Snow", "Baby Lyssa", "Marian Kage", "Eos"]
+  },
 ];
