@@ -12966,3 +12966,10 @@
 - Preview run [48706913201](https://github.com/bossmugen/underlords-wiki/actions/runs/48706913201), run 6450: **success**; build, deploy, and report jobs succeeded.
 - **Still pending production verification:** the deployment was a preview, not a production Pages deployment. No live production commit is claimed for this candidate. Keep status `pending_verification`; do not mark integrated_verified until a production deployment/build version and rendered route are verified.
 - This closes the stale “build in progress” status only. It does not consume the BACKROOM miner branch or clear other pending candidates.
+
+
+### Bot Servants production deployment ancestry check
+
+- Production Pages run [49077605757](https://github.com/bossmugen/underlords-wiki/actions/runs/49077605757) completed successfully for commit `2ac6fad75d540d6f33ef4ea67110e62dcdea04f9`; build, deploy, and report jobs all succeeded. The workflow produced Pages artifact `16660872047` (SHA-256 `600fe9e2c3bc93548aee83859688ad93d6a6a63cc9c1ceeae7d57fb3789479fc`).
+- GitHub compare confirms `2ac6fad` is a descendant of the Bot Servants reader commit `17a63f4` (126 commits ahead, zero behind). Current WIKI `main` at `47b82c8` is four metadata-only commits ahead of that deployed reader commit; the only changed path in that range is `INTEGRATION_STATE.md`.
+- Thus the Bot Servants source is included in a successful production Pages deployment, not merely the earlier preview. Keep the row `pending_verification` only for route-specific rendered-output inspection; do not call the route itself verified until the deployed artifact or live route is inspected.
