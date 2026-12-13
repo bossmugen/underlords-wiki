@@ -13138,3 +13138,10 @@
 - Re-read August Run28 checkpoint overlay/site-candidates and Main HQ checkpoint, cumulative site-candidates, findings, and open questions directly on their miner branches; also performed the required Club-Only 2021–2026 anti-starvation checkpoint/candidate review.
 - August Momo Anansa/Fire Legacy is already represented; no duplicate. Main HQ remains 15/16 base headings reader-covered. Gabu Health Mafia is blocked by missing exact message IDs/full speaker chain and unavailable raw HQ ZIP/transcript; Mugen/Sye Plutonian lacks exact carrier receipt. Preserve 14/47 vs 15/47 handoff discrepancy. Accepted A/B remainder remains unknown/not certified/not zero.
 - No reader paths changed on either surface; no build/deploy triggered; no miner consumed SHA advanced. No safe unrepresented text candidate was certified, so publication remains pending rather than manufacturing copy or duplicating prose. Officers-only and uninspected-media material remain excluded.
+
+
+## 2026-12-13 12:36 PST — BACKROOM Sewer Ten cross-surface disposition
+
+- BACKROOM checkpoint-first review found Pass 1 `The Sewer Ten Morning` already represented as structured Episode `sewer-ten-photoshoot-morning-2021` in `src/data/integrator-episodes.ts`. MAIN needed the fuller scene narrative; WIKI intentionally receives no duplicate Episode or copied prose.
+- WIKI reader paths unchanged; no build/deployment triggered. Existing Episode remains its canonical structured owner. MAIN commit `a427fe2ce56171eafb6e79e3133ce408c3d05b9f` passed exact-master production workflow `49160613052` (SUCCESS).
+- BACKROOM remains open/unconsumed; no miner SHA advanced. Raw War Room 2022–2023 ZIP, exact-media holds, Officers Only Pass53–56, and null-baseline reconciliation remain unresolved. Accepted A/B remainder remains unknown/not certified/not zero.
