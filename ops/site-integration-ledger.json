@@ -13630,5 +13630,41 @@
     ],
     "consumed_sha_advanced": false,
     "notes": "Both people and the WALTZ/WINTER scenes are already represented in MAIN and WIKI. No reader copy was duplicated. War Room 2022–2023 remains source-blocked because raw 6 war room.zip backing bytes are unavailable. Exact-media holds and Officers Only Pass53/55/56 remain blocked/withheld. Full BACKROOM null-baseline reconciliation is incomplete; do not advance last_consumed_sha. Existing WIKI pending-verification rows are retained: Roach taxonomy preview was cancelled; Bot Servants build and preview succeeded but production Pages deployment is not recorded."
+  },
+  {
+    "id": "backroom-wall-self-filing-2021-run-turn11-2026-12-13",
+    "finding": "Snow's screenshot-only Wall rule and September 2021 self-filed exchange folded into a structured Episode; MAIN Snow biography already carries the character-side treatment",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-20.md; findings-pass-20.md; receipts-pass-20.md",
+    "status": "pending_verification",
+    "integratedDate": "2026-12-13",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/wall-self-filing-2021/"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "receiptIds": [
+      "814343511250829352",
+      "814343593782542376",
+      "885359004728049695",
+      "885359019974340638",
+      "885359256193364009",
+      "885359294772555817",
+      "885363732761423932",
+      "862419333966987274"
+    ],
+    "mainReaderStatus": "existing_person_first_Snow_treatment",
+    "mainReaderPath": "src/content/people/snow.md",
+    "wikiReaderCommit": "a5461f10f0c7813c4992b0fb971ab9b6d0014f33",
+    "wikiBuildRun": 49115801912,
+    "wikiBuildStatus": "success",
+    "wikiPagesRun": 49115801856,
+    "wikiPagesStatus": "success",
+    "wikiPagesArtifactId": 16676238628,
+    "wikiPagesArtifactDigest": "sha256:37d08ef31656ecd866bed14a5c573bc7e13cf0f7c05f7d922dd7d7be0f3702dd",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": false,
+    "notes": "Exact reader commit built and deployed successfully to GitHub Pages. Artifact route HTML has not yet been extracted/inspected, so retain pending_verification rather than claiming candidate-level output verification. MAIN already has the Wall screenshot-policy/self-filing character treatment, so no duplicate MAIN prose. Episode keeps the suggestive exchange non-explicit and does not infer romance."
   }
 ]
