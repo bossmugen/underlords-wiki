@@ -13179,3 +13179,12 @@
 - Re-queried WIKI reader commit `661da48a8bb284425d45f953da51b608a1cd8321`: build [49166710931](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710931) is **SUCCESS**; preview [49166710917](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710917) is **CANCELLED**. No production Pages workflow is recorded for this commit in the returned run set.
 - Vokunteer remains **pending_verification** on WIKI; do not equate a successful build or cancelled preview with production deployment. MAIN production workflow is successful, but exact live-marker check remains outstanding.
 - This is verification follow-up only. No WIKI reader files changed, no candidate is marked integrated on both surfaces, and no miner consumed SHA advanced.
+
+
+### 2026-12-13 14:25 PST — Vokunteer verification follow-up
+
+- MAIN reader commit `feaa042232a1dfee2bee878ffd62088a528baada` is production build/deploy verified: workflow [49166703473](https://github.com/bossmugen/underlords/actions/runs/49166703473) completed SUCCESS.
+- WIKI reader commit `661da48a8bb284425d45f953da51b608a1cd8321` build workflow [49166710931](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710931) completed SUCCESS.
+- WIKI preview [49166710917](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710917) completed CANCELLED. No production Pages deployment or exact live built-output verification for the Vokunteer route was returned in this check.
+- Candidate remains `pending_verification` on WIKI; MAIN side is production-verified. Do not mark cross-surface candidate `integrated_verified` until WIKI production deployment/route is verified.
+- No reader files changed in this follow-up. No miner consumed SHA advanced; BACKROOM null-baseline reconciliation remains incomplete.
