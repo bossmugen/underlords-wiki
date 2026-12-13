@@ -13096,3 +13096,10 @@
 - Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site candidates, and open questions read directly at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval/locality constraints. No raw archive re-mining; cursor unchanged.
 - BACKROOM remains `review_overdue`, null-baseline reconciliation incomplete, and `last_consumed_sha=null`. War Room raw ZIP unavailable; media-specific and Officers Only holds remain. Accepted A/B remainder unknown/not certified/not zero.
 - Seven overdue branches remain: BACKROOM, Photo Submissions, Birthdays/PR/VC, Club-Only 2021–2026, Daycare, Louvre/AI Art, and Whiskey. No miner consumed SHA advanced.
+
+
+### 2026-12-13 10:38 PST — MAIN Wall channel page production verification
+
+- Follow-up to the 10:34 PST review: MAIN exact-master workflow [49147774584](https://github.com/bossmugen/underlords/actions/runs/49147774584) completed **SUCCESS**. Astro generated `/channels/wall/index.html`; production verification confirmed live marker exactly matched commit `c8449e0`. The build also passed all distribution checks (310 Astro pages; 133 public person Markdown bodies; 10,681 internal hrefs across 311 generated pages; historical Wall/Core/Daycare checks) and deployed to Cloudflare Pages production.
+- MAIN inventory now records the channel-page completion as a reader-completeness repair, not a new Pass20 candidate. BACKROOM remains unconsumed/null-baseline; no miner cursor advanced.
+- WIKI remains intentionally unchanged: its structured `wall-self-filing-2021` Episode already owns the scene and was independently build/deploy verified in run `49128668129` / `49128668220`, with built HTML inspected in artifact `16681339796`.
