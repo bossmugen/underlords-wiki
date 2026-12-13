@@ -13613,5 +13613,22 @@
     "wikiBuiltOutputPath": "characters/anayss/index.html",
     "verifiedAt": "2026-12-12T20:30:00-08:00",
     "notes": "MAIN's Anayss biography now folds the repeated coffee boot sequence into the existing Gabu relationship passage. WIKI's visible Cast narrative already contained the same scene in Petty Crimes; the structured dossier now has the matching source-backed claim. Current WIKI Astro build and preview deployment succeeded; extracted artifact 16656781027 and confirmed characters/anayss/index.html contains Need cogfee, maam drink water too, and the coffee campaign. Preview deployment is not represented as a new production Pages deployment; no new visible Cast copy was needed. The structured dossier claim remains pending production verification: GitHub Actions build and preview deployment succeeded, but no production Pages deployment/live marker was independently confirmed for this metadata change. Keep it pending until the WIKI production surface is verified; the visible Cast narrative itself was already present in the built artifact."
+  },
+  {
+    "id": "backroom-pass61-parity-automation-turn11-2026-12-12T2232PST",
+    "finding": "Pass61 Panda/Eos WALTZ and Candy Lobby→WINTER text candidates already have reader owners; no duplicate Cast or Episode publication.",
+    "source": "bossmugen/underlords@archive-miner/backroom-deals-2026-08-24 · checkpoint.md, site-candidates-pass-61.md, findings-pass-61.md, receipts-pass-61.md, rabbit-holes-pass-61.md",
+    "status": "reviewed_no_public_change",
+    "files": [],
+    "mainReaderPaths": [
+      "src/content/people/panda.md",
+      "src/content/people/candy.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/dossier-snapshots/panda.md",
+      "src/data/dossier-snapshots/candy.md"
+    ],
+    "consumed_sha_advanced": false,
+    "notes": "Both people and the WALTZ/WINTER scenes are already represented in MAIN and WIKI. No reader copy was duplicated. War Room 2022–2023 remains source-blocked because raw 6 war room.zip backing bytes are unavailable. Exact-media holds and Officers Only Pass53/55/56 remain blocked/withheld. Full BACKROOM null-baseline reconciliation is incomplete; do not advance last_consumed_sha. Existing WIKI pending-verification rows are retained: Roach taxonomy preview was cancelled; Bot Servants build and preview succeeded but production Pages deployment is not recorded."
   }
 ]
