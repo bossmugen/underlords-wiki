@@ -13188,3 +13188,11 @@
 - WIKI preview [49166710917](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710917) completed CANCELLED. No production Pages deployment or exact live built-output verification for the Vokunteer route was returned in this check.
 - Candidate remains `pending_verification` on WIKI; MAIN side is production-verified. Do not mark cross-surface candidate `integrated_verified` until WIKI production deployment/route is verified.
 - No reader files changed in this follow-up. No miner consumed SHA advanced; BACKROOM null-baseline reconciliation remains incomplete.
+
+
+### 2026-12-13 15:00 PST — Vokunteer WIKI production-verification blocker
+
+- Rechecked WIKI commit `661da48a8bb284425d45f953da51b608a1cd8321`: Build Underlords Wiki run [49166710931](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710931) completed SUCCESS; preview run [49166710917](https://github.com/bossmugen/underlords-wiki/actions/runs/49166710917) completed CANCELLED. No production Pages run or live route marker was returned for this commit.
+- Current `.github/workflows/build.yml` runs Astro build on pushes to `main` and publishes the `wiki-build` status; it is a build verifier, not a production deploy. Do not treat its success as deployment.
+- MAIN event `events/vokunteer` remains production-workflow verified by [49166703473](https://github.com/bossmugen/underlords/actions/runs/49166703473). Cross-surface candidate remains `pending_verification` on WIKI only.
+- Exact dependency: a supported WIKI production Pages deployment/live-route verification path for commit `661da48a8bb284425d45f953da51b608a1cd8321`. No WIKI reader copy changed in this follow-up; do not invent a deploy or mark integrated.
