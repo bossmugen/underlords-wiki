@@ -12937,3 +12937,12 @@
 - Build run `49077605820`: success. Pages deployment run `49077605757`: success; deploy job `150965210891` explicitly used `preview: false`, deployed Pages build version `2ac6fad75d540d6f33ef4ea67110e62dcdea04f9`, and reported success at `https://bossmugen.github.io/underlords-wiki/`.
 - Artifact `16660872047`, SHA-256 `600fe9e2c3bc93548aee83859688ad93d6a6a63cc9c1ceeae7d57fb3789479fc`; built output contains 690 HTML pages. `gags/index.html` contains exactly one `id="slide-into-dms"` card titled `Slide Into DMs` with the complete compact genealogy.
 - Result: reader content build and production Pages deployment verified. The WIKI index entry is now published; MAIN remains the fuller narrative owner. The source candidate is integrated on both surfaces in their distinct formats.
+
+
+## 2026-12-12 22:56 PST — Integrator turn 11 parity and verification note
+
+- Photo Submissions miner `archive-miner-photo-submissions-2021` rechecked directly at HEAD `d45d441feca0110e9495f49b13df9666982bb45c`; checkpoint and hourly site-candidate handoff contain no unrepresented text-safe A/B candidate in the current inventory. Existing named candidates remain represented; no WIKI prose duplicated and no reader files changed.
+- Candidate inventory remains 28 named files / 34 headings; 16 reader-covered, 14 workflow-verified, 0 unrepresented text-safe A/B, 2 aggregate handoffs open, 3 source/provenance-blocked, 1 superseded. Accepted A/B remainder remains unknown/not certified/not zero. The family is not exhausted and the miner consumed SHA is not advanced.
+- WIKI comparison remains against current structured Cast/Episodes; no new Photo Submissions reader gap was certified in this slice. Main and WIKI remain complementary, not mirrored.
+- Anti-starvation triage: Backroom Pass 12 checkpoint read directly at current branch HEAD; this was checkpoint-only, not a full intake delta review, so no consumption cursor was advanced. Its remaining broad Photoshoot/War Room work stays with the separately assigned integrator.
+- Full 30-branch census and exact SHA refresh are recorded in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json` commit `d01c6b176f6cdbc0e861461c87ccff84935bd2d6`. No miner branch merged. No public WIKI reader edit or deployment triggered by this ledger note.
