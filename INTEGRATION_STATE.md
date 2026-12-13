@@ -13049,3 +13049,13 @@
 - Additional overdue BACKROOM branch review: checkpoint plus Pass60 and Pass61 candidates/findings/receipts at `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Panda/Eos WALTZ and Candy WINTER already have reader owners on MAIN and WIKI; Moments Submission Side Door already has its canonical incident owner. No duplicate copy. Raw `6 war room.zip` backing unavailable; keep War Room 2022–2023 source-blocked.
 - Photo holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unproven creator/captor/featured credits; two aggregate handoffs.
 - No reader paths changed on either surface; no reader build/deployment triggered. No consumed SHA advanced. Photo family remains open/overdue, not exhausted as an integration backlog; accepted A/B remainder is not certified zero.
+
+
+## 2026-12-13 07:33 PST — assigned August Reunion + Main HQ review
+
+- MAIN miner census: 30 matching branches (26 `archive-miner/*`, 4 `archive-miner-*`); no new or missing branch names. The immediately preceding exact-head census matched 30/30. This pass compared the assigned August, Main HQ, Club-Only 2021–2026, and BACKROOM refs against stored `last_seen_sha`; all four were identical.
+- August Reunion and Main HQ checkpoint/findings/open-questions/cumulative candidate handoffs were read directly from their miner branches. The sampled text-safe Snow, Rummy, Eos, Key/Woohyuk, Oyasumi, Tumbleweed and other person/scene material already has canonical MAIN/WIKI reader owners. No duplicate prose or new Episode was added.
+- Main HQ remains 15/16 base candidates reader-covered; Gabu Health Mafia is held for missing exact message IDs/full speaker chain and unavailable raw HQ ZIP/transcript. Mugen/Sye Plutonian lacks the exact carrier receipt. Preserve the 14/47 vs 15/47 handoff discrepancy.
+- August remains open: 25/27 central vs 26/27 checkpoint handoff discrepancy; accepted A/B remainder unknown/not certified/not zero. Visual-only candidates remain source-blocked pending accessible approved binaries and inspection.
+- Anti-starvation: Club-Only 2021–2026 eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality constraints; BACKROOM Pass60/61 already has reader owners, while raw War Room 2022–2023 ZIP remains unavailable.
+- WIKI reader paths changed: none. No WIKI reader build or production Pages deployment was triggered by this review. No miner consumed SHA advanced. Both assigned families remain open.
