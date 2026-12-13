@@ -13583,7 +13583,7 @@
       "757929954330804244",
       "757929956956307526"
     ],
-    "status": "integrated_verified",
+    "status": "pending_verification",
     "integratedDate": "2026-12-12",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -13612,6 +13612,6 @@
     "wikiBuiltOutputVerified": true,
     "wikiBuiltOutputPath": "characters/anayss/index.html",
     "verifiedAt": "2026-12-12T20:30:00-08:00",
-    "notes": "MAIN's Anayss biography now folds the repeated coffee boot sequence into the existing Gabu relationship passage. WIKI's visible Cast narrative already contained the same scene in Petty Crimes; the structured dossier now has the matching source-backed claim. Current WIKI Astro build and preview deployment succeeded; extracted artifact 16656781027 and confirmed characters/anayss/index.html contains Need cogfee, maam drink water too, and the coffee campaign. Preview deployment is not represented as a new production Pages deployment; no new visible Cast copy was needed."
+    "notes": "MAIN's Anayss biography now folds the repeated coffee boot sequence into the existing Gabu relationship passage. WIKI's visible Cast narrative already contained the same scene in Petty Crimes; the structured dossier now has the matching source-backed claim. Current WIKI Astro build and preview deployment succeeded; extracted artifact 16656781027 and confirmed characters/anayss/index.html contains Need cogfee, maam drink water too, and the coffee campaign. Preview deployment is not represented as a new production Pages deployment; no new visible Cast copy was needed. The structured dossier claim remains pending production verification: GitHub Actions build and preview deployment succeeded, but no production Pages deployment/live marker was independently confirmed for this metadata change. Keep it pending until the WIKI production surface is verified; the visible Cast narrative itself was already present in the built artifact."
   }
 ]
