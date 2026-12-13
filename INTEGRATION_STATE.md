@@ -13111,3 +13111,15 @@
 - Checked `Spank Mugs Booty` / Saber event `m1k2w9` against MAIN `src/content/people/snow.md` and this WIKI's `spank-mugs-booty-defend-boss-2020` Episode. Both already contain the incident; the MAIN Snow biography also preserves the original Snow setup, later Sye/Gabu maintenance, and the 2025 announcement. A temporary duplicate MAIN event-page attempt was removed before completion; no lasting WIKI or MAIN duplicate is retained.
 - Other Pass 2 items checked against their canonical owners: Gabu's Photoshoot bot-servants arc is already in MAIN Gabu biography and the WIKI Episode; Lyssa's Eos/Wall witness-gap line is already in MAIN Baby Lyssa biography and WIKI reference. No new WIKI reader change justified.
 - WIKI reader commit unchanged. BACKROOM remains open/unconsumed; no miner cursor advanced. Full null-baseline reconciliation, raw War Room 2022–2023 ZIP, three exact-media holds, and withheld Officers Only Pass53–56 remain unresolved. Accepted A/B remainder remains unknown/not certified/not zero.
+
+
+## 2026-12-13 11:38 PST — assigned August Reunion + Main HQ / Club-Only anti-starvation
+
+- MAIN miner census refreshed from REST branch API pages 1–2: 30 refs (26 `archive-miner/*`, 4 `archive-miner-*`), all 30 tracked; no missing names and no advanced HEADs.
+- Direct intake review: August root checkpoint, Run28 overlay/site-candidates and Run16 candidate handoff; Main HQ root checkpoint and cumulative site-candidates; Club-Only 2021–2026 checkpoint and cumulative site-candidates. No raw archive re-mining.
+- August: Momo Anansa/Fire Legacy and selected Snow/Eos/Wall material already have canonical reader owners. Preserve 25/27 central vs 26/27 checkpoint count discrepancy; accepted A/B remainder unknown/not certified/not zero. Gilli media and Pebble identity remain source-blocked.
+- Main HQ: 15/16 base headings have reader owners. Gabu Health Mafia is blocked by absent exact message IDs/full speaker chain and unavailable raw HQ ZIP/transcript. Mugen/Sye Plutonian exact carrier receipt remains absent. Preserve 14/47 vs 15/47 file-handoff discrepancy; raw HQ material unavailable.
+- Club-Only anti-starvation: eleven locked A/B findings and RH-001–010 remain behind target-room retrieval/locality barrier; no new target-room receipt was available. Separate owner retains publication.
+- No new finding integrated and no reader paths changed. No duplicate prose. No consumed SHA advanced. No reader build/deployment triggered.
+- Existing WIKI `main-hq-anayss-coffee-boot-sequence-run12` remains `pending_verification`: the dossier detail exists in `src/data/character-bios-officers-anayss-deep.ts`, but the only workflow runs tied to its reader commit `9df587f` are Build success + Deploy Preview success; production Pages deployment/live marker is not verified. Do not close this row on preview evidence.
+- No safe unrepresented text candidate can ship in the reviewed assigned slice. Exact dependencies: Gabu message IDs/speaker chain + raw HQ ZIP/transcript; Mugen/Sye exact carrier receipt; source binaries/inspection for visual-only August candidates. Officers-only material remains withheld.
