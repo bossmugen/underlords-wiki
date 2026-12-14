@@ -13622,3 +13622,8 @@
 - Anti-starvation: BACKROOM branch `archive-miner/backroom-deals-2026-08-24` checkpoint re-read directly at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Checkpoint flags War Room 2022–2023 as the largest coverage gap and Photoshoot support sampling as incomplete; this pass was checkpoint-only, no raw archive re-mining, no consumed-SHA advance, and it remains `review_overdue` with its separate publication owner.
 - MAIN reader files changed: none. WIKI reader files changed: none. No Astro build, GitHub Actions build, or deployment was triggered because no public reader content changed. No miner consumed SHA advanced. No miner branch merged. No WIKI-only or MAIN-only publication.
 - Current WIKI publishing HEAD at this pass: `eca0733efe889348c8f9e01448eb5a9e97d251f9`; WIKI Cast/dossier/Episode parity was checked for Syv and Ghostt, with no reader gap found. This report records a no-reader-change reconciliation, not completion of the entire Photo Submissions family.
+
+
+### Verification correction — 2026-12-14 15:04 PST
+
+The WIKI metadata-ledger commit triggered the repository's standard CI despite no reader-file edits. Build Underlords Wiki run `49415383744` completed successfully (job `152101445756`; Astro build step success). Deploy Underlords Wiki Preview run `49415383719` built the preview and uploaded the Pages artifact successfully; its deploy job was still in progress at the last poll. This is a preview deployment only, not a production Pages deployment. No WIKI reader content changed. MAIN had no push-triggered workflow for the intake/report-only commits. No reader-facing deployment is claimed.
