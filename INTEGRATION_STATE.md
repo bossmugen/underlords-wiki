@@ -12663,7 +12663,10 @@
     "currentDescendantArtifactDigest": "sha256:376668485ae16270bf8bee34198b897809a03565ebd8d65027f898ea59596c49",
     "currentDescendantPreview": false,
     "currentDescendantBuiltOutputVerified": true,
-    "currentDescendantRoutes": ["/gags/#vokunteer", "/episodes/vokunteer-typo-becomes-a-volunteer-ritual-2021/"],
+    "currentDescendantRoutes": [
+      "/gags/#vokunteer",
+      "/episodes/vokunteer-typo-becomes-a-volunteer-ritual-2021/"
+    ],
     "currentDescendantVerifiedAt": "2026-12-14T04:03:13Z",
     "verifiedAt": "2026-12-06T10:34:00Z",
     "notes": "WIKI's structured Running Gags index now has Vokunteer as a compact vocabulary lifecycle; MAIN's spelling-crimes page carries the fuller scene. Build and Pages deploy/report succeeded. Artifact HTML was not independently extracted in this pass."
@@ -12937,6 +12940,32 @@
       "834467865012076604",
       "919512145027301406"
     ]
+  },
+  {
+    "id": "photo-scary-opening-syveon-ghost-2021",
+    "finding": "SCARY Photoshoot caption scene: Syveon supplied an ominous title-card caption; Ghost submitted two worried-shrug emotes",
+    "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+    "status": "pending_verification",
+    "integratedDate": "2026-12-13",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/scary-opening-syveon-ghost-2021"
+    ],
+    "files": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "wikiReaderStatus": "existing_episode_no_reader_change",
+    "wikiExistingEpisode": "scary-opening-syveon-ghost-2021",
+    "mainReaderPath": "src/content/records-events.json",
+    "mainReaderCommit": "82ac00ae3c71126cb015150b5586120bf51ba0f8",
+    "mainBuildStatus": "pending",
+    "mainProductionStatus": "pending",
+    "receipts": [
+      "900068070364684408",
+      "900109479109095494",
+      "900159114997530644"
+    ],
+    "notes": "MAIN-only reader publication because WIKI already has the structured Episode. Both attached images remain uninspected; no visual depiction or maker/capture credit is assigned. Verify MAIN production build and live route before marking integrated_verified."
   }
 ]
 
@@ -13272,3 +13301,13 @@
 - Club-Only 2021–2026 checkpoint re-read at unchanged HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier; no new source chunk.
 - BACKROOM remains `review_overdue`, `last_consumed_sha: null`; null-baseline merge-base recovery is incomplete. War Room 2022–2023 ZIP remains unavailable; exact media/creator credits remain held; Officers Only Pass53–56 remain withheld. Do not close the family or mark its full intake consumed.
 - Seven overdue/backlog branches remain: Photo Submissions, BACKROOM, Birthdays/PR/VC deep, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, Whiskey. No miner consumed SHA advanced.
+
+
+### 2026-12-13 21:03 PST — SCARY Photoshoot caption scene added to MAIN
+
+- MAIN reader commit `82ac00ae3c71126cb015150b5586120bf51ba0f8` adds `/events/scary-opening-syveon-ghost-2021/` to `src/content/records-events.json`.
+- Source: Photo Submissions `site-candidates-hourly.md`; receipts `900068070364684408` (SCARY prompt), `900109479109095494` (Syveon title-card caption), `900159114997530644` (Ghost paired worried-shrug caption).
+- WIKI already contains the structured Episode `scary-opening-syveon-ghost-2021` in `src/data/integrator-episodes.ts`; no duplicate WIKI prose or reader change.
+- Both images remain uninspected. The public copy describes captions only and does not assign image contents, makers, photographers, or depicted subjects.
+- MAIN build/deployment verification is pending. Keep this item `pending_verification` until a successful production build and live route check.
+- Anti-starvation review: BACKROOM root checkpoint read directly at blob `e49a114817606fb14a15742f2e6c233f5490a9c1`; War Room 2022–2023 source remains unavailable and the null-baseline handoff remains incomplete. No consumed SHA advanced.
