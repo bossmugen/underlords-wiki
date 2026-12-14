@@ -13450,3 +13450,14 @@
 
 - WIKI integration-state commit `49137af87a6ed5f2c3fa53af0e7ea741522d953e` passed Build run `49276920664` and Pages workflow `49276920733`; both SUCCESS. The workflow remains explicitly titled **Deploy Underlords Wiki Preview**. No separate production/live marker was independently verified, so this is not recorded as a new production reader deployment.
 - No WIKI reader source changed. MAIN's persistent BACKROOM publication inventory was updated at commit `d98c25ee567af4fe0d19a4c1ce5296aad5e510c5`; see MAIN report commit `62a2201b27b5d64b616155291cbea90707f398fc` for the complete run record.
+
+
+## 2026-12-14 03:35 PST — assigned August Reunion / Main HQ parity review
+
+- MAIN full miner census: 30 matching refs (26 `archive-miner/*`, 4 `archive-miner-*`), all exact heads refreshed; 0 new, 0 missing, 0 advanced. MAIN branch-state refresh commit: `575cee229dee6f4d7b676def313e616244aa753b`.
+- Direct source review: August Reunion root checkpoint, Run27 site candidates, Run28 checkpoint overlay and Run28 site candidates on `archive-miner/aug-2026-living-ensemble-hourly`; Main HQ checkpoint and cumulative site candidates on `archive-miner/main-hq-hourly`. Anti-starvation: Club-Only 2021–2026 checkpoint and site-candidates on its miner branch.
+- MAIN cross-check: Anayss, Oyasumi, Noether, Persephone, SaraBunny, Seth and the previously named August/Main HQ text-safe candidates already have reader-facing person/story owners. WIKI structured dossier cross-check: Persephone, SaraBunny and Seth already contain their Run27 chronology; Noether already contains the Hami food dialect/Salty Ham and return-recognition material. No duplicate reader copy added.
+- Held: Gabu Health Mafia exact message IDs/full speaker chain unavailable; Mugen/Sye Plutonian exact message ID unavailable; exact-media candidates remain uninspected; restricted Officers Only material remains withheld. August aggregate A/B count remains uncertified (25/27 vs 26/27 historical discrepancy); Main HQ base headings are not the full 47-file handoff count. Remaining accepted A/B candidate count is unknown, not zero.
+- Club-Only 2021–2026: eleven A/B locks and RH-001–010 remain behind target-room retrieval/source-locality barrier; no raw archive re-mining and no cursor advance.
+- No MAIN or WIKI reader path changed because every safe text candidate inspected in this slice was already represented or remained source-blocked. No new reader build/deployment triggered. Existing latest MAIN production run 49255174512 is SUCCESS for commit d871011737d9a1c4924310136e9634df7648e20c. Latest WIKI build and preview runs 49277265727 / 49277265681 are SUCCESS for a74ab6cdb9ba6cfa5275c6d705932d01ddaa2ab3; preview workflow is not production deployment.
+- No miner `last_consumed_sha` advanced. Assigned-family remaining candidate count remains unknown/not certified/not zero. This run closes no publication family.
