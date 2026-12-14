@@ -13322,3 +13322,11 @@
 - Club-Only 2021–2026 checkpoint re-read directly; eleven A/B locks and RH-001–010 remain behind the target-room retrieval/locality barrier. No raw archive re-mining or cursor advance.
 - Full branch-name census: 30 refs (26 slash-style, 4 hyphen-style), names/pagination exhausted. This connector did not expose branch-tip SHAs, so the run did not falsely refresh `last_seen_sha`.
 - Seven overdue/backlog branches remain: Photo Submissions, BACKROOM, Birthdays/PR/VC deep, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, Whiskey. No miner consumed SHA advanced.
+
+
+### 2026-12-13 21:32 PST — Assigned-family parity + MAIN verification debt repaired
+
+- Fresh full branch-name census: 30 refs (26 slash-style, 4 hyphen-style), terminal page exhausted, no new/missing names. This endpoint returned names only; exact branch tips were not refreshed and stored SHA values were preserved.
+- Direct checkpoint/cumulative-candidate review on August Reunion and Main HQ miner branches. Sampled text-safe material already has reader owners on both surfaces; no duplicate prose or reader paths changed. August 25/27 central vs 26/27 checkpoint inventory discrepancy and unknown A/B remainder remain open. Main HQ 15/16 base headings have reader owners; Gabu Health Mafia and Mugen/Sye Plutonian exact-source dependencies remain blocked; 14/47 vs 15/47 handoff discrepancy preserved.
+- Repaired MAIN pending-verification debt: SCARY reader commit `82ac00ae3c71126cb015150b5586120bf51ba0f8`, production workflow [49216670061](https://github.com/bossmugen/underlords/actions/runs/49216670061), exact-master job 151408589964 SUCCESS including live-commit confirmation. STALKER reader commit `4f58b93e93342f5ee31040bf2bb7cd1a93f75b5d`, production workflow [49219585239](https://github.com/bossmugen/underlords/actions/runs/49219585239), exact-master job 151417894225 SUCCESS including live-commit confirmation.
+- WIKI reader paths unchanged; no WIKI build/deploy claimed. No consumed SHA advanced; August/Main HQ remain open and not exhausted.
