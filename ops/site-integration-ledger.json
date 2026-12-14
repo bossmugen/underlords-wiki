@@ -13639,10 +13639,13 @@
     "integratedDate": "2026-12-13",
     "clearance": "PUBLIC",
     "publicRoutes": [
-      "/episodes/wall-self-filing-2021/"
+      "/episodes/wall-self-filing-2021/",
+      "/characters/snow/"
     ],
     "files": [
-      "src/data/integrator-episodes.ts"
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-snow.ts",
+      "src/data/dossier-snapshots/snow.md"
     ],
     "receiptIds": [
       "814343511250829352",
@@ -13665,7 +13668,7 @@
     "wikiPagesArtifactDigest": "sha256:2c69a3c9112416103ec15aa878435d5f1a2590284ca44b25c3c335c86dc1c804",
     "wikiPagesPreview": false,
     "wikiBuiltOutputVerified": true,
-    "notes": "WIKI-only reader-completeness repair of the existing Pass20 Episode. MAIN Snow biography already carries the character-side treatment. Reader commit 6441aa3ccfa4bfe04d62765573bf5d6ad8284c85 passed Build run 49128668129 and GitHub Pages deploy run 49128668220 (preview=false). Artifact 16681339796, digest sha256:2c69a3c9112416103ec15aa878435d5f1a2590284ca44b25c3c335c86dc1c804, was extracted and episodes/wall-self-filing-2021/index.html inspected; it contains the Feb screenshot-only rule, Sept self-filing realization, Marian's response, Lyssa's callback, Snow's screen-capture punchline, and the July Eos witness-gap footnote. Suggestive banter remains non-romance canon. Candidate-level verification complete; this does not consume or close BACKROOM.",
+    "notes": "WIKI-only reader-completeness repair of the existing Pass20 Episode. MAIN Snow biography already carries the character-side treatment. Reader commit 6441aa3ccfa4bfe04d62765573bf5d6ad8284c85 passed Build run 49128668129 and GitHub Pages deploy run 49128668220 (preview=false). Artifact 16681339796, digest sha256:2c69a3c9112416103ec15aa878435d5f1a2590284ca44b25c3c335c86dc1c804, was extracted and episodes/wall-self-filing-2021/index.html inspected; it contains the Feb screenshot-only rule, Sept self-filing realization, Marian's response, Lyssa's callback, Snow's screen-capture punchline, and the July Eos witness-gap footnote. Suggestive banter remains non-romance canon. Candidate-level verification complete; this does not consume or close BACKROOM. Current Pages artifact 16784088323 from exact main commit bb8fa07 was extracted and both characters/snow/index.html and episodes/wall-self-filing-2021/index.html were inspected; build, deploy, and report jobs succeeded.",
     "wikiBuiltOutputPath": "episodes/wall-self-filing-2021/index.html",
     "wikiBuiltOutputContains": [
       "please only put screen shots for wall of shame here",
@@ -13675,7 +13678,47 @@
       "saving us the trouble of screen capturing this lol",
       "wall worthy",
       "too vanilla to shame me"
-    ]
+    ],
+    "wikiReaderPaths": [
+      "src/data/character-biographies-snow.ts",
+      "src/data/dossier-snapshots/snow.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "verification_followup": {
+      "at": "2026-12-14T10:27:42-08:00",
+      "current_pages_commit": "bb8fa07bc1ee7dafb23480549139acf980bcd9c6",
+      "build_run": 49342330176,
+      "build_job": 151840690346,
+      "pages_run": 49342319187,
+      "pages_deploy_job": 151841026996,
+      "pages_report_job": 151841219590,
+      "artifact_id": 16784088323,
+      "artifact_sha256": "sha256:e6bdcaf50942e4c3c574ac63ed1742ebd36e3895e8ce8dd08e3721bda71013e5",
+      "preview": false,
+      "built_output_verified": true,
+      "verified_routes": [
+        {
+          "path": "characters/snow/index.html",
+          "contains": [
+            "That is why i leave my best material in vc",
+            "my bad",
+            "all u do in vc is monch",
+            "ONE(1) FREEZIE"
+          ]
+        },
+        {
+          "path": "episodes/wall-self-filing-2021/index.html",
+          "contains": [
+            "please only put screen shots for wall of shame here",
+            "on de wall",
+            "why not? it fits perfectly",
+            "that’s what she said",
+            "saving us the trouble of screen capturing this lol"
+          ]
+        }
+      ],
+      "note": "One reconciled source family, two WIKI destinations: Snow's Cast biography/dossier and the Wall self-filing Episode. This closes the stale Pass16/20 production-verification hold without duplicating prose or creating a second Episode row."
+    }
   },
   {
     "id": "main-hq-anthos-rooks-comfort-cast-fold-run11-2026-12-14",
