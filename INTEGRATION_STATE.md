@@ -13416,3 +13416,12 @@
 - MAIN production run [49255174512](https://github.com/bossmugen/underlords/actions/runs/49255174512) completed SUCCESS. The exact-master verify/build/deploy/live-commit confirmation step succeeded for reader commit `d871011737d9a1c4924310136e9634df7648e20c`.
 - WIKI build [49255180452](https://github.com/bossmugen/underlords-wiki/actions/runs/49255180452) completed SUCCESS for reader commit `1679555d420a43a5296d22aa0ad3774cab98b23c`. The first preview run was cancelled when the integration-state follow-up arrived; the follow-up preview is queued. No WIKI production deployment is triggered by this workflow, so the candidate remains pending production deployment confirmation.
 - No miner consumption SHA advanced. The separate Club-Only 2021–2026 and Club-Only 2020 checkpoints were also re-read for anti-starvation/recovery; their existing retrieval blockers remain unchanged.
+
+
+### 2026-12-14 01:33 PST — BACKROOM bounded no-gap / Club-Only anti-starvation review
+
+- MAIN branch census returned all 30 matching miner branch names (26 slash-style, 4 hyphen-style). The branch-search connector did not expose exact HEAD SHAs; BACKROOM compare reports 396 commits ahead / 11,843 behind master, not an exact branch tip. Preserve stored last_seen_sha and do not claim exact-head refresh.
+- BACKROOM checkpoint/manifest/Pass61 candidates and findings were re-read directly on `archive-miner/backroom-deals-2026-08-24`. Panda/Eos WALTZ and Candy Lobby→WINTER are already represented on both surfaces. Kahoot remains a MAIN event + WIKI structured Episode; MAIN production run 49235866594 is SUCCESS. No next text-safe gap in this reviewed slice; no duplicate prose.
+- 57/60 file-level handoffs dispositioned; three exact-media holds remain: Cen NightLife/SCARY (896927530597097533, 900473087999496212), Celeana trigger (850499110141558814, 850498788299636747), Tae roach screenshot (870839877002993684, 870839877246275625). Separate Pass36 IMG_8410 (973675315169738804) remains blocked; raw 6 war room.zip bytes unavailable; Pass53/55/56 Officers Only material remains withheld. Accepted A/B remainder unknown_not_certified_not_zero.
+- Club-Only 2021–2026 checkpoint and site-candidates were read directly as anti-starvation work; eleven A/B locks and RH-001–010 remain behind the target-room retrieval/locality barrier. No raw archive re-mining.
+- No MAIN/WIKI reader paths changed; no new build/deployment triggered. BACKROOM remains review_overdue with last_consumed_sha null; null-baseline reconciliation incomplete. No consumed SHA advanced.
