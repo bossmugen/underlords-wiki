@@ -13330,3 +13330,12 @@
 - Direct checkpoint/cumulative-candidate review on August Reunion and Main HQ miner branches. Sampled text-safe material already has reader owners on both surfaces; no duplicate prose or reader paths changed. August 25/27 central vs 26/27 checkpoint inventory discrepancy and unknown A/B remainder remain open. Main HQ 15/16 base headings have reader owners; Gabu Health Mafia and Mugen/Sye Plutonian exact-source dependencies remain blocked; 14/47 vs 15/47 handoff discrepancy preserved.
 - Repaired MAIN pending-verification debt: SCARY reader commit `82ac00ae3c71126cb015150b5586120bf51ba0f8`, production workflow [49216670061](https://github.com/bossmugen/underlords/actions/runs/49216670061), exact-master job 151408589964 SUCCESS including live-commit confirmation. STALKER reader commit `4f58b93e93342f5ee31040bf2bb7cd1a93f75b5d`, production workflow [49219585239](https://github.com/bossmugen/underlords/actions/runs/49219585239), exact-master job 151417894225 SUCCESS including live-commit confirmation.
 - WIKI reader paths unchanged; no WIKI build/deploy claimed. No consumed SHA advanced; August/Main HQ remain open and not exhausted.
+
+
+### 2026-12-13 21:55 PST — MAIN SCARY publication verification
+
+- MAIN SCARY scene `events/scary-opening-syveon-ghost-2021` is present in `src/content/records-events.json` at reader commit `82ac00ae3c71126cb015150b5586120bf51ba0f8`.
+- GitHub Actions production run [49216670061](https://github.com/bossmugen/underlords/actions/runs/49216670061), job `151408589964`, completed SUCCESS. Exact-commit checkout, verify/build/deploy, and live-commit confirmation all succeeded.
+- WIKI already owns the structured Episode in `src/data/integrator-episodes.ts`; no WIKI reader content changed and no WIKI build/deploy is claimed for this pass.
+- Photo Submissions remains open: 28 named files / 34 headings; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder unknown/not certified/not zero. Do not advance the miner consumed SHA or declare family exhaustion.
+- Fresh branch-name census: 30 refs (26 slash-style, 4 hyphen-style), no new/missing names. Exact compares confirm Photo, Club-Only 2021–2026, and BACKROOM branch tips equal their stored SHAs. BACKROOM null-baseline review remains incomplete.
