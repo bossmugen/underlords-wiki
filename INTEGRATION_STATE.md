@@ -13339,3 +13339,13 @@
 - WIKI already owns the structured Episode in `src/data/integrator-episodes.ts`; no WIKI reader content changed and no WIKI build/deploy is claimed for this pass.
 - Photo Submissions remains open: 28 named files / 34 headings; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder unknown/not certified/not zero. Do not advance the miner consumed SHA or declare family exhaustion.
 - Fresh branch-name census: 30 refs (26 slash-style, 4 hyphen-style), no new/missing names. Exact compares confirm Photo, Club-Only 2021–2026, and BACKROOM branch tips equal their stored SHAs. BACKROOM null-baseline review remains incomplete.
+
+
+### 2026-12-13 22:31 PST — BACKROOM pass 7–12 parity review
+
+- Re-read BACKROOM checkpoint first and candidate handoffs Pass07–Pass12 directly from `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Snow/Defend Boss, Anthos bomb-disposal, Bishop/Tofu, Han/Nai, Mugen/Gilli care, Gabu/Sye Saber closure, Sye's early Photoshoot progression, Juicy crop-rule exchange, and distributed Example Photos/Anthos STALKER pack are already represented in their respective MAIN biographies/events and WIKI Cast/Episode owners. No duplicate WIKI prose or reader edits.
+- Shiya/Mob/Han image assets remain blocked pending visual inspection; Pass36 IMG_8410 and three remaining exact-media holds remain blocked; War Room ZIP unavailable; Pass53/55/56 Officers Only material remains withheld. Accepted A/B remainder unknown/not certified/not zero. BACKROOM remains open with `last_consumed_sha: null` pending full null-baseline reconciliation.
+- MAIN STALKER promotional-language publication is now production-verified: commit `4f58b93e93342f5ee31040bf2bb7cd1a93f75b5d`, workflow [49219585239](https://github.com/bossmugen/underlords/actions/runs/49219585239), exact-master job `151417894225` SUCCESS including live-commit confirmation. WIKI intentionally has no matching prose change; its existing structured STALKER Episodes remain the searchable reference surface.
+- Exhaustive census: 30 branches (26 slash-style, 4 hyphen-style), exact ref SHAs refreshed for all 30, no tip advanced relative to stored `last_seen_sha`, no miner consumed SHA advanced. Club-Only 2021–2026 checkpoint also re-read; eleven A/B locks and RH-001–010 remain behind target-room retrieval/locality barrier.
+- No WIKI reader paths changed; no WIKI build/deploy claimed.
