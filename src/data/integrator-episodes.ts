@@ -418,6 +418,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Mugen"]
   },
   {
+    id: "nightlife-location-rule-live-patch-2021",
+    title: "NightLife Got a Mid-Launch Patch",
+    season: "2021",
+    date: "October 4, 2021",
+    kind: "Photo Submissions / live rule revision / event operations",
+    logline: "NightLife opened at 09:09. By 16:08, a stable Deleted User account had posted an official entry. The original launch post was edited at 16:51:09, and at 16:58:55 Mugen publicly revised the location guideline: shoots were now open to any location, not only the suggested Tokyo/Zelan spots. The surviving export preserves the edited launch text, not the earlier wording, so the exact old rule cannot be reconstructed. Nothing in the sequence says the first entrant caused the revision or violated the earlier rule. What survives is a clean little live-operations sequence: open, receive an entry, patch the controlling post, announce the change.",
+    cast: ["Mugen"]
+  },
+  {
     id: "grimlee-four-rounds-no-caption-2021",
     title: "Four Rounds, Four Pictures, No Caption",
     season: "2021",
