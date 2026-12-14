@@ -13311,3 +13311,14 @@
 - Both images remain uninspected. The public copy describes captions only and does not assign image contents, makers, photographers, or depicted subjects.
 - MAIN build/deployment verification is pending. Keep this item `pending_verification` until a successful production build and live route check.
 - Anti-starvation review: BACKROOM root checkpoint read directly at blob `e49a114817606fb14a15742f2e6c233f5490a9c1`; War Room 2022–2023 source remains unavailable and the null-baseline handoff remains incomplete. No consumed SHA advanced.
+
+
+### 2026-12-13 21:27 PST — BACKROOM Stalker promotional-language integration
+
+- MAIN added the text-safe STALKER promotion expansion to `src/content/records-events.json`, section “STALKER MEANT THE JUDGES WERE THE TARGETS”. Source receipts: Mugen stalking-themed GIF posts `855391530710073344` / `855846092255395850` and Anthos creeping GIF after the June 23 extension `857259397821759499`.
+- MAIN commit `4f58b93e93342f5ee31040bf2bb7cd1a93f75b5d`; exact-master production workflow `49219585239` was still in progress at this report. Do not mark deployed until live-commit confirmation.
+- WIKI intentionally unchanged: the existing structured STALKER participant Episodes are the wiki's searchable layer; the new event-level promotional synthesis belongs in MAIN and is not mirrored verbatim.
+- BACKROOM remains unconsumed (`last_consumed_sha: null`); null-baseline merge-base reconciliation and accepted-candidate inventory remain open. Snow-old and Rich/Funcle Pass6 candidates are already represented on both surfaces; no duplicate prose.
+- Club-Only 2021–2026 checkpoint re-read directly; eleven A/B locks and RH-001–010 remain behind the target-room retrieval/locality barrier. No raw archive re-mining or cursor advance.
+- Full branch-name census: 30 refs (26 slash-style, 4 hyphen-style), names/pagination exhausted. This connector did not expose branch-tip SHAs, so the run did not falsely refresh `last_seen_sha`.
+- Seven overdue/backlog branches remain: Photo Submissions, BACKROOM, Birthdays/PR/VC deep, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, Whiskey. No miner consumed SHA advanced.
