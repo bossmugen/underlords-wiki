@@ -13396,3 +13396,16 @@
 - Anti-starvation Club-Only 2021–2026 checkpoint re-read directly on `archive-miner/club-only-2021-2026-hourly`; HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b` equals consumed SHA (compare identical). Eleven A/B locks and RH-001–010 remain; target-room retrieval/locality barrier persists. No raw archive re-mining and no cursor change.
 - MAIN reader unchanged in this pass; latest production reader publication remains Kahoot commit `118bb88fa5d6ecb1ee177b530036c2d8b637aa54`, production run [49235866594](https://github.com/bossmugen/underlords/actions/runs/49235866594) SUCCESS. WIKI reader unchanged; latest main-branch build and preview for `705e4a9076ad3f5038222d389e88b8115b708760` passed ([Build 49237103248](https://github.com/bossmugen/underlords-wiki/actions/runs/49237103248), [Preview 49237103291](https://github.com/bossmugen/underlords-wiki/actions/runs/49237103291)); these are not a new production Pages deployment.
 - No Photo reader gap remained in the inspected candidate set, so no safe text publication was made. Family remains open/overdue; do not advance its consumed SHA or claim exhaustion of accepted A/B candidates.
+
+
+### 2026-12-14 01:30 PST — August Reunion / Main HQ Noether follow-up
+
+- Full branch-name census: 30 matching miner refs (26 slash-style, 4 hyphen-style); name pagination exhausted. Exact head refresh was not completed in this pass, so no `last_seen_sha` or `last_consumed_sha` values were changed.
+- Read August Reunion checkpoint and Run28 site-candidate handoff directly on `archive-miner/aug-2026-living-ensemble-hourly`; Momo / Anansa / Fire Legacy remains already represented and was not duplicated.
+- Read Main HQ checkpoint and cumulative `site-candidates.md` directly on `archive-miner/main-hq-hourly`. The Noether + HamitteY food-name dialect contained one reader gap: `Salty Ham` was not present in either current Noether biography. Added it as one small mutation of the existing shared food vocabulary, not a new standalone gag.
+- MAIN reader path: `src/content/people/noether.md`; commit `d871011737d9a1c4924310136e9634df7648e20c`.
+- WIKI reader path: `src/data/character-biographies-noether.ts`; commit `1679555d420a43a5296d22aa0ad3774cab98b23c`. WIKI treatment is a concise structured dossier addition, not mirrored MAIN prose.
+- Source candidate: Main HQ `site-candidates.md`, section “Noether + HamitteY — the Hami food-name dialect”; receipts `905120504627757096`, `938868331367243806`, `994781869201707119`, `994782107131969607`, `994782339211202633`.
+- MAIN production workflow [49255174512](https://github.com/bossmugen/underlords/actions/runs/49255174512) and WIKI build [49255180452](https://github.com/bossmugen/underlords-wiki/actions/runs/49255180452) plus preview [49255180434](https://github.com/bossmugen/underlords-wiki/actions/runs/49255180434) were still running at the time of this note. No build/deploy success is claimed yet; WIKI preview is not production deployment.
+- No miner consumption cursor advanced. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 handoff discrepancies remain unresolved; Gabu Health Mafia, Mugen/Sye Plutonian, inaccessible source media, and Officers Only material remain held.
+- Remaining candidate count is not certified: the August and Main HQ accepted A/B inventories remain unknown_not_certified_not_zero.
