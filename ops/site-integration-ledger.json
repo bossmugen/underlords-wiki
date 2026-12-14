@@ -13762,5 +13762,52 @@
     "liveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-14T14:33:30Z",
     "notes": "MAIN already contains the direct request in Anthos and Rooks frontmatter; WIKI Rooks Cast narrative already describes Rooks receiving the request. This addition supplies Anthos's own Cast perspective, tying the 2020 direct request to her later habit of inviting Rooks's creative work without inventing a caretaker role, literal embrace, or intimacy ranking. Build and GitHub Pages deployment/report all succeeded for the exact reader commit. The artifact was generated but not independently extracted/inspected in this run; do not claim built-output inspection."
+  },
+  {
+    "id": "aug-breaststroke-ren-four-year-custody-wiki-cast-fold-run13",
+    "finding": "Ren's four-year custody of Mugen's `breaststroke` typo folded into Mugen's WIKI Cast story; MAIN already carries the person/culture detail",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#5 Mugen Spelling — Ren kept `breaststroke` for four years",
+    "sourceReceiptIds": [
+      "973675315169738804",
+      "973676738573918298",
+      "1537087561283928194"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-14",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/mugen/"
+    ],
+    "files": [
+      "src/data/character-biographies-mugen.ts"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "mainReaderPaths": [
+      "src/content/people/mugen.md"
+    ],
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-mugen.ts"
+    ],
+    "wikiReaderCommit": "6c9d8b96a145bb42a251aea6ca33a1237939d0f6",
+    "wikiBuildRun": 49386069869,
+    "wikiBuildJob": 151997342954,
+    "wikiPagesRun": 49386070146,
+    "wikiPagesDeployJob": 151997754494,
+    "wikiPagesReportJob": 151997909716,
+    "wikiPagesBuildVersion": "6c9d8b96a145bb42a251aea6ca33a1237939d0f6",
+    "wikiPagesArtifactId": 16806812331,
+    "wikiPagesArtifactDigest": "sha256:69b1858e000e60f57509d16c57c6fd676e40d3920ee472cc73d07eaeddc4b041",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputPath": "characters/mugen/index.html",
+    "wikiBuiltOutputVerified": true,
+    "wikiBuiltOutputContains": [
+      "hope everyone has eaten their breaststroke",
+      "Four years of screenshot custody",
+      "973675315169738804",
+      "1537087561283928194"
+    ],
+    "verifiedAt": "2026-12-14T12:33:50-08:00",
+    "notes": "WIKI Cast Petty Crimes gains Ren's long-running screenshot custody of the typo. MAIN already has the richer culture/person treatment, so no duplicate MAIN edit. No Episode created; original game-message date and screenshot capturer remain unresolved. Exact Pages artifact was extracted and characters/mugen/index.html checked for the text and receipt IDs."
   }
 ]
