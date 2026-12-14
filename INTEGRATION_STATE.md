@@ -13349,3 +13349,12 @@
 - MAIN STALKER promotional-language publication is now production-verified: commit `4f58b93e93342f5ee31040bf2bb7cd1a93f75b5d`, workflow [49219585239](https://github.com/bossmugen/underlords/actions/runs/49219585239), exact-master job `151417894225` SUCCESS including live-commit confirmation. WIKI intentionally has no matching prose change; its existing structured STALKER Episodes remain the searchable reference surface.
 - Exhaustive census: 30 branches (26 slash-style, 4 hyphen-style), exact ref SHAs refreshed for all 30, no tip advanced relative to stored `last_seen_sha`, no miner consumed SHA advanced. Club-Only 2021–2026 checkpoint also re-read; eleven A/B locks and RH-001–010 remain behind target-room retrieval/locality barrier.
 - No WIKI reader paths changed; no WIKI build/deploy claimed.
+
+
+### 2026-12-13 22:58 PST — MAIN/WIKI WALTZ parity repair
+
+- MAIN added the accepted WALTZ partner-production scene to the existing Photoshoot history section in `src/content/records-events.json`, source candidate `site-candidate-2026-08-25-1045-waltz-partner-production.md`, receipts `865351719114113045` and `866931278216298516`.
+- WIKI `src/data/integrator-episodes.ts` already contained both KOREA/Woohyuk and Bishop/Tofu scenes; no duplicate WIKI reader prose or build/deployment was necessary.
+- MAIN reader commit `61ec1ca666d2e8c636d039e609494ce35b7432da`; production workflow `49231515183` was still running at this ledger update, so the candidate remains pending verification until exact-master deploy/live-commit confirmation.
+- Photo miner HEAD and consumed SHA remain `d45d441feca0110e9495f49b13df9666982bb45c`; no cursor advance. The family remains open with two aggregate handoffs, three source/provenance holds, one superseded item, and an uncertified A/B remainder.
+- MAIN-only prose is intentional: WIKI already has the structured episode; its different searchable surface needs no copy change.
