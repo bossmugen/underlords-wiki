@@ -13196,3 +13196,13 @@
 - Current `.github/workflows/build.yml` runs Astro build on pushes to `main` and publishes the `wiki-build` status; it is a build verifier, not a production deploy. Do not treat its success as deployment.
 - MAIN event `events/vokunteer` remains production-workflow verified by [49166703473](https://github.com/bossmugen/underlords/actions/runs/49166703473). Cross-surface candidate remains `pending_verification` on WIKI only.
 - Exact dependency: a supported WIKI production Pages deployment/live-route verification path for commit `661da48a8bb284425d45f953da51b608a1cd8321`. No WIKI reader copy changed in this follow-up; do not invent a deploy or mark integrated.
+
+
+### 2026-12-13 16:02 PST — Photo Submissions parity + Vokunteer verification recheck
+
+- Assigned Photo Submissions branch re-read directly at HEAD `d45d441feca0110e9495f49b13df9666982bb45c`, checkpoint first, followed by cumulative candidates/hourly candidates/open questions and selected exact candidate files.
+- Ren Relax custom-emote caption (receipt `842600913633148938`), Gilli/Ren repeated August Example Photos pairing (`871516734203527198`, `876518547826819121`, `876519248116219915`), and Nhou self-`💩` reaction (`812921630560092200`) are already integrated in MAIN `src/content/people/ren.md` / `nhou.md` and WIKI `src/data/dossier-snapshots/ren.md` / `nhou.md`. No reader copy duplicated.
+- Inventory remains 28 named candidate files / 34 cumulative headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 2 aggregate handoffs open; 0 unrepresented text-safe A/B in classified inventory; accepted A/B remainder unknown/not certified/not zero. Keep family open and `review_overdue`.
+- Holds remain winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported maker/captor/featured credits.
+- Vokunteer WIKI recheck: metadata commit `d83ef93589083971e6eeb723f76cc5ed79d15dc6` build run [49176153402](https://github.com/bossmugen/underlords-wiki/actions/runs/49176153402) completed SUCCESS. This is build-only. Current `.github/workflows/build.yml` has no deploy job, no `.github/workflows/deploy.yml` exists on `main`, and live route verification could not be completed. Candidate remains `pending_verification`; do not equate build success with production deployment.
+- No WIKI reader paths changed; no production Pages deployment claimed; no miner consumed SHA advanced.
