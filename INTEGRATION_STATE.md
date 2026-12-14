@@ -13368,3 +13368,11 @@
 - Pass59 Kahoot series is already represented as structured episode `ul-kahoot-2021-three-rounds` in `src/data/integrator-episodes.ts`. MAIN's corresponding record had remained `status: draft`; it has now been promoted from `draft` to schema-supported `complete` in MAIN commit `118bb88fa5d6ecb1ee177b530036c2d8b637aa54`. The first attempted `public` status failed Astro schema validation and was corrected; production verification is pending. WIKI was intentionally unchanged because its structured episode already exists and remains the searchable reference treatment.
 - WIKI build/deployment not triggered by this reconciliation. Latest observed WIKI build/preview runs are not a production Pages deployment; no production deployment claim is made here.
 - BACKROOM remains unconsumed (`last_consumed_sha: null`); null-baseline review and accepted-candidate inventory remain incomplete. War Room 2022–2023 raw ZIP backing remains unavailable; exact-media holds and Officers Only material remain blocked/withheld.
+
+
+### 2026-12-13 23:30 PST — MAIN Kahoot publication verified
+
+- MAIN corrected Kahoot record is now schema-valid with `status: complete` (the first attempted value `public` was rejected by the content schema and immediately corrected).
+- MAIN commit `118bb88fa5d6ecb1ee177b530036c2d8b637aa54`; production workflow [49235866594](https://github.com/bossmugen/underlords/actions/runs/49235866594), exact-master job `151470428092`, SUCCESS. Built route `/events/kahoot-2021-three-rounds/index.html` was generated; Cloudflare production deploy succeeded and live marker matched the exact commit. Deployment: https://29b29e47.underlords.pages.dev
+- WIKI remains intentionally unchanged: `ul-kahoot-2021-three-rounds` already supplies the structured searchable episode; MAIN carries the event-history page. No mirrored prose was added.
+- BACKROOM remains open and unconsumed; its null-baseline review and accepted A/B inventory are incomplete. No miner consumed SHA advanced.
