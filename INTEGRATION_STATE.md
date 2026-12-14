@@ -13215,3 +13215,13 @@
 - Precise no-work conclusion for assigned family: current Photo Submissions quarry is exhausted; all inspected text-safe candidates are already reader-covered. Remaining items require new exports, missing reply parents (`835940038549569627`, `872535327926009928`), a winner→poster artifact bridge (`795646309440815114`), or accessible/approved media and attribution review. Inventory remains 28 named candidate files / 34 headings, 2 aggregate handoffs open, 3 source/provenance-blocked, 1 superseded; accepted A/B remainder unknown/not certified/not zero. Keep family open/overdue; do not advance consumed SHA.
 - Anti-starvation review: `archive-miner-clubonly-2020-hourly`, checkpoint first then site-candidates/open-questions. Danny/Carlene/B-chan remain delegated to the 2020 owner; Feli↔Mugs still needs item-level/pinned-artifact evidence and split pieces `.z02–.z07` remain unavailable. No new safe public change and no consumed-SHA change.
 - MAIN and WIKI reader paths unchanged; no build/deploy triggered. MAIN branch-state metadata commit: 7f2469ace017dcf060f389b57651271a611e7ba5.
+
+### 2026-12-13 17:33 PST — BACKROOM production verification + anti-starvation
+
+- Exact full miner census on MAIN refreshed 30 refs (26 slash-style, 4 hyphen-style); all exact branch HEAD SHAs match stored `last_seen_sha`, no new/missing refs, no advanced branches.
+- BACKROOM Pass61 direct review: Panda/Eos WALTZ and Candy Lobby→WINTER are already represented on both reader surfaces; no duplicate copy. The full null-baseline intake reconciliation remains incomplete and `last_consumed_sha` remains null.
+- MAIN Sewer Ten reader commit `a427fe2ce56171eafb6e79e3133ce408c3d05b9f` production workflow [49160613052](https://github.com/bossmugen/underlords/actions/runs/49160613052) SUCCESS; exact build/deploy/live-marker step passed.
+- MAIN roach taxonomy reader commit `c7fd2574d117a62dd777205a731544d7cdba2c88` production workflow [49185346105](https://github.com/bossmugen/underlords/actions/runs/49185346105) SUCCESS; exact build/deploy/live-marker step passed.
+- WIKI already has structured Sewer Ten and roach taxonomy reference owners; no WIKI reader path changed.
+- Anti-starvation: Club-Only 2021–2026 checkpoint/open-questions/findings reviewed at HEAD=consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks retained, no new target-room raw chunk. Publication remains assigned to the separate Club-Only owner.
+- Seven branches remain review_overdue: Photo Submissions, BACKROOM, Birthdays/PR/VC deep, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, Whiskey. No consumed SHA advanced.
