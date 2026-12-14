@@ -12966,6 +12966,46 @@
       "900159114997530644"
     ],
     "notes": "MAIN-only reader publication because WIKI already has the structured Episode. Both attached images remain uninspected; no visual depiction or maker/capture credit is assigned. Verify MAIN production build and live route before marking integrated_verified."
+  },
+  {
+    "id": "main-hq-gilli-pond-dyingfox-cast-fold-run11-2026-12-14",
+    "finding": "Gilli's Emotional Support Collection's Pond entry is connected to DyingFox's rendered nickname; the WIKI Cast narrative now gives the label a person-shaped referent without inventing its coinage or literal relationship.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0145.md#Gilli / DyingFox / Emotional Support Collection — Pond identity bridge",
+    "sourceBranch": "archive-miner/main-hq-hourly",
+    "sourceHead": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "sourceReceipts": [
+      "763958467207102494",
+      "1005656275528454184"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-14",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/gilli/"
+    ],
+    "files": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/gilli.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-gilli.ts"
+    ],
+    "wikiReaderCommit": "1739798b4f8899f222b126c3730267a29c0f7937",
+    "wikiBuildRun": 49362125523,
+    "wikiBuildConclusion": "success",
+    "wikiPagesRun": 49362125457,
+    "wikiPagesDeployJob": 151912188839,
+    "wikiPagesReportJob": 151912362161,
+    "wikiPagesArtifactId": 16795812840,
+    "wikiPagesArtifactDigest": "sha256:200bec0c7f9ded37ddb3a329a93e54dd06960391034cba122e5f1890290fa0c7",
+    "wikiPagesBuildVersion": "1739798b4f8899f222b126c3730267a29c0f7937",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": false,
+    "verifiedAt": "2026-12-14T18:36:44Z",
+    "notes": "The WIKI Petty Crimes section now connects the April 2023 `Pond` entry to the stable account that appears under rendered nickname `DyingFox (Gilli's Pond)` in Lobby and Wall exports. The sentence deliberately leaves nickname coinage/assignment date unresolved and does not literalize ownership or closeness. MAIN already carries this same person-shaped connection in Gilli's biography; WIKI uses its own Cast-native wording. Astro build succeeded and GitHub Pages deploy reported success for the exact reader commit with preview:false; the deployment workflow's status summary labels it a preview. The artifact was recorded but not independently extracted, so no built-output inspection is claimed."
   }
 ]
 
