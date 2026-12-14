@@ -9833,8 +9833,8 @@
     "wiki_reader_blob_sha": "f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4",
     "wiki_build_status": "success",
     "wiki_deployment_status": "success",
-    "verified_at": "2026-12-01T22:44:05.926Z",
-    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. The first combined-status lookup was empty; a subsequent exact-commit workflow run 46755948309 / job 143031394731 succeeded with wiki-build and wiki-preview SUCCESS. No artifact or separate Pages production deployment was exposed, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected. Exact-commit workflow run 46755948309: build job 143031394731 SUCCESS; combined statuses wiki-build and wiki-preview SUCCESS. No artifact was produced, no Pages deployment job/run was exposed, and production HTML/commit could not be inspected; keep pending_verification. Production parity check: MAIN current Mugen reader blob ec3a328f3f2875782114f5e3973cf51e15abb411 exactly matches last verified MAIN production commit dbd6d961a6820dcde321bb67412c110d06bdee61 (run 46741889003). WIKI current narrative blob f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4 differs from last verified Pages commit d07c5fa64bfaa0c7dcc41417b3e6c83411207f95 / live blob b31fd2dd93f9e340dfe071a4e31c8d6ad4c6e53f; that production version does not contain the Daya paragraph.\nRun399 exact Pages production verification: final Pages build version ddd0b56ae0cdff3eedd9ec99f1daec0536f9c5ca is deployed with preview=false. Build run 46761680451/job 143051625831 passed; Pages run 46761680418 build job 143051628689, deploy job 143051942716, report job 143052108997 succeeded. Artifact 15547902305 (sha256:f44eb0a53b13dec5043e06f4c2a1187a17774d3ddb3b664a94121c301627ff21) inspected at characters/mugen/index.html and contains the Daya peer-rhythm paragraph. The current narrative blob f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4 matches the deployed reader; prior pending_verification is now integrated_verified.",
+    "verified_at": "2026-12-14T15:32:47-08:00",
+    "notes": "MAIN already narrates Daya's peer caricature. WIKI dossier already held the structured claim; the Cast narrative was the missing reader surface. Added the peer read inside the existing Mugen 2021–2022 section. The first combined-status lookup was empty; a subsequent exact-commit workflow run 46755948309 / job 143031394731 succeeded with wiki-build and wiki-preview SUCCESS. No artifact or separate Pages production deployment was exposed, and local clone/build was blocked by DNS; keep pending_verification. Gilli's screenshot attachment 1034889065423708160 is POSTED BY Gilli and remains uninspected. Exact-commit workflow run 46755948309: build job 143031394731 SUCCESS; combined statuses wiki-build and wiki-preview SUCCESS. No artifact was produced, no Pages deployment job/run was exposed, and production HTML/commit could not be inspected; keep pending_verification. Production parity check: MAIN current Mugen reader blob ec3a328f3f2875782114f5e3973cf51e15abb411 exactly matches last verified MAIN production commit dbd6d961a6820dcde321bb67412c110d06bdee61 (run 46741889003). WIKI current narrative blob f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4 differs from last verified Pages commit d07c5fa64bfaa0c7dcc41417b3e6c83411207f95 / live blob b31fd2dd93f9e340dfe071a4e31c8d6ad4c6e53f; that production version does not contain the Daya paragraph.\nRun399 exact Pages production verification: final Pages build version ddd0b56ae0cdff3eedd9ec99f1daec0536f9c5ca is deployed with preview=false. Build run 46761680451/job 143051625831 passed; Pages run 46761680418 build job 143051628689, deploy job 143051942716, report job 143052108997 succeeded. Artifact 15547902305 (sha256:f44eb0a53b13dec5043e06f4c2a1187a17774d3ddb3b664a94121c301627ff21) inspected at characters/mugen/index.html and contains the Daya peer-rhythm paragraph. The current narrative blob f9ea4e41c541f601f47a00b5ed7caf2fdccc02c4 matches the deployed reader; prior pending_verification is now integrated_verified.\nRun automation-turn-11 2026-12-14 15:32 PST: reverified on current production artifact 16794509118 from Pages run 49362678494 (preview=false); extracted artifact.tar and inspected characters/mugen/index.html. Both peer-rhythm phrases are present. Daya remains a peer caricature, not a literal sleep schedule.",
     "wiki_build_run": 46755948309,
     "wiki_build_job": 143031394731,
     "wiki_preview_status": "success",
@@ -9865,14 +9865,14 @@
     "files": [
       "src/data/character-biographies-narrative.ts"
     ],
-    "wiki_current_live_commit": "ddd0b56ae0cdff3eedd9ec99f1daec0536f9c5ca",
-    "wiki_current_live_build_run": 46761680451,
+    "wiki_current_live_commit": "990c7490f67197f1d96012a7519a767c93e79984",
+    "wiki_current_live_build_run": 49362678534,
     "wiki_current_live_build_job": 143051625831,
-    "wiki_current_live_pages_run": 46761680418,
+    "wiki_current_live_pages_run": 49362678494,
     "wiki_current_live_pages_build_job": 143051628689,
-    "wiki_current_live_deploy_job": 143051942716,
-    "wiki_current_live_report_job": 143052108997,
-    "wiki_current_live_artifact_id": 15547902305,
+    "wiki_current_live_deploy_job": 151914371551,
+    "wiki_current_live_report_job": 151914581701,
+    "wiki_current_live_artifact_id": 16794509118,
     "wiki_current_live_artifact_digest": "sha256:f44eb0a53b13dec5043e06f4c2a1187a17774d3ddb3b664a94121c301627ff21",
     "wiki_current_live_preview": false,
     "wiki_current_live_url": "https://bossmugen.github.io/underlords-wiki/",
@@ -9882,7 +9882,8 @@
     "wiki_built_output_contains": [
       "quick outburst, then she goes for a nap",
       "SCREAM then *silence* THEN SCREM AGAIN"
-    ]
+    ],
+    "wiki_current_live_artifact_sha256": "sha256:17a38a1c74453766d317bf0834d05523dcd3f4b2a72b7fd7cb36b201d4719e92"
   },
   {
     "id": "backroom-pass38-panda-lychee-cast-repair-run399",
