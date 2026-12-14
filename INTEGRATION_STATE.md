@@ -13376,3 +13376,13 @@
 - MAIN commit `118bb88fa5d6ecb1ee177b530036c2d8b637aa54`; production workflow [49235866594](https://github.com/bossmugen/underlords/actions/runs/49235866594), exact-master job `151470428092`, SUCCESS. Built route `/events/kahoot-2021-three-rounds/index.html` was generated; Cloudflare production deploy succeeded and live marker matched the exact commit. Deployment: https://29b29e47.underlords.pages.dev
 - WIKI remains intentionally unchanged: `ul-kahoot-2021-three-rounds` already supplies the structured searchable episode; MAIN carries the event-history page. No mirrored prose was added.
 - BACKROOM remains open and unconsumed; its null-baseline review and accepted A/B inventory are incomplete. No miner consumed SHA advanced.
+
+
+### 2026-12-13 23:37 PST — August Reunion / Main HQ parity check
+
+- Fresh miner census: 30 branches (26 slash-style, 4 hyphen-style); no tip advanced or refs missing. MAIN branch state refreshed; consumed cursors preserved.
+- August Reunion checkpoint and cumulative site candidates reviewed directly on the miner branch. Six assigned text-safe candidates are already integrated into MAIN's Snow, MariaMoon, Key, Wall, spelling-crimes, and Tae destinations. No duplicate WIKI prose or reader path changed.
+- Main HQ checkpoint and site-candidates reviewed directly on its miner branch. Text-safe Anayss coffee, Kaede return, Noether/Hami hamcito, Ren/Snow Fountain of Youth, and Rummy BLING are already represented in MAIN person pages. Gabu Health Mafia exact speaker chain and Mugen/Sye Plutonian exact carrier receipt remain source-blocked.
+- Additional anti-starvation review: Birthday/PR/VC miner checkpoint and site-candidates. It is qualitatively saturated at the current archive boundary; scheduler execution parity and artifact/date rabbits remain source-blocked. Null-baseline reconciliation incomplete; no consumed SHA advance.
+- No WIKI reader changes or WIKI build/deployment claimed. The existing structured WIKI episodes remain the reference treatment; no identical prose mirrored.
+- No new reader-safe publication candidate was found after direct comparison. The previously verified MAIN Kahoot publication remains unchanged; this run did not claim a new deployment.
