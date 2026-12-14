@@ -13472,3 +13472,12 @@
 - Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates, and rabbit-holes reviewed directly at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain behind the target-room locality barrier. No raw archive re-mining and no cursor advance.
 - No MAIN or WIKI reader path changed. MAIN did not trigger a new production build/deployment. Current WIKI main HEAD `e8a60286a4ffcc3d1c28357b32b462127cab6aef` has Build run [49277556594](https://github.com/bossmugen/underlords-wiki/actions/runs/49277556594) SUCCESS and Preview run [49277556701](https://github.com/bossmugen/underlords-wiki/actions/runs/49277556701) SUCCESS; this is not a production deployment.
 - No miner branch merged; Photo and Club-Only consumed SHAs unchanged. Photo Submissions remains review-overdue/open. The next safe reader action requires a new/extended export, missing parent recovery, winner/poster source, accessible approved media, or a materially new evidence class. No accepted A/B candidate is being marked exhausted or zero.
+
+
+## 2026-12-14 05:04 PST — Photo Submissions follow-up
+
+- MAIN full miner census: 30 refs (26 slash-style, 4 hyphen-style), exact heads refreshed; 0 new, 0 missing, 0 advanced. The persistent MAIN registry was refreshed for this run.
+- Photo Submissions checkpoint-first review continued directly on its miner branch at `d45d441feca0110e9495f49b13df9666982bb45c`. The 2026-08-27 HamitteY / LEXI / Laila / Miihi entry material is already represented in current reader owners; no duplicate WIKI dossier prose was added. Remaining A/B count remains unknown/not certified/not zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind source-locality retrieval barrier. Birthday/PR/VC checkpoint reviewed at `e626131d172a6beaa297e68416403ae56abd20d8`; NIGHTLIFE scheduler correction belongs to its separate publication owner and scheduler execution parity remains source-blocked.
+- No WIKI reader path changed. Build [49282240690](https://github.com/bossmugen/underlords-wiki/actions/runs/49282240690) SUCCESS and Preview [49282240619](https://github.com/bossmugen/underlords-wiki/actions/runs/49282240619) SUCCESS for metadata commit `f8582af93fa0f1ba3693692b3994dbb412d5ca69`; no production deployment inferred.
+- No miner consumption SHA advanced. Photo family remains open/overdue; accepted A/B remainder is not certified zero. See MAIN run report for exact source blockers and inventory counts.
