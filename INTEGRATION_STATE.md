@@ -12655,7 +12655,16 @@
     "wikiPagesArtifactId": 15983436083,
     "wikiPagesArtifactSha256": "sha256:e8a9aa17bc855db7c09b525311b461c8e556d8ebd2c2fb71dbec1377480f27a2",
     "wikiPagesPreview": false,
-    "wikiBuiltOutputVerified": false,
+    "wikiBuiltOutputVerified": true,
+    "currentDescendantCommit": "1da6d56ad015b3ffcf6d72b3a26a565d7c6d45b7",
+    "currentDescendantPagesRun": 49209453078,
+    "currentDescendantBuildRun": 49209453082,
+    "currentDescendantArtifactId": 16716186375,
+    "currentDescendantArtifactDigest": "sha256:376668485ae16270bf8bee34198b897809a03565ebd8d65027f898ea59596c49",
+    "currentDescendantPreview": false,
+    "currentDescendantBuiltOutputVerified": true,
+    "currentDescendantRoutes": ["/gags/#vokunteer", "/episodes/vokunteer-typo-becomes-a-volunteer-ritual-2021/"],
+    "currentDescendantVerifiedAt": "2026-12-14T04:03:13Z",
     "verifiedAt": "2026-12-06T10:34:00Z",
     "notes": "WIKI's structured Running Gags index now has Vokunteer as a compact vocabulary lifecycle; MAIN's spelling-crimes page carries the fuller scene. Build and Pages deploy/report succeeded. Artifact HTML was not independently extracted in this pass."
   },
@@ -13252,3 +13261,14 @@
 - Photo inventory remains 28 named candidate files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs remain open. Accepted A/B remainder remains unknown/not certified/not zero. Exact outstanding dependencies remain winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel visibility and unsupported creator/capture/featured credits.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly. Eleven locked A/B findings and RH-001–010 remain behind target-room retrieval/locality limits; no new target-room chunk, no raw archive re-mining, and no publication in this family. Publication remains with its separate owner.
 - MAIN and WIKI reader paths unchanged; no content build/deployment triggered. No miner branch merged and no consumed SHA advanced. Keep Photo Submissions open/overdue; do not mark family exhausted. Exact durable run report: `archive-intake/integrator-reports/2026-12-13T1902PST-photo-submissions-review.md` on MAIN.
+
+ 
+### 2026-12-13 20:25 PST — BACKROOM Vokunteer deployment debt closed
+
+- Full MAIN miner census refreshed: 30 branches (26 slash-style, 4 hyphen-style), all pages exhausted, exact HEADs refreshed; no new/missing refs and no branch advanced beyond stored last-seen SHAs.
+- BACKROOM checkpoint-first review at unchanged HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; Pass 6 candidate review: Snow's old-man genealogy and Rich's Platelet-aware `underground strip dungeon` / Funcle scene are already folded into MAIN and WIKI person pages. No duplicate prose. Existing Stalker example pack remains attribution-limited; no visual credits added.
+- Repaired prior Vokunteer publication verification gap. Vokunteer reader commit `661da48a8bb284425d45f953da51b608a1cd8321` is an ancestor of current WIKI main `1da6d56ad015b3ffcf6d72b3a26a565d7c6d45b7` (16 commits ahead). Current Pages run [49209453078](https://github.com/bossmugen/underlords-wiki/actions/runs/49209453078) completed build, deploy, and report successfully; build run [49209453082](https://github.com/bossmugen/underlords-wiki/actions/runs/49209453082) succeeded. Extracted artifact `16716186375` (sha256 `376668485ae16270bf8bee34198b897809a03565ebd8d65027f898ea59596c49`) and inspected both `gags/index.html` (`#vokunteer`) and `episodes/vokunteer-typo-becomes-a-volunteer-ritual-2021/index.html`; both contain the intended copy. This closes WIKI Vokunteer deployment verification on a current descendant, not a new reader edit.
+- MAIN reader paths unchanged; prior MAIN production verification for Vokunteer remains successful (run `49166703473`). WIKI reader paths unchanged; current descendant Pages deployment verified. No reader content changes this run.
+- Club-Only 2021–2026 checkpoint re-read at unchanged HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier; no new source chunk.
+- BACKROOM remains `review_overdue`, `last_consumed_sha: null`; null-baseline merge-base recovery is incomplete. War Room 2022–2023 ZIP remains unavailable; exact media/creator credits remain held; Officers Only Pass53–56 remain withheld. Do not close the family or mark its full intake consumed.
+- Seven overdue/backlog branches remain: Photo Submissions, BACKROOM, Birthdays/PR/VC deep, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, Whiskey. No miner consumed SHA advanced.
