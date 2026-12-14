@@ -13581,3 +13581,14 @@
 - Remaining blockers: Gabu Health Mafia exact message IDs, complete speaker chain, and readable raw HQ transcript; Mugen/Sye Plutonian exact carrier receipt; MariaMoon canonical public identity; inaccessible/uninspected original media; Officers Only material withheld. August handoff discrepancy remains 25/27 vs 26/27; Main HQ remains 14/47 vs 15/47. Accepted A/B remainder unknown/not certified zero.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind the target-room source-locality barrier.
 - No WIKI reader files changed; no WIKI build or Pages deploy triggered. No miner consumed SHA advanced. Assigned family remains open; no exhaustion claim.
+
+
+## 2026-12-14 12:31 PST — August reunion Mugen Cast repair
+
+- Source: `archive-miner/aug-2026-living-ensemble-hourly` · `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#5 Mugen Spelling — Ren kept breaststroke for four years`.
+- Receipts: `973675315169738804`, `973676738573918298`, `1537087561283928194`.
+- MAIN `src/content/people/mugen.md` already carried the four-year screenshot-custody story; no duplicate MAIN edit.
+- WIKI Cast repair: `src/data/character-biographies-mugen.ts`, reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6`.
+- Verification: Astro build `49386069869` success; Pages deploy `49386070146` success; report job `151997909716` success; artifact `16806812331` (`sha256:69b1858e000e60f57509d16c57c6fd676e40d3920ee472cc73d07eaeddc4b041`) extracted and `characters/mugen/index.html` checked for the text and receipt IDs.
+- The original game-message date and screenshot capturer remain unresolved. This is a person-level Cast fold, not a new Episode or a file-level handoff closure.
+- August remains open: central inventory 25/27 versus branch note 26/27; accepted A/B remainder unknown/not certified/not zero. No miner consumed SHA advanced.
