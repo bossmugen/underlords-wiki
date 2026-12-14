@@ -13358,3 +13358,13 @@
 - MAIN reader commit `61ec1ca666d2e8c636d039e609494ce35b7432da`; production workflow `49231515183` completed SUCCESS: exact-master job `151456335674` built 314 pages, passed distribution checks, deployed to Cloudflare Pages production, and confirmed the live marker matched `61ec1ca666d2e8c636d039e609494ce35b7432da` (deployment https://7562bb49.underlords.pages.dev). Candidate is `integrated_verified`.
 - Photo miner HEAD and consumed SHA remain `d45d441feca0110e9495f49b13df9666982bb45c`; no cursor advance. The family remains open with two aggregate handoffs, three source/provenance holds, one superseded item, and an uncertified A/B remainder.
 - MAIN-only prose is intentional: WIKI already has the structured episode; its different searchable surface needs no copy change.
+
+
+### 2026-12-13 23:28 PST — BACKROOM Pass 59/61 reconciliation
+
+- Reviewed BACKROOM miner branch `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`, including Pass59–61 candidate handoffs.
+- Panda's July 13 WALTZ `with my only @Eos` material is already synthesized into the Panda/Eos narrative biographies in `src/data/character-biographies-panda.ts`; no duplicate paragraph or new episode was added.
+- Candy's April Lobby reassurance → December WINTER submission chronology is already in `src/data/character-biographies-candy.ts`; no duplicate paragraph was added.
+- Pass59 Kahoot series is already represented as structured episode `ul-kahoot-2021-three-rounds` in `src/data/integrator-episodes.ts`. MAIN's corresponding record had remained `status: draft`; it has now been promoted to public in MAIN commit `40075a807d28f17fae2d1baeabe1e7a736266678`. WIKI was intentionally unchanged because its structured episode already exists and remains the searchable reference treatment.
+- WIKI build/deployment not triggered by this reconciliation. Latest observed WIKI build/preview runs are not a production Pages deployment; no production deployment claim is made here.
+- BACKROOM remains unconsumed (`last_consumed_sha: null`); null-baseline review and accepted-candidate inventory remain incomplete. War Room 2022–2023 raw ZIP backing remains unavailable; exact-media holds and Officers Only material remain blocked/withheld.
