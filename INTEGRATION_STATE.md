@@ -13409,3 +13409,10 @@
 - MAIN production workflow [49255174512](https://github.com/bossmugen/underlords/actions/runs/49255174512) and WIKI build [49255180452](https://github.com/bossmugen/underlords-wiki/actions/runs/49255180452) plus preview [49255180434](https://github.com/bossmugen/underlords-wiki/actions/runs/49255180434) were still running at the time of this note. No build/deploy success is claimed yet; WIKI preview is not production deployment.
 - No miner consumption cursor advanced. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 handoff discrepancies remain unresolved; Gabu Health Mafia, Mugen/Sye Plutonian, inaccessible source media, and Officers Only material remain held.
 - Remaining candidate count is not certified: the August and Main HQ accepted A/B inventories remain unknown_not_certified_not_zero.
+
+
+### 2026-12-14 verification follow-up — Noether / Salty Ham
+
+- MAIN production run [49255174512](https://github.com/bossmugen/underlords/actions/runs/49255174512) completed SUCCESS. The exact-master verify/build/deploy/live-commit confirmation step succeeded for reader commit `d871011737d9a1c4924310136e9634df7648e20c`.
+- WIKI build [49255180452](https://github.com/bossmugen/underlords-wiki/actions/runs/49255180452) completed SUCCESS for reader commit `1679555d420a43a5296d22aa0ad3774cab98b23c`. The first preview run was cancelled when the integration-state follow-up arrived; the follow-up preview is queued. No WIKI production deployment is triggered by this workflow, so the candidate remains pending production deployment confirmation.
+- No miner consumption SHA advanced. The separate Club-Only 2021–2026 and Club-Only 2020 checkpoints were also re-read for anti-starvation/recovery; their existing retrieval blockers remain unchanged.
