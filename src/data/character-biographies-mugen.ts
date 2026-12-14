@@ -155,7 +155,8 @@ export const mugenNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         period: "Petty Crimes",
         title: "Petty Crimes",
         paragraphs: [
-          "At 4:59 a.m. on September 15, 2020, Mugs announced she was `craving chicken nuggets thanks to zoshaa and zepp`; nine seconds later she added `havent had them for years but`. The trigger stays offstage, but the blame is already assigned. One very specific snack emergency, not a recurring food doctrine."
+          "At 4:59 a.m. on September 15, 2020, Mugs announced she was `craving chicken nuggets thanks to zoshaa and zepp`; nine seconds later she added `havent had them for years but`. The trigger stays offstage, but the blame is already assigned. One very specific snack emergency, not a recurring food doctrine.",
+          "Ren has also kept one of Mugs's spelling disasters alive for years. In May 2022 she put `hope everyone has eaten their breaststroke` on the Wall; Rich declared a shame war, and Rummy repeated the typo back into the record. Ren brought the same visible crop back in August 2026. Four years of screenshot custody over one breakfast casualty. Mugs did not even need to be in the room for the prosecution to reopen. (Wall receipts 973675315169738804, 973676738573918298 and 1537087561283928194; the original game-message date and screenshot capturer remain unknown.)"
         ]
       }
     ],
