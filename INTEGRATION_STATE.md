@@ -13503,3 +13503,12 @@
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read (11 A/B locks, RH-001–010 behind source-locality barrier); Daycare checkpoint + candidates re-read (quarry exhausted at current boundary; publication delegated); All Characters Run109 checkpoint/candidates re-read (100/100 non-Mugen quarries exhausted at current boundary).
 - No WIKI reader paths changed. Build 49298337353 SUCCESS; Pages-preview 49298337210 build/deploy/report SUCCESS. Preview workflow only; no new production reader deployment claimed.
 - No miner branch merged and no consumed SHA advanced. Photo aggregate remains pending_publication; no safe unrepresented text candidate was available in the assigned family.
+
+
+## 2026-12-14 06:25 PST — BACKROOM Juicy Cookie attribution correction
+
+- Reconciled BACKROOM Pass 11 candidate `Juicy Cookie — crop/editor paradox` against its direct receipts: `835940155058946059`, `835940165959811103`, `835940185379438653`, and Gilli reply `835981780900642876`.
+- The WIKI Gilli dossier now correctly names Juicy Cookie rather than the abbreviated/misattributed `Cookie`, and keeps the narrow point: Juicy's editor auto-cropped the image; Gilli later reminded them that outside editors were prohibited. It does not claim Juicy was one of the entries Gilli had earlier flagged for missing player names.
+- WIKI reader path: `src/data/character-biographies-gilli.ts`; commit `a42af8dab380bfbb80fab2f6e2c76e3e46ab59c4`; Astro Build run `49308982553` SUCCESS; Pages preview/deploy run `49308983122` completed successfully.
+- MAIN counterpart: `src/content/people/gilli.md`; commit `8539d125921eedfe7ed01a2c693a800d24dad451`; production run `49308960529` SUCCESS, including exact-master deployment/live-commit confirmation.
+- The correction is integrated on both surfaces using different surface-native prose. No miner branch was merged; BACKROOM `last_consumed_sha` remains null because its null-baseline reconciliation is incomplete. Accepted A/B remainder remains unknown/not certified/not zero.
