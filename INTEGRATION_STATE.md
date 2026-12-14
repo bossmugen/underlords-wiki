@@ -4868,7 +4868,8 @@
       "/characters/gilli/"
     ],
     "files": [
-      "src/data/dossier-snapshots/gilli.md"
+      "src/data/dossier-snapshots/gilli.md",
+      "src/data/character-biographies-gilli.ts"
     ],
     "mainReaderStatus": "integrated_verified",
     "mainReaderPaths": [
@@ -4902,7 +4903,7 @@
     "wikiPreviewStatus": "success",
     "wikiLiveUrl": "https://bossmugen.github.io/underlords-wiki/characters/gilli/",
     "verifiedAt": "2026-11-30T18:56:27Z",
-    "note": "MAIN folds the Pond→DyingFox link into Gilli's existing profile-collection story; WIKI records it as a structured Cast claim and relatedPeople link. The prose is not mirrored. No new Episode was created because this is a nickname/relationship detail, not a standalone incident. Nickname coinage, assigner, and date remain unresolved; no ownership, kinship, or closeness rank is inferred. The Anthos↔Rooks comfort, Ansun hydration takeover, and Ansun Wall Shame/Fame subcandidates from the same file were already reader-covered and were not duplicated. Main HQ remains pending publication at 21/47 file-level handoffs. WIKI ledger validation: initial metadata commit d15feb69b78894c118123de8b8dacd436f6e642b failed audit:site because files incorrectly included the MAIN-only src/content/people/gilli.md path. Corrected to WIKI-local src/data/dossier-snapshots/gilli.md in 64697cf641594a19a256967bc569caa857e8ea96; corrected build and Pages deploy passed. publicRoutes now lists only /characters/gilli/; MAIN route is recorded separately in mainPublicRoutes. Run11 Cast completeness repair: the existing dossier claim was already structured, but the visible Gilli Cast narrative omitted the person-shaped referent. Added one concise Petty Crimes paragraph to `src/data/character-biographies-gilli.ts`; it does not repeat the MAIN biography or invent nickname origin. Build and Pages deploy succeeded for exact reader commit 1739798b; artifact recorded but not extracted, so built-output verification remains false.",
+    "note": "MAIN folds the Pond→DyingFox link into Gilli's existing profile-collection story; WIKI records it as a structured Cast claim and relatedPeople link. The prose is not mirrored. No new Episode was created because this is a nickname/relationship detail, not a standalone incident. Nickname coinage, assigner, and date remain unresolved; no ownership, kinship, or closeness rank is inferred. The Anthos↔Rooks comfort, Ansun hydration takeover, and Ansun Wall Shame/Fame subcandidates from the same file were already reader-covered and were not duplicated. Main HQ remains pending publication at 21/47 file-level handoffs. WIKI ledger validation: initial metadata commit d15feb69b78894c118123de8b8dacd436f6e642b failed audit:site because files incorrectly included the MAIN-only src/content/people/gilli.md path. Corrected to WIKI-local src/data/dossier-snapshots/gilli.md in 64697cf641594a19a256967bc569caa857e8ea96; corrected build and Pages deploy passed. publicRoutes now lists only /characters/gilli/; MAIN route is recorded separately in mainPublicRoutes. Run11 Cast completeness repair: the existing dossier claim was already structured, but the visible Gilli Cast narrative omitted the person-shaped referent. Added one concise Petty Crimes paragraph to `src/data/character-biographies-gilli.ts`; it does not repeat the MAIN biography or invent nickname origin. Build and Pages deploy succeeded for exact reader commit 1739798b; artifact recorded but not extracted, so built-output verification remains false. Run11 Cast completeness repair: the structured dossier already held the claim, but the visible Gilli Cast narrative omitted the person-shaped referent. Added a short Petty Crimes paragraph in `src/data/character-biographies-gilli.ts`, without copying MAIN prose or inventing nickname origin. Build and Pages deployment succeeded for exact reader commit 1739798b; artifact was recorded but not extracted, so built-output verification remains false.",
     "mainPublicRoutes": [
       "/people/gilli/"
     ],
@@ -12981,49 +12982,8 @@
       "900159114997530644"
     ],
     "notes": "MAIN-only reader publication because WIKI already has the structured Episode. Both attached images remain uninspected; no visual depiction or maker/capture credit is assigned. Verify MAIN production build and live route before marking integrated_verified."
-  },
-  {
-    "id": "main-hq-gilli-pond-dyingfox-cast-fold-run11-2026-12-14",
-    "finding": "Gilli's Emotional Support Collection's Pond entry is connected to DyingFox's rendered nickname; the WIKI Cast narrative now gives the label a person-shaped referent without inventing its coinage or literal relationship.",
-    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0145.md#Gilli / DyingFox / Emotional Support Collection — Pond identity bridge",
-    "sourceBranch": "archive-miner/main-hq-hourly",
-    "sourceHead": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
-    "sourceReceipts": [
-      "763958467207102494",
-      "1005656275528454184"
-    ],
-    "status": "integrated_verified",
-    "integratedDate": "2026-12-14",
-    "clearance": "PUBLIC",
-    "publicRoutes": [
-      "/characters/gilli/"
-    ],
-    "files": [
-      "src/data/character-biographies-gilli.ts"
-    ],
-    "mainReaderPaths": [
-      "src/content/people/gilli.md"
-    ],
-    "mainReaderStatus": "already_reader_covered",
-    "wikiReaderPaths": [
-      "src/data/character-biographies-gilli.ts"
-    ],
-    "wikiReaderCommit": "1739798b4f8899f222b126c3730267a29c0f7937",
-    "wikiBuildRun": 49362125523,
-    "wikiBuildConclusion": "success",
-    "wikiPagesRun": 49362125457,
-    "wikiPagesDeployJob": 151912188839,
-    "wikiPagesReportJob": 151912362161,
-    "wikiPagesArtifactId": 16795812840,
-    "wikiPagesArtifactDigest": "sha256:200bec0c7f9ded37ddb3a329a93e54dd06960391034cba122e5f1890290fa0c7",
-    "wikiPagesBuildVersion": "1739798b4f8899f222b126c3730267a29c0f7937",
-    "wikiPagesPreview": false,
-    "wikiBuiltOutputVerified": false,
-    "verifiedAt": "2026-12-14T18:36:44Z",
-    "notes": "The WIKI Petty Crimes section now connects the April 2023 `Pond` entry to the stable account that appears under rendered nickname `DyingFox (Gilli's Pond)` in Lobby and Wall exports. The sentence deliberately leaves nickname coinage/assignment date unresolved and does not literalize ownership or closeness. MAIN already carries this same person-shaped connection in Gilli's biography; WIKI uses its own Cast-native wording. Astro build succeeded and GitHub Pages deploy reported success for the exact reader commit with preview:false; the deployment workflow's status summary labels it a preview. The artifact was recorded but not independently extracted, so no built-output inspection is claimed."
   }
 ]
-
 
 ## 2026-12-12 — August Reunion: Slide Into DMs (pending verification)
 
