@@ -13444,3 +13444,9 @@
 - Anti-starvation branch `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325` @ `e626131d172a6beaa297e68416403ae56abd20d8`: checkpoint, cumulative site candidates, findings, and rabbit holes reviewed. Checkpoint marks current accessible boundary qualitatively saturated; remaining scheduler execution parity and artifact/date rabbits are source-blocked. No cross-family publication or cursor advance.
 - No WIKI reader path changed. Current main build [49266368210](https://github.com/bossmugen/underlords-wiki/actions/runs/49266368210) succeeded. Older Pass56 build [47911887132](https://github.com/bossmugen/underlords-wiki/actions/runs/47911887132) and Pages run [47911886927](https://github.com/bossmugen/underlords-wiki/actions/runs/47911886927) succeeded but remain classified as preview in the existing ledger; live route/artifact was not independently inspected, so the shutdown episode is not promoted to production-verified here.
 - No WIKI production deployment triggered; no consumed SHA advanced. Full BACKROOM publication debt remains open.
+
+
+### 2026-12-14 verification follow-up — metadata-only run
+
+- WIKI integration-state commit `49137af87a6ed5f2c3fa53af0e7ea741522d953e` passed Build run `49276920664` and Pages workflow `49276920733`; both SUCCESS. The workflow remains explicitly titled **Deploy Underlords Wiki Preview**. No separate production/live marker was independently verified, so this is not recorded as a new production reader deployment.
+- No WIKI reader source changed. MAIN's persistent BACKROOM publication inventory was updated at commit `d98c25ee567af4fe0d19a4c1ce5296aad5e510c5`; see MAIN report commit `62a2201b27b5d64b616155291cbea90707f398fc` for the complete run record.
