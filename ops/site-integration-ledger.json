@@ -13676,5 +13676,48 @@
       "wall worthy",
       "too vanilla to shame me"
     ]
+  },
+  {
+    "id": "main-hq-anthos-rooks-comfort-cast-fold-run11-2026-12-14",
+    "finding": "Anthos's September 2020 comfort request to Rooks folded into the WIKI Cast narrative as a lived relationship beat; MAIN already carries the person-first scene and WIKI Rooks narrative already carries Rooks's side.",
+    "source": "archive-miner/main-hq-hourly · archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-08-26-0145.md#Anthos ↔ Rooks — one compact comfort scene",
+    "sourceReceiptIds": [
+      "756610211254370456",
+      "756610241038123068",
+      "756610260562870303",
+      "756610261959442525"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-14",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/anthos/"
+    ],
+    "files": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/anthos.md",
+      "src/content/people/rooks.md"
+    ],
+    "mainReaderStatus": "already_reader_covered",
+    "mainReaderCommit": "4c522322e36ef3582d2ee50841b0d67fabbdf652",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-anthos.ts"
+    ],
+    "wikiReaderCommit": "b68ec4508d9bd7a665b74f9b32e80d4802300e58",
+    "wikiBuildRun": 49310211707,
+    "wikiBuildJob": 151725417209,
+    "wikiPagesRun": 49310211569,
+    "wikiPagesDeployJob": 151725765428,
+    "wikiPagesReportJob": 151725936053,
+    "wikiPagesArtifactId": 16762608798,
+    "wikiPagesArtifactDigest": "sha256:82cf58d8bb8bacd3be39c25c8b2071a86b7f41982c6210a26f1990effd870b76",
+    "wikiPagesBuildVersion": "b68ec4508d9bd7a665b74f9b32e80d4802300e58",
+    "wikiPagesPreview": false,
+    "wikiBuiltOutputVerified": false,
+    "liveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-14T14:33:30Z",
+    "notes": "MAIN already contains the direct request in Anthos and Rooks frontmatter; WIKI Rooks Cast narrative already describes Rooks receiving the request. This addition supplies Anthos's own Cast perspective, tying the 2020 direct request to her later habit of inviting Rooks's creative work without inventing a caretaker role, literal embrace, or intimacy ranking. Build and GitHub Pages deployment/report all succeeded for the exact reader commit. The artifact was generated but not independently extracted/inspected in this run; do not claim built-output inspection."
   }
 ]
