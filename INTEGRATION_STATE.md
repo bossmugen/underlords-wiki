@@ -13355,6 +13355,6 @@
 
 - MAIN added the accepted WALTZ partner-production scene to the existing Photoshoot history section in `src/content/records-events.json`, source candidate `site-candidate-2026-08-25-1045-waltz-partner-production.md`, receipts `865351719114113045` and `866931278216298516`.
 - WIKI `src/data/integrator-episodes.ts` already contained both KOREA/Woohyuk and Bishop/Tofu scenes; no duplicate WIKI reader prose or build/deployment was necessary.
-- MAIN reader commit `61ec1ca666d2e8c636d039e609494ce35b7432da`; production workflow `49231515183` was still running at this ledger update, so the candidate remains pending verification until exact-master deploy/live-commit confirmation.
+- MAIN reader commit `61ec1ca666d2e8c636d039e609494ce35b7432da`; production workflow `49231515183` completed SUCCESS: exact-master job `151456335674` built 314 pages, passed distribution checks, deployed to Cloudflare Pages production, and confirmed the live marker matched `61ec1ca666d2e8c636d039e609494ce35b7432da` (deployment https://7562bb49.underlords.pages.dev). Candidate is `integrated_verified`.
 - Photo miner HEAD and consumed SHA remain `d45d441feca0110e9495f49b13df9666982bb45c`; no cursor advance. The family remains open with two aggregate handoffs, three source/provenance holds, one superseded item, and an uncertified A/B remainder.
 - MAIN-only prose is intentional: WIKI already has the structured episode; its different searchable surface needs no copy change.
