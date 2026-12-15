@@ -13870,3 +13870,12 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Inventory remains 28 named files / 34 headings dispositioned: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; zero unrepresented file-level text-safe A/B. Two aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero. Holds: winner→poster 795646309440815114; missing parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported maker/captor/featured credits.
 - Anti-starvation: BACKROOM checkpoint first, then Pass61 site candidates and manifest at recorded HEAD 9c143a7c146af4fc90de4b258bee1c848a2818a0. Panda/Eos WALTZ receipt 864701966230880266 and Candy front-door→WINTER already covered on both surfaces. Null-baseline recovery remains incomplete; no consumed SHA advanced.
 - MAIN/WIKI reader paths changed: none. No reader build or production deployment triggered. No Actions run IDs. No miner branch merged; no consumed SHA advanced. This is parity/inventory review, not publication completion.
+
+
+## 2026-12-15 05:04 PST — Photo Submissions MAIN event-index repair
+
+- MAIN reader correction: `src/content/records-events.json` now reflects the validated 2021 Photo Submissions split archive (251 unique messages), reconstructed chronology/themes/rules/schedule/participant scenes, and explicitly unresolved reply-parent, winner-to-poster, results and media-attribution questions. Commit: `21abc382c40cd2266dde4ce8abd94150c2d9ddfd`.
+- WIKI parity check: existing structured Photo Submissions episodes and Cast dossiers already carry the wiki-specific treatment. No WIKI reader edit was warranted; identical MAIN prose was not mirrored.
+- Photo family remains open: 28 named candidate files / 34 headings dispositioned; two aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero; three source/provenance-blocked categories and one superseded heading remain individually tracked.
+- MAIN production workflow run `49546764565` was in progress at report time; live deployment not yet claimed. WIKI reader build/deploy not triggered because no WIKI reader path changed.
+- Branch review included Photo Submissions and BACKROOM anti-starvation; no miner SHA advanced.
