@@ -13965,3 +13965,13 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - MAIN workflow `49669438422` was in progress at ledger update; deployment remains pending verification. WIKI reader build/deploy not triggered.
 - Club-Only 2021–2026 checkpoint re-read directly at blob `20fa13993ab326831d3131dc2049263a3b90692c`; eleven locked A/B findings and RH-001–010 remain behind the target-room source-locality barrier. No raw archive re-mining.
 - No miner branch consumed SHA advanced. Photo family remains open; accepted A/B remainder is unknown, not zero. Existing source holds and two aggregate handoffs remain.
+
+
+## 2026-12-15 15:27 PST — BACKROOM Pass60–61 parity / branch census
+
+- Fresh main-site branch API census: **30 miner branches** (26 `archive-miner/*`, 4 `archive-miner-*`), all exact tip SHAs refreshed; no new or missing miner names. The repository has 138 branches across two API pages; the second page contained no miner refs.
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24` remains at `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Re-read root `checkpoint.md` first, then Pass20 overlay and Pass60/61 findings, receipts and site-candidates directly on the miner branch.
+- Pass61 Panda/Eos WALTZ receipt `864701966230880266` is already folded into MAIN `src/content/people/panda.md` under `A WALTZ PARTNER, ALREADY CHOSEN` and WIKI `src/data/character-biographies-panda.ts`. Candy's Lobby reassurance and WINTER submission are already present in MAIN `src/content/people/candy.md` and WIKI Cast narrative. Pass60 Moments Submission Side Door already has canonical MAIN incident/person owners and WIKI Episode. No duplicate prose and no new reader-safe A/B gap in this reviewed slice.
+- Media attachments remain uninspected; no creator/capturer/featured attribution upgrade. Raw `6 war room.zip` remains unavailable; Officers Only Pass53/55/56 remains withheld.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at branch HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain behind target-room raw-chunk retrieval-locality barrier. Daycare final checkpoint confirms quarry exhausted at current boundary; no new reopen trigger.
+- No MAIN/WIKI reader files changed and no build/deploy triggered. BACKROOM `last_consumed_sha` remains null: the 396-commit null-baseline reconciliation is incomplete, and distinct accepted A/B remainder remains unknown/not certified/not zero. No family closure.
