@@ -13911,3 +13911,15 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - First Astro build run `49552578014` completed Astro build itself but failed the site audit because an unrelated Photo Submissions ledger row lacked required `files`. The Pages preview `49552578101` consequently skipped deployment.
 - Corrected that ledger schema row using its existing `mainReaderPaths` in commit `75620cc9508a648acff351d05b64b6fb1139eb47`. A no-content reader commit `37c8716cbecf85d2ff88148038c966c5be124640` was used to request fresh validation.
 - Snow repair remains `pending_verification` until the fresh build and production Pages deployment succeed and the built Snow page is inspected.
+
+
+## 2026-12-15 11:38 PST — assigned August Reunion + Main HQ parity / publication-debt review
+
+- MAIN miner branch-name census returned 30 refs (26 slash-style, 4 hyphen-style), matching the persisted census. The branch-search endpoint exposed names only, so no new exact-tip SHA refresh or cursor update is claimed.
+- MAIN directly reviewed August Reunion root checkpoint + cumulative site-candidates on `archive-miner/aug-2026-living-ensemble-hourly`; MAIN directly reviewed Main HQ root checkpoint + cumulative site-candidates on `archive-miner/main-hq-hourly`. Also continued anti-starvation by reading the Club-Only 2021–2026 checkpoint directly on its miner branch.
+- August's six named cumulative text candidates are already represented in MAIN canonical person/Wall owners: Snow, MariaMoon<3, Key/Woohyuk, Wall throwback-shames, Ren breaststroke, and Tae search crash. No duplicate MAIN prose; no new WIKI prose copied.
+- Main HQ's person candidates (Snow, Ren, Noether/HamitteY, Kaede, Anayss, Rummy/Cookie/Tofu, Yelik) are already represented on MAIN. Gabu Health Mafia remains blocked pending exact message IDs/full speaker chain or readable raw HQ transcript. Mugen/Sye Plutonian remains blocked pending exact carrier receipt. Original media remains blocked until accessible binaries can be inspected.
+- Club-Only 2021–2026 retains eleven locked A/B findings and RH-001–010 behind the target-room source-locality/retrieval barrier; no raw archive re-mining.
+- MAIN durable review report: `archive-intake/integration-runs/2026-12-15-1138-august-hq-publication-debt-review.md`, commit `c8a41ad648b237db7af8ee4ff848f1d2ed67bdfe`.
+- No MAIN/WIKI reader paths changed; no new reader build/deployment triggered; no miner branch merged; no consumed SHA advanced. The prior MAIN Photo Submissions reader repair remains verified separately at `21abc382c40cd2266dde4ce8abd94150c2d9ddfd` / run `49546764565`.
+- August cumulative six-heading file has zero unrepresented text-safe candidates; aggregate/source-media closure remains open and accepted A/B remainder is not certified as zero. Main HQ has two named text candidate families still dependency-blocked (Gabu Health Mafia; Plutonian), plus original-media/source holds. This is not a family-consumption declaration.
