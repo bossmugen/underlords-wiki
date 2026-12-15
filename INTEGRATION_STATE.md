@@ -13844,3 +13844,11 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - WIKI reader paths changed: none. No new build or production Pages deployment triggered. Existing Build run `49476794306` and Preview run `49476794145` for metadata commit `fcbd6fa0d52dc2f34865a4019e12fe5daaaa4fd3` both succeeded; these do not constitute a new reader-content publication.
 - MAIN reader paths changed: none. No reader build/Cloudflare deployment triggered. MAIN state/report commits: `6c7acef749114b500a7031b3c8baee6be6c9d331` and `b96a39a16d98522035be630e4ae14d9f2017afcd`.
 - BACKROOM `last_consumed_sha` remains null; full null-baseline recovery incomplete. Accepted A/B remainder unknown/not certified/not zero. Exact-media and original War Room ZIP holds remain; Officers Only Pass53/55/56 withheld. No miner cursor advanced and no miner branch merged.
+
+
+## 2026-12-15 01:35 PST — assigned August Reunion + Main HQ parity review
+
+- MAIN exact-tip census refreshed: 30 miner refs (26 slash-style, 4 hyphen-style), 0 new/advanced/missing. August and Main HQ handoffs were compared against current MAIN biographies and WIKI Cast/Episode owners; no unrepresented text-safe candidate was found in this bounded review.
+- Already-covered material was not copied: Run28 Momo/Anansa/Fire Legacy; Snow/Wall callbacks; Noether returns/Hami food dialect; Kaede return bridge; Feli front-door chronology; Anayss coffee; Rummy BL expert/stink-off; Yelik arrival/Sniper history.
+- Remaining dependencies: Gabu Health Mafia requires exact message IDs + full speaker chain or accessible raw HQ transcript; Mugen/Sye Plutonian requires exact carrier receipt ID; media candidates require accessible original binaries and inspection. Officers-only material remains withheld.
+- August handoff mismatch remains 25/27 vs 26/27; Main HQ 14/47 vs 15/47. Accepted A/B remainder remains unknown/not certified/not zero. No reader paths changed, no build/deploy triggered, no miner consumed SHA advanced.
