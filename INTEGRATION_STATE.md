@@ -13879,3 +13879,10 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Photo family remains open: 28 named candidate files / 34 headings dispositioned; two aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero; three source/provenance-blocked categories and one superseded heading remain individually tracked.
 - MAIN production workflow run `49546764565` was in progress at report time; live deployment not yet claimed. WIKI reader build/deploy not triggered because no WIKI reader path changed.
 - Branch review included Photo Submissions and BACKROOM anti-starvation; no miner SHA advanced.
+
+
+## 2026-12-15 05:06 PST — Photo Submissions index repair verified
+
+- MAIN `bossmugen/underlords` reader commit `21abc382c40cd2266dde4ce8abd94150c2d9ddfd` passed exact-master production workflow [49546764565](https://github.com/bossmugen/underlords/actions/runs/49546764565), job `152549974064`. Astro built 313 pages; public-person, internal-link, archive-image, and historical-reader checks passed. Cloudflare production URL: https://f7f1df30.underlords.pages.dev; live marker matched the exact reader commit.
+- WIKI reader paths were unchanged because the existing structured Photo Submissions episodes/Cast dossiers already provide the WIKI treatment. No WIKI reader build or Pages deployment was triggered; the ledger/state commits are metadata only.
+- Photo publication family remains open: two aggregate handoffs, three source/provenance-blocked categories, one superseded heading; accepted A/B remainder unknown/not certified/not zero. No miner consumed SHA advanced.
