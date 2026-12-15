@@ -13883,7 +13883,7 @@
       "src/data/character-biographies-snow.ts"
     ],
     "main_reader_status": "existing person-first bio retained; no MAIN reader change",
-    "wiki_reader_commit": "168ecee3a0771beb4bbfb16045025916ed4e6a8b",
-    "note": "Reader-copy repair only. Replaced seven visible archive-report/caveat passages with direct person-first prose; no new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified."
+    "wiki_reader_commit": "08a063568f00f36b2b34f877c1a1bfd18587fd7d",
+    "note": "Reader-copy repair only. Replaced seven visible archive-report/caveat passages with direct person-first prose; no new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Follow-up source commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d removes five additional archive-report formulations. Workflow 49552578014 failed because the separate Photo Submissions ledger entry lacked `files`; that schema defect is repaired in 75620cc9508a648acff351d05b64b6fb1139eb47. The original build's Astro compilation succeeded, but audit:site failed before deploy. No new run is associated with the later commits at time of this update; do not claim production publication."
   }
 ]
