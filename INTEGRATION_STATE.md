@@ -13034,6 +13034,23 @@
       "verified_at": "2026-12-14T22:04:54-08:00",
       "note": "The current-main GitHub Pages workflow's build and deploy jobs both succeeded on exact WIKI main commit ad8fa50238d8fc6fac745c63d35e02d868f04499. The workflow deploys to the public GitHub Pages URL. Artifact exists; no independent HTML extraction was performed."
     }
+  },
+  {
+    "id": "snow-person-first-biography-voice-repair-2026-12-15",
+    "finding": "Snow's biography — remove visible archive-report/canon-caveat language and let his real-world technical background and lived UL behavior carry the introduction",
+    "source": "Direct owner style directive 2026-12-15; BACKROOM site-candidates.md#Snow's JAG Chargebook; receipts 741429418500685874, 741444022408708219, 741453146529857618, 741476655830401114, 741653180705669126",
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/snow/"
+    ],
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "main_reader_status": "existing person-first bio retained; no MAIN reader change",
+    "wiki_reader_commit": "168ecee3a0771beb4bbfb16045025916ed4e6a8b",
+    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified.",
+    "integratedDate": "2026-12-15"
   }
 ]
 
