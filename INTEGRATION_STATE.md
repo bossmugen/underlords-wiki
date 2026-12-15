@@ -13039,7 +13039,7 @@
     "id": "snow-person-first-biography-voice-repair-2026-12-15",
     "finding": "Snow's biography — remove visible archive-report/canon-caveat language and let his real-world technical background and lived UL behavior carry the introduction",
     "source": "Direct owner style directive 2026-12-15; BACKROOM site-candidates.md#Snow's JAG Chargebook; receipts 741429418500685874, 741444022408708219, 741453146529857618, 741476655830401114, 741653180705669126",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/snow/"
@@ -13049,7 +13049,7 @@
     ],
     "main_reader_status": "existing person-first bio retained; no MAIN reader change",
     "wiki_reader_commit": "08a063568f00f36b2b34f877c1a1bfd18587fd7d",
-    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Initial workflow 49552578014 / preview 49552578101 failed at audit:site because a separate Photo Submissions ledger row lacked required `files`. Added `files` from its existing mainReaderPaths in ledger commit 75620cc9508a648acff351d05b64b6fb1139eb47; reader source unchanged in validation-trigger commit 37c8716cbecf85d2ff88148038c966c5be124640. Re-run pending. Follow-up reader commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d. First build run 49552578014 failed at audit:site due an unrelated missing `files` field in the Photo Submissions ledger; Astro compile step itself passed. Fixed ledger in 75620cc9508a648acff351d05b64b6fb1139eb47. No new workflow run has been returned for the follow-up reader commit, so production deployment remains unverified.",
+    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. The Snow reader change is present in src/data/character-biographies-snow.ts. Exact-main GitHub Actions build 49582719558 succeeded on descendant commit 3662e60028b0c6d92fb21ce7faaa6e07b6daacdb; GitHub Pages build/deploy workflow 49582719670 also completed successfully on that same main commit. The Pages workflow deploys the artifact to the public GitHub Pages site (not merely a PR preview); deployment job 152678634395 succeeded and the status reporter published success. This descendant includes the Snow reader commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d and the corrected Photo ledger schema. Prior failed/cancelled validation attempts are superseded by these successful exact-main runs. Independent rendered HTML extraction was not available in this run; deployment itself is confirmed.",
     "integratedDate": "2026-12-15"
   }
 ]
