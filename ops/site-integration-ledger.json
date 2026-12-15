@@ -13584,7 +13584,7 @@
       "757929954330804244",
       "757929956956307526"
     ],
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "integratedDate": "2026-12-12",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -13612,8 +13612,18 @@
     "wikiPreview": true,
     "wikiBuiltOutputVerified": true,
     "wikiBuiltOutputPath": "characters/anayss/index.html",
-    "verifiedAt": "2026-12-12T20:30:00-08:00",
-    "notes": "MAIN's Anayss biography now folds the repeated coffee boot sequence into the existing Gabu relationship passage. WIKI's visible Cast narrative already contained the same scene in Petty Crimes; the structured dossier now has the matching source-backed claim. Current WIKI Astro build and preview deployment succeeded; extracted artifact 16656781027 and confirmed characters/anayss/index.html contains Need cogfee, maam drink water too, and the coffee campaign. Preview deployment is not represented as a new production Pages deployment; no new visible Cast copy was needed. The structured dossier claim remains pending production verification: GitHub Actions build and preview deployment succeeded, but no production Pages deployment/live marker was independently confirmed for this metadata change. Keep it pending until the WIKI production surface is verified; the visible Cast narrative itself was already present in the built artifact."
+    "verifiedAt": "2026-12-14T16:48:47-08:00",
+    "notes": "MAIN's Anayss biography now folds the repeated coffee boot sequence into the existing Gabu relationship passage. WIKI's visible Cast narrative already contained the same scene in Petty Crimes; the structured dossier now has the matching source-backed claim. Current WIKI Astro build and preview deployment succeeded; extracted artifact 16656781027 and confirmed characters/anayss/index.html contains Need cogfee, maam drink water too, and the coffee campaign. Preview deployment is not represented as a new production Pages deployment; no new visible Cast copy was needed. The structured dossier claim remains pending production verification: GitHub Actions build and preview deployment succeeded, but no production Pages deployment/live marker was independently confirmed for this metadata change. Keep it pending until the WIKI production surface is verified; the visible Cast narrative itself was already present in the built artifact. Production verification closed 2026-12-14: descendant Pages production commit 990c7490f67197f1d96012a7519a767c93e79984 is 101 commits ahead of the preview-verified reader commit and includes the same dossier snapshot. Build 49362678534 and Pages deployment 49362678494 succeeded (deploy job 151914371551; report job 151914581701; preview=false). Extracted production artifact 16794509118 (sha256:17a38a1c74453766d317bf0834d05523dcd3f4b2a72b7fd7cb36b201d4719e92); characters/anayss/index.html contains `Need coffee`, `Need cogfee`, `maam drink water too`, and `coffee campaign`.",
+    "wikiProductionCommit": "990c7490f67197f1d96012a7519a767c93e79984",
+    "wikiProductionBuildRun": 49362678534,
+    "wikiProductionPagesRun": 49362678494,
+    "wikiProductionDeployJob": 151914371551,
+    "wikiProductionReportJob": 151914581701,
+    "wikiProductionArtifactId": 16794509118,
+    "wikiProductionArtifactDigest": "sha256:17a38a1c74453766d317bf0834d05523dcd3f4b2a72b7fd7cb36b201d4719e92",
+    "wikiProductionPreview": false,
+    "wikiProductionBuiltOutputPath": "characters/anayss/index.html",
+    "wikiProductionBuiltOutputVerified": true
   },
   {
     "id": "backroom-pass61-parity-automation-turn11-2026-12-12T2232PST",
