@@ -35,6 +35,13 @@ claims:
       - label: "Wall · Daya and Gilli, October 26, 2022"
         href: "/channels/wall"
     note: "Main HQ site-candidates-2026-08-26-2110.md; Wall IDs 1034897408489947157, 1034897442522546276, 1034897502824050749, 1034897586622058556. Participant joke, not a literal sleep schedule; triggering screenshot uninspected."
+  - text: "On March 16, 2022, Mugen described Daya as already stepping up to welcome and screen newcomers; the May 14 Officer welcome explicitly framed the promotion as recognition of work Daya was already doing. The promotion was briefly delayed while the Officers Field Manual was revised, and Anthos described the intended responsibility as support rather than an added burden."
+    evidence: "archive-confirmed"
+    date: "2022-03-16 → 2022-05-14"
+    sources:
+      - label: "Main HQ · Daya's pre-promotion work and Officer welcome"
+        href: "/channels/officers"
+    note: "Role progression is work → manual revision → recognition. Do not treat the delay as a demotion or infer additional appointments."
   - text: "Mugen announced Daya as the newest Underlords Officer on May 14, 2022."
     evidence: "archive-confirmed"
     date: "2022-05-14"
