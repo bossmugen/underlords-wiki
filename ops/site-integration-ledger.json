@@ -13865,7 +13865,10 @@
     ],
     "mainReaderCommit": "21abc382c40cd2266dde4ce8abd94150c2d9ddfd",
     "wikiReaderPaths": [],
-    "note": "No WIKI copy added: Photo Submissions is already represented through structured episodes and cast dossiers; mirroring the MAIN event-index paragraph would duplicate prose. This is not Photo family closure. Two aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero."
+    "note": "No WIKI copy added: Photo Submissions is already represented through structured episodes and cast dossiers; mirroring the MAIN event-index paragraph would duplicate prose. This is not Photo family closure. Two aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero.",
+    "files": [
+      "src/content/records-events.json"
+    ]
   },
   {
     "id": "snow-person-first-biography-voice-repair-2026-12-15",
