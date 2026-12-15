@@ -13660,3 +13660,14 @@ The existing MAIN_HQ candidate `main-hq-daya-mugen-peer-rhythm-run397` remains `
 A commit comparison corrected the earlier parity assumption. WIKI production reader commit `990c7490f67197f1d96012a7519a767c93e79984` is behind current `main` by three commits from the Mugen Cast repair line. The current `src/data/character-biographies-mugen.ts` blob (`d396c6aeac4207b61bf75ea579c188ce828522df`) contains Ren's four-year breaststroke screenshot-custody scene; the production commit's blob (`d234f4485610c2a7d6be16234e3b2c3ab3b7215d`) does not.
 
 The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386069869` and Pages Preview `49386070146` (build, deploy, and report jobs succeeded). That workflow explicitly ran **Build GitHub Pages preview** and **Publish preview status**; it is not production deployment evidence. Current-main metadata commit `a7b0c49ddecb971bc7e53f6386183af57b082c53` also passed Build `49434225377` and Preview `49434225242`, but no production Pages deployment for the newer Mugen reader source is confirmed. Keep that existing August Reunion reader item pending production verification; this Photo Submissions pass did not alter it, and its separate integrator retains ownership.
+
+
+## 2026-12-14 20:04 PST — Photo Submissions WALTZ tips-lane Cast fold
+
+- Source: `archive-miner-photo-submissions-2021` → `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2110-photoshoot-event-commands.md`; Announcements receipt `862299611249770507` (Mugen, 2021-07-07).
+- Finding: Mugen's WALTZ announcement pointed entrants to `#💡｜photoshoot-tips` for tips and tricks. This is a dated direct reference to a practical help lane, not evidence of channel creation/origin.
+- MAIN: already integrated in `src/content/people/mugen.md`; no duplicate MAIN edit.
+- WIKI Cast: added a short supporting paragraph to `src/data/character-biographies-mugen.ts` in the 2021 section, alongside Mugen's contest/rule behavior. No separate Episode created; the source is context, not a standalone incident.
+- WIKI reader commit: `1c8594ec8483a790d5d069c24625780417624a1b`; blob `2307c3711e99a4f81a66b89dda691da3dd6efdaf`.
+- Verification: Build Underlords Wiki run `49460426384` SUCCESS. Preview run `49460426465` completed with build/deploy/report jobs successful; preview only. Combined status reports `wiki-build` and `wiki-preview` success. Production Pages deployment for this commit is not confirmed; keep candidate `pending_verification` until exact production build/deploy/live output is verified.
+- No Photo miner consumed-SHA advance. Assigned family remains open; this closes one concrete text-safe Cast gap only.
