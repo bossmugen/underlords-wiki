@@ -13873,7 +13873,7 @@
     "id": "snow-person-first-biography-voice-repair-2026-12-15",
     "finding": "Snow's biography — remove visible archive-report/canon-caveat language and let his real-world technical background and lived UL behavior carry the introduction",
     "source": "Direct owner style directive 2026-12-15; BACKROOM site-candidates.md#Snow's JAG Chargebook and receipts 741429418500685874, 741444022408708219, 741453146529857618, 741476655830401114, 741653180705669126",
-    "status": "pending_verification",
+    "status": "integrated_verified",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/characters/snow/"
@@ -13883,6 +13883,10 @@
     ],
     "main_reader_status": "existing person-first bio retained; no MAIN reader change",
     "wiki_reader_commit": "08a063568f00f36b2b34f877c1a1bfd18587fd7d",
-    "note": "Reader-copy repair only. Replaced seven visible archive-report/caveat passages with direct person-first prose; no new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Follow-up source commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d removes five additional archive-report formulations. Workflow 49552578014 failed because the separate Photo Submissions ledger entry lacked `files`; that schema defect is repaired in 75620cc9508a648acff351d05b64b6fb1139eb47. The original build's Astro compilation succeeded, but audit:site failed before deploy. No new run is associated with the later commits at time of this update; do not claim production publication."
+    "note": "Reader-copy repair only. Replaced seven visible archive-report/caveat passages with direct person-first prose; no new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Follow-up source commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d removes five additional archive-report formulations. Workflow 49552578014 failed because the separate Photo Submissions ledger entry lacked `files`; that schema defect is repaired in 75620cc9508a648acff351d05b64b6fb1139eb47. The original build's Astro compilation succeeded, but audit:site failed before deploy. No new run is associated with the later commits at time of this update; do not claim production publication.\n\nVerification completed 2026-12-15: current WIKI main descendant commit dea9ce4a23a041fa297b99430ff801e8a954a8d6 passed Build Underlords Wiki run 49563550805 and GitHub Pages deployment run 49563550690 (both SUCCESS). These runs include reader commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d. The earlier failures were caused by the Photo ledger schema issue and are superseded by the successful descendant build/deploy. MAIN already had its person-first Snow biography; publication was intentionally WIKI-only.",
+    "integratedDate": "2026-12-15",
+    "wikiReaderBuildRun": 49563550805,
+    "wikiPagesDeployRun": 49563550690,
+    "wikiVerifiedCommit": "dea9ce4a23a041fa297b99430ff801e8a954a8d6"
   }
 ]
