@@ -13786,3 +13786,13 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - No genuinely new reader-safe finding in this reviewed slice; duplicates combined as listed in MAIN branch-state report. Conflicts/media/Officers Only boundaries remain held. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 remain unresolved; accepted A/B remainder is unknown, not zero.
 - MAIN/WIKI reader paths changed: none. No reader build/deploy triggered. No miner cursor advanced. This pass does not certify either assigned family exhausted.
 - Current WIKI metadata build/preview runs are not a production reader deployment. Last recorded production deployment remains run 49460608237 for commit cbf71fdc75da2626af16e11ff0ad425a0f23b43e. MAIN's last verified reader deployment remains commit a15244301b9c44c91bff00cbb222eb151d66e975 (run 49362375666).
+
+
+## Integrator review — 2026-12-14 23:31 PST
+
+- Assigned August Reunion and Main HQ miner branches rechecked directly: `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Club-Only recovery checkpoint also rechecked at `e45fb11c9239e236231bb65645dfd0285bc0078b`.
+- Secondary anti-starvation review: Birthday/PR/VC checkpoint and site candidates on `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325` at `e626131d172a6beaa297e68416403ae56abd20d8`; NIGHTLIFE scheduler correction is already represented, while execution parity remains source-blocked. Null-baseline recovery remains open; no consumed SHA advanced.
+- Current WIKI Cast/Episode parity checks found the sampled text-safe assigned-family items already represented. No reader file changed; no duplicate prose added.
+- Remaining holds: MariaMoon public identity; Gabu Health Mafia exact receipt IDs/full speaker chain/raw HQ transcript; Mugen/Sye Plutonian carrier receipt; uninspected media; Officers Only material. August 25/27 vs 26/27 and Main HQ 14/47 vs 15/47 remain unresolved; accepted A/B remainder is unknown, not zero.
+- MAIN branch census: 30 miner branches (26 slash-style, 4 hyphen-style); all 30 exact tips refreshed and matched stored `last_seen_sha`; no advanced/new/missing branch. MAIN branch-state report recorded at `5fd1926a8556fe367653418cb79bc32cd62b45af`.
+- WIKI reader paths changed: none. No production Pages deployment claimed for this metadata-only update.
