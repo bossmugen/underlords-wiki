@@ -13048,8 +13048,8 @@
       "src/data/character-biographies-snow.ts"
     ],
     "main_reader_status": "existing person-first bio retained; no MAIN reader change",
-    "wiki_reader_commit": "168ecee3a0771beb4bbfb16045025916ed4e6a8b",
-    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Initial workflow 49552578014 / preview 49552578101 failed at audit:site because a separate Photo Submissions ledger row lacked required `files`. Added `files` from its existing mainReaderPaths in ledger commit 75620cc9508a648acff351d05b64b6fb1139eb47; reader source unchanged in validation-trigger commit 37c8716cbecf85d2ff88148038c966c5be124640. Re-run pending.",
+    "wiki_reader_commit": "08a063568f00f36b2b34f877c1a1bfd18587fd7d",
+    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Initial workflow 49552578014 / preview 49552578101 failed at audit:site because a separate Photo Submissions ledger row lacked required `files`. Added `files` from its existing mainReaderPaths in ledger commit 75620cc9508a648acff351d05b64b6fb1139eb47; reader source unchanged in validation-trigger commit 37c8716cbecf85d2ff88148038c966c5be124640. Re-run pending. Follow-up reader commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d. First build run 49552578014 failed at audit:site due an unrelated missing `files` field in the Photo Submissions ledger; Astro compile step itself passed. Fixed ledger in 75620cc9508a648acff351d05b64b6fb1139eb47. No new workflow run has been returned for the follow-up reader commit, so production deployment remains unverified.",
     "integratedDate": "2026-12-15"
   }
 ]
