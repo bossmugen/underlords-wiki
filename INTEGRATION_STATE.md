@@ -13949,3 +13949,8 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - A transient MAIN event-index duplicate was removed immediately after checking the existing canonical owners; no net reader change is claimed. MAIN add/removal commits: `84f03a5498a9464bcff6943efa4e9a9ceba8ba4e` / `875c37e0df4f69b0f3cb9a01b7980e9b948b9b26`.
 - Anti-starvation: Daycare nested checkpoint `archive-intake/daycare-2020-2026-longitudinal-20260819-2311-pdt/checkpoint.md` was read directly on its miner branch. It declares the current quarry exhausted; Gilli's older-account identity bridge is resolved, and remaining voice-effect detail is delegated to the Daycare owner. No new source/reopen trigger; no cross-family publication.
 - BACKROOM remains open and unconsumed: three exact-media/source holds remain, the null-baseline reconciliation is incomplete, and accepted A/B remainder is unknown/not certified/not zero. No consumed SHA advanced. No WIKI reader build/deployment was triggered by this parity review.
+
+
+### MAIN restore verification follow-up — 2026-12-15 14:35 PST
+
+- MAIN production run `49664429825` / job `152971553491` completed successfully for restore commit `875c37e0df4f69b0f3cb9a01b7980e9b948b9b26`. Astro built 313 pages; person-story, 133 public-person-body, Club-Only, 10,766 internal-link, archive-image, and historical-reader-debt checks passed. Cloudflare deployed to https://6d41f6f5.underlords.pages.dev and the live marker matched the exact restore commit. The transient duplicate was removed; the existing WIKI Episode and MAIN Snow biography remain the canonical owners. No WIKI reader build/deployment was triggered.
