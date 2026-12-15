@@ -13852,3 +13852,12 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Already-covered material was not copied: Run28 Momo/Anansa/Fire Legacy; Snow/Wall callbacks; Noether returns/Hami food dialect; Kaede return bridge; Feli front-door chronology; Anayss coffee; Rummy BL expert/stink-off; Yelik arrival/Sniper history.
 - Remaining dependencies: Gabu Health Mafia requires exact message IDs + full speaker chain or accessible raw HQ transcript; Mugen/Sye Plutonian requires exact carrier receipt ID; media candidates require accessible original binaries and inspection. Officers-only material remains withheld.
 - August handoff mismatch remains 25/27 vs 26/27; Main HQ 14/47 vs 15/47. Accepted A/B remainder remains unknown/not certified/not zero. No reader paths changed, no build/deploy triggered, no miner consumed SHA advanced.
+
+
+## 2026-12-15 01:59 PST — assigned Photo parity + Birthday anti-starvation
+
+- MAIN census remains 30 miner refs (26 slash-style, 4 hyphen-style) across 138 branches; exact tips refreshed 01:37 PST, 0 new/missing/advanced. Seven overdue/backlog families remain; five null-baseline branches remain unconsumed.
+- Photo branch `archive-miner-photo-submissions-2021` was read directly at HEAD/consumed `d45d441feca0110e9495f49b13df9666982bb45c`. LEXI, Laila, Miihi and HamitteY candidate chronology is already represented in MAIN person pages; no new text-safe A/B gap in the bounded handoff. Two aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero.
+- Anti-starvation: Birthday/PR/VC checkpoint, manifest, open questions and integration state re-read directly at `e626131d172a6beaa297e68416403ae56abd20d8`. Gabu's NIGHTLIFE retiming is already represented in MAIN Gabu bio, WIKI Gabu dossier and WIKI episode data. Execution parity remains source-blocked by deleted target-channel mapping / missing direct Saber execution receipts. Miner saturation does not complete its null-baseline integration; keep consumed SHA null.
+- MAIN report: `archive-intake/integration-runs/2026-12-15-0159-photo-parity.md`; report commit `c3c976567acb6f1b59ba1f7177b43ae8e161b139`.
+- No MAIN/WIKI reader paths changed, no reader build/deployment triggered, no miner branches merged, and no consumed SHA advanced. No cross-surface publication asymmetry. WIKI Build/Preview for prior metadata commit `ef832d84c814c2ddf84ab0054efdd5c78ba35037` succeeded (runs `49510221923` / `49510221962`); this is not a new reader-content deployment.
