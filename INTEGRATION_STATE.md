@@ -13049,7 +13049,7 @@
     ],
     "main_reader_status": "existing person-first bio retained; no MAIN reader change",
     "wiki_reader_commit": "168ecee3a0771beb4bbfb16045025916ed4e6a8b",
-    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified.",
+    "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. Awaiting GitHub Actions build and Pages production verification before marking integrated_verified. Initial workflow 49552578014 / preview 49552578101 failed at audit:site because a separate Photo Submissions ledger row lacked required `files`. Added `files` from its existing mainReaderPaths in ledger commit 75620cc9508a648acff351d05b64b6fb1139eb47; reader source unchanged in validation-trigger commit 37c8716cbecf85d2ff88148038c966c5be124640. Re-run pending.",
     "integratedDate": "2026-12-15"
   }
 ]
@@ -13903,3 +13903,11 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - MAIN `bossmugen/underlords` reader commit `21abc382c40cd2266dde4ce8abd94150c2d9ddfd` passed exact-master production workflow [49546764565](https://github.com/bossmugen/underlords/actions/runs/49546764565), job `152549974064`. Astro built 313 pages; public-person, internal-link, archive-image, and historical-reader checks passed. Cloudflare production URL: https://f7f1df30.underlords.pages.dev; live marker matched the exact reader commit.
 - WIKI reader paths were unchanged because the existing structured Photo Submissions episodes/Cast dossiers already provide the WIKI treatment. No WIKI reader build or Pages deployment was triggered; the ledger/state commits are metadata only.
 - Photo publication family remains open: two aggregate handoffs, three source/provenance-blocked categories, one superseded heading; accepted A/B remainder unknown/not certified/not zero. No miner consumed SHA advanced.
+
+
+## 2026-12-15 — Snow biography voice repair: validation follow-up
+
+- Reader commit: `168ecee3a0771beb4bbfb16045025916ed4e6a8b`; path: `src/data/character-biographies-snow.ts`.
+- First Astro build run `49552578014` completed Astro build itself but failed the site audit because an unrelated Photo Submissions ledger row lacked required `files`. The Pages preview `49552578101` consequently skipped deployment.
+- Corrected that ledger schema row using its existing `mainReaderPaths` in commit `75620cc9508a648acff351d05b64b6fb1139eb47`. A no-content reader commit `37c8716cbecf85d2ff88148038c966c5be124640` was used to request fresh validation.
+- Snow repair remains `pending_verification` until the fresh build and production Pages deployment succeed and the built Snow page is inspected.
