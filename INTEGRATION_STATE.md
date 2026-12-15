@@ -13692,3 +13692,12 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Photo inventory remains 28 named candidate files / 34 aggregate headings dispositioned; 2 aggregate handoffs open; 3 source/provenance holds; 1 superseded; accepted A/B remainder unknown/not certified zero. Exact holds remain winner→poster `795646309440815114`, missing reply parents `835940038549569627` / `872535327926009928`, inaccessible originals `835598011547516950` / `850373606083919892`, Type-X `897041554089332737`, Mërcy `907472763281887304`, plus event visibility and unproven maker/captor/featured credits.
 - Branch census: 30 names (26 slash-style, 4 hyphen-style), all name-search pages exhausted. This connector's branch-search endpoint returns names but not tip SHAs; MAIN state now correctly records `exact_heads_refreshed: 0` and `exact_tip_sha_refresh: false`. No last_seen_sha or last_consumed_sha was changed. Seven overdue branches remain: Photo Submissions, BACKROOM, Birthdays/PR/VC, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, Whiskey.
 - No miner branches merged; no consumed SHA advanced. No new public reader publication was safe because the assigned text-safe candidates were already represented; outstanding items require missing source artifacts/parents or production deployment capability. See MAIN branch-state latest_run for the full reconciliation.
+
+
+## 2026-12-14 21:31 PST — assigned August Reunion + Main HQ parity review
+
+- Re-read August Run28 Momo prehistory candidate and the Run14–15 Snow VC/MONCH/freezie material directly from `archive-miner/aug-2026-living-ensemble-hourly`; both are already present in the canonical MAIN/WIKI reader narratives. No duplicate Cast prose or Episode.
+- Re-read Main HQ Yelik candidate and exhausted-quarry handoff directly from `archive-miner/main-hq-hourly`; Yelik's front-door/Sniper person angle was already integrated in prior recovery. Main HQ's remaining actionable-looking Gabu Health Mafia lead lacks exact receipt IDs, full speaker chain, and accessible raw HQ transcript; held rather than inventing.
+- Club-Only 2021–2026 checkpoint re-read for anti-starvation; source-locality barrier remains, no raw archive re-mined.
+- No WIKI reader path changed and no new Pages build/deployment was triggered. Existing production artifact remains the last verified artifact; this pass makes no new live-deployment claim.
+- MAIN inventory records the exact remaining discrepancy and blockers. No miner consumed SHA advanced; branch HEADs were unchanged.
