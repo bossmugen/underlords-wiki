@@ -13954,3 +13954,14 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 ### MAIN restore verification follow-up — 2026-12-15 14:35 PST
 
 - MAIN production run `49664429825` / job `152971553491` completed successfully for restore commit `875c37e0df4f69b0f3cb9a01b7980e9b948b9b26`. Astro built 313 pages; person-story, 133 public-person-body, Club-Only, 10,766 internal-link, archive-image, and historical-reader-debt checks passed. Cloudflare deployed to https://6d41f6f5.underlords.pages.dev and the live marker matched the exact restore commit. The transient duplicate was removed; the existing WIKI Episode and MAIN Snow biography remain the canonical owners. No WIKI reader build/deployment was triggered.
+
+
+## 2026-12-15 15:00 PST — Photo Submissions / Miihi person-page status repair
+
+- MAIN exact branch census: 30 miner refs (26 slash-style, 4 hyphen-style), all exact tip SHAs refreshed; no new or missing names.
+- Directly reviewed the Photo Submissions checkpoint and the two 2026-08-27 candidates on `archive-miner-photo-submissions-2021`. HamitteY/Wichita, LEXI/Okaa-san, and Laila's entry context were already integrated in MAIN. Miihi's MAIN biography already contained her October 2020 Lobby welcome and LOVE/Lonely/Flowers participation, but its visible prose omitted the important boundary that she never supplied the requested IGN/club/age.
+- MAIN repair: `src/content/people/miihi.md`, commit `11e26e4673dffe43a29bc1946cfaa12e4c2e4e80`. The added sentence keeps the welcome as Discord entry and does not invent an in-game club identity.
+- WIKI parity: existing structured Miihi dossier already contains the Lobby request, absent self-ID, and Photoshoot chronology. No wiki reader edit was warranted; no identical prose mirrored.
+- MAIN workflow `49669438422` was in progress at ledger update; deployment remains pending verification. WIKI reader build/deploy not triggered.
+- Club-Only 2021–2026 checkpoint re-read directly at blob `20fa13993ab326831d3131dc2049263a3b90692c`; eleven locked A/B findings and RH-001–010 remain behind the target-room source-locality barrier. No raw archive re-mining.
+- No miner branch consumed SHA advanced. Photo family remains open; accepted A/B remainder is unknown, not zero. Existing source holds and two aggregate handoffs remain.
