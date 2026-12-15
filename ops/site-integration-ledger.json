@@ -13852,5 +13852,19 @@
     ],
     "verifiedAt": "2026-12-14T12:33:50-08:00",
     "notes": "WIKI Cast Petty Crimes gains Ren's long-running screenshot custody of the typo. MAIN already has the richer culture/person treatment, so no duplicate MAIN edit. No Episode created; original game-message date and screenshot capturer remain unresolved. Exact Pages artifact was extracted and characters/mugen/index.html checked for the text and receipt IDs."
+  },
+  {
+    "id": "photo-submissions-main-event-index-repair-2026-12-15T0504PST",
+    "finding": "MAIN event-archive index corrected to reflect the validated 251-message 2021 Photo Submissions corpus and preserve its remaining reply/result/media attribution boundaries; WIKI already has the structured episode and cast treatment.",
+    "source": "bossmugen/underlords · archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md + site-candidates.md + site-candidates-hourly.md",
+    "status": "reviewed_no_public_change",
+    "reviewedDate": "2026-12-15",
+    "clearance": "PUBLIC",
+    "mainReaderPaths": [
+      "src/content/records-events.json"
+    ],
+    "mainReaderCommit": "21abc382c40cd2266dde4ce8abd94150c2d9ddfd",
+    "wikiReaderPaths": [],
+    "note": "No WIKI copy added: Photo Submissions is already represented through structured episodes and cast dossiers; mirroring the MAIN event-index paragraph would duplicate prose. This is not Photo family closure. Two aggregate handoffs remain open; accepted A/B remainder unknown_not_certified_not_zero."
   }
 ]
