@@ -13018,7 +13018,22 @@
     "artifact_id": 16847192575,
     "artifact_sha256": "sha256:26b126e5d974c8eb106f0d5e30423608b2c9d4801ff26a3af5f44fb9653b918c",
     "built_output_inspected": false,
-    "note": "Pages workflow completed build and deploy jobs successfully on current main. Artifact-level HTML inspection was not available in this run; do not claim built-output verification."
+    "note": "Pages workflow completed build and deploy jobs successfully on current main. Artifact-level HTML inspection was not available in this run; do not claim built-output verification.",
+    "metadata_validation": {
+      "wiki_ledger_commit": "ad8fa50238d8fc6fac745c63d35e02d868f04499",
+      "build_run": 49476611098,
+      "build_conclusion": "success",
+      "pages_deploy_run": 49476611092,
+      "pages_deploy_conclusion": "success",
+      "pages_deploy_job": "completed_success",
+      "artifact_id": 16849127788,
+      "artifact_sha256": "sha256:5d9cace4ffe0e1ea5290f1f23ca50bd913409e3cde1ea96f1a58b0e5b0f3e4e4",
+      "pages_build_version": "ad8fa50238d8fc6fac745c63d35e02d868f04499",
+      "preview": false,
+      "artifact_html_inspected": false,
+      "verified_at": "2026-12-14T22:04:54-08:00",
+      "note": "The current-main GitHub Pages workflow's build and deploy jobs both succeeded on exact WIKI main commit ad8fa50238d8fc6fac745c63d35e02d868f04499. The workflow deploys to the public GitHub Pages URL. Artifact exists; no independent HTML extraction was performed."
+    }
   }
 ]
 
