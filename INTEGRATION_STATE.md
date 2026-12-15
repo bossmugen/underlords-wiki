@@ -12982,8 +12982,46 @@
       "900159114997530644"
     ],
     "notes": "MAIN-only reader publication because WIKI already has the structured Episode. Both attached images remain uninspected; no visual depiction or maker/capture credit is assigned. Verify MAIN production build and live route before marking integrated_verified."
+  },
+  {
+    "id": "ul-integrator-automation-turn-11-photo-submissions-2026-12-14T2204PST",
+    "at": "2026-12-14T22:04:54-08:00",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "reviewed_files": [
+      "checkpoint.md",
+      "integrator-handoff-2026-10-30-exhausted.md",
+      "site-candidates.md",
+      "site-candidates-hourly.md",
+      "people-index-addendum-2026-08-27-0010.md",
+      "integration-state.md"
+    ],
+    "status": "reviewed_no_public_change",
+    "finding": "All named text-safe Photo Submissions candidates in the reviewed handoffs are already represented on their canonical MAIN/WIKI reader owners; no duplicate Cast prose or Episode was added.",
+    "unresolved": [
+      "two aggregate handoffs remain open",
+      "winner-to-poster bridge 795646309440815114",
+      "missing reply parents 835940038549569627 / 872535327926009928",
+      "inaccessible originals 835598011547516950 / 850373606083919892",
+      "Type-X 897041554089332737",
+      "Mërcy 907472763281887304",
+      "event-channel visibility",
+      "unsupported MADE BY/CAPTURED BY/FEATURING credits"
+    ],
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "reader_paths_changed": [],
+    "consumed_sha_advanced": false,
+    "wiki_current_main": "4a1947e5f28961f09331c3861d9deb09bee0eb44",
+    "build_run": 49471781046,
+    "pages_deploy_run": 49471781031,
+    "pages_deploy_conclusion": "success",
+    "artifact_id": 16847192575,
+    "artifact_sha256": "sha256:26b126e5d974c8eb106f0d5e30423608b2c9d4801ff26a3af5f44fb9653b918c",
+    "built_output_inspected": false,
+    "note": "Pages workflow completed build and deploy jobs successfully on current main. Artifact-level HTML inspection was not available in this run; do not claim built-output verification."
   }
 ]
+
 
 ## 2026-12-12 — August Reunion: Slide Into DMs (pending verification)
 
