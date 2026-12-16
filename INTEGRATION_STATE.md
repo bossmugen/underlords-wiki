@@ -14211,3 +14211,24 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 - Consumed SHA updates: none.
 - Duplicates: Panda WALTZ claim + existing WIKI prose reconciled; only MAIN visible narrative gap repaired.
 - Held: WALTZ image inspection; BACKROOM null-baseline remainder; War Room 2022–2023 raw ZIP source access.
+
+
+---
+
+# UL integration run — 2026-12-15 23:59 PST
+
+## Assigned Photo Submissions review
+- Direct checkpoint-first review on `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`.
+- Reviewed `checkpoint.md`, `site-candidates.md`, `site-candidates-hourly.md`, and `integrator-handoff-2026-10-30-exhausted.md`.
+- Current named text-safe chronology candidates are already represented on MAIN/WIKI. No new Cast or Episode prose was warranted.
+- Two aggregate handoffs remain open; three source/provenance-blocked headings and one superseded heading remain; accepted A/B remainder is not certified zero.
+
+## Anti-starvation review
+- Directly read `archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md`, `checkpoint-pass-61.md`, and `site-candidates-pass-61.md` on `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Panda/Eos WALTZ and Candy→WINTER Pass61 candidates remain with the separate Backroom publication owner; no duplicate WIKI copy was added.
+- War Room 2022–2023 remains source-blocked because raw ZIP backing bytes are unavailable.
+
+## Surface and consumption status
+- WIKI reader paths changed: none. No reader build/deploy claimed.
+- MAIN reader paths changed: none. MAIN and WIKI candidate coverage is already present for the reviewed Photo slice.
+- No miner branches merged; no consumed SHA advanced. Photo remains `review_overdue`; Backroom remains `review_overdue_pending_publication_verification` with null consumption baseline.
