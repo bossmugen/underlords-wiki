@@ -3,31 +3,34 @@ import type { CharacterNarrative } from "./character-biographies-narrative";
 export const mariaMoonNarrativeCharacterBios: Record<string, CharacterNarrative> = {
   mariamoon: {
     intro: [
-      "MariaMoon<3's first Lobby entrance is almost comically low-volume: Anthos is delighted to see her, the room asks the usual questions, and she checks whether Underlords is the right answer while half asleep.",
-      "Five years later, she returns to the people before she remembers the game. She asks which game brought everybody together, then eventually remembers Dragon Raja. The social address survives the missing plot."
+      "MariaMoon<3 came through the Lobby in July 2021 with a heart in her IGN and very little awake brain left for the intake form. Anthos greeted her enthusiastically, got the welcome moving, and pointed her toward the tour and rules. Five years later, the same account found its way back into the reunion before it could remember which game had originally put everyone in the same chat.",
+      "Her little story has a wonderfully specific order: the people are recognizable enough to return to; the game title has to be recovered afterward. She does not need a grand reintroduction to make the room feel familiar."
     ],
     sections: [
       {
-        title: "THE LOBBY GOT A SLEEPY CHECK-IN",
+        title: "ANTHOS HAD THE DOOR",
         paragraphs: [
-          "On July 22, 2021, MariaMoon<3 gives the Lobby a small question mark—\`underlords? right? 😅\`—then admits \`i’m literally half awake o-o\`. Anthos answers with \`yaaay haiii maria!!!\` and handles the tour and rules. It is not a grand entrance. It is a sleepy person getting welcomed properly anyway."
+          "The Lobby exchange is wonderfully low-ceremony. Anthos answers Maria's arrival with an enthusiastic hello, handles the role handoff, and sends her toward the server tour. Maria supplies the IGN and club, then admits she is literally half awake. Anthos replies purrfect. Nobody makes her perform a grand introduction; the welcome is already doing the work.",
+          "The tiny question mark in underlords? right? 😅 is part of the charm. She is not delivering a polished origin story. She is checking the box while still booting up."
         ]
       },
       {
-        title: "THE PEOPLE STUCK; THE GAME WENT MISSING",
+        title: "THE PEOPLE CAME BACK. THE GAME NAME DID NOT.",
         paragraphs: [
-          "At the August 2026 reunion, she comes back to the old group and asks which game originally brought everybody together. Dragon Raja returns to her memory a little later. The funny part is the order: she can find the people before she can name the game."
+          "At the August 2026 reunion, the same stable account returned and asked what game the group had originally played. Dragon Raja eventually came back to mind. The funny part is not simply forgetting a title: she remembered enough of the people to come back first, then had to reconstruct the premise. Even her 2021 introduction had a sleepy little underlords? right? tucked into it. Five years later, the question had expanded from the club name to the game itself.",
+          "That is a particular kind of reunion entrance. No speech about the old days, no attempt to pretend the missing years were not missing. Just a question, a few familiar names, and the slow recovery of the game-shaped context around them."
         ]
       },
       {
-        title: "Petty Crimes",
+        title: "PETTY CRIMES",
         paragraphs: [
-          "Can answer a formal intake question with a question mark and an emoji, then immediately confess to being only half operational. Five years later, the game is the missing detail, not the people."
+          "Half-awake paperwork. The Lobby asked for an introduction; Maria supplied the useful bits and immediately disclosed that consciousness was still buffering.",
+          "Forgot the original game, not the route back to the people. Priorities."
         ]
       }
     ],
     closing: [
-      "MariaMoon<3's story is small in the best way: a warm 2021 welcome, a sleepy answer, and a 2026 return that finds the room before it finds Dragon Raja again."
+      "MariaMoon's story is small in the best way: a warm 2021 welcome, a sleepy answer, and a 2026 return that finds the room before it finds Dragon Raja again."
     ]
   }
 };
