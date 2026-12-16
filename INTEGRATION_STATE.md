@@ -13075,6 +13075,51 @@
     "main_reader_commit": "71132428df2201942bfecb151eba7ac10c825631",
     "wiki_reader_commit": "23f3d4134823cd23b31d92ade64c8065c71e87ec",
     "note": "No new dossier: same stable account 786342670695661599 / cen1129 already canonically appears as Ceen, with Cen as alias. Existing MAIN/WIKI Ceen readers contain the September Lobby and October NightLife/Scary receipts and correctly attribute onboarding to Gabu. Temporary duplicate Cen file deleted."
+  },
+  {
+    "id": "aug-mariamoon-wiki-cast-copy-repair-2026-12-15",
+    "finding": "MariaMoon<3 — resynthesize the existing WIKI Cast narrative around the sleepy Lobby welcome, Anthos's front-door handoff, and the 2026 return that remembered people before the game.",
+    "source": "bossmugen/underlords@archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md#2 — MARIAMOON<3; checkpoint.md; hourly-2026-10-30-run28-site-candidates.md",
+    "source_receipt_ids": [
+      "610294957378371608",
+      "867890680642797598",
+      "867890705761435649",
+      "867891154288902185",
+      "867891190304997376",
+      "867891224056823858",
+      "867891447445192754"
+    ],
+    "status": "integrated_verified_copy_repair",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/mariamoon/"
+    ],
+    "files": [
+      "src/data/character-biographies-mariamoon.ts"
+    ],
+    "main_reader_path": "src/content/people/mariamoon.md",
+    "main_status": "already_reader_covered",
+    "wiki_reader_path": "src/data/character-biographies-mariamoon.ts",
+    "wiki_reader_commit": "8b4b8fd4aa7ea44953a31fbea039be81cfa1a7a9",
+    "build_run": 49728478676,
+    "build_job": 153188641973,
+    "pages_run": 49728478778,
+    "pages_deploy_job": 153188935948,
+    "pages_report_job": 153189039160,
+    "pages_build_version": "8b4b8fd4aa7ea44953a31fbea039be81cfa1a7a9",
+    "pages_artifact_id": 16967158421,
+    "pages_artifact_sha256": "sha256:aafaeabf1a3cefeef412337542cf186dacf4e2b69009b363b6d868630a7bd394",
+    "pages_preview": false,
+    "built_output_verified": true,
+    "built_output_path": "characters/mariamoon/index.html",
+    "built_output_contains": [
+      "ANTHOS HAD THE DOOR",
+      "THE PEOPLE CAME BACK. THE GAME NAME DID NOT.",
+      "PETTY CRIMES",
+      "consciousness was still buffering"
+    ],
+    "verified_at": "2026-12-15T21:37:45-08:00",
+    "note": "MAIN already has the full public person page; WIKI already had the dedicated Cast narrative. This is a copy-level resynthesis of the canonical WIKI narrative, not a new identity or new A/B finding. MariaMoon<3 is the self-supplied historical IGN/handle, the stable account is distinct from Moon, and no legal name or exact minor age is published. The same source is presented differently on MAIN and WIKI; no duplicate Episode or page."
   }
 ]
 
