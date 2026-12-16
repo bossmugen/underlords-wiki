@@ -13975,3 +13975,32 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Media attachments remain uninspected; no creator/capturer/featured attribution upgrade. Raw `6 war room.zip` remains unavailable; Officers Only Pass53/55/56 remains withheld.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at branch HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain behind target-room raw-chunk retrieval-locality barrier. Daycare final checkpoint confirms quarry exhausted at current boundary; no new reopen trigger.
 - No MAIN/WIKI reader files changed and no build/deploy triggered. BACKROOM `last_consumed_sha` remains null: the 396-commit null-baseline reconciliation is incomplete, and distinct accepted A/B remainder remains unknown/not certified/not zero. No family closure.
+
+
+## 2026-12-15 16:04 PST — Photo Submissions candidate parity / deployment verification
+
+- Fresh branch-name census: **30 miner refs** (26 `archive-miner/*`, 4 `archive-miner-*`); cursor page empty, no new or missing names.
+- The search endpoint returned names but not exact HEAD SHAs. The 15:27 exact SHA map and every `last_seen_sha` were preserved; no consumed cursor was changed or fabricated.
+- Pending/overdue state remains as recorded in the durable branch ledger. No miner branch was merged.
+
+## Assigned Photo Submissions — checkpoint-first parity audit
+- Direct branch: `archive-miner-photo-submissions-2021`, recorded HEAD `d45d441feca0110e9495f49b13df9666982bb45c`.
+- Read `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/checkpoint.md` (blob `f9af2da090b11342cac5b3f3432105b02c95fbee`) first, then the cumulative `site-candidates.md` (blob `e9f571e669649e208a36119a1455c089951c4831`).
+- Candidate-level MAIN check: Sye's hundred-tries / Example Photos progression is already in `src/content/people/sye.md`; Ansun's pre-Colors example-photo work is already in `src/content/people/ansun.md`; the Stalker/Ansun caption trail is already represented in `src/content/people/ansun.md` and `src/content/people/wolfphenix.md`; Nhou's self-reaction and visual sequence are already in `src/content/people/nhou.md`; Persephone's post-submission apology and reunion return are already in `src/content/people/persephone.md`; Valantina's uncertain-deadline submission is already in `src/content/people/valantina.md`; Han's one-month Photoshoot fake-out is already in `src/content/people/han.md`; Suzi's Festival title is already in `src/content/people/suzimasu.md`; Lena and Tamika entry chronology already exists in their MAIN pages. The earlier Miihi boundary repair is present in `src/content/people/miihi.md`.
+- No safe reader-facing omission was found in this reviewed named-candidate slice; adding prose would duplicate canonical person stories. WIKI is not a prose mirror; the already-existing structured dossiers remain its owners. No WIKI reader path changed.
+- Exact media/provenance holds remain: winner-to-poster bridge; reply parents `835940038549569627` and `872535327926009928`; uninspected media; Type-X / Mërcy attribution; maker/capturer/featured-person credits. Keep SAID BY / POSTED BY / MADE BY / CAPTURED BY / FEATURING distinct.
+- The candidate inventory is **not exhausted or numerically closed**: two aggregate handoffs remain open and accepted A/B remainder is still unknown. Source-blocked items stay individually blocked; do not mark the family consumed.
+
+## Anti-starvation
+- Re-read Club-Only 2021–2026 root checkpoint on `archive-miner/club-only-2021-2026-hourly` at recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings and RH-001–010 remain behind the target-room source-locality/retrieval barrier. No raw archive re-mining; no cursor advance.
+- Club-Only 2020 remains at consumed HEAD `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; no delta was claimed.
+
+## Verification
+- MAIN Miihi repair commit: `11e26e4673dffe43a29bc1946cfaa12e4c2e4e80`.
+- Production workflow `49669438422`, job `152989286529`: **completed / success**. The job's final step, “Verify, build, deploy, and confirm live commit,” completed successfully. MAIN live deployment is therefore verified for that exact commit.
+- WIKI reader paths changed: none; no WIKI reader build/deployment was triggered.
+- No miner consumed SHA advanced. No new public change this pass because every text-safe named candidate checked already has a canonical MAIN owner; unresolved aggregate/source blockers remain open.
+
+## Surface ownership
+- MAIN: Miihi reader repair verified in the prior run; no additional page changed in this pass.
+- WIKI: no reader changes; structured dossier parity retained.
