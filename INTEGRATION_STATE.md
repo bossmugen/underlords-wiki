@@ -14325,3 +14325,15 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - Pass58 Akariel/Zyrcant identity bridge conflicts with hard user-confirmed canon and remains excluded. Pass60 Moments Side Door/Ephxs/Reiinnaa/BobaReii and Pass61 Panda/Eos/Candy were already integrated in prior run ledgers; no duplicate edits.
 - Anti-starvation: re-read Club-Only 2021–2026 checkpoint at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier. Checkpoint-only, not full candidate reconciliation.
 - Reader files changed: none. No reader builds/deployments triggered. No consumed SHA advanced. BACKROOM remains open and its accepted A/B remainder is unknown/not certified zero; earlier candidate families still require parity review. War Room 2022–2023 remains source-blocked pending re-upload or equivalent raw transcript.
+
+
+---
+
+## UL integration follow-up — 2026-12-16 05:00 PST — Photo Submissions verification
+
+- MAIN branch census rechecked by paginated branch search: 30 miner refs (26 slash-style, 4 hyphen-style); no new branch names. Exact tip census remains the previously persisted 30-tip snapshot; this connector's branch search exposes names only, so no fresh unverified tip SHAs are claimed.
+- Assigned Photo Submissions branch `archive-miner-photo-submissions-2021` remains at recorded HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. Re-read checkpoint first, cumulative candidates, hourly candidates, exhausted handoff, integration-state and Nhou self-reaction candidate. Nhou's 💩 reaction is already represented in MAIN `src/content/people/nhou.md` and WIKI Nhou narrative; no duplicate copy.
+- Anti-starvation: re-read Club-Only 2021–2026 checkpoint at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier. No raw archive re-mining and no consumed-SHA advance.
+- Publication-debt repair verification: Laila's prior MAIN biography commit `b513efdaf85e8fe1c46fd4e8697328957898958d` passed exact-master UL Production Build + Deploy workflow `49791052581`, job `153398444850`; all seven steps completed successfully, including the live-commit confirmation step. This closes the pending verification for that reader repair.
+- MAIN/WIKI reader paths changed in this follow-up: none. WIKI reader build/deploy not triggered. No Photo candidate newly marked integrated from this pass; no miner consumed SHA advanced.
+- Photo family remains open: accepted A/B remainder unknown/not certified zero; two aggregate handoffs and source holds remain (winner→poster, missing reply parents, inaccessible media, Type-X/Mërcy context, event visibility, unsupported maker/capturer/featured attribution). No further text-safe reader gap was identified in this reviewed slice.
