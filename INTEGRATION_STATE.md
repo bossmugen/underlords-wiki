@@ -14170,3 +14170,10 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - WIKI structured Cast/Episode review found no specific missing structured item established by this candidate slice; no WIKI reader edit or build/deploy was warranted. MAIN's narrative event history and WIKI's structured reference surface remain intentionally distinct.
 - Photo family remains overdue/open, not exhausted: two aggregate handoffs remain; source/provenance blockers include missing reply parents 835940038549569627 and 872535327926009928, the winner-to-poster bridge, inaccessible original media, Type-X/Mërcy context, event-channel visibility, and exact maker/captor/featured attribution. Candidate-level accepted A/B remainder remains unknown, not certified zero.
 - Quarry is exhausted at the current archive boundary; do not restart exact-name/stable-ID sweeps without a checkpoint-listed reopen trigger. No miner branch merged and no consumed SHA advanced.
+
+
+## Verification addendum — 2026-12-15 23:02 PST
+
+- WIKI ledger commit `2bfce3f32428e289d490f5fa051dcc6a4c915ae9` triggered `Build Underlords Wiki` run `49740327015` (job `153227219762`): Astro build succeeded.
+- `Deploy Underlords Wiki Preview` run `49740325254`: preview build and artifact upload succeeded; deploy job `153227428844` was still queued at last check. This is not a production deployment claim.
+- MAIN integration-state/report commits are archive-intake-only; no public source changed and no MAIN production build was triggered.
