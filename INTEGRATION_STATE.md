@@ -14337,3 +14337,16 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - Publication-debt repair verification: Laila's prior MAIN biography commit `b513efdaf85e8fe1c46fd4e8697328957898958d` passed exact-master UL Production Build + Deploy workflow `49791052581`, job `153398444850`; all seven steps completed successfully, including the live-commit confirmation step. This closes the pending verification for that reader repair.
 - MAIN/WIKI reader paths changed in this follow-up: none. WIKI reader build/deploy not triggered. No Photo candidate newly marked integrated from this pass; no miner consumed SHA advanced.
 - Photo family remains open: accepted A/B remainder unknown/not certified zero; two aggregate handoffs and source holds remain (winner→poster, missing reply parents, inaccessible media, Type-X/Mërcy context, event visibility, unsupported maker/capturer/featured attribution). No further text-safe reader gap was identified in this reviewed slice.
+
+
+---
+
+## UL integration run — 2026-12-16 05:33 PST — BACKROOM Pass 56 Rule #92
+
+- Full miner branch-name census: 30 refs (26 `archive-miner/*`, 4 `archive-miner-*`); both branch-search pages exhausted. No new/missing branch names. The branch-search endpoint returned names only; exact-tip values remain the prior persisted census, not newly refreshed in this pass.
+- Assigned BACKROOM branch `archive-miner/backroom-deals-2026-08-24`: read root checkpoint first, then Pass55 findings/receipts/site-candidates and Pass56 site-candidates directly on the miner branch. Pass55 Shimoko already exists in MAIN `src/content/people/shimoko.md` and WIKI `cast-run1632-backroom-shimoko.ts`; Pass57 Yoza already exists in MAIN `src/content/people/yoza.md` and the WIKI Cast base overlay. No duplicates added.
+- New reader gap repaired: Pass56 Mugen `UL rule #92` scene (site-candidates-pass-56.md; receipts `1389238061359042570`, `1389238147015118899`, `1389238197795426396`). MAIN `src/content/people/mugen.md` already has the Petty Crimes entry. WIKI-only structured Cast update: `src/data/cast-run1641-backroom-mugen-rule92.ts`, wired through `src/data/cast.ts`.
+- WIKI reader commits: `99cf84d8c0049eade1d35243bbf57ac4c51362e9` (overlay) and `209b49ae1cb68ac2f8571a014fd190822faf8eb2` (wiring). Build Underlords Wiki run `49809054171`, job `153460906161`: SUCCESS. Preview run `49809054238`, build job `153461018481`: SUCCESS; preview deploy job `153461337428` was in progress at ledger write. No production/live Pages version verified yet; keep candidate pending_verification.
+- MAIN reader files changed: none; existing Mugen bio already owns the scene. WIKI intentionally receives the structured Cast claim/quotes/anti-fanon boundary, not mirrored prose.
+- Anti-starvation: re-read Club-Only 2021–2026 checkpoint at recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or consumed-SHA advance.
+- BACKROOM remains null-baseline and open. The three exact-media holds, separate Pass36 `IMG_8410`, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder remains unknown_not_certified_not_zero. No miner branch merged; no consumed SHA advanced.
