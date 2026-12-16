@@ -82,7 +82,7 @@ export const anthosNarrativeCharacterBios: Record<string, CharacterNarrative> = 
           "Talking to Anthos can mean a short affectionate check-in, a joke that accepts the prosecution rather than fighting it, a deadline correction, a reminder about where a photo belongs, an `XD` while everyone duplicates her identity, or a completely unrelated discovery about Apple playlists while the metaphysics committee is still in session. Attention, affection, embarrassment and responsibility arrive in roughly the same casual voice.",
           "Ren is the one collecting her quotes; Ansun becomes the explicit voice twin and chief engineer of the multiplication bit; Gabu helps turn `We all anthos` into house grammar and remembers Anthos encouraging her when English felt like a barrier. Gilli shares practical Photoshoot handoffs. Rooks gets a different kind of attention: Anthos asks to see her class work before it exists, and Rooks promises to bring it back to Louvre. Mugen joins the jokes and the command-room business. Different people get different versions of Anthos, and the page is better for keeping those lanes separate."
         ]
-      }
+      },
       {
         period: "September–October 2020",
         title: "A sliding metaphor becomes house equipment",
