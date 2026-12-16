@@ -14232,3 +14232,15 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 - WIKI reader paths changed: none. No reader build/deploy claimed.
 - MAIN reader paths changed: none. MAIN and WIKI candidate coverage is already present for the reviewed Photo slice.
 - No miner branches merged; no consumed SHA advanced. Photo remains `review_overdue`; Backroom remains `review_overdue_pending_publication_verification` with null consumption baseline.
+
+
+---
+
+# UL Integration Run 11 — 2026-12-16 — August Reunion + Main HQ parity
+
+- Miner census: 30 branches (26 slash-style, 4 hyphen-style); no new/missing refs or HEAD advances. MAIN branch-state commit: `3d9b5340be295784b709bec198bad939177f68ab`.
+- Reviewed August reunion HEAD `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b` (checkpoint, Run28 overlay/findings/site-candidates/report, cumulative candidates) and Main HQ HEAD `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c` (checkpoint/cumulative candidates).
+- Anti-starvation checkpoint: Birthday/PR branch `e626131d172a6beaa297e68416403ae56abd20d8`; NIGHTLIFE correction already appears in MAIN Gabu and WIKI episode; scheduler execution parity remains source-blocked by deleted output-channel mapping and absent raw Saber audit.
+- Run27 Persephone/SaraBunny/Seth candidate already appears in MAIN biographies and WIKI Cast/narrative files; Run28 Momo Anansa/Fire Legacy prehistory already appears in MAIN Momo biography. No duplicate WIKI prose or reader mutation warranted.
+- Main HQ remains 15/16 reader-owned. Gabu Health Mafia waits for exact message IDs/full speaker chain; Mugen/Sye Plutonian waits for exact message ID; media-only items remain uninspected. August remains open; MariaMoon<3 remains archive-only pending canonical archive-page ownership; aggregate count conflict unresolved.
+- MAIN/WIKI reader files changed: none. No build/deploy triggered. No consumed SHA advanced; Birthday/PR null baseline remains incomplete. Nothing published to one surface only.
