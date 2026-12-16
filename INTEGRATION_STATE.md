@@ -14449,3 +14449,14 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - June 29–30 consent discussion, Mugen's trust in Sye/Wolf, July 1 public/private handoff, and Aug 4 unresolved game-mechanics exit attempt are now represented. No duplicate Episode created; no final deletion date inferred.
 - MAIN companion biography commit: `3157a3177c82a6e329602b8d27812158990f6b70`, production run `49859718100` pending at record time.
 - Verified: MAIN production run 49859861935 deployed commit 867dd593d24b772248b7fce9e382a61bac02c742 and confirmed the exact live marker. WIKI build 49859921327 succeeded; Pages run 49859921517 deployed with preview=false, Pages build version d64f13b8719190239982347ed7ea3a8b99e3216c, artifact 17030270173. Candidate integrated_verified.
+
+
+---
+
+## UL integrator follow-up — 2026-12-16 11:03 PST — Photo Submissions / Club-Only anti-starvation
+
+- MAIN full branch census refreshed: 138 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing tracked refs. Exact SHA tips refreshed for all 30. No miner branch merged.
+- Photo Submissions `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint-first review of checkpoint, exhausted handoff, manifest, people index, integration state, and cumulative candidates. 28 named candidate files / 34 headings remain dispositioned; 0 unrepresented text-safe A/B; two aggregate handoffs open; three source/provenance-blocked headings; one superseded; accepted A/B remainder unknown_not_certified_not_zero. Holds: winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported creator/capture/featured credits. No reader paths changed or consumed SHA advanced.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative candidates, findings, and deep-mining receipt index reviewed at `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings and RH-001–RH-010 remain behind target-room retrieval-locality barrier. Bounded review only; no raw archive re-mining, reader edit, or consumed-SHA advance.
+- MAIN reader paths changed: none. Latest relevant MAIN workflow 49860281808 failed in its verify/build/deploy step on 2b37099a7e448f4f8fa4c9b2da29f8a2f2e88183; underlying error unavailable from job metadata. WIKI reader paths changed: none; current main c0679e2055f1b0f4c238f8cd018d83af0b98d1a9 passed Build 49860291364 and preview 49860291226; production Pages/live verification not returned.
+- No new findings, duplicate merges, or consumed SHA updates. Photo family remains open; no safe text-only reader repair is currently actionable in the classified set.
