@@ -14440,3 +14440,12 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - Main HQ Yelik candidate remains covered by existing Cast/dossier owner. Gabu Health Mafia exact message IDs/full speaker chain and raw transcript remain unavailable; Mugen/Sye Plutonian exact carrier receipt ID remains unavailable. No duplicate Cast prose or speculative Episode created.
 - Club-Only 2021–2026 checkpoint anti-starvation review retains eleven locked A/B findings and RH-001–010 behind target-room retrieval-locality failure. Club-Only 2020 checkpoint retains Danny/Carlene/B-chan chronology and Feli↔Mugs item-level/pinned-artifact hold; .z02–.z07 remain unavailable.
 - No WIKI reader path changed in this pass; no production Pages deploy triggered. No miner consumed SHA advanced. August aggregate 25/27 vs 26/27 discrepancy and accepted A/B remainder unknown_not_certified_not_zero remain open; Main HQ accepted A/B remainder likewise not certified zero.
+
+
+## 2026-12-16 — BACKROOM Pass 56: the last club meeting
+
+- Candidate: `backroom-pass56-last-club-meeting-2025`; source `archive-miner/backroom-deals-2026-08-24`, `site-candidates-pass-56.md#THE LAST CLUB MEETING`, `findings-pass-56.md`, `receipts-pass-56.md`.
+- Expanded the existing `only-the-in-game-club-is-shutting-down-2025` Episode in `src/data/integrator-episodes.ts`; reader commit `13f86393ccd357538dd27679c0db5cd6550cc55a`; build run `49859725181` pending at record time.
+- June 29–30 consent discussion, Mugen's trust in Sye/Wolf, July 1 public/private handoff, and Aug 4 unresolved game-mechanics exit attempt are now represented. No duplicate Episode created; no final deletion date inferred.
+- MAIN companion biography commit: `3157a3177c82a6e329602b8d27812158990f6b70`, production run `49859718100` pending at record time.
+- Candidate remains pending verification until build and production/live verification succeed.
