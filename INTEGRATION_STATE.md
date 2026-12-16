@@ -14013,3 +14013,14 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - WIKI already owns the structured Episode `staff-entrance-exam-kahoot-2021` in `src/data/integrator-episodes.ts`; it preserves the fake-exam boundary and the Anayss-to-Gilli Kahoot idea. No WIKI reader edit or duplicate Episode is warranted.
 - Complementary publication: MAIN's existing `/events/kahoot` history was missing this July 28 scene; MAIN reader repair is committed separately in `bossmugen/underlords` at `a666b3519856031820d04a18b1e62af4e099c500` and awaits its exact-master production workflow. This is a MAIN event-history completion, not a new WIKI narrative.
 - No actual staff entrance exam or new quiz is claimed. BACKROOM remains unconsumed; the 396-commit null-baseline and aggregate accepted A/B reconciliation remain incomplete. No miner branch was merged.
+
+
+## 2026-12-15 17:02 PST — Photo Submissions / Gabu Saber runbook event-history parity
+
+- MAIN's Photo Submissions miner branch `archive-miner-photo-submissions-2021` was reviewed directly at unchanged HEAD `d45d441feca0110e9495f49b13df9666982bb45c`; source candidate: `site-candidate-2026-08-26-2110-photoshoot-event-commands.md`, receipts `904887320279396372`, `915994853228281897`, `915994854578864148`, `915994951878340658`, `915994952721395753`, and pinned note `923268688151445544`.
+- WIKI already owns the Gabu Saber/Photoshoot runbook in its structured Episode and Gabu Cast/person story. No WIKI reader path or episode changed; this avoided mirroring the MAIN prose.
+- Complementary MAIN event-history addition: `src/content/records-events.json#events/photoshoot-contest-2021` now has `THE BOT SERVANTS GOT A RUNBOOK`, covering the November judge reminder, December 2 start-date correction, and December 22 reusable command templates. This is a contest-history placement, not a new underlying finding.
+- MAIN exact-master commit `d9eb99ed266b32a60a0718e90734ed701fea2db1`, production workflow `49689289843`, job `153058569138`: success; exact live marker matched. WIKI reader commit/build/deployment: none triggered because no WIKI reader change was warranted.
+- Photo family remains open: 28 named candidate files / 34 cumulative headings; 16 reader-covered people; 14 workflow-verified people; 3 source/provenance-blocked categories; 1 superseded; 2 aggregate handoffs remain open; accepted A/B remainder unknown/not certified/not zero. Source/provenance holds remain individually blocked.
+- Anti-starvation: Club-Only 2021–2026 checkpoint-first handoff review and BACKROOM Pass40 pending-branch checkpoint/candidate review completed. Neither miner cursor advanced; BACKROOM null-baseline reconciliation remains incomplete.
+- No WIKI reader changes; no WIKI deployment claim. No miner branch merged.
