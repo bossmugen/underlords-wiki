@@ -14263,3 +14263,34 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 - MAIN reader production commit `dda9d78456e4d00221f88b8ee0064aae4836ad9e` passed exact-master workflow `49743950044` / job `153238980673`. Current MAIN master is 10 commits ahead, and the compare shows only integration metadata/report/inventory paths after that deployed reader commit; no MAIN reader source changed in this Photo pass.
 - Current WIKI main `6a00a71b0285154c19b9b14a382e10694ef1439e` Build Underlords Wiki run `49759029344` succeeded. Deploy Underlords Wiki Preview run `49759029199` / deploy job `153289280967` remained in progress at last poll. Preview is not production Pages verification. The current workflow list exposes Build and Preview only; no current production Pages workflow/live marker was verified. Concurrent WIKI reader changes by other integrators remain pending their own production verification.
 - This run changed no reader content on either surface. Do not mark any Photo candidate newly integrated from this pass.
+
+
+---
+
+# UL integration run — 2026-12-16 01:32 PST — BACKROOM Pass61 parity + Daycare anti-starvation
+
+## Census
+- Re-enumerated all matching refs: 30 total (26 slash-style, 4 hyphen-style); both branch-search cursors exhausted.
+- No new or missing branch names.
+- Exact tips rechecked: BACKROOM `9c143a7c146af4fc90de4b258bee1c848a2818a0`, Club-Only 2021–2026 `e45fb11c9239e236231bb65645dfd0285bc0078b`, Birthday/PR `e626131d172a6beaa297e68416403ae56abd20d8`; all match recorded last_seen_sha. Other 27 tips carried forward from the prior complete exact-tip census, not claimed freshly fetched.
+
+## Assigned BACKROOM
+- Source branch: `archive-miner/backroom-deals-2026-08-24`; HEAD unchanged at `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Read root `checkpoint.md` first, then `site-candidates-pass-61.md`, `rabbit-holes.md`, and `manifest.md) directly on the miner branch. Pass61 checkpoint/findings/receipts were also available from the branch handoff and matched the prior review.
+- Panda/Eos WALTZ receipt `864701966230880266` and Candy Lobby→WINTER receipt family `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406` are already represented in the current MAIN person pages and WIKI Cast/dossier owners. No duplicate prose or Episode.
+- No Pass62 candidate files exist. No unrepresented text-safe candidate was identified in the reviewed Pass61 slice. This is not a full null-baseline reconciliation and does not close BACKROOM.
+- Remaining source holds: three exact-media file handoffs (Cen NightLife/SCARY; Celeana trigger; Tae roach screenshot), separate Pass36 IMG_8410, unavailable `6 war room.zip` backing bytes, and Officers Only Pass53/55/56 withheld. The distinct accepted A/B remainder is still unknown/not certified/not zero; do not report a zero backlog.
+- `last_consumed_sha` remains null.
+
+## Anti-starvation
+- Re-read `archive-intake/daycare-2020-2026-longitudinal-20260819-2311-pdt/checkpoint.md` on `archive-miner/daycare-2020-2026-hourly` at HEAD `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`.
+- Checkpoint confirms current quarry boundary exhausted; Gilli older-account identity bridge is resolved. Voice-effect tinkering remains a B-level candidate with its separate publication owner; not reassigned to BACKROOM. No new delta, no raw archive re-mining, no consumed-SHA advance.
+- Club-Only 2021–2026 tip also rechecked at its existing consumed HEAD; prior eleven A/B locks and RH-001–010 remain behind the target-room retrieval-locality barrier.
+
+## Surface status
+- MAIN: no reader paths changed. Latest previously verified reader commit `dda9d78456e4d00221f88b8ee0064aae4836ad9e` passed production workflow `49743950044`, job `153238980673`. Current master `d3eba7fbbc8c08c61eb937a6108a22ef409b1bc0` is later metadata/state history; no new reader deployment claimed.
+- WIKI: no reader paths changed. Current main `00a697e8cfb1e124301b2a72489d40b6a2e6d4eb` passed Build Underlords Wiki run `49759295634` and Preview run `49759295499`, both success. Preview is not represented as a new production Pages deployment.
+- Duplicates combined: Panda/Eos and Candy Pass61 material remain single evidence families across two complementary surfaces.
+- Conflicts/rabbits held: War Room raw ZIP, exact media, Officers Only material, and BACKROOM null-baseline aggregate remainder.
+- No miner branch merged; no consumed SHA advanced.
+
