@@ -14256,3 +14256,10 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 - Photo inventory remains open: 28 named files / 34 headings dispositioned; 2 aggregate handoffs open; 3 source/provenance holds; 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No Photo consumed SHA advance.
 - Anti-starvation Daycare review: branch `archive-miner/daycare-2020-2026-hourly` at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5`; root and final 2026-09-22 10:02 checkpoints read. Quarry exhausted; Gilli older-account identity bridge resolved; B-level voice-effect tinkering candidate remains with separate owner. Checkpoint-only continuation, no consumption advance.
 - MAIN/WIKI reader paths changed: none. WIKI state-only metadata update; build/deploy result to be checked. No reader deployment claim.
+
+
+### Verification follow-up — 2026-12-16 00:57 PST
+
+- MAIN reader production commit `dda9d78456e4d00221f88b8ee0064aae4836ad9e` passed exact-master workflow `49743950044` / job `153238980673`. Current MAIN master is 10 commits ahead, and the compare shows only integration metadata/report/inventory paths after that deployed reader commit; no MAIN reader source changed in this Photo pass.
+- Current WIKI main `6a00a71b0285154c19b9b14a382e10694ef1439e` Build Underlords Wiki run `49759029344` succeeded. Deploy Underlords Wiki Preview run `49759029199` / deploy job `153289280967` remained in progress at last poll. Preview is not production Pages verification. The current workflow list exposes Build and Preview only; no current production Pages workflow/live marker was verified. Concurrent WIKI reader changes by other integrators remain pending their own production verification.
+- This run changed no reader content on either surface. Do not mark any Photo candidate newly integrated from this pass.
