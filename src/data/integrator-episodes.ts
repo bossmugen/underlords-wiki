@@ -1470,4 +1470,13 @@ export const integratedEpisodes: Episode[] = [
     logline: "On February 24, Snow laid down the filing rule: `please only put screen shots for wall of shame here`; live conversation belonged in Whiskey. By September 8, Baby Lyssa and Marian Kage had made the Wall itself the scene. Lyssa realized afterward: `we shouldn’t have had this convo here` / `on de wall`. Marian answered `why not? it fits perfectly`; Lyssa immediately added `that’s what she said`. Snow’s later reply was a clerk’s dream: `yes thank you for saving us the trouble of screen capturing this lol`. The screenshot rule had become so familiar that members could skip the screenshot and submit the exhibit themselves. July 7 adds a small footnote: Lyssa said she had plenty of `wall worthy` material, but Eos was `too vanilla to shame me`. The Wall still depended on witnesses, and sometimes the witness declined the job. Suggestive banter, not romance canon.",
     cast: ["Snow", "Baby Lyssa", "Marian Kage", "Eos"]
   },
+  {
+    id: "the-kahoot-code-was-wrong-twice-2021",
+    title: "The Kahoot Code Was Wrong. Twice.",
+    season: "2021",
+    date: "August 7–8, 2021",
+    kind: "Announcements / spelling Kahoot / public correction",
+    logline: "Ren opened the spelling Kahoot with an exuberant “OPEN UWUWUWU!!!” and a poster (873628678809088010). A few hours later she posted a replacement, introducing it with “Cause I’m ✨ dumb ✨” and asking Staff to forgive her (873686056938123284, 873686142720024686). The next day she had to correct the correction: the code on the poster was still incorrect, so people who had already participated would need to redo the Kahoot once a new code was provided (874033999436189746). The joke is not that Ren made a mistake; it is that she kept the repair public, owned both errors, and told the affected players what would happen next. Both posters remain visually uninspected. These receipts establish POSTED BY Ren only, not who made the images.",
+    cast: ["Ren", "Staff"]
+  },
 ];
