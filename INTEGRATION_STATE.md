@@ -14357,3 +14357,15 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - WIKI Build Underlords Wiki run `49809054171` / job `153460906161`: SUCCESS.
 - WIKI Preview run `49809054238`: build job `153461018481`, Deploy to GitHub Pages job `153461337428`, and preview-status report job `153461486805` all SUCCESS. This is a successful preview deployment, not a production/live Pages version check.
 - Mugen Rule #92 remains pending production verification; do not mark its publication inventory row integrated_verified or advance BACKROOM consumption from this preview alone.
+
+
+---
+
+## UL integration run — 2026-12-16 05:36 PST — August Reunion Tumbleweed prehistory
+
+- Assigned source branch: `archive-miner/aug-2026-living-ensemble-hourly` @ `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; reviewed root checkpoint, Run28 overlay, cumulative candidates, and Run13 site-candidates/findings/receipts directly. Exact source files: `hourly-2026-08-26-run13-site-candidates.md`, `hourly-2026-08-26-run13-findings.md`, `hourly-2026-08-26-run13-receipts.md`.
+- WIKI reader changed: `src/data/character-biographies-rummy.ts`, commit `cf45d3f037f7f334b5b48ff53af9718226b6154e`. The dossier now gives the 2020 prehistory of the Tumbleweed: Anthos posted two `Underlords_Tumbleweed.png` attachments on 2020-09-29 and said `we r updating the UL family tumbleweed`; the 2026 Rummy resurfacing is recorded as a later use of the family-tree object, without claiming exact binary identity or continuous editing.
+- WIKI Astro build `49809245510` SUCCESS. Preview run `49809245530` was cancelled during dependency installation; no WIKI production Pages deployment or live commit was verified. Candidate remains pending_verification.
+- MAIN complementary reader change: `src/content/people/rummy.md`, commit `2410c7326b681bc5c62c26c7223320d22bcc3219`; exact-master production workflow `49809238516` SUCCESS, including live-commit confirmation.
+- Duplicates combined: the 2026 Tumbleweed scene already existed on both readers; only the missing 2020 prehistory was added. No duplicate episode or generic culture essay created.
+- MAIN-only deployment verification is complete; WIKI build is complete but production verification is outstanding. No miner consumed SHA advanced and no miner branch merged.
