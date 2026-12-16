@@ -14369,3 +14369,15 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - MAIN complementary reader change: `src/content/people/rummy.md`, commit `2410c7326b681bc5c62c26c7223320d22bcc3219`; exact-master production workflow `49809238516` SUCCESS, including live-commit confirmation.
 - Duplicates combined: the 2026 Tumbleweed scene already existed on both readers; only the missing 2020 prehistory was added. No duplicate episode or generic culture essay created.
 - MAIN-only deployment verification is complete; WIKI build is complete but production verification is outstanding. No miner consumed SHA advanced and no miner branch merged.
+
+
+---
+
+## UL integrator follow-up — 2026-12-16 06:04 PST — Photo Submissions parity / Club-Only anti-starvation
+
+- Full branch-name census re-enumerated 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); no new names or missing registry entries. Branch-search endpoint returned names only, so exact tips remain the persisted 30-SHA baseline and are not claimed freshly refreshed.
+- Assigned Photo Submissions branch `archive-miner-photo-submissions-2021`: checkpoint read first, then `site-candidate-2026-08-27-0010-early-repeat-entry-context.md` directly on that branch. LEXI's Okaa-san / LoliParadise / S8 doorway and LOVE→Lonely→Flowers recurrence are already in MAIN `src/content/people/lexi.md` and WIKI `src/data/character-biographies-lexi.ts` / dossier. Laila and Miihi entry chronology is also already represented; Miihi's missing status boundary has already been repaired in WIKI. No duplicate prose or Episode added.
+- Photo inventory remains 28 named files / 34 headings; 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; 3 source/provenance holds; 1 superseded; accepted A/B remainder remains `unknown_not_certified_not_zero`. Holds: winner→poster receipt `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits. No consumed-SHA movement; Photo remains open/overdue.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative site-candidates index re-read directly at recorded HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier; no raw archive re-mining, reader edit, or cursor advance. Full receipt-level recovery remains open with its separate publication owner.
+- WIKI reader paths changed: none. No WIKI build/deployment triggered by this metadata-only update. Existing Mugen Rule #92 remains a separate BACKROOM pending-verification item; it was not altered or marked verified in this Photo-assigned pass.
+- MAIN branch-state census/review record committed separately as `a5bd3910d52ac910d5cbe9c5f513328cf4cb8343`; no miner branch merged and no consumed SHA advanced.
