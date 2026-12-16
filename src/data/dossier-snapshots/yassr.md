@@ -79,13 +79,6 @@ A month later the same account is back with a notice Saber cannot reduce to a no
 That recurrence is enough to give the late-period file a real shape. Conquest is approaching. Demo Club is approaching. Scourge has changed. Yassr notices that information has become actionable and pushes it toward the group before the opportunity passes. The current Game Officer title fits the behavior, but the biography does not backdate the appointment from three notices or invent a Party Director job because the messages involve events.
 
 Earlier material identifies him as **～Yakko～**, records Gilli inviting him into UL by late 2020, and catches his practical streak in a February 2021 ISEKAI-Mafia exchange: asked what role he wanted, he answered **“Anything is fine. Just something useful.”** This is an earlier scene, not a promotion date. His pronouns are **he/him**, confirmed by Mugs; the older uncertainty in this dossier was outdated. For now Yassr is allowed to be specific and incomplete: current Game Officer, late stable-account bridge, recurring opportunity alerts, and one clean Sye handoff where UL's eternal solution to duplicated human labor is apparently **we already made a bot for that, bb**.
-## The active in-game officers room
-
-On **October 22, 2024**, Sye asks for Yassr while access is being arranged. Wolf welcomes him and describes the room as **“for active in game officers”**, adding that he can reach the group there if anything comes up. Yassr thanks them; Mugen welcomes him later that day. The stable account is directly addressed as Yassr in this exchange.
-
-On **November 13**, Sye cannot be online and asks **Wolf and Yassr** to run Club Clash. The role is visible as work, not just a roster label: Yassr has been brought into the active game-officer room and is soon one of the people asked to cover a live event.
-
-This establishes active-officer treatment by October 22 and delegated event coverage by November 13. It does **not** establish the exact appointment date. Receipts: `1298340156260094082`, `1298349229416386622`, `1298350903354593280`, `1298350976092340304`, `1298473674625650770`, `1298494422182395935`, `1306293049982455870`.
 ## Earlier identity and ordinary life
 
 - **2020:** Historical in-game name **～Yakko～**; joined UL following Gilli’s invitation, without a confirmed exact admission date.
