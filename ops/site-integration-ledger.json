@@ -13936,5 +13936,48 @@
     "consumed_sha_advanced": false,
     "family_remains_open": true,
     "notes": "Stable reaction-user ID 158594223371845632 matches Nhou. WIKI already says Nhou's own stable account appears among users who reacted 💩 to the Lonely post; reaction timing and intent remain unresolved. No judging result, self-dislike, or image authorship inferred. Two aggregate handoffs and source/provenance blockers remain; accepted A/B remainder unknown_not_certified_not_zero. No reader build or deployment required because no reader source changed."
+  },
+  {
+    "id": "photo-people-entry-chronology-parity-automation-turn11-2026-12-16T1304PST",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_files": [
+      "site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+      "site-candidate-2026-08-27-0010-early-repeat-entry-context.md"
+    ],
+    "source_receipt_ids": [
+      "800632681950871552",
+      "819966871330750494",
+      "798420339910377504",
+      "800197418440327239",
+      "769955847752777728"
+    ],
+    "finding": "HamitteY's Wichita / Underlords / 23 self-identification followed by the Flowers post, plus LEXI, Laila and Miihi entry/status chronology, is already represented on both public surfaces.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "already_reader_covered_no_change",
+    "clearance": "PUBLIC",
+    "files": [],
+    "main_reader_paths": [
+      "src/content/people/hamittey.md",
+      "src/content/people/lexi.md",
+      "src/content/people/laila.md",
+      "src/content/people/miihi.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-hamittey.ts",
+      "src/data/dossier-snapshots/hamittey.md",
+      "src/data/character-biographies-lexi.ts",
+      "src/data/dossier-snapshots/lexi.md",
+      "src/data/character-biographies-laila.ts",
+      "src/data/dossier-snapshots/laila.md",
+      "src/data/character-biographies-miihi.ts",
+      "src/data/dossier-snapshots/miihi.md"
+    ],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-16T13:04:40-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "notes": "No new reader text was written because each candidate is already in its canonical owner on MAIN and WIKI. Do not close Photo Submissions: two aggregate handoffs remain open; three source/provenance holds and one superseded heading remain; accepted A/B remainder unknown_not_certified_not_zero. No media credits inferred. Club-Only 2021–2026 checkpoint was also re-read for anti-starvation; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier."
   }
 ]
