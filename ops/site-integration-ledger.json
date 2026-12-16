@@ -13909,5 +13909,32 @@
       "archive-miner/main-hq-hourly": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c"
     },
     "note": "Run28 Momo Anansa/Fire Legacy prehistory and all six cumulative August text headings are already represented on MAIN; corresponding WIKI Cast/Episode owners already exist. Main HQ Snow pokeofficer/meme taste, Anayss coffee/front-door work, Noether/HamitteY, Rummy/Cookie/Tofu, Ren, Kaede, Yelik, Daya and Oyasumi material is already folded into canonical owners. Gabu Health Mafia remains blocked on exact message IDs/full speaker chain or accessible raw HQ transcript; Mugen/Sye Plutonian remains blocked on exact carrier receipt ID; original media remains uninspected. August inventory discrepancy 25/27 central vs 26/27 branch note remains unresolved. No reader files changed, no new build/deploy, no miner consumed SHA advanced. WIKI Snow person-first repair is separately integrated/verified by descendant main commit dea9ce4a23a041fa297b99430ff801e8a954a8d6; Build 49563550805 and Pages deploy 49563550690 succeeded."
+  },
+  {
+    "id": "photo-nhou-self-poop-no-duplicate-2026-12-16T0704PST",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_file": "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2210-nhou-self-poop-reaction.md",
+    "source_receipt_ids": [
+      "812921630560092200"
+    ],
+    "finding": "Nhou's own 💩 reaction to his stark Lonely submission is already present in the WIKI Cast narrative and dossier; no new Episode or duplicate paragraph is needed.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "already_reader_covered_no_change",
+    "clearance": "PUBLIC",
+    "files": [],
+    "main_reader_paths": [
+      "src/content/people/nhou.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-nhou.ts",
+      "src/data/dossier-snapshots/nhou.md"
+    ],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-16T07:04:51-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "notes": "Stable reaction-user ID 158594223371845632 matches Nhou. WIKI already says Nhou's own stable account appears among users who reacted 💩 to the Lonely post; reaction timing and intent remain unresolved. No judging result, self-dislike, or image authorship inferred. Two aggregate handoffs and source/provenance blockers remain; accepted A/B remainder unknown_not_certified_not_zero. No reader build or deployment required because no reader source changed."
   }
 ]
