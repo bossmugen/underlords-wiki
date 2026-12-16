@@ -13063,18 +13063,18 @@
       "896927530597097533",
       "900473087999496212"
     ],
-    "status": "pending_verification",
+    "status": "reviewed_no_public_change_duplicate_identity",
     "clearance": "PUBLIC",
     "publicRoutes": [
-      "/characters/cen/"
+      "/characters/ceen/"
     ],
     "files": [
-      "src/data/dossier-snapshots/cen.md"
+      "src/data/dossier-snapshots/ceen.md"
     ],
-    "main_reader_path": "src/content/people/cen.md",
+    "main_reader_path": "src/content/people/ceen.md",
     "main_reader_commit": "71132428df2201942bfecb151eba7ac10c825631",
     "wiki_reader_commit": "23f3d4134823cd23b31d92ade64c8065c71e87ec",
-    "note": "New structured Cast dossier; no duplicate Episode. Images remain uninspected; no maker/capturer/featured credit. Production verification pending."
+    "note": "No new dossier: same stable account 786342670695661599 / cen1129 already canonically appears as Ceen, with Cen as alias. Existing MAIN/WIKI Ceen readers contain the September Lobby and October NightLife/Scary receipts and correctly attribute onboarding to Gabu. Temporary duplicate Cen file deleted."
   }
 ]
 
