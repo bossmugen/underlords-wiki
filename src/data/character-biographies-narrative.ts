@@ -261,7 +261,7 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
     closing: [
       "Code-error at the front door, lynx and Siberian tiger at the other end: Seth keeps his answers short and extremely specific."
     ]
-  }
+  },
   mariamoon: {
     intro: [
       "MariaMoon<3 came through the Lobby in July 2021 with a heart in her IGN and very little awake brain left for the intake form. Anthos greeted her enthusiastically, got the welcome moving, and pointed her toward the tour and rules. Five years later, the same account found its way back into the reunion before it could remember which game had originally put everyone in the same chat."
