@@ -14244,3 +14244,15 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 - Run27 Persephone/SaraBunny/Seth candidate already appears in MAIN biographies and WIKI Cast/narrative files; Run28 Momo Anansa/Fire Legacy prehistory already appears in MAIN Momo biography. No duplicate WIKI prose or reader mutation warranted.
 - Main HQ remains 15/16 reader-owned. Gabu Health Mafia waits for exact message IDs/full speaker chain; Mugen/Sye Plutonian waits for exact message ID; media-only items remain uninspected. August remains open; MariaMoon<3 remains archive-only pending canonical archive-page ownership; aggregate count conflict unresolved.
 - MAIN/WIKI reader files changed: none. No build/deploy triggered. No consumed SHA advanced; Birthday/PR null baseline remains incomplete. Nothing published to one surface only.
+
+
+---
+
+# UL integration run — 2026-12-16 00:57 PST — Photo Submissions parity + Daycare anti-starvation
+
+- Full MAIN miner census: 30 refs (26 slash-style, 4 hyphen-style), exact tip SHAs refreshed; 0 newly discovered, 0 advanced, 0 missing entries. Six overdue branches remain: archive-miner-photo-submissions-2021, archive-miner/birthdays-pr-vc-deep-2026-08-24-2325, archive-miner/club-only-2021-2026-hourly, archive-miner/daycare-2020-2026-hourly, archive-miner/louvre-ai-art-athenaeum-other-games-hourly, archive-miner/whiskey-longitudinal-hourly.
+- Assigned Photo Submissions source branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint, cumulative/hourly candidates, intake integration-state, receipt index, exhausted handoff and next Sye/HamitteY/early-repeat candidates reviewed directly on miner branch.
+- Sye's New Year frontstage/backstage candidate `site-candidate-2026-08-26-1445-sye-new-year-frontstage-backstage.md` (receipt `796514531010019328`) is already represented in MAIN `src/content/people/sye.md` and the actual WIKI Cast narrative `src/data/character-biographies-sye.ts` / dossier snapshot. HamitteY and early-repeat entry chronology are already represented too. No duplicate reader copy or Episode added.
+- Photo inventory remains open: 28 named files / 34 headings dispositioned; 2 aggregate handoffs open; 3 source/provenance holds; 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No Photo consumed SHA advance.
+- Anti-starvation Daycare review: branch `archive-miner/daycare-2020-2026-hourly` at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5`; root and final 2026-09-22 10:02 checkpoints read. Quarry exhausted; Gilli older-account identity bridge resolved; B-level voice-effect tinkering candidate remains with separate owner. Checkpoint-only continuation, no consumption advance.
+- MAIN/WIKI reader paths changed: none. WIKI state-only metadata update; build/deploy result to be checked. No reader deployment claim.
