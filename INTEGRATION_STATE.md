@@ -14044,3 +14044,10 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Holds: winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility; unsupported maker/captor/featured credits.
 - MAIN reader paths changed: none this run. WIKI reader paths changed: none. No duplicate prose, no miner merge, no consumed-SHA advance. The quarry is exhausted; the integration family remains open.
 - Verification context: prior MAIN production run 49689289843 succeeded for commit d9eb99ed266b32a60a0718e90734ed701fea2db1. Latest recorded WIKI main build 49582719558 and Pages deploy workflow 49582719670 succeeded for descendant 3662e60028b0c6d92fb21ce7faaa6e07b6daacdb; no new deployment was triggered by this no-reader-change review.
+
+
+## 2026-12-15 18:31 PST — Complementary MAIN Ren biography repair
+
+- MAIN added a person-first passage to `src/content/people/ren.md` for the RAJA POLICE DEPARTMENT parody dossiers, using Main HQ candidate receipts `1355050884609867788`, `1355050934496923759`, `1355051574958751887`, and `1355203583842455683`.
+- No WIKI reader file changed: the structured Cast surface remains distinct and was not given a duplicate prose passage. MAIN commit: `15a40eb6834d917e72d8ebcda5b4f14939ea2f70`; workflow `49702323909` was in progress at this note's creation. Publication verification remains pending until the MAIN workflow and live deployment confirm the exact commit.
+- August Reunion + Main HQ miner review remains open; no miner consumed SHA advanced.
