@@ -37,11 +37,13 @@ const miihiCharacter: ExtendedCharacter = {
     "Across nine surviving authored Wall messages from 2020-12-20 through 2021-08-24, Miihi posts three image filings while keeping the prose extremely compact. The safe person read is low-verbiage but active receipt participation.",
     "On 2021-03-12 Miihi POSTS `20210312_152736.jpg` with the entire visible caption `@Mob | BAPE @Woohyuk`; the image pixels were not inspected, so the filing establishes participation and tagging, not the unseen offense or media authorship.",
     "On 2021-08-24 Anayss true-replies with a direct Miihi mention plus `evidence`; 67.580 seconds later Miihi says `dem snow.. what a ride h e h`, and 42.631 seconds later Baby Lyssa says `how the fuck did you beat me to it already`. The contextual quick-draw read is probable, but the latter messages are Defaults rather than a forged reply chain.",
+    "On 2020-10-25 MEE6 welcomed Miihi in Lobby; Gilli replied `Welcome!` and then asked for IGN, club, and age. Miihi later posted entries in the LOVE, Lonely, and Flowers Photoshoot rounds (2021-02 to 2021-03). This adds a Discord entry point before the repeat creative participation, but Miihi\u2019s own requested IGN/club/age answer is not present in the surviving exchange.",
   ],
   antiFanon: [
     "Miihi's nine-message Wall sample supports a micro-profile, not a claim that Miihi is generally quiet, inactive, peripheral, or low-importance outside this camera.",
     "Miihi's three Wall attachments are POSTED BY Miihi only unless separate object-level evidence resolves MADE BY / CAPTURED BY / FEATURING or the depicted offense.",
     "The August 2021 evidence pocket supports probable quick receipt participation; Default adjacency must not be rewritten as structural Reply topology.",
+    "The 2020-10-25 Lobby exchange establishes a Discord welcome and orientation prompt only; do not backfill Miihi\u2019s missing self-identification or historical game-club status from exporter-time role arrays.",
     "`(Milk)` is part of a display name here and must not be used to merge Miihi with another Milk-tagged person.",
     "Earliest surviving support is not guaranteed origin, and export-time role arrays are not appointment chronology.",
   ],
