@@ -13120,6 +13120,33 @@
     ],
     "verified_at": "2026-12-15T21:37:45-08:00",
     "note": "MAIN already has the full public person page; WIKI already had the dedicated Cast narrative. This is a copy-level resynthesis of the canonical WIKI narrative, not a new identity or new A/B finding. MariaMoon<3 is the self-supplied historical IGN/handle, the stable account is distinct from Moon, and no legal name or exact minor age is published. The same source is presented differently on MAIN and WIKI; no duplicate Episode or page."
+  },
+  {
+    "id": "photo-submissions-parity-2026-12-16-1459",
+    "finding": "Assigned Photo Submissions candidates rechecked against MAIN biographies and WIKI Cast/Episodes; all currently classified text-safe next candidates already represented",
+    "source": "archive-miner-photo-submissions-2021 @ d45d441feca0110e9495f49b13df9666982bb45c; checkpoint.md, integration-state.md, integrator-handoff-2026-10-30-exhausted.md, site-candidates.md, site-candidates-hourly.md",
+    "status": "reviewed_no_reader_change",
+    "integratedDate": "2026-12-16",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/hamittey/",
+      "/characters/lexi/",
+      "/characters/laila/",
+      "/characters/miihi/",
+      "/characters/panda/",
+      "/characters/candy/",
+      "/episodes/waltz-partner-cards-2021"
+    ],
+    "files": [
+      "src/data/character-biographies-panda.ts",
+      "src/data/character-biographies-candy.ts",
+      "src/data/dossier-snapshots/panda.md",
+      "src/data/dossier-snapshots/candy.md",
+      "src/data/integrator-episodes-run1630-photo-waltz-partner-cards.ts"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "wikiReaderStatus": "already_reader_covered_no_change",
+    "notes": "No duplicate copy added. Remaining aggregate handoffs and source/provenance blockers remain open; accepted A/B remainder unknown_not_certified_not_zero. Photo family not exhausted."
   }
 ]
 
