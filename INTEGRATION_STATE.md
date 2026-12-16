@@ -14051,3 +14051,11 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - MAIN added a person-first passage to `src/content/people/ren.md` for the RAJA POLICE DEPARTMENT parody dossiers, using Main HQ candidate receipts `1355050884609867788`, `1355050934496923759`, `1355051574958751887`, and `1355203583842455683`.
 - No WIKI reader file changed: the structured Cast surface remains distinct and was not given a duplicate prose passage. MAIN commit: `15a40eb6834d917e72d8ebcda5b4f14939ea2f70`; workflow `49702323909` was in progress at this note's creation. Publication verification remains pending until the MAIN workflow and live deployment confirm the exact commit.
 - August Reunion + Main HQ miner review remains open; no miner consumed SHA advanced.
+
+
+## 2026-12-15 18:30 PST — BACKROOM Corpse.Inc verification follow-up
+
+- Verified the Pass 49 Corpse.Inc running-gag candidate in the WIKI reader file `src/data/integrator-gags.ts` at exact commit `d940c207a108b0cfbf18cf4e506619f36c45972d`.
+- Build run `47354207100` succeeded. Pages deploy job `145114567378` succeeded with `preview: false`, exact `pages_build_version` equal to the reader commit, and production target `https://bossmugen.github.io/underlords-wiki/`. Report job `145114703845` posted a success status. The aggregate workflow was marked cancelled despite successful build/deploy/report jobs; deployment logs explicitly report success.
+- This is a compact WIKI Running Gag entry; the existing Corpse.Inc Episode remains the full scene owner. MAIN's complementary Gabu biography change is exact-production-verified at commit `1ad7f8b47175081e020c4dbac2e42c7ac0bb0686` (workflow `47354202125`, job `145114267063`; exact live marker matched).
+- BACKROOM remains open/unconsumed: null-baseline reconciliation incomplete, 57/60 file-level handoffs dispositioned, accepted A/B remainder unknown/not certified zero. Exact-media, raw War Room ZIP, and Officers Only holds remain as recorded. No miner branch merged.
