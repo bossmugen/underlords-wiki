@@ -14448,4 +14448,4 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - Expanded the existing `only-the-in-game-club-is-shutting-down-2025` Episode in `src/data/integrator-episodes.ts`; reader commit `13f86393ccd357538dd27679c0db5cd6550cc55a`; build run `49859725181` pending at record time.
 - June 29–30 consent discussion, Mugen's trust in Sye/Wolf, July 1 public/private handoff, and Aug 4 unresolved game-mechanics exit attempt are now represented. No duplicate Episode created; no final deletion date inferred.
 - MAIN companion biography commit: `3157a3177c82a6e329602b8d27812158990f6b70`, production run `49859718100` pending at record time.
-- Candidate remains pending verification until build and production/live verification succeed.
+- Verified: MAIN production run 49859861935 deployed commit 867dd593d24b772248b7fce9e382a61bac02c742 and confirmed the exact live marker. WIKI build 49859921327 succeeded; Pages run 49859921517 deployed with preview=false, Pages build version d64f13b8719190239982347ed7ea3a8b99e3216c, artifact 17030270173. Candidate integrated_verified.
