@@ -14350,3 +14350,10 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - MAIN reader files changed: none; existing Mugen bio already owns the scene. WIKI intentionally receives the structured Cast claim/quotes/anti-fanon boundary, not mirrored prose.
 - Anti-starvation: re-read Club-Only 2021–2026 checkpoint at recorded HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining or consumed-SHA advance.
 - BACKROOM remains null-baseline and open. The three exact-media holds, separate Pass36 `IMG_8410`, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder remains unknown_not_certified_not_zero. No miner branch merged; no consumed SHA advanced.
+
+
+### Verification follow-up — 2026-12-16 05:34 PST
+
+- WIKI Build Underlords Wiki run `49809054171` / job `153460906161`: SUCCESS.
+- WIKI Preview run `49809054238`: build job `153461018481`, Deploy to GitHub Pages job `153461337428`, and preview-status report job `153461486805` all SUCCESS. This is a successful preview deployment, not a production/live Pages version check.
+- Mugen Rule #92 remains pending production verification; do not mark its publication inventory row integrated_verified or advance BACKROOM consumption from this preview alone.
