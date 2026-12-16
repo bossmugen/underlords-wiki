@@ -13051,9 +13051,32 @@
     "wiki_reader_commit": "08a063568f00f36b2b34f877c1a1bfd18587fd7d",
     "note": "Reader-copy repair only. Seven visible archive-report/caveat passages were replaced with direct person-first prose. No new biographical claim, role chronology, or JAG fact added. The Snow reader change is present in src/data/character-biographies-snow.ts. Exact-main GitHub Actions build 49582719558 succeeded on descendant commit 3662e60028b0c6d92fb21ce7faaa6e07b6daacdb; GitHub Pages build/deploy workflow 49582719670 also completed successfully on that same main commit. The Pages workflow deploys the artifact to the public GitHub Pages site (not merely a PR preview); deployment job 152678634395 succeeded and the status reporter published success. This descendant includes the Snow reader commit 08a063568f00f36b2b34f877c1a1bfd18587fd7d and the corrected Photo ledger schema. Prior failed/cancelled validation attempts are superseded by these successful exact-main runs. Independent rendered HTML extraction was not available in this run; deployment itself is confirmed.",
     "integratedDate": "2026-12-15"
+  },
+  {
+    "id": "backroom-cen-visitor-repeat-photoshoot-2021",
+    "finding": "Cen Cast dossier: shy visitor, Gabu-handled Lobby intake, and repeat image-only NightLife/Scary participation",
+    "source": "archive-miner/backroom-deals-2026-08-24 · site-candidates-pass-51.md; findings-pass-51.md; receipts-pass-51.md; site-candidates-pass-52.md; findings-pass-52.md; receipts-pass-52.md",
+    "source_receipt_ids": [
+      "885628789193838613",
+      "885628704556982332",
+      "885629306565443674",
+      "896927530597097533",
+      "900473087999496212"
+    ],
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/cen/"
+    ],
+    "files": [
+      "src/data/dossier-snapshots/cen.md"
+    ],
+    "main_reader_path": "src/content/people/cen.md",
+    "main_reader_commit": "71132428df2201942bfecb151eba7ac10c825631",
+    "wiki_reader_commit": "23f3d4134823cd23b31d92ade64c8065c71e87ec",
+    "note": "New structured Cast dossier; no duplicate Episode. Images remain uninspected; no maker/capturer/featured credit. Production verification pending."
   }
 ]
-
 
 ## 2026-12-12 — August Reunion: Slide Into DMs (pending verification)
 
