@@ -14294,3 +14294,7 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 - Conflicts/rabbits held: War Room raw ZIP, exact media, Officers Only material, and BACKROOM null-baseline aggregate remainder.
 - No miner branch merged; no consumed SHA advanced.
 
+
+
+## Run 9 census correction
+The full paginated MAIN branch endpoint returned 138 repository branches and all 30 exact miner heads. All 30 matched the persistent last_seen_sha values; no newly discovered or advanced branch. Run 9 also reviewed BACKROOM Pass60 handoffs (site-candidates-pass-60.md, findings-pass-60.md, receipts-pass-60.md) and confirmed the Moments Side Door, Ephxs/Ghoulie entry beat, Reiinnaa two-account bridge, and BobaReii replacement-account chronology already have their complementary reader owners. No reader duplication was warranted.
