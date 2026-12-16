@@ -14393,3 +14393,14 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - MAIN/WIKI reader paths changed this run: none. No new text-safe unrepresented BACKROOM item was found in the reviewed Pass58–60 slice; Pass59 Nelph and Pass60 side-door candidates are already covered. The next unreviewed earlier/later handoffs remain open; this is not full null-baseline reconciliation and does not close BACKROOM.
 - Anti-starvation: Club-Only 2021–2026 checkpoint and cumulative site-candidates index re-read directly at recorded HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier; no raw archive re-mining, reader change, or cursor advance.
 - No miner branch merged. No consumed SHA advanced. BACKROOM accepted A/B remainder remains unknown/not certified zero. Exact-media holds and unavailable `6 war room.zip` remain blocked; Officers Only material remains withheld.
+
+
+---
+
+## UL integration follow-up — 2026-12-16 06:34 PST — August Reunion + Main HQ parity
+
+- MAIN branch census refreshed from both paginated branch-list pages: 138 repository branches; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); 0 newly discovered; 0 missing tracked refs. Exact `last_seen_sha` refreshed for all 30. No miner branch merged.
+- Assigned August branch `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: checkpoint Run28 read first; Run17–Run28 candidate handoffs spot-checked directly on branch. Alkey bag-cart, Moon friend-shaped wildlife, Cele beach-heels, Akuma/Seb six-year identity spine, No Molester Misread, #FreeSnow, SaraBunny/Seth/Persephone, Xephy/Hishiro, DyingFox, Mia/Momo, New, Tae/Nelph, and Momo Anansa/Fire Legacy already have canonical MAIN and/or WIKI owners. No duplicate prose or Episode added. Root central count remains 25/27 versus branch-note 26/27; discrepancy preserved; accepted A/B remainder is not certified zero.
+- Assigned Main HQ branch `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`: checkpoint and people/incident ledgers rechecked. Current disposition remains 14/47 cumulative handoffs and 15/16 base candidate headings represented. Gabu Health Mafia is blocked by missing exact message IDs/full speaker chain and inaccessible raw HQ transcript; Mugen/Sye Plutonian lacks the exact carrier message ID; media-only candidates remain uninspected/source-blocked. No speculative substitute or false attribution published.
+- Reader paths changed: none. MAIN and WIKI reader builds/deployments not triggered because no reader edit was justified. No miner consumed SHA advanced; these are bounded parity reviews, not a fresh full-delta consumption claim.
+- No material intentionally mirrored. Main site retains biography/story owners; WIKI retains structured Cast/Episode owners. August and Main HQ remain open; neither family is closed.
