@@ -14092,3 +14092,13 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - Anti-starvation: Club-Only 2021–2026 checkpoint reread directly on its miner branch; eleven locked A/B findings and RH-001–010 remain behind the documented retrieval/locality barrier. No raw archive re-mining.
 - Closed pending MAIN Ren reader verification: commit 15a40eb6834d917e72d8ebcda5b4f14939ea2f70, workflow 49702323909, job 153102418037; exact-master build/deploy/live-commit confirmation step succeeded. Ren's joke-police dossiers are folded into her existing biography; no WIKI mirror was warranted.
 - MAIN/WIKI reader paths changed in this run: none. No miner branch merged; no consumed SHA advanced. Photo assignment remains open pending aggregate-handoff reconciliation and source dependencies.
+
+
+## 2026-12-15 19:36 PST — August Reunion + Main HQ parity / census
+
+- Exact full branch census: 30 miner refs (26 slash-style, 4 hyphen-style), all 30 exact HEAD SHAs refreshed; 138 repository branches total across two pages, no miner refs on page 2. No branch advanced or disappeared.
+- Direct August branch review: root checkpoint, Run 28 overlay/findings/site-candidates and cumulative site-candidates. Run28 Momo Anansa/Fire Legacy is already in MAIN Momo biography and this WIKI Cast dossier. Run16 Eos corpse scene is already in MAIN Eos biography and WIKI `cast-run1639-august-eos.ts`. No duplicate reader prose.
+- Direct Main HQ root checkpoint and cumulative site-candidates reviewed. Existing text-safe candidates remain represented. Gabu Health Mafia remains blocked by missing exact IDs/full speaker chain/raw HQ transcript; Mugen/Sye Plutonian by missing exact carrier receipt; media by inaccessible/uninspected originals.
+- Anti-starvation: Club-Only 2021–2026 checkpoint/candidate inventory reviewed; eleven A/B items and RH-001–010 remain behind source-locality barrier. BACKROOM Pass12 checkpoint and cumulative candidates reviewed at null baseline; full reconciliation remains incomplete and no consumed SHA advances.
+- MAIN reader paths changed: none; no MAIN production build triggered. WIKI reader paths changed: none; no Pages build/deploy triggered. No miner branches merged and no consumed SHA advanced. August/Main HQ inventories remain open, with 25/27 vs 26/27 and 14/47 vs 15/47 discrepancies; accepted A/B remainder is not certified zero.
+- Durable MAIN run report: `archive-intake/integration-runs/2026-12-15-1936-august-hq-candidate-parity.md`.
