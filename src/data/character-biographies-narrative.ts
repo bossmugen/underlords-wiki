@@ -262,6 +262,35 @@ export const narrativeCharacterBios: Record<string, CharacterNarrative> = {
       "Code-error at the front door, lynx and Siberian tiger at the other end: Seth keeps his answers short and extremely specific."
     ]
   }
+  mariamoon: {
+    intro: [
+      "MariaMoon<3 came through the Lobby in July 2021 with a heart in her IGN and very little awake brain left for the intake form. Anthos greeted her enthusiastically, got the welcome moving, and pointed her toward the tour and rules. Five years later, the same account found its way back into the reunion before it could remember which game had originally put everyone in the same chat."
+    ],
+    sections: [
+      {
+        title: "ANTHOS HAD THE DOOR",
+        paragraphs: [
+          "The Lobby exchange is wonderfully low-ceremony. Anthos answers Maria's arrival with an enthusiastic hello, handles the role handoff, and sends her toward the server tour. Maria supplies the IGN and club, then admits she is literally half awake. Anthos replies purrfect. Nobody makes her perform a grand introduction; the welcome is already doing the work."
+        ]
+      },
+      {
+        title: "THE PEOPLE CAME BACK. THE GAME NAME DID NOT.",
+        paragraphs: [
+          "At the August 2026 reunion, the same stable account returned and asked what game the group had originally played. Dragon Raja eventually came back to mind. The funny part is not simply forgetting a title: she remembered enough of the people to come back first, then had to reconstruct the premise. Even her 2021 introduction had a sleepy little underlords? right? tucked into it. Five years later, the question had expanded from the club name to the game itself."
+        ]
+      },
+      {
+        title: "PETTY CRIMES",
+        paragraphs: [
+          "Half-awake paperwork. The Lobby asked for an introduction; Maria supplied the useful bits and immediately disclosed that consciousness was still buffering.",
+          "Forgot the original game, not the route back to the people. Priorities."
+        ]
+      }
+    ],
+    closing: [
+      "MariaMoon's reunion story is a small one, but the return has a lovely order to it: familiar people first, Dragon Raja second, paperwork whenever the brain comes online."
+    ]
+  },
 };
 
 const requiredNarrativeBios = ["mugen", "gabu", "anayss", "persephone", "sarabunny", "seth"];
