@@ -14004,3 +14004,12 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 ## Surface ownership
 - MAIN: Miihi reader repair verified in the prior run; no additional page changed in this pass.
 - WIKI: no reader changes; structured dossier parity retained.
+
+
+## 2026-12-15 16:28 PST — BACKROOM Pass40 fake entrance-exam / Kahoot parity
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-40.md#Fake staff entrance exam -> Kahoot`, `findings-pass-40.md`, and `receipts-pass-40.md`.
+- Receipts: `869942657189814292` (Snow), `869944680626925639` (Mugen), `869945430484607056` (Anayss).
+- WIKI already owns the structured Episode `staff-entrance-exam-kahoot-2021` in `src/data/integrator-episodes.ts`; it preserves the fake-exam boundary and the Anayss-to-Gilli Kahoot idea. No WIKI reader edit or duplicate Episode is warranted.
+- Complementary publication: MAIN's existing `/events/kahoot` history was missing this July 28 scene; MAIN reader repair is committed separately in `bossmugen/underlords` at `a666b3519856031820d04a18b1e62af4e099c500` and awaits its exact-master production workflow. This is a MAIN event-history completion, not a new WIKI narrative.
+- No actual staff entrance exam or new quiz is claimed. BACKROOM remains unconsumed; the 396-commit null-baseline and aggregate accepted A/B reconciliation remain incomplete. No miner branch was merged.
