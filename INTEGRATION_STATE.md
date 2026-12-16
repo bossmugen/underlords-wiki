@@ -14498,3 +14498,10 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - The provisional WIKI additions to `src/data/character-biographies-yassr.ts` and `src/data/dossier-snapshots/yassr.md` were reverted before production Pages deployment. Their source is the private DR GAME HQ / active in-game officer-room handoff; this run does not have publication clearance to expose officer-room onboarding or delegated coverage.
 - Reversal commits restore the prior public reader text. The earlier provisional commits `92f27a2af81a53697650e0b25a989dc738a7b3bd` and `d8422af6da2a3829d865f1db7ae29675339b5f80` are superseded by the subsequent reversion commits. Build `49897667793` passed on the provisional tree; it is not a production deployment or authorization to publish the withheld source.
 - Keep candidate `backroom-pass56-yassr-officer-room-and-club-clash-run11-20261216` withheld pending explicit publication clearance or a separate public-source corroboration. No exact appointment date should be inferred.
+
+### Pass56 privacy correction — public/private split (2026-12-16)
+
+- Rewrote the WIKI Episode `only-the-in-game-club-is-shutting-down-2025` to use only the public July 1 Club-Only announcement and public July 2–3 follow-up. Removed June 29–30 private DR GAME HQ deliberation, private Sye/Mugen aftermath, and August 4 game-mechanics discussion.
+- Removed the Mugen Rule #92 Cast overlay from `src/data/cast.ts`; Rule #92 came from the private DR GAME HQ discussion and is not public Petty Crimes.
+- MAIN Mugen biography is being corrected to remove the same private material. The MAIN site-integration ledger now separates the public announcement from a sealed/withheld private-source entry and drops the broken Episode destination.
+- This correction supersedes the earlier Pass56 publication note that described the public/private boundary as preserved. The private-room portion was not safe to publish; keep it withheld.
