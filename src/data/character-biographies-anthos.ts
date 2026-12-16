@@ -83,6 +83,15 @@ export const anthosNarrativeCharacterBios: Record<string, CharacterNarrative> = 
           "Ren is the one collecting her quotes; Ansun becomes the explicit voice twin and chief engineer of the multiplication bit; Gabu helps turn `We all anthos` into house grammar and remembers Anthos encouraging her when English felt like a barrier. Gilli shares practical Photoshoot handoffs. Rooks gets a different kind of attention: Anthos asks to see her class work before it exists, and Rooks promises to bring it back to Louvre. Mugen joins the jokes and the command-room business. Different people get different versions of Anthos, and the page is better for keeping those lanes separate."
         ]
       }
+      {
+        period: "September–October 2020",
+        title: "A sliding metaphor becomes house equipment",
+        paragraphs: [
+          "The phrase did not stay a phrase for long. On September 1, Ansun wrote `_slides into his dms_`. Anthos answered with a literal sliding-person GIF and explained that whenever somebody said the phrase, that was now the image in her head. Mugen supplied a Blake Griffin version a few minutes later. The joke had acquired a visual grammar before the day was over.",
+          "By October 7 it had become reusable server furniture. Rooks typed `slide into my dms :SlideInDms:`, using the animated custom emoji `SlideInDms` (ID 734580921021235330). A reply three seconds later complained `wrong emoji!!!`—the room was already policing which house reaction belonged there.",
+          "Ren's August 2026 reunion report, `I GOT NOBU THEY SAID SLIDE TO THEIR DMS`, brings the wording back during an actual retrieval run. The 2026 screenshot choreography also uses a prone/sliding-person image when Mugen summons Anthos. That is a callback across years, not proof that the later image is the same binary as either 2020 GIF. Anthos's part in the motif is specific: she named the visual association out loud, and the room kept a version of it."
+        ]
+      },
     ],
     closing: [
       "Anthos's clearest character arc is not from clown to Officer or from chaos to competence. Both are present nearly from the start. She is affectionate without making affection solemn, responsible without needing to sound official, and comfortable enough with embarrassment to turn it into more material. The group makes her unusually portable: first a quotable voice, then a twin, then several Anthoses, then a solution, a trinity and a rebellion arc. Years later, the same joke still activates when she posts kittens. Under the mythology is the person who tells someone to take the time they need and reminds them they still have a home here; fixes an event time after a sleepy typo; asks to see somebody's work before it exists; shows people where photos go; absorbs a correction into the next announcement; and laughs when the room cannot tell which Anthos is speaking. The bit never cancels the care, and the care never stops her from being ridiculous.",
