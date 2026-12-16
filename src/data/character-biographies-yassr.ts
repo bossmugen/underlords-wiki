@@ -62,15 +62,6 @@ export const yassrNarrativeCharacterBios: Record<string, CharacterNarrative> = {
         ]
       },
       {
-        period: "October 22–November 13, 2024",
-        title: "The active in-game officers room gets a new regular",
-        paragraphs: [
-          "On October 22, Sye asks `YASSR?` while the room is arranging access. Wolf answers `addin her to server nowww!` and welcomes Yassr with the plainest possible explanation of the room: `this for active in game officers! if theres any issues feel free to reach us here`. Yassr answers `Thank youuuuu`; later that day Mugen welcomes him too. The account is directly bridged to Yassr in this exchange, so this is not a username lookalike guess.",
-          "The welcome is more than a role label. Wolf is telling him where to go when something is wrong; Yassr is being brought into the working room, not just handed a public badge. On November 13, Sye cannot be online and asks Wolf and Yassr to run Club Clash. That is the lived part of the role: a few weeks after the welcome, he is one of the people being trusted to keep an actual game event moving.",
-          "This does not date Yassr’s promotion. The room text establishes how he was treated by October 22, 2024, and the November request establishes delegated coverage. The appointment itself can stay undated without making the work any less real."
-        ]
-      },
-      {
         period: "October 23, 2024",
         title: "Saber already has this shift",
         paragraphs: [
