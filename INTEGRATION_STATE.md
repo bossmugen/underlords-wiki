@@ -14177,3 +14177,37 @@ The reader commit `6c9d8b96a145bb42a251aea6ca33a1237939d0f6` passed Build `49386
 - WIKI ledger commit `2bfce3f32428e289d490f5fa051dcc6a4c915ae9` triggered `Build Underlords Wiki` run `49740327015` (job `153227219762`): Astro build succeeded.
 - `Deploy Underlords Wiki Preview` run `49740325254`: preview build and artifact upload succeeded; deploy job `153227428844` was still queued at last check. This is not a production deployment claim.
 - MAIN integration-state/report commits are archive-intake-only; no public source changed and no MAIN production build was triggered.
+
+
+---
+
+# UL integration run — 2026-12-15 23:27 PST
+
+## Branch census
+- 30 miner branch names: 26 `archive-miner/*`, 4 `archive-miner-*`.
+- Names re-enumerated across both styles; no new or missing branch names.
+- The connector's branch search returns names only, not exact tip SHAs. Existing `last_seen_sha` values were preserved rather than guessed; no branch is declared advanced from this census alone.
+
+## Assigned BACKROOM repair
+Directly read on `archive-miner/backroom-deals-2026-08-24`:
+- `checkpoint-pass-61.md`
+- `findings-pass-61.md`
+- `site-candidates-pass-61.md`
+
+Accepted A-level item: Panda's 2021-07-13 WALTZ entry captioned `with my only @Eos`, receipt `864701966230880266`. MAIN already had the frontmatter claim and an established Panda/Eos teasing rail, but its visible person-first narrative omitted the chosen creative counterpart beat. Folded the scene into the existing **EOS IS TOO VANILLA TO PROSECUTE** section in `src/content/people/panda.md`, rather than adding a receipt-shaped paragraph or a new event page.
+
+- MAIN reader commit: `dda9d78456e4d00221f88b8ee0064aae4836ad9e`.
+- MAIN production workflow lookup returned no run yet; production/live verification is pending.
+- WIKI already contains the WALTZ scene in `src/data/character-biographies-panda.ts` and the dossier snapshot; no duplicate WIKI edit.
+- Attachment `864701965925220382` remains uninspected. No claims about who made, captured, or appears in the image.
+- BACKROOM remains unconsumed; null-baseline merge-base reconciliation is incomplete. No miner branch merged.
+
+## Anti-starvation
+Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates directly on `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain; retrieval locality prevents reliable later-target-room recovery. No new delta or public-safe item from this checkpoint-only pass; no raw archive re-mining or cursor movement.
+
+## Surface accounting
+- MAIN: `src/content/people/panda.md` changed; commit above; build/deployment/live marker not yet verified.
+- WIKI: no reader file changed; Panda WALTZ narrative already present.
+- Consumed SHA updates: none.
+- Duplicates: Panda WALTZ claim + existing WIKI prose reconciled; only MAIN visible narrative gap repaired.
+- Held: WALTZ image inspection; BACKROOM null-baseline remainder; War Room 2022–2023 raw ZIP source access.
