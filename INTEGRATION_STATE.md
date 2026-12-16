@@ -14298,3 +14298,18 @@ Re-read the Club-Only 2021–2026 root checkpoint and cumulative site candidates
 
 ## Run 9 census correction
 The full paginated MAIN branch endpoint returned 138 repository branches and all 30 exact miner heads. All 30 matched the persistent last_seen_sha values; no newly discovered or advanced branch. Run 9 also reviewed BACKROOM Pass60 handoffs (site-candidates-pass-60.md, findings-pass-60.md, receipts-pass-60.md) and confirmed the Moments Side Door, Ephxs/Ghoulie entry beat, Reiinnaa two-account bridge, and BobaReii replacement-account chronology already have their complementary reader owners. No reader duplication was warranted.
+
+
+---
+
+## Photo Submissions integration — 2026-12-16 02:04 PST (automation turn 11)
+
+- Census refreshed on MAIN: 30 miner branches (26 slash-style, 4 hyphen-style), 138 total repository branches; all exact tips refreshed, no newly discovered or advanced refs.
+- Assigned Photo Submissions branch: `archive-miner-photo-submissions-2021`, HEAD `d45d441feca0110e9495f49b13df9666982bb45c`; reviewed checkpoint and the early-repeat entry-context and HamitteY candidate handoffs directly on that branch.
+- HamitteY/Wichita's Jan.17 Lobby self-ID → Mar.12 Flowers chronology is already present on MAIN and WIKI; no duplicate prose added.
+- The early-repeat cohort was already represented on MAIN's LEXI/Laila/Miihi pages and WIKI's LEXI/Laila dossiers. WIKI's structured Miihi Cast overlay did not carry the pre-Wall entry beat. Added a dated claim to `src/data/integrator-cast-run860-wall-miihi.ts`: Oct.25 2020 Lobby welcome by MEE6, Gilli's human welcome and IGN/club/age prompt, followed by LOVE/Lonely/Flowers participation in Feb.–Mar.2021. Added an explicit boundary that Miihi's own self-ID is absent and historical game-club status must not be inferred from exporter-time role arrays.
+- WIKI content commit: `d9fb826b4ffe77b5d174c87cc889a768d0be9caa`. Build run `49770999599` and Preview run `49770999799` were in progress at last check. Preview is not production deployment verification.
+- MAIN reader content unchanged; latest production workflow `49762932208` succeeded on `d3eba7fbbc8c08c61eb937a6108a22ef409b1bc0`.
+- Photo family remains open: 28 named files and 34 headings dispositioned, 2 aggregate handoffs open, 3 source/provenance holds, 1 superseded; accepted A/B remainder remains unknown, not certified zero. Outstanding holds include winner→poster bridge, missing reply parents, inaccessible originals, Type-X and Mërcy context, event-channel visibility, and unsupported maker/captor/featured credits.
+- Photo branch's existing consumed SHA already equals current HEAD; no cursor advance was needed. No miner branch merged.
+- Other overdue branches remain: `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/club-only-2021-2026-hourly`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, and `archive-miner/whiskey-longitudinal-hourly`. The Photo branch also remains marked review_overdue because its accepted publication inventory is not closed.
