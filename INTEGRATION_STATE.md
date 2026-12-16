@@ -14313,3 +14313,15 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - Photo family remains open: 28 named files and 34 headings dispositioned, 2 aggregate handoffs open, 3 source/provenance holds, 1 superseded; accepted A/B remainder remains unknown, not certified zero. Outstanding holds include winner→poster bridge, missing reply parents, inaccessible originals, Type-X and Mërcy context, event-channel visibility, and unsupported maker/captor/featured credits.
 - Photo branch's existing consumed SHA already equals current HEAD; no cursor advance was needed. No miner branch merged.
 - Other overdue branches remain: `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/club-only-2021-2026-hourly`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, and `archive-miner/whiskey-longitudinal-hourly`. The Photo branch also remains marked review_overdue because its accepted publication inventory is not closed.
+
+
+---
+
+## UL integration run 500 — 2026-12-16 02:29 PST — BACKROOM candidate parity
+
+- Full MAIN branch census: 138 repository branches; 30 miner branches (26 slash-style, 4 hyphen-style); all 30 exact tips refreshed; 0 newly discovered, 0 advanced, 0 missing tracked refs.
+- Assigned BACKROOM branch `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; checkpoint and Pass58–61 candidate/findings/receipt handoffs checked directly on the miner branch.
+- Pass59 Kahoot program and spelling-code fiasco are already covered by MAIN `src/content/records-events.json` → `events/kahoot`, including the corrected-code/redo sequence and POSTED BY-only media boundary. Nelph/Nelphie’s July result is already in MAIN `src/content/people/nelph.md`. No duplicate edits.
+- Pass58 Akariel/Zyrcant identity bridge conflicts with hard user-confirmed canon and remains excluded. Pass60 Moments Side Door/Ephxs/Reiinnaa/BobaReii and Pass61 Panda/Eos/Candy were already integrated in prior run ledgers; no duplicate edits.
+- Anti-starvation: re-read Club-Only 2021–2026 checkpoint at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier. Checkpoint-only, not full candidate reconciliation.
+- Reader files changed: none. No reader builds/deployments triggered. No consumed SHA advanced. BACKROOM remains open and its accepted A/B remainder is unknown/not certified zero; earlier candidate families still require parity review. War Room 2022–2023 remains source-blocked pending re-upload or equivalent raw transcript.
