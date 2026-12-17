@@ -13400,3 +13400,8 @@ Held: Anjou statue screenshots and Kiro's memorial image remain uninspected; Kir
 - WIKI Preview deploy run **50115238892** built successfully; deploy job remained in progress at the last check. This is preview, not production.
 - No WIKI reader files changed in this pass. No production deployment was triggered.
 - MAIN production run **50088226628** succeeded on live commit `fe957420362fe82a7c99ba5fed1e3f8b7f2f8089`. Current master is metadata-only ahead of that live commit; comparison shows only integration state/report files changed, with no reader paths changed. No production workflow was triggered for the current metadata head.
+
+
+### Anti-starvation — Club-Only 2020 recovery
+
+Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/checkpoint.md` first, then `site-candidates.md` and `open-questions.md` directly on `archive-miner-clubonly-2020-hourly` at HEAD `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`, equal to its consumed SHA. No new branch delta. Danny/Carlene/B-chan chronology and five Priority-A/five Priority-B candidates remain with the separate 2020 publication owner; Feli↔Mugs still needs item-level/pinned-artifact evidence and split `.z02`–`.z07` remain unavailable. No raw archive re-mining, reader edit, or cursor change.
