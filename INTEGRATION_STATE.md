@@ -13313,3 +13313,11 @@
 - The reader commit `f53307ec123123614de998bc56c73f73201f6368` passed Astro build and Pages deploy; its artifact was inspected. The subsequent state/ledger commit `b51caad295e7afde511bc42d9205dd120fb9361a` failed `scripts/audit-site-graph.mjs` because the new ledger entry omitted required `files`.
 - Corrected the Snow Run15 ledger entry to include `files: ["src/data/character-biographies-snow.ts"]`. This is metadata/schema repair; no reader source changed. The failed state commit is superseded by this correction and remains explicitly recorded.
 - **Final state-ledger verification:** corrected commit `5cf514a4a4b58385c99f8d038639bbec467be9e0` passed exact-main Astro build run `50044639810` and Pages run `50044639813` (deploy job `154275650863`). Artifact `17110876527` (`sha256:a6ff9c0f97f04d5b3b4d32161b55aa789bb3be5d60799b939bb89144264af78f`) was extracted; `characters/snow/index.html` contains `all u do in vc is monch`, `ONE(1) FREEZIE`, and `Petty Crimes`. The schema failure on predecessor `b51caad295e7afde511bc42d9205dd120fb9361a` is resolved.
+
+
+## 2026-12-17 03:58 PST — Close Snow JAG pending verification
+
+- Rechecked the outstanding Snow JAG WIKI publication from BACKROOM. Reader commit `cbb9205f7528c679ab6e6118583421c927ab4a0e` passed Astro build run `50042594942`; its preview run was cancelled and was not treated as production evidence.
+- Verified the subsequent exact-main production Pages deployment: run `50044639813`, head commit `5cf514a4a4b58385c99f8d038639bbec467be9e0`; build job `154275391650`, deploy job `154275650863`, report job `154275769043` all succeeded, preview=false.
+- Downloaded Pages artifact `17110876527`, SHA-256 `a6ff9c0f97f04d5b3b4d32161b55aa789bb3be5d60799b939bb89144264af78f`; inspected `characters/snow/index.html`. It contains the JAG chargebook material (including “Be a decent human being”) as well as the already-verified VC snack beat. This closes the pending-verification item; no reader source was changed in this repair.
+- MAIN Snow biography already contains the JAG scene, so publication remains WIKI-only by design. No Photo Submissions candidate was marked integrated by this unrelated verification.
