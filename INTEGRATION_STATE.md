@@ -13253,3 +13253,12 @@
 - **No new reader paths changed.** No new findings integrated; four candidate families deduplicated against existing readers. This is not a zero-backlog finding: accepted A/B remainder remains `unknown_not_certified_not_zero`.
 - **Held:** winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; unsupported MADE BY/CAPTURED BY/FEATURING credits. Source-dependent candidates remain individually blocked; private material remains withheld.
 - **Consumption:** no SHA advanced. The photo branch remains open; quarry exhaustion is not integration completion.
+
+
+## 2026-12-17 01:31 PST — Assigned August Reunion + Main HQ parity review
+
+- Source review is recorded in MAIN `archive-intake/integration-reports/2026-12-17T0131PST-automation-turn-11-assigned-august-main-hq.md`.
+- August base candidates Old Man Snow, MariaMoon<3, Key/Woohyuk, Wall throwback shames, Ren breaststroke and Tae search-crash were checked against current WIKI Cast/dossier owners and are already represented or bounded by existing identity/source rules. Central 25/27 vs branch-note 26/27 discrepancy remains; accepted A/B remainder unknown/not certified/not zero.
+- Main HQ checkpoint declares quarry exhausted at current accessible boundary. Base 15/16 headings remain reader-covered except Gabu Health Mafia (exact IDs/full speaker chain/raw HQ transcript unavailable) and Mugen/Sye `AMAZONG SWEET PLUTONIAN` (exact carrier receipt unavailable). Original-media-only candidates remain individually source-blocked.
+- No WIKI reader file changed; no new build/deploy claim. Current main tip before this ledger-only update: `abec52f7440eddf6d504c491cb72927837bd493d`. Build `50015747492` and Preview `50015747507` succeeded on that tip; these are preview workflows, not production Pages confirmation.
+- No miner consumed SHA advanced. The assigned family remains open; this ledger entry records a no-reader-change review, not completion.
