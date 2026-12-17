@@ -13385,3 +13385,10 @@ The null-baseline review was extended through Passes 27–42. Actual reader-file
 Held: uninspected image binaries; Pride original lost-body/Amber Alert artifact; War Room 2022–2023 raw transcript; Rich/Ricochet identity bridge; Ana/Anayss identity; exact Hamcito mock-game mechanic; Mugen's unresolved Litrally-started-it antecedent. These are not public text blockers for other candidates; the checked text-safe candidates were already integrated.
 
 No WIKI reader paths changed. BACKROOM remains open; last_consumed_sha remains null; no family-exhaustion claim and no consumed-SHA advance. The exact accepted A/B remainder remains unknown/not certified zero.
+
+
+### BACKROOM continuation — Passes 43–46
+
+Passes 43–46 were checked against actual MAIN and WIKI reader files, including the required people/incident ledger overlays. Suzi's voice-expectation scene is already in MAIN Suzimasu and WIKI Suzimasu; Torr's `table kun` is already in MAIN Torr and WIKI Torr; Kiro's mock memorial/identity-denial material is already in MAIN and WIKI Kiro; SaraBunny, Syv, and Valantina chronology is already in their MAIN/WIKI Cast pages; the POPSTAR Deadline Scramble has a WIKI incident owner; Nhou's New Year caption, Lexi's repeat submissions, and FUSKAmeme's thin profile are already represented. No duplicate reader copy added.
+
+Held: Anjou statue screenshots and Kiro's memorial image remain uninspected; Kiro account bridge remains unresolved; Valantina's Council status is only valid at the 2021-08-22 self-identification boundary; POPSTAR deadline cause remains unresolved. No reader paths changed. BACKROOM remains open with last_consumed_sha null; null-baseline reconciliation is incomplete and no family-exhaustion claim is made.
