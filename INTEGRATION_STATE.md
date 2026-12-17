@@ -13222,3 +13222,14 @@
     "notes": "The checked text-safe entry/participation chronologies already have canonical reader owners. No new prose or miner consumption advance. Aggregate accepted A/B scope is not certified exhausted. Missing-parent, winner/poster, inaccessible-media, Type-X, Mërcy, visibility and unsupported media-credit dependencies remain held."
   }
 ]
+
+
+## 2026-12-16 — Photo Submissions: Grimlee Cast index
+
+- **Source branch:** `archive-miner-photo-submissions-2021` at recorded HEAD `d45d441feca0110e9495f49b13df9666982bb45c`; intake `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/` (`checkpoint.md`, `site-candidates.md`, `site-candidates-hourly.md`).
+- **Finding:** Grimlee / `father.grim` posted four 2021 Photoshoot entries: WALTZ (`864030989507624960`), DUSK TIL DAWN (`872752786582937600`), POPSTAR (`878410496716443678`), and WINTER (`917748209730875403`). All four captions are blank. POSTED BY only; no creator, capturer, depicted-subject, placement, or personality inference.
+- **MAIN:** already represented at `src/content/people/grimlee.md`; no duplicate MAIN prose.
+- **WIKI:** added structured Cast entry in `src/data/wiki.ts` (`id: grimlee`, `billing: legacy`). Existing `src/data/dossier-snapshots/grimlee.md` retained as the structured dossier; no duplicate episode created.
+- **Deduplication:** same four-round participation family already synthesized on MAIN, expressed as searchable WIKI Cast metadata rather than mirrored prose.
+- **Verification:** pending GitHub Actions build, Pages deployment, and built-output check for this exact main commit.
+- **Photo family:** not exhausted. Aggregate accepted A/B remainder remains uncertified; missing-parent, winner/poster, inaccessible-media, Type-X, Mërcy, event-visibility, and unsupported media-credit dependencies remain held.
