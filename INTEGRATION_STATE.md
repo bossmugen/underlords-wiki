@@ -12983,27 +12983,32 @@
     "id": "photo-scary-opening-syveon-ghost-2021",
     "finding": "SCARY Photoshoot caption scene: Syveon supplied an ominous title-card caption; Ghost submitted two worried-shrug emotes",
     "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
-    "status": "pending_verification",
-    "integratedDate": "2026-12-13",
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-16",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/episodes/scary-opening-syveon-ghost-2021"
     ],
     "files": [
-      "src/data/integrator-episodes.ts"
+      "src/content/records-events.json"
     ],
-    "wikiReaderStatus": "existing_episode_no_reader_change",
+    "wikiReaderStatus": "existing_episode_verified_no_reader_change",
     "wikiExistingEpisode": "scary-opening-syveon-ghost-2021",
     "mainReaderPath": "src/content/records-events.json",
     "mainReaderCommit": "82ac00ae3c71126cb015150b5586120bf51ba0f8",
-    "mainBuildStatus": "pending",
-    "mainProductionStatus": "pending",
+    "mainBuildStatus": "success",
+    "mainProductionStatus": "success_exact_commit",
+    "mainWorkflowRun": 49216670061,
+    "mainWorkflowJob": 151408589964,
+    "mainWorkflowConclusion": "success",
+    "mainLiveCommitConfirmed": true,
+    "wikiExistingEpisodeBlob": "fa3ce268000789d919e5b537b58de4da9bed8e2e",
     "receipts": [
       "900068070364684408",
       "900109479109095494",
       "900159114997530644"
     ],
-    "notes": "MAIN-only reader publication because WIKI already has the structured Episode. Both attached images remain uninspected; no visual depiction or maker/capture credit is assigned. Verify MAIN production build and live route before marking integrated_verified."
+    "notes": "Verification debt closed on 2026-12-16. MAIN workflow 49216670061 / job 151408589964 checked out exact reader commit 82ac00ae3c71126cb015150b5586120bf51ba0f8; all steps, including verify/build/deploy/live-commit confirmation, succeeded. Current MAIN records-events.json still contains events/scary-opening-syveon-ghost-2021. WIKI main still contains the structured episode in src/data/integrator-episodes.ts (blob fa3ce268000789d919e5b537b58de4da9bed8e2e), so no duplicate WIKI reader change. Both attachments remain visually uninspected; no visual depiction or maker/capture credit is assigned."
   },
   {
     "id": "ul-integrator-automation-turn-11-photo-submissions-2026-12-14T2204PST",
