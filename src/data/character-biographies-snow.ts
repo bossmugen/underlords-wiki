@@ -99,7 +99,6 @@ export const snowNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "The 2026 material also shows how completely the serious and unserious versions have merged. A security professional can warn everybody not to click suspicious links, make a security-clearance joke about a Discord room, complain about escaping `the demented`, and then deliver a competent mini-history of the server's bot stack. There is no grand switch between Professional Snow and Social Snow. The humor sits inside the same vocabulary as the expertise."
         ]
       }
-    ],
       {
         period: "Petty Crimes",
         title: "He keeps his best material in VC, where the Wall cannot get it",
@@ -107,6 +106,7 @@ export const snowNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "ShiyaX once suggested Snow should type his jokes so the Wall could catch them too. Snow explained the editorial policy himself: `That is why i leave my best material in vc 😛`. Anthos supplied the review — `all u do in vc is monch` — and Zoshaa immediately prosecuted the double standard: she could eat **ONE(1) FREEZIE** and somehow get grief for it. Snow had apparently chosen voice chat as his premium comedy venue, only to discover that the audience was still taking notes. The microphone did not save him from the snack police."
         ]
       },
+    ],
     closing: [
       "Snow's current Pit Boss / Minister, Judgemen, and Game Officer labels make more sense after the chronology than before it. His standing in UL grew out of the work people could actually see: fixing access, explaining systems, writing conduct boundaries, and making himself available when something needed attention. He can draft fake military law and then admit he forgot the bot command; the room answers that seriousness by deciding he is probably Methuselah.",
       "His relationships show up in what people actually do with him. Mugen routes technical trouble toward Snow and thanks him when a fix lands. He is a trusted technical hand, not a formal second-in-command. Gabu receives maintenance work when Snow no longer remembers the Saber fix, a useful example of sideways technical trust rather than succession fanon. Sye repeatedly disputes the claim that Snow sounds or is that old, which becomes funnier as Snow performs the old-man material harder. Ren joins the age case by suggesting Snow's insults would date way back. A wider crowd supplies reactions and jokes. Nobody is keeping a friendship leaderboard. The room knows Snow's voice well enough to tease him precisely, and he is comfortable enough to answer in kind.",
