@@ -43,6 +43,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Yoza", "Mugen", "Akariel"]
   },
   {
+    id: "nhou-waltz-nhouwu-and-duck-2021",
+    title: "Nhou Submitted Nhouwu + Duck and Left Everyone to Figure It Out.",
+    season: "2021",
+    date: "July 15, 2021",
+    kind: "Photo Submissions / WALTZ / partner caption",
+    logline: "WALTZ told entrants to grab a partner and post their best shot. Nhou's entire caption was `Nhouwu + duck` (865393424504717323). Seven Raja-dino hearts followed. The caption gives one side a cute little Nhou-styled name and leaves the other as the unexplained noun `duck`. That is the whole surviving joke: Nhou names the pairing as if everybody already knows what duck means, then offers no translation. The attached image has not been visually inspected, so duck stays unidentified; no person, animal, object, or relationship type is assigned.",
+    cast: ["Nhou"]
+  },
+  {
     id: "sewer-ten-photoshoot-morning-2021",
     title: "The Server 10 Poster Meeting Became Sewer Ten Before Breakfast.",
     season: "2021",
