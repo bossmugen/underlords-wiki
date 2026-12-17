@@ -371,3 +371,12 @@ In January 2022 Snow shared his Snowfyre business/officer card, then immediately
 
 Anayss names Snow alongside Nhou in the same **“stripper’s knowledge UL has”** joke, then asks Mugen whether she is proud. It is one of those Wall sentences where the two tags are already the punchline.
 
+## JAG: the chargebook was not a metaphor for an actual military
+
+Snow opened the August 2020 JAG proceedings by insisting UL was not a military organization and that the exercise was not about micromanagement. He then proceeded to write a chargebook with the confidence of a man who had absolutely found his courtroom voice. The charges included mutiny for disturbing Mugen's peaceful tea time, aiding the enemy and spying, and treating Discord, World Chat, and Club Chat as public records. Officer impersonation also made the list.
+
+The best ruling came with Charge 14, **Child endangerment**. Snow abandoned it almost immediately on the grounds that Dragon Raja already gave the children guns. By the following morning, Charge 24 had reached the moral high ground: **Be a decent human being**. Snow closed with **thank you and have a nice day**, as though this had been a perfectly ordinary administrative notice.
+
+The joke works because Snow keeps the paperwork straight while the alleged legal system gets progressively less serious. It is the same man who can make a rule sound official and then undermine the entire proceeding with one dry sentence.
+
+**Source:** JAG, August 7–8, 2020 — Snow messages 741429418500685874, 741444022408708219, 741453146529857618, 741476655830401114, and 741653180705669126. The chargebook is parody, not a record of formal military or governance powers.
