@@ -13487,3 +13487,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Club-Only 2021–2026 checkpoint/candidate handoff rechecked; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval locality. No raw archive re-mining.
 - No new reader gap, no new findings, no duplicate prose, no reader paths changed, no builds/deployments triggered, and no consumed SHA advanced. August and Main HQ remain open; do not claim exhaustion.
 - Detailed run report: MAIN `archive-intake/integration-reports/2026-12-17T1532PST-august-main-hq-continuation.md`.
+
+
+## 2026-12-17 15:34 PST — BACKROOM Pass61 parity + Daycare anti-starvation
+
+- MAIN branch census refreshed from REST: 138 total branches; 30 miner branches (26 slash-style, 4 hyphen-style); all 30 exact tips match stored `last_seen_sha`; 0 new/advanced/missing. The existing MAIN census object remains the 14:27 exact-tip record; its 2.68 MB state file was not rewritten through the contents API. Detailed exact review is in MAIN report `archive-intake/integration-reports/2026-12-17T1534PST-backroom-pass61-daycare-anti-starvation.md`.
+- BACKROOM Pass61 reviewed directly on its miner branch: Panda/Eos WALTZ receipt `864701966230880266` and Candy Lobby/WINTER receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`. Both already have reader owners in MAIN and WIKI; no duplicate prose or Episode. Exact media remains uninspected; War Room 2022–2023 source bytes unavailable. BACKROOM remains open, null-baseline incomplete, 57/60 file-level handoffs dispositioned, accepted A/B remainder unknown/not certified zero.
+- Anti-starvation: Daycare branch final checkpoint and 2026-09-22 10:02 handoffs reviewed directly. The miner declares its quarry exhausted at the current archive boundary. Gilli older-account identity bridge and paid voice-effect-tool Petty Crimes candidate are Daycare-owned; no cross-family publication taken. Daycare null-baseline remains unconsumed.
+- WIKI reader paths changed: none. No reader build or Pages deployment triggered. No exact-current-head live verification claimed. Consumed miner SHAs advanced: none.
+- Main report commit: `85292eddfdf56b00a60fd15bbce15ebffa952011`.
