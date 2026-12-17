@@ -14574,3 +14574,15 @@ The full paginated MAIN branch endpoint returned 138 repository branches and all
 - WIKI reader paths changed: none. Current main before this ledger append: f1ac3f85806d2311f12f4bb2c1b82c35a60883d0. Build 49959821626 and preview Pages 49959821849 succeeded on f1ac3f85806d2311f12f4bb2c1b82c35a60883d0. No production Pages/live verification for the current main commit was returned; do not claim production deployment.
 - MAIN reader paths changed: none. Latest recorded production build/deploy success 49908815850 on reader commit 0005deb399258ed5def391f809eb34f063b7474e; failed run 49860281808 was superseded by successful runs 49898635995 and 49908815850. No new reader build triggered by this pass.
 - No new findings integrated, no duplicates copied, no miner consumed SHA advanced. This is an explicit no-reader-change disposition because the classified text-safe candidates already have reader owners and remaining Photo work requires new source access; family is not exhausted.
+
+---
+
+## UL integrator follow-up — 2026-12-16 19:30 PST — BACKROOM / Yoza dossier
+
+- Source reviewed directly on `archive-miner/backroom-deals-2026-08-24` at recorded HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`: `checkpoint.md`, `site-candidates-pass-26.md`, `findings-pass-26.md`, and `receipts-pass-26.md`.
+- Next text-safe candidate after Nhou is Yoza/Qin-Mu + Akariel: WALTZ caption `Yoza and @Akariel™`, message `862475248473210940`; adjacent post `862475078327336980`; original image `1625699805030-0b3c6bdfd6523ab0.png`; fourteen blush reactions, including Akariel. Caption records this entry's pairing only; no romance/kinship inference or image-maker/capturer/featured-person credit.
+- MAIN already has the person-first story at `src/content/people/yoza.md`; no duplicate MAIN prose.
+- WIKI already has `yoza-lobby-to-stalker-2021` and the companion `akane-qinmu-waltz-partners-2021` Episode; no duplicate Episode added. Added the missing Cast dossier `src/data/dossier-snapshots/yoza.md`.
+- WIKI reader commit: `4b96244c8519668d57d302402eaeecc625e7a2bc`. File reread from `main` and content verified. Initial push-workflow/status poll returned no workflow runs and no status checks; build/deploy remains **pending verification**, not claimed successful. 
+- This is one accepted candidate integrated into the WIKI Cast surface only because MAIN already covers the character story and WIKI already owns the structured Episode. No media gallery addition: original image has not been visually inspected.
+- BACKROOM branch consumption remains `null`; this pass reviewed the Pass 26 handoff but did not complete null-baseline reconciliation of the branch's accumulated intake. Do not mark the branch consumed. Existing Nhou entry remains covered on both surfaces and was not duplicated.
