@@ -13376,3 +13376,12 @@
 - No safe new BACKROOM text candidate was identified in the reviewed slice. Mugen UL Rule #92 remains Officers Only/source-sensitive; War Room 2022–2023 ZIP bytes are unavailable; media originals remain uninspected. Do not publish, describe, or assign media attribution from those blocked items.
 - BACKROOM remains open and `last_consumed_sha=null`; null-baseline reconciliation is incomplete and accepted A/B remainder is unknown/not certified zero. No consumed-SHA advance.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. This is a parity/verification record, not a reader publication.
+
+
+### BACKROOM continuation — Passes 27–42
+
+The null-baseline review was extended through Passes 27–42. Actual reader-file comparisons confirmed that the text-safe candidates in this slice are already represented: Bee Movie in Anthos's MAIN biography and WIKI episode; Hishiro's student/video practice in MAIN and WIKI Cast; Key's Wall self-audit in MAIN and WIKI Cast; Panda's shame-ranking denominator in MAIN and WIKI Cast; Rummy's normalized-English joke, DarkAsrai combat-memory spar and screenshot-flight response in MAIN/WIKI dossiers; Tae's negotiated context footnote in WIKI Episode; and the Ghoulie/Aeshleen/Snow/Panda/Crystalia/Noether-Hami/Feli/Ren-Tae scenes in their existing person/episode owners. No duplicate copy added.
+
+Held: uninspected image binaries; Pride original lost-body/Amber Alert artifact; War Room 2022–2023 raw transcript; Rich/Ricochet identity bridge; Ana/Anayss identity; exact Hamcito mock-game mechanic; Mugen's unresolved Litrally-started-it antecedent. These are not public text blockers for other candidates; the checked text-safe candidates were already integrated.
+
+No WIKI reader paths changed. BACKROOM remains open; last_consumed_sha remains null; no family-exhaustion claim and no consumed-SHA advance. The exact accepted A/B remainder remains unknown/not certified zero.
