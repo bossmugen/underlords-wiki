@@ -13312,4 +13312,4 @@
 
 - The reader commit `f53307ec123123614de998bc56c73f73201f6368` passed Astro build and Pages deploy; its artifact was inspected. The subsequent state/ledger commit `b51caad295e7afde511bc42d9205dd120fb9361a` failed `scripts/audit-site-graph.mjs` because the new ledger entry omitted required `files`.
 - Corrected the Snow Run15 ledger entry to include `files: ["src/data/character-biographies-snow.ts"]`. This is metadata/schema repair; no reader source changed. The failed state commit is superseded by this correction and remains explicitly recorded.
-- Re-run exact-main build and Pages deployment before declaring the state ledger verified.
+- **Final state-ledger verification:** corrected commit `5cf514a4a4b58385c99f8d038639bbec467be9e0` passed exact-main Astro build run `50044639810` and Pages run `50044639813` (deploy job `154275650863`). Artifact `17110876527` (`sha256:a6ff9c0f97f04d5b3b4d32161b55aa789bb3be5d60799b939bb89144264af78f`) was extracted; `characters/snow/index.html` contains `all u do in vc is monch`, `ONE(1) FREEZIE`, and `Petty Crimes`. The schema failure on predecessor `b51caad295e7afde511bc42d9205dd120fb9361a` is resolved.
