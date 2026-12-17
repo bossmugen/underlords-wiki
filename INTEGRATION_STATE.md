@@ -13298,3 +13298,11 @@
 - Exact reader commit `cbb9205f7528c679ab6e6118583421c927ab4a0e` Astro build run **50042594942** completed successfully; build job **154268380912**, including `Build Astro wiki`, conclusion `success`.
 - Preview workflow **50042595175** was cancelled during npm install when the subsequent state-ledger commit triggered a newer preview workflow. This is not a production deployment.
 - Exact-main production Pages deployment and live deployed commit are not verified. Keep publication inventory status `pending_verification` until a production deploy/live check is available.
+
+
+## 2026-12-17 03:37 PST — August Reunion: Snow's VC snack court (WIKI-only repair)
+
+- **Source:** `archive-miner/aug-2026-living-ensemble-hourly` at recorded HEAD `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; candidate `hourly-2026-08-26-run15-site-candidates.md`; receipts `hourly-2026-08-26-run15-receipts.md`; IDs `773643330105245717`, `773643428893556746`, `773643501048168448`, `773644023415046194`, `773644073465544704`.
+- **Repair:** added Snow's VC / `MONCH` / one-freezie scene to the visible Cast narrative in `src/data/character-biographies-snow.ts`, under `Petty Crimes`. MAIN `src/content/people/snow.md` already carries this scene, so MAIN was intentionally unchanged. The prose keeps Snow's own line, Anthos's verdict, and Zoshaa's complaint together as one character beat.
+- **Verification:** reader commit `f53307ec123123614de998bc56c73f73201f6368`; Astro build run `50044117066` SUCCESS; Pages run `50044117008` SUCCESS, deploy job `154273931709`; artifact `17110099844`, digest `sha256:5049168ba42261ee3ef492c05e4ab9231655ca6fb6f7e96dc696ada051534f57`. Extracted artifact and checked `characters/snow/index.html` for `all u do in vc is monch`, `ONE(1) FREEZIE`, and `Petty Crimes`. Public URL: https://bossmugen.github.io/underlords-wiki/.
+- **Family status:** August Reunion remains open, not exhausted. Its central 25/27 vs branch-note 26/27 handoff discrepancy remains unresolved; accepted A/B remainder remains unknown/not certified/not zero. Media/identity holds remain. No miner SHA advanced.

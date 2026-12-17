@@ -14001,5 +14001,53 @@
     "consumed_sha_advanced": false,
     "family_remains_open": true,
     "notes": "No new reader text was written because each candidate is already in its canonical owner on MAIN and WIKI. Do not close Photo Submissions: two aggregate handoffs remain open; three source/provenance holds and one superseded heading remain; accepted A/B remainder unknown_not_certified_not_zero. No media credits inferred. Club-Only 2021–2026 checkpoint was also re-read for anti-starvation; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier."
+  },
+  {
+    "id": "august-run15-snow-vc-monch-wiki-cast-2026-12-17",
+    "family": "AUGUST_REUNION",
+    "source_branch": "archive-miner/aug-2026-living-ensemble-hourly",
+    "source_head": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "source_candidate_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run15-site-candidates.md",
+    "source_receipt_file": "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run15-receipts.md",
+    "source_receipt_ids": [
+      "773643330105245717",
+      "773643428893556746",
+      "773643501048168448",
+      "773644023415046194",
+      "773644073465544704"
+    ],
+    "finding": "Snow's choice to keep his best material in VC, Anthos's MONCH assessment, and Zoshaa's one-freezie prosecution now appear in the visible WIKI Cast narrative. MAIN already carried the scene; this is a WIKI-only reader-completeness repair.",
+    "status": "integrated_verified",
+    "publicationState": "integrated_verified",
+    "clearance": "PUBLIC",
+    "main_reader_paths": [
+      "src/content/people/snow.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "reader_paths_changed": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "reviewed_at": "2026-12-17T03:37:00-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "wiki_reader_commit": "f53307ec123123614de998bc56c73f73201f6368",
+    "wiki_build_run": 50044117066,
+    "wiki_build_status": "success",
+    "wiki_pages_run": 50044117008,
+    "wiki_pages_status": "success",
+    "wiki_pages_deploy_job": 154273931709,
+    "wiki_pages_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_artifact_id": 17110099844,
+    "wiki_artifact_digest": "sha256:5049168ba42261ee3ef492c05e4ab9231655ca6fb6f7e96dc696ada051534f57",
+    "wiki_built_output_path": "characters/snow/index.html",
+    "wiki_built_output_verified": true,
+    "wiki_built_output_contains": [
+      "all u do in vc is monch",
+      "ONE(1) FREEZIE",
+      "Petty Crimes"
+    ],
+    "notes": "MAIN Snow page already contains the same source family and was not duplicated. WIKI expresses it as a compact person-level Petty Crimes section, not copied MAIN prose. Exact Pages artifact extracted; characters/snow/index.html checked for the new VC/snack-court text. This does not close August Reunion or advance miner consumption."
   }
 ]
