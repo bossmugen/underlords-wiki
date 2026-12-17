@@ -13355,3 +13355,13 @@
 - MAIN reader paths unchanged; no Cloudflare reader deployment triggered. WIKI reader paths have no net change after removal. No production Pages deployment/live commit is claimed.
 - BACKROOM remains open: 57/60 file-level handoffs dispositioned; five image originals and `6 war room.zip` source bytes remain unavailable; accepted A/B remainder unknown/not certified/not zero; null-baseline reconciliation incomplete. `last_consumed_sha` remains null.
 - Anti-starvation: Club-Only 2021–2026 checkpoint and site candidates re-read directly at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and retrieval-locality barrier remain with the separate owner. No raw archive re-mining or cursor change.
+
+
+## 2026-12-17 08:28 PST — BACKROOM Pass 23–26 parity
+
+- Full name census: 30 miner refs (26 slash-style, 4 hyphen-style), no new/missing names. Exact tip SHAs were not refreshed by the name-search response; preserve existing `last_seen_sha` values.
+- Reviewed BACKROOM Pass23–26 directly on its miner branch. Korea/Milk–Woohyuk, Shiya/DarkAsrai/Aizzy, Tofu/Syv/Ghost, Nhou, and Yoza/Akariel text is already present in WIKI Cast/dossier owners and MAIN bios. No reader paths changed.
+- MAIN current master `2f6222aefd0e50a5f9e979cb35ee4047ccda1501`; WIKI current main `d6920396fb977c070344d6cf8e89669c8759d6c9`. WIKI Build run 50088285165 and Preview deploy run 50088285286 succeeded; preview only, no new production deployment claimed. MAIN had no push workflow for current commit.
+- Mugen UL Rule #92 remains withheld/source-sensitive in the existing inventory; no publication. War Room 2022–2023 raw ZIP backing remains unavailable. Pass61 image originals remain uninspected.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining.
+- BACKROOM remains `last_consumed_sha=null`, `review_overdue`, null-baseline incomplete; accepted A/B remainder unknown/not certified zero.
