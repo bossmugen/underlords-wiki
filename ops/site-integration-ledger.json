@@ -14094,6 +14094,7 @@
       "src/data/dossier-snapshots/ren.md",
       "src/data/dossier-snapshots/anthos.md"
     ],
+    "files": [],
     "reader_paths_changed": [],
     "reviewed_at": "2026-12-17T13:30:00-08:00",
     "consumed_sha_advanced": false,
