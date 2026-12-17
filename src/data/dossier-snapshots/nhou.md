@@ -149,3 +149,8 @@ Nhou posted the bleak, almost-empty icy landscape for Lonely. Then his own accou
 ## Petty Crimes
 
 Anayss’s July 27, 2021 Wall post groups Nhou and Snow under **“the stripper’s knowledge UL has”** and asks Mugen whether she is proud. A very specific reputation to receive in public, with no accreditation body in sight.
+
+
+## WALTZ: the partner was simply duck
+
+The July 15 entry is peak Nhou compression. WALTZ asked everyone to grab a partner; he submitted **`Nhouwu + duck`** and collected seven Raja-dino hearts. The first half gets the cute spelling treatment. The second half is apparently expected to explain itself. It does not. The image has not been inspected, so **duck stays duck**: no identity, species, object, or relationship invented to rescue the caption.
