@@ -13365,3 +13365,14 @@
 - Mugen UL Rule #92 remains withheld/source-sensitive in the existing inventory; no publication. War Room 2022–2023 raw ZIP backing remains unavailable. Pass61 image originals remain uninspected.
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining.
 - BACKROOM remains `last_consumed_sha=null`, `review_overdue`, null-baseline incomplete; accepted A/B remainder unknown/not certified zero.
+
+
+## 2026-12-17 09:26 PST — BACKROOM reader-parity and branch census
+
+- MAIN miner census: 30 matching refs (26 `archive-miner/*`, 4 `archive-miner-*`); both branch-list pages exhausted; all 30 exact tips refreshed. No newly discovered, missing, or advanced refs.
+- Reviewed BACKROOM branch `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: root checkpoint, cumulative site candidates, and Pass 61 handoffs. Cross-surface checks found the reviewed text already represented: Sewer Ten in MAIN Mugen + WIKI Episode; bot-servant/deadline operations in MAIN Gilli/Gabu + WIKI Episode; Spank Mugs Booty/Defend Boss in MAIN Snow + WIKI Episode. No duplicate reader copy.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and site-candidates re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality barrier. This family remains delegated; no raw archive re-mining.
+- WIKI current `main`: `96f93b44c8d59bfe68a48df2215dc7d52b4d03cf`. Build run 50102032632 and Preview deploy run 50102032668 succeeded for this metadata head; preview only, not a production deployment. MAIN current `master`: `9ccb19c7813de09bc567d3e7e5e5b4d7daa685ba`; no push workflow returned for that exact head.
+- No safe new BACKROOM text candidate was identified in the reviewed slice. Mugen UL Rule #92 remains Officers Only/source-sensitive; War Room 2022–2023 ZIP bytes are unavailable; media originals remain uninspected. Do not publish, describe, or assign media attribution from those blocked items.
+- BACKROOM remains open and `last_consumed_sha=null`; null-baseline reconciliation is incomplete and accepted A/B remainder is unknown/not certified zero. No consumed-SHA advance.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. This is a parity/verification record, not a reader publication.
