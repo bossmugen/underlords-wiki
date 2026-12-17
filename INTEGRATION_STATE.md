@@ -13292,3 +13292,9 @@
 - **WIKI commit:** `cbb9205f7528c679ab6e6118583421c927ab4a0e`. GitHub Actions push-run lookup immediately after commit returned no runs yet; build/deployment and production commit remain **pending verification**. Candidate is not marked integrated until successful exact-main build/deploy verification.
 - **BACKROOM backlog:** not exhausted. Other candidates remain open; no branch consumption SHA advanced. Pass 52's Cen/Gabu onboarding correction was checked against readers: MAIN Gabu and WIKI Gabu already contain the corrected Gabu-not-Dean account, so no duplicate was added. Snow JAG was the next missing cross-surface detail (missing only from WIKI).
 - **Branch census snapshot:** 30 miner refs (26 slash-style, 4 hyphen-style), 138 repository branches; latest persisted exact-head census at 03:04 PST found no new refs, no advanced heads, and no missing tracked entries. Current pass did not refresh every exact head beyond that persisted snapshot.
+
+### Verification update — Snow JAG
+
+- Exact reader commit `cbb9205f7528c679ab6e6118583421c927ab4a0e` Astro build run **50042594942** completed successfully; build job **154268380912**, including `Build Astro wiki`, conclusion `success`.
+- Preview workflow **50042595175** was cancelled during npm install when the subsequent state-ledger commit triggered a newer preview workflow. This is not a production deployment.
+- Exact-main production Pages deployment and live deployed commit are not verified. Keep publication inventory status `pending_verification` until a production deploy/live check is available.
