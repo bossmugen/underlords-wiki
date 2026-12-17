@@ -13477,3 +13477,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Anti-starvation: re-read Club-Only 2021–2026 checkpoint, cumulative site candidates, and rabbit holes directly on `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. Bounded continuation only; no raw archive re-mining or consumed-SHA advance.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build/deploy triggered; no production/live commit verification claimed. New findings integrated: 0; new duplicate combinations: 0; miner consumed SHAs advanced: none.
 - BACKROOM remains open with `last_consumed_sha=null`, null-baseline review incomplete, and accepted A/B remainder unknown/not certified zero. No safe new text candidate was found in the reviewed Pass61 slice; publication debt is not declared repaired. MAIN report: `archive-intake/integration-reports/2026-12-17T1225PST-backroom-parity-and-club-only-continuation.md`.
+
+
+## 2026-12-17 15:32 PST — August Reunion + Main HQ continuation
+
+- Rechecked Run 28 August handoffs and Main HQ checkpoint/site-candidates directly on their miner branches. Main branch census remains 30 refs (26 slash-style, 4 hyphen-style); the 14:27 exact-tip census records all 30 refreshed with no missing or advanced refs.
+- August Momo/Anansa/Fire Legacy is already represented in MAIN Momo and WIKI Momo; six root candidate headings have reader owners or explicit holds. Central 25/27 vs Run28 26/27 discrepancy remains unresolved; aggregate A/B remainder unknown/not certified zero.
+- Main HQ has 15/16 candidate families reader-owned. Anayss coffee/cogfee + Gabu hydration, Rummy BLING exam, Oyasumi screenshot exchange, Nelph reunion return, Yelik welcome/continuity, and Snow VC/Wall material are already in current MAIN person pages. Gabu Health Mafia remains blocked by missing exact IDs/full speaker chain and inaccessible raw HQ transcript; Plutonian carrier receipt remains unavailable.
+- Club-Only 2021–2026 checkpoint/candidate handoff rechecked; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval locality. No raw archive re-mining.
+- No new reader gap, no new findings, no duplicate prose, no reader paths changed, no builds/deployments triggered, and no consumed SHA advanced. August and Main HQ remain open; do not claim exhaustion.
+- Detailed run report: MAIN `archive-intake/integration-reports/2026-12-17T1532PST-august-main-hq-continuation.md`.
