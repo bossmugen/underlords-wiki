@@ -13405,3 +13405,12 @@ Held: Anjou statue screenshots and Kiro's memorial image remain uninspected; Kir
 ### Anti-starvation — Club-Only 2020 recovery
 
 Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/checkpoint.md` first, then `site-candidates.md` and `open-questions.md` directly on `archive-miner-clubonly-2020-hourly` at HEAD `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`, equal to its consumed SHA. No new branch delta. Danny/Carlene/B-chan chronology and five Priority-A/five Priority-B candidates remain with the separate 2020 publication owner; Feli↔Mugs still needs item-level/pinned-artifact evidence and split `.z02`–`.z07` remain unavailable. No raw archive re-mining, reader edit, or cursor change.
+
+
+## 2026-12-17 09:33 PST — August Reunion + Main HQ parity review
+
+- MAIN branch census refreshed: 30 miner refs (26 slash-style, 4 hyphen-style), 0 new, 0 advanced, 0 missing; exact heads persisted in MAIN integration state.
+- August Reunion Run28 Momo/Anansa/Fire Legacy and selected base candidates already have canonical MAIN/WIKI owners. No duplicate Cast or Episode prose added. Central 25/27 vs branch-note 26/27 discrepancy remains; accepted A/B remainder is not certified zero.
+- Main HQ sampled text candidates (Snow pokeofficer/Facebook meme, Ren police dossiers, Noether returns/hamcito, Officer Country) already have canonical reader owners. Gabu Health Mafia remains blocked by missing exact message IDs/full speaker chain and unavailable raw HQ transcript; Mugen/Sye Plutonian exact carrier ID remains unavailable.
+- Anti-starvation Club-Only 2021–2026 checkpoint/site-candidates/rabbit-holes reread. Eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier; no raw archive re-mining or consumed-SHA movement.
+- No WIKI reader files changed. Build `50115239083` succeeded for the previously observed main head; preview `50115238892` was still in progress at last check. No production Pages deployment triggered or claimed. No candidate falsely marked integrated; both assigned publication families remain open.
