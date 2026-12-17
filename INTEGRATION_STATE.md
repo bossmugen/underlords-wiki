@@ -12983,17 +12983,16 @@
     "id": "photo-scary-opening-syveon-ghost-2021",
     "finding": "SCARY Photoshoot caption scene: Syveon supplied an ominous title-card caption; Ghost submitted two worried-shrug emotes",
     "source": "archive-miner-photo-submissions-2021 · archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
-    "status": "integrated_verified",
+    "status": "main_integrated_verified_wiki_build_blocked",
     "integratedDate": "2026-12-16",
     "clearance": "PUBLIC",
     "publicRoutes": [
       "/episodes/scary-opening-syveon-ghost-2021"
     ],
-    "files": [
-      "src/content/records-events.json"
-    ],
-    "wikiReaderStatus": "existing_episode_verified_no_reader_change",
+    "files": [],
+    "wikiReaderStatus": "existing_episode_source_present_build_blocked",
     "wikiExistingEpisode": "scary-opening-syveon-ghost-2021",
+    "wikiExistingEpisodePath": "src/data/wiki.ts",
     "mainReaderPath": "src/content/records-events.json",
     "mainReaderCommit": "82ac00ae3c71126cb015150b5586120bf51ba0f8",
     "mainBuildStatus": "success",
@@ -13003,12 +13002,17 @@
     "mainWorkflowConclusion": "success",
     "mainLiveCommitConfirmed": true,
     "wikiExistingEpisodeBlob": "fa3ce268000789d919e5b537b58de4da9bed8e2e",
+    "wikiBuildRun": 49997319539,
+    "wikiBuildConclusion": "failure",
+    "wikiPreviewRun": 49997319604,
+    "wikiPreviewConclusion": "failure",
+    "wikiFailure": "Pre-existing syntax error in src/data/wiki.ts at line 126:2 (Vite expected ',' or ']' but found '{'); build step failed, so Pages deploy was skipped. The existing SCARY episode source entry is present but current built-output verification is blocked.",
     "receipts": [
       "900068070364684408",
       "900109479109095494",
       "900159114997530644"
     ],
-    "notes": "Verification debt closed on 2026-12-16. MAIN workflow 49216670061 / job 151408589964 checked out exact reader commit 82ac00ae3c71126cb015150b5586120bf51ba0f8; all steps, including verify/build/deploy/live-commit confirmation, succeeded. Current MAIN records-events.json still contains events/scary-opening-syveon-ghost-2021. WIKI main still contains the structured episode in src/data/integrator-episodes.ts (blob fa3ce268000789d919e5b537b58de4da9bed8e2e), so no duplicate WIKI reader change. Both attachments remain visually uninspected; no visual depiction or maker/capture credit is assigned."
+    "notes": "MAIN publication is verified: workflow 49216670061 / job 151408589964 checked out exact reader commit 82ac00ae3c71126cb015150b5586120bf51ba0f8; verify/build/deploy/live-commit confirmation all succeeded. Current MAIN records-events.json contains events/scary-opening-syveon-ghost-2021. WIKI source still contains the structured episode in src/data/wiki.ts (blob fa3ce268000789d919e5b537b58de4da9bed8e2e), so no duplicate WIKI reader edit was made. WIKI build is blocked by the unrelated existing syntax error at src/data/wiki.ts:126:2; no WIKI deployment or built-output claim. Both attachments remain visually uninspected; no visual depiction or maker/capture credit is assigned."
   },
   {
     "id": "ul-integrator-automation-turn-11-photo-submissions-2026-12-14T2204PST",
