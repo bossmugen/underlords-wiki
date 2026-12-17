@@ -13306,3 +13306,10 @@
 - **Repair:** added Snow's VC / `MONCH` / one-freezie scene to the visible Cast narrative in `src/data/character-biographies-snow.ts`, under `Petty Crimes`. MAIN `src/content/people/snow.md` already carries this scene, so MAIN was intentionally unchanged. The prose keeps Snow's own line, Anthos's verdict, and Zoshaa's complaint together as one character beat.
 - **Verification:** reader commit `f53307ec123123614de998bc56c73f73201f6368`; Astro build run `50044117066` SUCCESS; Pages run `50044117008` SUCCESS, deploy job `154273931709`; artifact `17110099844`, digest `sha256:5049168ba42261ee3ef492c05e4ab9231655ca6fb6f7e96dc696ada051534f57`. Extracted artifact and checked `characters/snow/index.html` for `all u do in vc is monch`, `ONE(1) FREEZIE`, and `Petty Crimes`. Public URL: https://bossmugen.github.io/underlords-wiki/.
 - **Family status:** August Reunion remains open, not exhausted. Its central 25/27 vs branch-note 26/27 handoff discrepancy remains unresolved; accepted A/B remainder remains unknown/not certified/not zero. Media/identity holds remain. No miner SHA advanced.
+
+
+### State-ledger verifier repair — 2026-12-17 03:42 PST
+
+- The reader commit `f53307ec123123614de998bc56c73f73201f6368` passed Astro build and Pages deploy; its artifact was inspected. The subsequent state/ledger commit `b51caad295e7afde511bc42d9205dd120fb9361a` failed `scripts/audit-site-graph.mjs` because the new ledger entry omitted required `files`.
+- Corrected the Snow Run15 ledger entry to include `files: ["src/data/character-biographies-snow.ts"]`. This is metadata/schema repair; no reader source changed. The failed state commit is superseded by this correction and remains explicitly recorded.
+- Re-run exact-main build and Pages deployment before declaring the state ledger verified.

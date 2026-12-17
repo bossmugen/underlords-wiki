@@ -14048,6 +14048,10 @@
       "ONE(1) FREEZIE",
       "Petty Crimes"
     ],
-    "notes": "MAIN Snow page already contains the same source family and was not duplicated. WIKI expresses it as a compact person-level Petty Crimes section, not copied MAIN prose. Exact Pages artifact extracted; characters/snow/index.html checked for the new VC/snack-court text. This does not close August Reunion or advance miner consumption."
+    "notes": "MAIN Snow page already contains the same source family and was not duplicated. WIKI expresses it as a compact person-level Petty Crimes section, not copied MAIN prose. Exact Pages artifact extracted; characters/snow/index.html checked for the new VC/snack-court text. This does not close August Reunion or advance miner consumption.",
+    "files": [
+      "src/data/character-biographies-snow.ts"
+    ],
+    "note": "MAIN Snow page already contains the same source family and was not duplicated. WIKI expresses it as a compact person-level Petty Crimes section, not copied MAIN prose. Exact Pages artifact extracted; characters/snow/index.html checked for the new VC/snack-court text. This does not close August Reunion or advance miner consumption. The initial follow-up state/ledger commit failed `scripts/audit-site-graph.mjs` because this new entry omitted required `files`; the reader commit's own build and Pages deploy succeeded. Added the required `files` field before treating the integration-state commit as verified."
   }
 ]
