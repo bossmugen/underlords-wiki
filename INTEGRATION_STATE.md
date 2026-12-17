@@ -13345,3 +13345,13 @@
 - Held: five submission images remain uninspected (Panda `864701965925220382`, Candy `919512144494608424`, Ephxs `879237597153619978`, Reiinnaa `887271925208973332`, BobaReii `895299124684021810`). Raw `6 war room.zip` bytes remain unavailable; 2022–2023 War Room needs re-upload/equivalent transcript. No unsupported maker/captor/featured attribution.
 - Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site candidates and rabbit holes reviewed. Eleven locked A/B findings and RH-001–010 remain; target-room retrieval-locality barrier remains. No new delta or public change.
 - BACKROOM remains open and unconsumed: prior inventory 57/60 file-level handoffs dispositioned, 3 exact-media holds, accepted A/B remainder unknown/not certified/not zero; null-baseline review incomplete. No reader paths changed on either surface.
+
+
+## 2026-12-17 06:31 PST — BACKROOM parity + duplicate prevention
+
+- Read BACKROOM root checkpoint, cumulative site candidates, receipts, and Pass61 handoff directly on the miner branch at recorded HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Vokunteer is already covered by the canonical Episode `vokunteer-typo-becomes-a-volunteer-ritual-2021`; Anayss Battle Dress Code, Sewer Ten, Phantom tutoring, and Pass61 Panda/Eos + Candy are already represented on the appropriate surfaces. No missing text-safe candidate was found in this reviewed slice.
+- A temporary duplicate Vokunteer Episode entry was removed before completion. Final WIKI source commit `a12a111fd2246cbd913cdafae775793758f8b906` passed Astro build run `50077312905`; preview Pages run `50077313019` build/deploy succeeded and its artifact `17127428459` was inspected. It contains only the canonical Vokunteer route with both the original typo and December 18 callback. This is duplicate prevention / preview verification, not new public reader content or production deployment confirmation.
+- MAIN reader paths unchanged; no Cloudflare reader deployment triggered. WIKI reader paths have no net change after removal. No production Pages deployment/live commit is claimed.
+- BACKROOM remains open: 57/60 file-level handoffs dispositioned; five image originals and `6 war room.zip` source bytes remain unavailable; accepted A/B remainder unknown/not certified/not zero; null-baseline reconciliation incomplete. `last_consumed_sha` remains null.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and site candidates re-read directly at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and retrieval-locality barrier remain with the separate owner. No raw archive re-mining or cursor change.
