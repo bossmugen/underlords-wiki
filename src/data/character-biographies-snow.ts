@@ -98,7 +98,7 @@ export const snowNarrativeCharacterBios: Record<string, CharacterNarrative> = {
           "That day Snow also traces the server's bot history from DiscordBot through Saber to the later bespoke bot that stopped being available after Ren retired from maintaining it. Akariel answers, `Astonishing display of knowledge`. Rich asks about the bot. The scene gives us the older Snow without requiring the wiki to write him as the Keeper of All Institutional Memory. He remembers one technical lineage well enough to explain it to people years later. Elsewhere he forgets commands. Both are true, which is precisely why the person is more convincing than the title.",
           "The 2026 material also shows how completely the serious and unserious versions have merged. A security professional can warn everybody not to click suspicious links, make a security-clearance joke about a Discord room, complain about escaping `the demented`, and then deliver a competent mini-history of the server's bot stack. There is no grand switch between Professional Snow and Social Snow. The humor sits inside the same vocabulary as the expertise."
         ]
-      }
+      },
       {
         period: "Petty Crimes",
         title: "He keeps his best material in VC, where the Wall cannot get it",
