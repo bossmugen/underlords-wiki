@@ -13220,6 +13220,19 @@
       "819449931655807026"
     ],
     "notes": "The checked text-safe entry/participation chronologies already have canonical reader owners. No new prose or miner consumption advance. Aggregate accepted A/B scope is not certified exhausted. Missing-parent, winner/poster, inaccessible-media, Type-X, Mërcy, visibility and unsupported media-credit dependencies remain held."
+  },
+  {
+    "id": "august-reunion-mariamoon-cross-surface-check-2026-12-17",
+    "finding": "MariaMoon 2021 Lobby intake / August 2026 reunion callback. MAIN history section strengthened; WIKI already has the structured reunion Episode and Momo's Anansa/Fire Legacy prehistory, so no duplicate WIKI reader copy was added.",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly @ fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b; archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md and hourly-2026-10-30-run28-site-candidates.md",
+    "status": "already_present_no_change",
+    "integratedDate": "2026-12-17",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/integrator-episodes.ts",
+      "src/data/character-biographies-momo.ts"
+    ],
+    "note": "Compared against MAIN history record and WIKI structured episode. No new WIKI source edit required; MariaMoon remains distinct from Moon and no full Cast identity was created."
   }
 ]
 
