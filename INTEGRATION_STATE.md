@@ -13457,3 +13457,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Photo inventory remains 28 named files / 34 headings; 0 unrepresented file-level text-safe A/B; 2 aggregate handoffs open; 3 source/provenance-blocked; 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No consumed SHA advanced. The family remains open.
 - Anti-starvation: Club-Only 2021–2026 checkpoint/site-candidates continuation and BACKROOM Pass61 checkpoint/findings/receipts/site candidates reviewed. Panda/Eos and Candy material is already represented; BACKROOM's 2022–2023 War Room remains source-blocked because `6 war room.zip` backing bytes are unavailable. No cross-family publication taken.
 - No MAIN or WIKI reader paths changed; no reader build/deployment triggered. Prior WIKI Grimlee build 50115646100 succeeded and preview Pages run 50115646104 succeeded; that is not a fresh production verification.
+
+
+## 2026-12-17 11:31 PST — BACKROOM Pass 61 reader parity + anti-starvation
+
+- Read directly on `archive-miner/backroom-deals-2026-08-24`: `checkpoint.md`, `site-candidates.md`, `site-candidates-pass-61.md`, `findings-pass-61.md`, and `receipts-pass-61.md`.
+- Pass 61 Panda/Eos WALTZ pairing (receipt `864701966230880266`) is already folded into MAIN `src/content/people/panda.md` and WIKI `src/data/character-biographies-panda.ts` / Panda dossier. The prose connects the chosen creative pairing to the existing Wall prosecution rail without turning it into romance canon.
+- Candy Lobby reassurance and WINTER entry (receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) are already integrated in MAIN `src/content/people/candy.md` and WIKI Candy biography/dossier. No duplicate prose.
+- Held individually: Panda attachment `864701965925220382` and Candy attachment `919512144494608424` remain uninspected; POSTED BY does not establish maker/captor/featured subjects. 2022–2023 War Room remains blocked because `6 war room.zip` backing bytes are unavailable. No Pass 62/63 handoff was identified in the reviewed set.
+- Anti-starvation: Photo Submissions checkpoint re-read directly on `archive-miner-photo-submissions-2021`; quarry remains exhausted at its current boundary. No new text-safe candidate for this BACKROOM-owned pass; other family holds remain with their owner.
+- No MAIN/WIKI reader paths changed; no builds or deployments triggered. No miner consumed SHA advanced. BACKROOM remains open with `last_consumed_sha=null`; accepted A/B remainder is not certified zero. This was a source/parity review, not a publication or exhaustion claim.
