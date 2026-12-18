@@ -13594,3 +13594,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Photo inventory remains 28 named candidate files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 2 aggregate handoffs open; accepted A/B remainder `unknown_not_certified_not_zero`. Holds: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility and unsupported maker/captor/featured credits.
 - Anti-starvation branch `archive-miner/daycare-2020-2026-hourly`: root checkpoint read directly; it declares the quarry exhausted with no mineable A/B lead or concrete untried route. No raw archive re-mining and no reader change.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No build/deploy triggered or claimed. No consumed SHA advanced. Photo family remains open; no family-exhaustion claim.
+
+
+## 2026-12-18 05:34 PST — August Reunion + Main HQ parity review
+
+- Full MAIN census: 30 miner refs (26 slash-style, 4 hyphen-style), exact tips refreshed and persisted; no new/missing refs or SHA movement.
+- August Run 28 Momo Anansa / Fire Legacy prehistory is already present in MAIN Momo biography; existing Eos corpse-language and Snow reunion material already have reader coverage. No duplicate Cast/Episode.
+- Main HQ Snow Facebook-meme taste, pokeofficer, and self-filed Wall loophole are already in MAIN Snow; Noether return recognition and Hami food dialect are already in MAIN Noether. Other named candidate families are already represented in current reader/ledger. Gabu Health Mafia and Mugen/Sye Plutonian remain receipt-pending.
+- Main HQ checkpoint explicitly declares its quarry exhausted after three dry passes at current source boundary. Raw HQ transcript remains inaccessible.
+- Anti-starvation: Backroom Pass 12 checkpoint and cumulative site-candidates read directly; shared Photoshoot reference workflow is a new finding requiring full candidate/reader reconciliation. Its consumed SHA remains null.
+- WIKI reader paths changed: none. Build run 50296805578 succeeded for current main commit 575622d00d3f57e0d08967bb9ff1a58388ac9913; preview run 50296805665 succeeded. This is not production deployment proof.
+- No consumed SHA advanced. August/Main HQ publication families remain open; no candidate marked integrated or family exhausted. Reopen dependencies: raw HQ transcript, exact Gabu/Plutonian receipts, approved original media, and new August source resolving the reunion count / remaining A/B candidates.
