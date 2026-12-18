@@ -12,7 +12,7 @@ claims:
   - text: "On May 12, 2022, Mugen writes on the Wall: `Yelik litrally spending more time in my garden than I do :Fat_Wheeze:`."
     evidence: "archive-confirmed"
     date: "2022-05-12"
-  - text: "On May 18, 2022, the Lobby's Stripclub Bouncer opens intake for the stable Yelik account; Ansun/Souta greets Yelik and routes the account to the Discord Tour, club rules, and Biodata. Because the garden joke predates this Lobby card by six days, the card cannot safely be treated as Yelik's first-ever UL membership date."
+  - text: "On May 18, 2022, the Lobby's Stripclub Bouncer opens intake for the stable Yelik account. Ansun/Souta greets Yelik with `Glad you could make it!`, offers a refresher if needed, and routes the account to the Discord Tour, club rules, and Biodata. Because the garden joke predates this Lobby card by six days, the card cannot safely be treated as Yelik's first-ever UL membership date."
     evidence: "archive-confirmed"
     date: "2022-05-18"
   - text: "On June 26–27, 2022, Yelik posts florist alerts including `Neon chrysanthemum florist in chizuru 177,292 only for 20 minutes` and `Fluro Lavander florist in Tokyo 582,171 only 5 minutes more @Staff`."
@@ -63,7 +63,7 @@ tags:
 
 Yelik is a current **Game Officer** and **Parterre Gardener**, and the surviving chronology is unusually kind to those bizarrely specific titles. It does not give an appointment date for either one, but it catches Yelik already tangled up with a garden before the clean Lobby paperwork appears, then spends more than a year showing the same stable account noticing short-lived things in Dragon Raja and telling everybody before they vanish.
 
-On May 12, 2022, Mugen is already on the Wall complaining that **`Yelik litrally spending more time in my garden than I do`**. Six days later the Bouncer opens a normal intake sequence for Yelik and Ansun/Souta supplies the Tour, rules, and Biodata. That order is important: the social record has Yelik in Mugen's garden before the door log tries to look introductory. May 18 therefore cannot safely become a first-membership date, and the later Parterre Gardener title cannot be backdated from one joke simply because UL has once again named a role with suspicious accuracy.
+On May 12, 2022, Mugen is already on the Wall complaining that **`Yelik litrally spending more time in my garden than I do`**. Six days later the Bouncer opens a normal intake sequence for Yelik. Ansun/Souta greets them with **`Glad you could make it!`**, then offers a refresher if needed before pointing them to the Tour, rules, and Biodata. It is a small but telling welcome: not a stranger being processed, but somebody the room is pleased to see and ready to help get oriented. That order is important: the social record has Yelik in Mugen's garden before the door log tries to look introductory. May 18 therefore cannot safely become a first-membership date, and the later Parterre Gardener title cannot be backdated from one joke simply because UL has once again named a role with suspicious accuracy.
 
 By late June, the archive starts showing what Yelik repeatedly does with live game information. A Neon Chrysanthemum florist appears in Chizuru and Yelik gives the coordinates plus **twenty minutes**. Fluoro Lavender appears in Tokyo and the next message comes with **five minutes more**. The useful shape is already there: what is available, where it is, how fast you need to move.
 
