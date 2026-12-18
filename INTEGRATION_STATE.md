@@ -13706,3 +13706,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 
 - Reader commit `79be03085f5951c50741e9252397b5de2d7ab706`: Build Underlords Wiki run `50383058984` SUCCESS. Preview run `50383059202` built and uploaded artifact `17263723849`, but its deploy job `155441026235` was cancelled; do not treat that run as deployed.
 - Ledger/report commit `1262e7bcc60d90e6a88f1177c09b02435318c321`: Build Underlords Wiki run `50383153240` SUCCESS. Preview run `50383153255` build and artifact upload succeeded; deploy job `155441436186` remained queued at last check. Candidate stays `pending_verification`; no production-live verification and no BACKROOM consumed-SHA advance.
+
+
+## Integrator Run 11 — 2026-12-18 12:38 PST
+
+- Full MAIN branch census: 139 repository refs; 30 miner refs (26 slash-style, 4 hyphen-style). Both branch-list pages exhausted; exact current tips refreshed for all 30. Newly discovered 0; advanced 0; missing tracked refs 0. MAIN census/branch-state commit: cfdffd95d778c91c056e054fc8bd7ee59f95f066.
+- Direct checkpoint-first review: August Reunion @ fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b; Main HQ @ e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c; Club-Only 2021–2026 @ e45fb11c9239e236231bb65645dfd0285bc0078b; Photo Submissions @ d45d441feca0110e9495f49b13df9666982bb45c.
+- August root candidate file `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md`: Snow missing-middle, MariaMoon<3, Key/Woohyuk, Throwback Shames, Ren breaststroke custody, and Tae search-failure are already represented on canonical readers; Run28 Momo/Anansa/Fire Legacy is also represented. MariaMoon WIKI verification was completed 2026-12-08. No duplicate copy.
+- Main HQ `site-candidates-2026-10-30-2224.md`: Yelik Lobby arrival already represented. Remaining Gabu Health Mafia text candidate lacks exact message IDs/full speaker chain and accessible raw HQ transcript; Mugen/Sye Plutonian exact carrier receipt remains unresolved. No safe reader edit.
+- Club-Only 2021–2026: eleven locked A/B findings and RH-001–010 unchanged; target-room retrieval locality blocks defensible new receipts. Photo Submissions checkpoint declares quarry exhausted at current boundary; reopen only on its listed new-source triggers.
+- No reader paths changed on either surface; no miners merged; no consumed SHA advanced. MAIN/WIKI backlog remains open. August central 25/27 vs branch note 26/27 discrepancy preserved; accepted A/B remainder not certified zero. Main HQ family remains open with source/attribution blockers.
+- No WIKI reader deployment is claimed for this state-only note. Prior WIKI build/preview run 50351951205 / 50351951268 belongs to the earlier main commit, not the current head. MAIN production status is not newly verified by this metadata-only run.
