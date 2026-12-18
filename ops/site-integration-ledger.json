@@ -14100,5 +14100,40 @@
     "consumed_sha_advanced": false,
     "family_remains_open": true,
     "notes": "No duplicate prose or Episode. STALKER pack is POSTED BY/curated by Anthos only; no creator/capturer/featured credit. Gilli/Ephxs 879237597300408341 remains unresolved; War Room 2022–2023 remains source-blocked by unavailable 6 war room.zip bytes. BACKROOM null-baseline reconciliation remains incomplete; accepted A/B remainder unknown/not_certified_not_zero."
+  },
+  {
+    "id": "main-hq-yelik-lobby-welcome-wiki-cast-repair-2026-12-17",
+    "family": "MAIN_HQ",
+    "source_branch": "archive-miner/main-hq-hourly",
+    "source_head": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "source_candidate_files": [
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md#Yelik — expected at the front door, later in the Sniper pool"
+    ],
+    "source_receipt_ids": [
+      "976668171761229914",
+      "976669853903626240",
+      "976670030777426020"
+    ],
+    "finding": "Yelik's May 18, 2022 Lobby welcome gains its actual social texture: Ansun/Souta's 'Glad you could make it!' and offer of a refresher, folded into the existing WIKI Cast dossier rather than a new Episode.",
+    "status": "pending_verification",
+    "publicationState": "pending_verification",
+    "clearance": "PUBLIC",
+    "main_reader_paths": [
+      "src/content/people/yelik.md"
+    ],
+    "wiki_reader_paths": [
+      "src/data/dossier-snapshots/yelik.md"
+    ],
+    "reader_paths_changed": [
+      "src/data/dossier-snapshots/yelik.md"
+    ],
+    "reviewed_at": "2026-12-17T23:31:18-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "wiki_reader_commit": "ad92915413651364c32962c477548ecfc73df1bf",
+    "files": [
+      "src/data/dossier-snapshots/yelik.md"
+    ],
+    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the intake but not the greeting/offer that makes the welcome feel lived. No Episode created; no recruiter or relationship rank inferred. Build and production deployment have not yet been observed."
   }
 ]
