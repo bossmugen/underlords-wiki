@@ -13496,3 +13496,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Anti-starvation: Daycare branch final checkpoint and 2026-09-22 10:02 handoffs reviewed directly. The miner declares its quarry exhausted at the current archive boundary. Gilli older-account identity bridge and paid voice-effect-tool Petty Crimes candidate are Daycare-owned; no cross-family publication taken. Daycare null-baseline remains unconsumed.
 - WIKI reader paths changed: none. No reader build or Pages deployment triggered. No exact-current-head live verification claimed. Consumed miner SHAs advanced: none.
 - Main report commit: `85292eddfdf56b00a60fd15bbce15ebffa952011`.
+
+
+## 2026-12-17 16:00 PST — Photo Submissions source-gated parity review
+
+- Assigned source branch: `archive-miner-photo-submissions-2021`, recorded HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. Directly reviewed checkpoint, cumulative site candidates, and manifest. No new miner delta is established.
+- Compared the 28 named candidate files / 34 cumulative headings against current WIKI Cast, dossier, and Episode owners and the complementary MAIN person/event owners. The reviewed text-safe candidates (HamitteY, LEXI/Laila/Miihi, Ren Example Photos, Grimlee four-round participation, Sye New Year scene) already have reader owners. No duplicate WIKI prose or Episode added.
+- WIKI reader paths changed: none. No build or Pages deployment triggered; no production deployment claimed.
+- Photo inventory remains 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B in the classified set; 2 aggregate handoffs open; accepted A/B remainder `unknown_not_certified_not_zero`.
+- Held dependencies: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel visibility; unsupported MADE BY / CAPTURED BY / FEATURING attribution. No media credits or depicted identities inferred.
+- Anti-starvation Club-Only continuation reviewed directly on `archive-miner/club-only-2021-2026-hourly`: checkpoint then cumulative candidates. Eleven locked A/B findings and RH-001–010 remain behind target-room retrieval locality; no raw archive re-mining and no WIKI publication taken from that separately owned family.
+- No miner consumed SHA advanced. MAIN reader paths also unchanged. Full report: MAIN `archive-intake/integration-reports/2026-12-17T1600PST-photo-submissions-club-only-review.md` (commit `4fda9c7a3a5ae45fcacb1a80646cee27d8a7541e`).
