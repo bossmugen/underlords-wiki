@@ -4,6 +4,8 @@ type ArchiveCharacter = Character & {
   stableDiscordIds?: string[];
   claims?: string[];
   antiFanon?: string[];
+  relationships?: Array<{ name: string; note: string; href?: string }>;
+  quotes?: string[];
 };
 
 export function applyRun1642MainHqNoether(characters: Character[]): void {
@@ -13,9 +15,8 @@ export function applyRun1642MainHqNoether(characters: Character[]): void {
       character.id === "noether" ||
       (character as ArchiveCharacter).stableDiscordIds?.includes(stableId),
   );
-  if (existing) throw new Error("Run 1642 expected Noether to be absent; refusing duplicate cast entry.");
 
-  characters.push({
+  const additions: ArchiveCharacter = {
     id: "noether",
     name: "Noether",
     aliases: ["noether88"],
@@ -58,5 +59,27 @@ export function applyRun1642MainHqNoether(characters: Character[]): void {
       "The 2022 ice-cream image was not visually inspected; the claim is limited to Noether's own caption.",
       "The July 2022 'date' wording is playful; it does not establish romance.",
     ],
-  } as ArchiveCharacter);
+  };
+
+  if (!existing) {
+    characters.push(additions);
+    return;
+  }
+
+  const target = existing as ArchiveCharacter;
+  target.aliases = [...new Set([...(target.aliases ?? []), ...additions.aliases])];
+  target.tags = [...new Set([...(target.tags ?? []), ...additions.tags])];
+  target.stableDiscordIds = [...new Set([...(target.stableDiscordIds ?? []), stableId])];
+  target.relationships = [...(target.relationships ?? [])];
+  for (const relationship of additions.relationships ?? []) {
+    if (!target.relationships.some((item) => item.name === relationship.name)) {
+      target.relationships.push(relationship);
+    }
+  }
+  target.quotes = [...new Set([...(target.quotes ?? []), ...(additions.quotes ?? [])])];
+  target.claims = [...new Set([...(target.claims ?? []), ...(additions.claims ?? [])])];
+  target.antiFanon = [...new Set([...(target.antiFanon ?? []), ...(additions.antiFanon ?? [])])];
+  target.role = target.role || additions.role;
+  target.era = target.era || additions.era;
+  target.logline = target.logline || additions.logline;
 }
