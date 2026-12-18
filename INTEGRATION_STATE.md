@@ -13576,3 +13576,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Club-Only 2021–2026 branch `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint, site candidates, RH-001–010 reviewed. Eleven A/B locks remain; target-room retrieval-locality barrier prevents deeper review. No raw archive re-mining; consumed SHA unchanged.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No build or deployment triggered or claimed. No one-surface-only publication. No miner consumed SHA advanced.
 - Run report: https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATOR_REPORT_2026-12-18_RUN11_0259.md
+
+
+## 2026-12-18 03:30 PST — BACKROOM review
+
+- Cross-surface verification: Mugen/Ansun Phantom tutoring already appears in the MAIN person-first biographies and WIKI episode `mugen-ansun-phantom-tutoring-2021`; STALKER judge-as-target mechanics already appear in MAIN event history and WIKI structured Episodes. Pass61 Panda/Eos and Candy content is already represented.
+- No WIKI reader path changed and no WIKI deployment was triggered. No one-surface-only publication.
+- BACKROOM remains open; its one-time baseline is incomplete and no miner consumed SHA advanced. Exact-media holds, inaccessible `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder remains unknown/not certified/not zero.
+- MAIN report: `archive-intake/INTEGRATOR_REPORT_2026-12-18_RUN12_0330.md`.
