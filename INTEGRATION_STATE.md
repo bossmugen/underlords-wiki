@@ -13654,3 +13654,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 ### Verification follow-up — 2026-12-18 09:30 PST
 
 - Preview Pages run `50349623093` is now fully completed/success: build, deploy, and report jobs all succeeded for commit `abe350518f70b5a931dab154972bfb060d9c8b3b`. This remains a preview deployment; no production-live commit was independently confirmed. Keep the Yoza Cast candidate `pending_verification` for production.
+
+
+## 2026-12-18 09:38 PST — Run 11 August Reunion + Main HQ / Club-Only review
+
+- MAIN full branch census refreshed from both GitHub REST branch pages: 139 repository branches, 30 miner refs (26 slash-style, 4 hyphen-style), 0 new, 0 advanced, 0 missing. Exact tips refreshed. MAIN branch-state census commit: `8ec082a3d245f2afb2d6289a2398e68123d91354`; review inventory/report commits: `fbc9ec8ed4109ce553896421fcfc9640fe7637f8` and the Run 11 report in MAIN.
+- August Run 28 checkpoint/findings/site-candidate reviewed directly on `archive-miner/aug-2026-living-ensemble-hourly` at HEAD `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Momo Anansa/Fire Legacy prehistory (receipts `786399783224344576`, `786399917585203222`, `786400001566834738`, `786400034500509777`, `786400573082828812`) is already integrated in MAIN `src/content/people/momo.md` and WIKI `src/data/character-biographies-momo.ts`; no duplicate Cast prose or Episode.
+- Main HQ checkpoint, cumulative site-candidates, and 2026-10-31 exhausted report reviewed directly on `archive-miner/main-hq-hourly` at HEAD `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. Snow `pokeofficer`, Snow meme taste, Ren RAJA POLICE DEPARTMENT parody dossiers, Noether returns, Hami food dialect, Snow self-file loophole, and Officer Country already have reader coverage. Gabu Health Mafia remains blocked pending exact IDs/speaker chain/raw HQ transcript; Mugen/Sye Plutonian remains blocked pending exact carrier receipt. No speculative copy.
+- Anti-starvation Club-Only checkpoint/site-candidates re-read at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain; target-room retrieval locality blocks deeper source recovery. No raw archive re-mining.
+- No WIKI reader files changed. Current WIKI main `476a8daf2b5af39ce262b36535f9a828204c7501` Build run `50349901303` and Preview run `50349901311` succeeded; preview is not production-live verification. No WIKI production deployment claimed.
+- No MAIN reader files changed. MAIN production reader commit `343a88b3e39625cf73019a8c4781f46d61b0f2b1` workflow `50339970681` succeeded; later commits in this pass only update intake/state/report.
+- No miner consumed SHA advanced. August/Main HQ remain open, not exhausted as publication families. Remaining Reunion aggregate count discrepancy 25/27 vs 26/27; accepted A/B remainder unknown/not certified/not zero. Main HQ source blockers remain as above. No one-surface-only publication.
