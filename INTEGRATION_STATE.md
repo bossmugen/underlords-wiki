@@ -13684,3 +13684,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Five branches still have null consumption baselines: BACKROOM, Birthdays, Daycare, Louvre, and Whiskey. Do not infer those branches reviewed through current HEAD.
 - Eleven pending-publication items remain delegated in the global branch state; one pending-verification item remains. Assigned August/Main HQ family counts and holds are recorded in the MAIN report.
 - Full report: `archive-intake/INTEGRATION_REPORT_2026-12-18_RUN11_1137.md` in MAIN.
+
+
+## 2026-12-18 12:06 PST — Photo Submissions no-gap review + Club-Only anti-starvation
+
+- MAIN full miner census: 139 repository branches, 30 miner refs (26 slash-style, 4 hyphen-style); no new, advanced, or missing refs. All branch search pages exhausted.
+- Photo Submissions: checkpoint-first review at unchanged HEAD/consumed SHA d45d441feca0110e9495f49b13df9666982bb45c. Next checked candidate `site-candidate-2026-08-25-0545-anayss.md` (receipts 849378136923832320, 849378339021520957, 850859310183088128) is already represented in MAIN Anayss biography and WIKI dossier. No duplicate or reader edit. Inventory remains 28 named files / 34 headings (16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded), zero unrepresented text-safe A/B in the classified set, two aggregate handoffs open, accepted A/B remainder unknown/not_certified_not_zero. Exact blockers: winner/result→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported maker/captor/featured credits. Quarry exhausted, publication family open.
+- Club-Only secondary anti-starvation review: checkpoint, candidate queue, findings, deep findings/receipts, and integration-state handoff reviewed at unchanged HEAD e45fb11c9239e236231bb65645dfd0285bc0078b. Eleven A/B candidates remain with separate publication owner; target-room retrieval-locality barrier blocks deeper raw receipt recovery.
+- No MAIN or WIKI reader paths changed. No consumed SHA advanced. Current WIKI main head build 50373591239 succeeded; preview run 50373591199 succeeded, not production deployment.
