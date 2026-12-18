@@ -13676,3 +13676,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - No WIKI reader path changed. Current main Build run 50351951205 and Preview run 50351951268 succeeded; preview is not production-live verification. No production deployment claimed.
 - August remains pending_publication with 25 file handoffs remaining and 25/27 vs 26/27 discrepancy; Main HQ remains pending_publication with 14 file handoffs remaining. Accepted A/B remainder unknown/not certified/not zero. No consumed SHA advanced.
 - MAIN report: `archive-intake/INTEGRATION_REPORT_2026-12-18_RUN11_1137.md`.
+
+
+### Queue inventory addendum — 2026-12-18 11:37 PST
+
+- MAIN branch state records eight review-overdue miner branches: `archive-miner-photo-submissions-2021`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/club-only-2021-2026-hourly`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, and `archive-miner/whiskey-longitudinal-hourly`.
+- Five branches still have null consumption baselines: BACKROOM, Birthdays, Daycare, Louvre, and Whiskey. Do not infer those branches reviewed through current HEAD.
+- Eleven pending-publication items remain delegated in the global branch state; one pending-verification item remains. Assigned August/Main HQ family counts and holds are recorded in the MAIN report.
+- Full report: `archive-intake/INTEGRATION_REPORT_2026-12-18_RUN11_1137.md` in MAIN.
