@@ -74,6 +74,7 @@ import { applyRun1637BackroomPhotoshoot } from "./cast-run1637-backroom-photosho
 import { applyRun1638SnowWall } from "./cast-run1638-backroom-snow-wall";
 import { applyRun1639AugustEos } from "./cast-run1639-august-eos";
 import { applyRun1640BackroomPersephone } from "./cast-run1640-backroom-persephone";
+import { applyRun1641PhotoSubmissionsHamitteY } from "./cast-run1641-photo-submissions-hamittey";
 import type { Character } from "./wiki";
 export type { CastGroup } from "./cast-through-run1514";
 
@@ -151,6 +152,7 @@ applyRun1637BackroomPhotoshoot(allCharacters);
 applyRun1638SnowWall(allCharacters);
 applyRun1639AugustEos(allCharacters);
 applyRun1640BackroomPersephone(allCharacters);
+applyRun1641PhotoSubmissionsHamitteY(allCharacters);
 
 for (const groupId of ["officers", "game-officers"]) {
   const group = previousGroups.find((candidate) => candidate.id === groupId);
