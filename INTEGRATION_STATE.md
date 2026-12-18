@@ -13233,9 +13233,32 @@
       "src/data/character-biographies-momo.ts"
     ],
     "note": "Compared against MAIN history record and WIKI structured episode. No new WIKI source edit required; MariaMoon remains distinct from Moon and no full Cast identity was created."
+  },
+  {
+    "id": "backroom-pass52-ceen-cast-index-run-automation11-2026-12-18",
+    "finding": "Ceen is now discoverable in the WIKI Cast index; the existing dossier remains the structured source for Gabu's Lobby handoff, two captionless Photoshoot entries, and the Wall frog nod.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md; receipts-pass-52.md",
+    "status": "pending_verification",
+    "clearance": "PUBLIC",
+    "files": [
+      "src/data/wiki.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/ceen.md"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "wikiDossierPath": "src/data/dossier-snapshots/ceen.md",
+    "wikiReaderCommit": "d514f6a1b036fcb9a56098251403e8e7597d3ceb",
+    "sourceReceiptIds": [
+      "885628704556982332",
+      "885628789193838613",
+      "885629306565443674",
+      "896927530597097533",
+      "900473087999496212"
+    ],
+    "notes": "The Cast index previously omitted Ceen despite the existing WIKI dossier snapshot and MAIN biography. Added Ceen as recurring/current Staff with aliases Cen and cen1129 only. Kept `Сей` as a scene-local IGN, `shy` as the club field, and Gabu as the SAID BY author of the human intake/role-routing messages. No image content or maker/capturer/featured-person attribution is claimed. Push workflow lookup returned no runs; no build artifact or live Pages commit is yet verified. Do not mark integrated or advance BACKROOM consumed SHA until successful build and production verification."
   }
 ]
-
 
 ## 2026-12-16 — Photo Submissions: Grimlee Cast index
 
