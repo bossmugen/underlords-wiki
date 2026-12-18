@@ -14115,8 +14115,8 @@
       "976670030777426020"
     ],
     "finding": "Yelik's May 18, 2022 Lobby welcome gains its actual social texture: Ansun/Souta's 'Glad you could make it!' and offer of a refresher, folded into the existing WIKI Cast dossier rather than a new Episode.",
-    "status": "pending_verification",
-    "publicationState": "pending_verification",
+    "status": "preview_verified_pending_production",
+    "publicationState": "pending_production_verification",
     "clearance": "PUBLIC",
     "main_reader_paths": [
       "src/content/people/yelik.md"
@@ -14134,11 +14134,14 @@
     "files": [
       "src/data/dossier-snapshots/yelik.md"
     ],
-    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the intake but not the greeting/offer that makes the welcome feel lived. No Episode created; no recruiter or relationship rank inferred. Build and production deployment have not yet been observed. Astro build succeeded. Preview deployment was still in progress at last check; production Pages deployment and exact live artifact verification remain pending.",
-    "wiki_build_run": 50248936419,
-    "wiki_build_job": 154979292777,
+    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the greeting and refresher offer. No Episode created; no recruiter or relationship rank inferred. Astro build passed on descendant main commit 006ec4a83aae94498a7ffacbb5d4340437c9c64c (run 50249035694). GitHub Pages preview deploy passed (run 50249035700, preview build version 006ec4a83aae94498a7ffacbb5d4340437c9c64c). Production live commit has not been independently verified; keep publication debt open until that check.",
+    "wiki_build_run": 50249035694,
+    "wiki_build_job": 154979617131,
     "wiki_build_status": "success",
-    "wiki_preview_run": 50248936699,
-    "wiki_preview_status": "in_progress"
+    "wiki_preview_run": 50249035700,
+    "wiki_preview_status": "success",
+    "wiki_preview_deploy_job": 154979975398,
+    "wiki_preview_report_job": 154980206117,
+    "wiki_preview_build_version": "006ec4a83aae94498a7ffacbb5d4340437c9c64c"
   }
 ]
