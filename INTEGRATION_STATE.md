@@ -13567,3 +13567,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Anti-starvation: Club-Only 2020 checkpoint re-read directly. Danny/Carlene/B-chan remain delegated; Feli↔Mugs item-level/pinned-artifact dependency and unavailable .z02–.z07 remain.
 - Yelik verification: WIKI build 50249035694 and preview Pages 50249035700 succeeded; latest WIKI metadata commit build 50257961677 and preview Pages 50257961450 also succeeded. Preview deployment success is not production-live verification; public production endpoint could not be independently fetched. Yelik reader remains integrated, not newly edited.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No new reader build/deploy was triggered. No miner consumed SHA advanced. August/Main HQ remain open; aggregate accepted A/B remainder unknown/not certified/not zero.
+
+
+## 2026-12-18 02:59 PST — Photo Submissions + Club-Only continuation
+
+- MAIN full branch census: 139 repository branches; 30 matching miner refs (26 slash-style, 4 hyphen-style), all exact HEADs refreshed; 0 new, 0 advanced, 0 missing. Persisted in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+- Photo branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint-first review plus findings, cumulative site candidates, exhausted handoff, and four candidate files. Sye frontstage/backstage quote, HamitteY entry-to-Flowers, and Lena/Tamika/Crystalia/Acoryuie/Lilly/Ten/LEXI/Laila/Miihi entry/status chronologies already have reader owners on both surfaces. No duplicate prose. Inventory remains 28 named candidate files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented file-level text-safe A/B in the classified set; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. Photo remains open; consumed SHA unchanged.
+- Club-Only 2021–2026 branch `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint, site candidates, RH-001–010 reviewed. Eleven A/B locks remain; target-room retrieval-locality barrier prevents deeper review. No raw archive re-mining; consumed SHA unchanged.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No build or deployment triggered or claimed. No one-surface-only publication. No miner consumed SHA advanced.
+- Run report: https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATOR_REPORT_2026-12-18_RUN11_0259.md
