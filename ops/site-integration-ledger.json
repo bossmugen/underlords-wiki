@@ -14134,6 +14134,11 @@
     "files": [
       "src/data/dossier-snapshots/yelik.md"
     ],
-    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the intake but not the greeting/offer that makes the welcome feel lived. No Episode created; no recruiter or relationship rank inferred. Build and production deployment have not yet been observed."
+    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the intake but not the greeting/offer that makes the welcome feel lived. No Episode created; no recruiter or relationship rank inferred. Build and production deployment have not yet been observed. Astro build succeeded. Preview deployment was still in progress at last check; production Pages deployment and exact live artifact verification remain pending.",
+    "wiki_build_run": 50248936419,
+    "wiki_build_job": 154979292777,
+    "wiki_build_status": "success",
+    "wiki_preview_run": 50248936699,
+    "wiki_preview_status": "in_progress"
   }
 ]
