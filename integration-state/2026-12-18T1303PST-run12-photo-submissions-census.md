@@ -1,0 +1,8 @@
+# Integration Run 12 — Photo Submissions / miner census — 2026-12-18 13:03 PST
+
+- MAIN miner census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); both branch-list pages exhausted; exact HEADs refreshed 30/30; no new, advanced, or missing refs. MAIN branch-state commit: `3fc66f18e64edca212409e4f8080a565ab30222f`.
+- Photo Submissions branch reviewed directly at `d45d441feca0110e9495f49b13df9666982bb45c`, checkpoint first. The latest HamitteY entry-to-Flowers candidate and early-repeat entry-context candidate are already represented in the existing MAIN person pages and WIKI character dossiers. No duplicate Cast or Episode prose.
+- Candidate inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; zero unrepresented text-safe A/B in the classified set; two aggregate handoffs open; accepted A/B remainder not certified zero. Do not mark the family exhausted or advance its cursor beyond its current consumed HEAD.
+- Club-Only 2021–2026 checkpoint re-read for anti-starvation at HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain blocked by target-room retrieval locality.
+- No WIKI reader files changed. Current WIKI main head `04ba68abdff7bc927fa70c3bf15fb7e15cfbd11f` Build Underlords Wiki run `50383957561` succeeded. No new WIKI deployment claimed.
+- No consumed SHA advanced. No miner branch merged. Next Photo Submissions action depends on an explicit reopen trigger or a new accessible/approved source; existing media/provenance holds remain.
