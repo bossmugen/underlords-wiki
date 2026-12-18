@@ -369,9 +369,5 @@ Gilli's current Senior Advisor role does not need to impersonate a personality. 
 
 ## Petty Crimes
 
-### The full-version voice experiment
-
-On May 18, 2021, Eos asks what Gilli has turned on; Anayss comments on the voice, and Gilli says, **`I bought the full version and I was paying around with it @Eos`**. Eos replies that he likes it. The exchange points to probable voice-changing/effect-tool tinkering in voice chat: a small, goofy counterweight to Gilli's caretaker and organizer reputation. The exact software and effect are not identified, and the original wording `paying` is preserved.
-
 
 In a separate Wall exchange on July 11, 2022, Rich wrote **`I think you may have to go tuck your pebble into bed better...`**. Gilli answered **`Lol @Ricochet`**. She offered the prosecution no further testimony.
