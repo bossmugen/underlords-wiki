@@ -13665,3 +13665,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - No WIKI reader files changed. Current WIKI main `476a8daf2b5af39ce262b36535f9a828204c7501` Build run `50349901303` and Preview run `50349901311` succeeded; preview is not production-live verification. No WIKI production deployment claimed.
 - No MAIN reader files changed. MAIN production reader commit `343a88b3e39625cf73019a8c4781f46d61b0f2b1` workflow `50339970681` succeeded; later commits in this pass only update intake/state/report.
 - No miner consumed SHA advanced. August/Main HQ remain open, not exhausted as publication families. Remaining Reunion aggregate count discrepancy 25/27 vs 26/27; accepted A/B remainder unknown/not certified/not zero. Main HQ source blockers remain as above. No one-surface-only publication.
+
+
+## 2026-12-18 11:37 PST — August Reunion + Main HQ parity review
+
+- MAIN full branch census refreshed: 139 repository branches, 30 miner refs (26 slash-style, 4 hyphen-style), exact tips refreshed 30/30; no new, advanced, or missing refs.
+- August Run28 checkpoint, overlay, candidate handoff and cumulative candidates reviewed directly on miner branch. Momo Anansa / Fire Legacy prehistory (receipts 786399783224344576, 786399917585203222, 786400001566834738, 786400034500509777, 786400573082828812) already appears in MAIN Momo biography and WIKI Momo Cast narrative; no duplicate.
+- Main HQ checkpoint and 2026-10-30 Yelik candidate reviewed directly. Yelik Lobby arrival (976668171761229914, 976669853903626240, 976670030777426020) already has MAIN/WIKI reader coverage. HQ quarry is exhausted at current archive boundary; Gabu Health Mafia remains blocked by exact IDs/speaker chain/raw transcript, and Mugen/Sye Plutonian by missing exact carrier ID.
+- Club-Only 2021–2026 checkpoint/site-candidates reread for anti-starvation. Eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier; no raw archive re-mining.
+- No WIKI reader path changed. Current main Build run 50351951205 and Preview run 50351951268 succeeded; preview is not production-live verification. No production deployment claimed.
+- August remains pending_publication with 25 file handoffs remaining and 25/27 vs 26/27 discrepancy; Main HQ remains pending_publication with 14 file handoffs remaining. Accepted A/B remainder unknown/not certified/not zero. No consumed SHA advanced.
+- MAIN report: `archive-intake/INTEGRATION_REPORT_2026-12-18_RUN11_1137.md`.
