@@ -13802,3 +13802,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Existing reader owners already contain these scenes: Panda and Candy biography/dossier files. No duplicate prose and no WIKI reader source change were needed.
 - Receipts: `864701966230880266`, `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`.
 - Exact image binaries remain uninspected; no maker/capturer/featured-person credits inferred. No WIKI build/deploy triggered because no reader source changed.
+
+
+## Integrator run — 2026-12-18 19:03 PST — Photo Submissions / full census
+
+- Reconciled the assigned Photo Submissions branch directly at `archive-miner-photo-submissions-2021`, HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`. The 2026-08-27 HamitteY and early-repeat LEXI/Laila/Miihi candidates were checked against current Cast narratives and dossiers; all four people already have the entry/status/participation material. No duplicate Cast prose or Episode was added.
+- Candidate files: `site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md`; `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`. Receipts include HamitteY `800632681950871552` / `819966871330750494`; LEXI `798420339910377504`; Laila `800197418440327239`; Miihi `769955847752777728`.
+- Inventory remains 28 named candidate files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; zero unrepresented text-safe file-level A/B; two aggregate handoffs open; accepted A/B remainder unknown/not_certified_not_zero. Holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported media credits.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain with the separate publication owner; target-room retrieval-locality barrier remains. No raw archive re-mining.
+- Full MAIN miner census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); exact tips fetched 30/30; newly discovered 0, advanced 0, missing tracked 0. MAIN census state commit: `4f2278b8b7a4ca77455618a2e56fb4aeb3edf24f`.
+- WIKI reader paths changed: none. No WIKI build/deploy triggered; current main HEAD was `40a5b0b9f0956023de14a1d757637f0ef3c5b511` before this metadata append. No live deployment claimed. Photo and Club-Only consumed SHAs unchanged. No candidate newly marked integrated.
