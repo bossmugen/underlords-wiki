@@ -13777,3 +13777,9 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI reader path changed: `src/data/character-biographies-ren.ts`; commit `2ca7f5ca82570f6aae109a82b8a5cab6c28430b6`. This is a Cast-biography fold, not a duplicate Episode or a mirrored MAIN paragraph. No image/media claim.
 - Build/Pages verification: push workflow lookup returned no associated runs at 17:28 PST. Candidate remains `pending_verification`; do not mark integrated or advance BACKROOM consumption until build and production Pages/live commit are verified.
 - BACKROOM baseline remains incomplete (`last_consumed_sha: null`); 57/60 file handoffs previously dispositioned, three exact-media holds, separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder remains unknown/not certified zero.
+
+
+### Verification follow-up — 2026-12-18 17:29 PST
+
+- Reader commit `2ca7f5ca82570f6aae109a82b8a5cab6c28430b6` Build Underlords Wiki run `50425522422` (run #6937) completed **success**; Astro build step succeeded.
+- Preview run `50425522263` (run #6930) is queued. No preview artifact/deploy or production Pages/live commit has been verified yet. Candidate remains pending_verification.
