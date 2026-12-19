@@ -13794,3 +13794,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - The August family remains open: Run 28 still marks the quarry ACTIVE—THINNING and media-pending; its candidate count discrepancy remains unresolved. Main HQ quarry is marked exhausted at the supplied archive boundary, but raw HQ transcript is not mounted and its people-index remains incomplete.
 - This reconciliation does not advance miner `last_consumed_sha`: the full cumulative candidate inventory and all intervening dated overlays have not been completely consumed in this pass. No miner branches were merged.
 - Current WIKI `main` HEAD at start of this ledger update: 55565ef74c095aedade8ab04fabfdfd6728dbd7d. Reader build/deployment not run because no reader files changed; no new production deployment is claimed.
+
+
+## Run16 — 2026-12-18 — BACKROOM Pass61 parity review
+
+- Reviewed the BACKROOM Pass61 Panda/Eos WALTZ and Candy Lobby-to-WINTER candidates against the current Cast narratives and structured dossiers.
+- Existing reader owners already contain these scenes: Panda and Candy biography/dossier files. No duplicate prose and no WIKI reader source change were needed.
+- Receipts: `864701966230880266`, `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`.
+- Exact image binaries remain uninspected; no maker/capturer/featured-person credits inferred. No WIKI build/deploy triggered because no reader source changed.
