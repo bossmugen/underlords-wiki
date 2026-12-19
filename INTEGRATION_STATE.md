@@ -13844,3 +13844,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Main HQ checkpoint and `site-candidates-2026-10-30-2224.md` were re-read directly on `archive-miner/main-hq-hourly`. Yelik Lobby arrival is already covered. Gabu Health Mafia still lacks exact message IDs, full speaker chain, and accessible raw HQ transcript; Mugen/Sye Plutonian still lacks exact carrier receipt. Quarry remains exhausted at the supplied archive boundary; no new source route appeared.
 - Anti-starvation: Club-Only 2021–2026 remains with its separate publication owner; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality barrier. No raw archive re-mining.
 - No reader files changed in this pass; no consumption SHA advances. The full branch-name census returned 30 matching miner branches (26 slash-style, 4 hyphen-style); the persisted exact-tip census remains the 20:37 PST census and was not falsely refreshed in this pass. Existing overdue set remains nine branches as listed in the prior section. No miner branch merged.
+
+
+# UL integration run — 2026-12-18 23:56 PST
+
+- Shared source review: Photo Submissions branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`; 28 named candidate files / 34 headings remain classified as 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded. No unrepresented text-safe file-level A/B candidate was found in that classified set. Two aggregate handoffs remain open; accepted A/B remainder is not certified zero.
+- No WIKI reader edit: remaining candidates either duplicate existing Cast/Episode coverage or require missing reply parents, inaccessible original media, a winner→poster bridge, Type-X/Mërcy context, event visibility, or defensible maker/captor/featured credits. No new item marked integrated.
+- MAIN census refreshed: 139 repository branches; 30 miner branches (26 slash-style, 4 hyphen-style), all 30 exact heads refreshed; 0 new/advanced/missing. No miner merged.
+- Anti-starvation Club-Only checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; 11 A/B locks and RH-001–010 remain with its separate owner, retrieval-locality barrier unchanged.
+- WIKI reader paths/build/deploy: none. No production deployment claimed. No consumption SHA advanced.
