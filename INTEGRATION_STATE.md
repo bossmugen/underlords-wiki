@@ -13768,3 +13768,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Club-Only anti-starvation checkpoint and SC-001–SC-011 rechecked; eleven A/B candidates remain assigned to the separate owner and target-room retrieval locality remains the blocker.
 - WIKI reader paths changed: none. Revert commit `4a2327a01360e8511637a9aed39930c07638685e` build run `50418671956` succeeded. Preview run `50418671979` was cancelled; production-live verification is not claimed.
 - No miner branch merged; no consumption cursor advanced; no new WIKI-only publication.
+
+
+## 2026-12-18 17:28 PST — BACKROOM Ren / Corpse.Inc Cast fold
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-49.md`; receipts `858064680127037481`, `858064810973724702`, `858064887895687178`, and supporting corpse-logistics receipt `750406681149833337`.
+- MAIN `src/content/people/ren.md` already carries the fuller person-first synthesis: Ren's filing instinct turns the remembered loss of Mugs's game corpse into `corpse.Inc` and an `Amber alert LOSE CORPSE`; Pride's separate lost-body story remains distinct. WIKI already had the structured Episode `corpse-inc-mugs-lost-body-2021` and a dossier section, but the visible Cast biography omitted this person-level expression of Ren's archivist humor.
+- WIKI reader path changed: `src/data/character-biographies-ren.ts`; commit `2ca7f5ca82570f6aae109a82b8a5cab6c28430b6`. This is a Cast-biography fold, not a duplicate Episode or a mirrored MAIN paragraph. No image/media claim.
+- Build/Pages verification: push workflow lookup returned no associated runs at 17:28 PST. Candidate remains `pending_verification`; do not mark integrated or advance BACKROOM consumption until build and production Pages/live commit are verified.
+- BACKROOM baseline remains incomplete (`last_consumed_sha: null`); 57/60 file handoffs previously dispositioned, three exact-media holds, separate Pass36 `IMG_8410.png`, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder remains unknown/not certified zero.
