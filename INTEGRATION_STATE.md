@@ -13717,3 +13717,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Club-Only 2021–2026: eleven locked A/B findings and RH-001–010 unchanged; target-room retrieval locality blocks defensible new receipts. Photo Submissions checkpoint declares quarry exhausted at current boundary; reopen only on its listed new-source triggers.
 - No reader paths changed on either surface; no miners merged; no consumed SHA advanced. MAIN/WIKI backlog remains open. August central 25/27 vs branch note 26/27 discrepancy preserved; accepted A/B remainder not certified zero. Main HQ family remains open with source/attribution blockers.
 - No WIKI reader deployment is claimed for this state-only note. Prior WIKI build/preview run 50351951205 / 50351951268 belongs to the earlier main commit, not the current head. MAIN production status is not newly verified by this metadata-only run.
+
+
+## 2026-12-18 16:30 PST — BACKROOM privacy-boundary review
+
+- Full MAIN census: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style), exact tips refreshed 30/30; no new, advanced, or missing refs.
+- BACKROOM checkpoint-first: direct branch HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; read governing miner instructions, root checkpoint, Pass61 candidate/findings/receipts/people overlay and manifest. Pass61 Panda/Eos and Candy material is already present on both reader surfaces; no duplicate.
+- Publication-debt check: Pass56 `Mugen UL Rule #92` had remained pending verification, but the existing integration history classifies it as Officers Only / withheld. A temporary public edit was reverted on MAIN and WIKI. The candidate remains withheld pending explicit privacy clearance; no reader path remains changed.
+- Club-Only 2021–2026 checkpoint reread for anti-starvation; eleven A/B findings remain behind target-room retrieval-locality failure. No raw archive re-mining.
+- MAIN revert commit `a10f73d9afc542d400fefefe0c222722fa98933d`; WIKI revert commit `4a2327a01360e8511637a9aed39930c07638685e`. Builds/deployments for the reverts are not yet confirmed. No miner consumed SHA advanced; BACKROOM remains null-baseline/review-overdue.
