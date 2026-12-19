@@ -13759,3 +13759,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Re-upload or recover the original `6 war room.zip` to resume 2022–2023 War Room work.
 - Inspect approved media / provenance for the three remaining exact-media candidates.
 - Continue the one-time BACKROOM merge-base baseline; do not mark the family exhausted or consumed.
+
+
+## 2026-12-18 16:38 PST — August Reunion + Main HQ parity recheck
+
+- August Run16 corpse-language candidate (receipts `838649091336437800`, `838651365168775169`, `838658011504836621`) is already present in the Eos Cast dossier and the structured `The Pretty Corpses Return` Episode in `src/data/integrator-episodes.ts`; no duplicate WIKI edit.
+- Main HQ Yelik candidate remains covered; Gabu Health Mafia and Mugen/Sye Plutonian remain source-blocked pending exact receipt/speaker-chain/raw transcript dependencies.
+- Club-Only anti-starvation checkpoint and SC-001–SC-011 rechecked; eleven A/B candidates remain assigned to the separate owner and target-room retrieval locality remains the blocker.
+- WIKI reader paths changed: none. Revert commit `4a2327a01360e8511637a9aed39930c07638685e` build run `50418671956` succeeded. Preview run `50418671979` was cancelled; production-live verification is not claimed.
+- No miner branch merged; no consumption cursor advanced; no new WIKI-only publication.
