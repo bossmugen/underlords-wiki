@@ -13910,3 +13910,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI reader paths changed: none. No WIKI build or Pages production deployment triggered; this was a no-reader-change reconciliation. The previously recorded build/preview results remain historical, not a new production-live claim.
 - New findings integrated: 0. Duplicates combined/reconfirmed: Snow, MariaMoon, Key/Woohyuk, Wall throwback-shames, Mugen breaststroke, Tae, Momo, Yelik, Daya, Anayss, Oyasumi, Nelph. No candidate family marked exhausted.
 - Consumed SHA updates: none. No miner branch merged.
+
+
+## 2026-12-19 09:58 PST — Photo Submissions continuation / full miner census
+
+- MAIN branch census refreshed: 139 repository branches across two exhausted pages; 30 matching miner branches (26 slash-style, 4 hyphen-style); all 30 exact heads refreshed, 0 new, 0 advanced, 0 missing. MAIN census persisted in `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+- Photo Submissions branch `archive-miner-photo-submissions-2021` remains at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint, manifest, integration-state, and 2026-10-30 exhausted handoff plus prior 2026-08-27/26 handoffs read directly from the miner branch. No branch delta.
+- Candidate inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. Current MAIN/WIKI HamitteY coverage rechecked; newest HamitteY chronology and early-repeat entry material are already represented. Dean/Beansprout bridge is already integrated on MAIN and structured on WIKI. No duplicate reader prose or new A/B item published.
+- Exact remaining dependencies carried forward: winner→poster bridge `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility and defensible maker/captor/featured credits. Keep source/provenance holds narrow; do not infer media credit.
+- Anti-starvation: Club-Only 2021–2026 checkpoint read directly at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind the target-room retrieval-locality barrier. Bounded checkpoint review only; no consumed-SHA advance.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build or production deployment triggered; no new live verification claim. Photo consumed SHA unchanged. Photo family remains open and overdue; no candidate newly marked integrated.
