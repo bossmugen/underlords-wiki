@@ -13726,3 +13726,36 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Publication-debt check: Pass56 `Mugen UL Rule #92` had remained pending verification, but the existing integration history classifies it as Officers Only / withheld. A temporary public edit was reverted on MAIN and WIKI. The candidate remains withheld pending explicit privacy clearance; no reader path remains changed.
 - Club-Only 2021–2026 checkpoint reread for anti-starvation; eleven A/B findings remain behind target-room retrieval-locality failure. No raw archive re-mining.
 - MAIN revert commit `a10f73d9afc542d400fefefe0c222722fa98933d`; WIKI revert commit `4a2327a01360e8511637a9aed39930c07638685e`. Builds/deployments for the reverts are not yet confirmed. No miner consumed SHA advanced; BACKROOM remains null-baseline/review-overdue.
+
+
+# UL integration run — 2026-12-18 16:30 PST
+
+## Branch census
+- MAIN repository: 139 branches.
+- Miner branches: 30 (26 `archive-miner/*`, 4 `archive-miner-*`).
+- Exact HEADs refreshed: 30/30. Newly discovered: 0; advanced: 0; missing tracked: 0.
+- Full census persisted in `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+
+## BACKROOM assigned review
+- Source branch: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Read governing miner instructions, root checkpoint, Pass61 checkpoint/findings/receipts/people/site-candidates/rabbit-holes, manifest, and cumulative site-candidates.
+- Pass61 Panda/Eos WALTZ (receipt `864701966230880266`) and Candy Lobby→WINTER (receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) already appear on MAIN and WIKI. No duplicate reader prose.
+- Rechecked Pass56 Mugen Rule #92 (receipts `1389238061359042570`, `1389238147015118899`, `1389238197795426396`). Existing integration history classifies it as Officers Only / withheld. A temporary publication was immediately reverted on both surfaces. It remains withheld pending explicit privacy clearance; it is not eligible publication debt.
+- BACKROOM remains review-overdue with null consumption baseline. 57/60 file handoffs dispositioned; three exact-media holds; `6 war room.zip` raw backing unavailable; Officers Only Pass53/55/56 withheld; accepted A/B remainder unknown/not certified/not zero.
+
+## Anti-starvation review
+- `archive-miner/club-only-2021-2026-hourly`: checkpoint-first re-read. Eleven A/B findings and RH-001–010 remain, but target-room retrieval locality blocks defensible raw target-room receipt recovery. No raw archive re-mining and no cursor advance.
+
+## Public surfaces
+- MAIN reader paths changed: none remaining after revert. Temporary edit commit `6bcbc5b53bb362c238ee1f632b8866b93bd6dddf` reverted by `a10f73d9afc542d400fefefe0c222722fa98933d`.
+- WIKI reader paths changed: none remaining after revert. Temporary edit commit `da2a4b4ed858a5c12001234c1e7802140331d364` reverted by `4a2327a01360e8511637a9aed39930c07638685e`.
+- MAIN revert production workflow: run `50418665515`, in progress at report time.
+- WIKI revert build/preview: runs `50418671956` / `50418671979`, in progress at report time. State-only WIKI follow-up run queued.
+- No production deployment or successful build is claimed yet. Recheck these runs before closing verification.
+- No miner branches merged. No consumed SHA advanced. BACKROOM last_consumed_sha remains null.
+
+## Holds / next work
+- Privacy clearance for Rule #92 is the exact publication dependency.
+- Re-upload or recover the original `6 war room.zip` to resume 2022–2023 War Room work.
+- Inspect approved media / provenance for the three remaining exact-media candidates.
+- Continue the one-time BACKROOM merge-base baseline; do not mark the family exhausted or consumed.
