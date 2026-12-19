@@ -13783,3 +13783,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 
 - Reader commit `2ca7f5ca82570f6aae109a82b8a5cab6c28430b6` Build Underlords Wiki run `50425522422` (run #6937) completed **success**; Astro build step succeeded.
 - Preview run `50425522263` (run #6930) is queued. No preview artifact/deploy or production Pages/live commit has been verified yet. Candidate remains pending_verification.
+
+
+## 2026-12-18 17:37 PST — August Reunion / Main HQ candidate reconciliation
+
+- Rechecked the August Reunion checkpoint, Run 28 overlay, cumulative `site-candidates.md`, and the Main HQ checkpoint plus `site-candidates-2026-10-30-2224.md` directly on their miner branches.
+- No new reader edit was warranted in the sampled priority candidates: Snow's OLD MAN SNOW middle mutations (fake 50th → MySpace → misplaced items/forgotten IGNs → ancient/Mesozoic/Babylon) are already folded into MAIN `src/content/people/snow.md` and WIKI `src/data/dossier-snapshots/snow.md`. MariaMoon<3 is already a WIKI Cast character with a person-first narrative in `src/data/cast-run1635-mariamoon.ts` and `src/data/character-biographies-mariamoon.ts`; her stable account is not Moon and no MAIN full Biodata entity was created. Key's vehicle escalation and Wall throwback-counting are already in MAIN `src/content/people/key.md`. Tae's search-crash scene is already in MAIN `src/content/people/tae.md`.
+- Main HQ Yelik is already covered and was explicitly marked as already covered in the prior integration report. Gabu Health Mafia and Mugen/Sye Plutonian remain blocked by the exact source dependencies recorded there.
+- No WIKI reader file changed; no duplicate Episode or cast entry added. No candidate was marked integrated merely because it was rechecked.
+- The August family remains open: Run 28 still marks the quarry ACTIVE—THINNING and media-pending; its candidate count discrepancy remains unresolved. Main HQ quarry is marked exhausted at the supplied archive boundary, but raw HQ transcript is not mounted and its people-index remains incomplete.
+- This reconciliation does not advance miner `last_consumed_sha`: the full cumulative candidate inventory and all intervening dated overlays have not been completely consumed in this pass. No miner branches were merged.
+- Current WIKI `main` HEAD at start of this ledger update: 55565ef74c095aedade8ab04fabfdfd6728dbd7d. Reader build/deployment not run because no reader files changed; no new production deployment is claimed.
