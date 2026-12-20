@@ -14029,3 +14029,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain delegated behind the target-room retrieval-locality barrier. BACKROOM checkpoint re-read; Ephxs searchable Cast repair build run 50607475604 passed, but the associated Pages deploy was cancelled and production remains unverified. BACKROOM one-time baseline remains incomplete.
 - No WIKI reader paths changed; no WIKI build or production deployment triggered. No miner branches merged. No consumed SHA advanced.
 - MAIN state/report commit: `24bcf993c1c0314be3c54e8cfac5989662772fc1`. No public-content change and no production claim.
+
+
+## 2026-12-20 02:57 PST — Photo Submissions cross-surface candidate verification
+
+- Re-read the assigned miner branch `archive-miner-photo-submissions-2021` directly at HEAD `d45d441feca0110e9495f49b13df9666982bb45c`, equal to its recorded consumed SHA. Read the controlling checkpoint, 2026-08-27 integrator handoff, cumulative site-candidates, and dated candidate files.
+- The text-safe Gabu runbook candidate `site-candidate-2026-08-26-2110-photoshoot-event-commands.md` is already in the canonical WIKI person dossier `src/data/dossier-snapshots/gabu.md`, including the pinned `Photoshoot Event commands` note, Dec. 2 Saber date correction 23.520 seconds after creation, and provenance boundaries. MAIN also has it in `src/content/people/gabu.md`. Receipts: `904887320279396372`, `904887320883396658`, `915994853228281897`, `915994854578864148`, `915994951878340658`, `915994952721395753`, `923268688151445544`. No duplicate Cast paragraph or Episode was warranted.
+- HamitteY/LEXI/Laila/Miihi, Dean/Support Tech, and quiet-profile chronology were also checked against their existing canonical person owners; do not append the intake handoff as a second dossier narrative.
+- WIKI reader paths changed: none. No WIKI build/deployment triggered. The prior Ephxs Cast-index repair remains build-verified by run `50607475604`, while Preview run `50607475603` was cancelled; production Pages/live commit remains unverified.
+- MAIN branch census at 02:57: 139 total refs, 30 miner refs (26 slash-style, 4 hyphen-style), 0 new, 0 advanced, 0 missing. Census state commit `ad406cba9bfd02ad25cae347ab7bb86d7f89cb1b`; MAIN report `344ebaec3a05fd75ede16bf660d09bf06d527388`.
+- Anti-starvation checkpoint continuation: Club-Only 2021–2026 remains behind target-room retrieval-locality failure; BACKROOM's 2022–2023 War Room raw source remains unavailable. No raw archive re-mining, no miner merge, and no consumed SHA advance.
+- Photo Submissions remains open; accepted A/B remainder is not certified zero. Existing source/provenance blockers remain. No candidate newly marked integrated.
