@@ -639,7 +639,7 @@ export const integratedEpisodes: Episode[] = [
     season: "2021",
     date: "March 8 and June 14, 2021",
     kind: "Photoshoot / FLOWERS and STALKER opening routine",
-    logline: "On March 8 Anthos announces that FLOWERS submissions are open and includes the official March 8–14 window. On June 14 she posts an Example Photos divider, follows it with three reference images, and opens STALKER less than two minutes later. She keeps moving between the boring practical work and the fun part: give everybody a visual starting point, then tell them where to submit. The same woman kept moving between the boring practical work and the fun part: give everybody a visual starting point, then tell them where to submit. The room got its example pack and its starting gun from the same person.",
+    logline: "On March 8 Anthos announces that FLOWERS submissions are open and includes the official March 8–14 window. On June 14 she posts the `Example Photos` divider (854028905735520266), then—21 seconds later—posts the three-image opening reference pack (854028993870954508; attachments 854028989462478898, 854028989898162176, 854028993565032458). Less than two minutes after the pack, she opens STALKER with the June 14–20 submission window (854029437342056510). Anthos handled the whole front door: show entrants what the theme could look like, then tell them the round is live. She is the confirmed poster/curator of the opening pack; the receipts do not establish who made or captured the images, or who appears in them.",
     cast: ["Anthos"]
   },
   {
