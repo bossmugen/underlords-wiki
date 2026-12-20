@@ -13976,3 +13976,10 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - The Episode's build verification is now successful; production Pages/live commit is still unverified. No claim of deployment. The reader candidate is build-verified, not deployment-verified.
 - No additional reader copy was added. MAIN already carries the Ansun first-shame retrospective; WIKI remains the canonical structured owner for the distinct ranking-to-Shame-War scene.
 - BACKROOM remains open and unconsumed; Pass 61 Panda/Eos and Candy are already integrated and must not be duplicated. The raw War Room 2022–2023 source remains blocked because the `6 war room.zip` backing bytes are unavailable.
+
+## 2026-12-20 00:34 PST — August Reunion Tae/Gabu Episode repair
+
+- August Reunion Run26 candidate `hourly-2026-08-27-run26-site-candidates.md` identifies Tae's one-day `Always vote out gabu` decree and same-day `Go to jail` follow-up. Receipts: `795297769337782282`, `795297793861615646`, `795317429869084702`, `795317452141494272`.
+- Added WIKI Episode `/episodes/tae-always-vote-out-gabu-2021` in `src/data/integrator-episodes.ts`, commit `7631a0b5a682d5b197c4a416cafd4bb5dafb2736`. Build run `50602693290` / job `156140991572` completed successfully. Pages Preview deploy run `50602693265` / deploy job `156141133227` succeeded; report job `156141217462` remained queued at the time of this entry. Artifact `17356139073`, digest `sha256:ea985dbcf71f4d77d194d81712e9ff4af32cddeff65a608149047def5bbb7012`.
+- MAIN `src/content/people/tae.md` already contains the person-level account of the decree, so no duplicate MAIN paragraph was added. WIKI owns the discrete searchable Episode; no Cast prose duplication.
+- Production Pages/live commit and built-output artifact inspection are not claimed. August Reunion remains open; the 25/27 vs 26/27 handoff discrepancy and unknown/not-certified A/B remainder remain. No miner consumed SHA advanced.
