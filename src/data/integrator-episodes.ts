@@ -1488,4 +1488,15 @@ export const integratedEpisodes: Episode[] = [
     logline: "Ren opened the spelling Kahoot with an exuberant “OPEN UWUWUWU!!!” and a poster (873628678809088010). A few hours later she posted a replacement, introducing it with “Cause I’m ✨ dumb ✨” and asking Staff to forgive her (873686056938123284, 873686142720024686). The next day she had to correct the correction: the code on the poster was still incorrect, so people who had already participated would need to redo the Kahoot once a new code was provided (874033999436189746). The joke is not that Ren made a mistake; it is that she kept the repair public, owned both errors, and told the affected players what would happen next. Both posters remain visually uninspected. These receipts establish POSTED BY Ren only, not who made the images.",
     cast: ["Ren", "Staff"]
   },
+
+  {
+    id: "wall-shame-ranking-to-shame-war-2022",
+    title: "The Wall Started Ranking Shame. Rich Declared War.",
+    season: "2022",
+    date: "May 10, 2022",
+    kind: "Wall / Running gag / Shame ranking",
+    logline: "Rummy proposed a Shame Ranking Award and nominated Panda or Tae for the top spots (973669323992346624, 973669463058681896). Ren objected on historical grounds: the first-shame award belonged to Ansun (973670119530188800), pointing back to an August 2020 Wall exchange. Panda did not reject the nomination; Panda challenged the math: should shame be ranked by total volume, or by how quickly someone became Wall material after joining? (973670794263674910). The room then started dragging old exhibits back into circulation, and Rich announced, “The shame war has begun🤣” (973676124162895912). No official scoring system or winner emerged. The important development was that the Wall's own residents had begun arguing over how to rank its greatest offenders.",
+    cast: ["Rummy", "Panda", "Tae", "Ren", "Ansun", "Rich"]
+  },
+
 ];
