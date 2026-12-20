@@ -1499,4 +1499,14 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Rummy", "Panda", "Tae", "Ren", "Ansun", "Rich"]
   },
 
+  {
+    id: "tae-always-vote-out-gabu-2021",
+    title: "Tae Made It a Rule: Always Vote Out Gabu",
+    season: "2021",
+    date: "January 3, 2021",
+    kind: "Wall / one-day decree / running joke",
+    logline: "Tae opened with `new rule`, then supplied the policy: `Always vote out gabu` (795297769337782282, 795297793861615646). Later that day she addressed Gabu directly with `Gabu` and `Go to jail` (795317429869084702, 795317452141494272). It is a tiny piece of Wall legislation with one very clear target and a same-day enforcement scene. The decree belongs to January 3; the surviving handoff does not establish a standing House Law.",
+    cast: ["Tae", "Gabu"]
+  },
+
 ];
