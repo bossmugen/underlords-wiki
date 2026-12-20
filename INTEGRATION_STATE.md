@@ -13995,3 +13995,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - MAIN reader paths changed this run: none. Prior cleanup src/content/people/ren.md, commit 607e7fed86a92fda73674a971a4bd8d6ece643a1, verified by UL Production Build + Deploy run 50592179924, job 156108307104: 313 pages built; verify:dist passed, including 133 public person biographies and 10,767 internal hrefs; Cloudflare live production marker matched exact commit 607e7fe.
 - WIKI reader paths changed this run: none. Tae/Gabu Episode commit 7631a0b5a682d5b197c4a416cafd4bb5dafb2736 build 50602693290 and Preview 50602693265 succeeded; production Pages/live commit remains unverified.
 - Consumed SHA updates: none. Photo remains review_overdue; source HEAD equals already consumed SHA. No miner branch merged. MAIN state/report commit records this run. No WIKI content publication was appropriate because assigned Photo material was already on canonical Cast owners.
+
+
+## 2026-12-20 01:25 PST — BACKROOM Ephxs Cast-index repair
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md` (Ephxs), findings/people-index Pass 60. Receipts: `871220461395124304`, `871220484782567425`, `871220485453651979`, `879237597300408341`, `928732197270220860`.
+- MAIN already has the person-first page `src/content/people/ephxs.md`; WIKI already had `src/data/dossier-snapshots/ephxs.md`, but the searchable Cast array in `src/data/wiki.ts` omitted the person. Added Ephxs as a guest / outside-club visitor, with Ghoulie and Gilli relationship notes. No invented UL role, romance/family label, or media credit.
+- WIKI content commit: `5864a739a60c5b88b03622dd3282dd45791ee651`; Cast-index entry pending verification. Exact-commit Actions lookup returned no run at 01:25 PST. Do not mark integrated until Build Underlords Wiki and production Pages/live verification complete.
+- Cross-checks: Pass 61 Panda/Eos and Candy are already covered; Pass 58 Akariel and Pass 59 Kahoot are already covered. No duplicate text added. BACKROOM remains open/unconsumed; War Room 2022–2023 source remains blocked pending re-upload of `6 war room.zip`.
