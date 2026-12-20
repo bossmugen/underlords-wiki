@@ -14093,3 +14093,10 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - MAIN person pages `src/content/people/ephxs.md`, `src/content/people/reiinnaa.md`, and `src/content/people/bobareii.md` already carry their respective person-level angles; no duplicate prose or MAIN edit.
 - WIKI commit: `ef7d90a1bf1e5dcc84215d62a770de8a315b02e3`. Exact source file re-read confirms the new sentence. Build / Pages workflow runs were not returned for this commit at check time; status is `pending_verification`, not integrated_verified. No production deployment claimed.
 - Pass 61 Panda/Eos and Candy remain already covered; not duplicated. BACKROOM one-time baseline remains open and its consumed SHA remains null. War Room 2022–2023 remains blocked pending accessible `6 war room.zip` bytes.
+
+
+### Verification follow-up — 2026-12-20
+
+- Reader commit `ef7d90a1bf1e5dcc84215d62a770de8a315b02e3`: Build Underlords Wiki run `50669509304`, job `156350105946`, completed **success**; Astro build step succeeded.
+- Preview run `50669509302` was **cancelled**. No Pages production run or live build-version match was returned for the reader commit. Keep this item `pending_verification`; do not mark deployed.
+- The ledger/state follow-up commit triggered another build (run `50669569938`), which was still in progress at the last check. It is not a substitute for verification of the reader commit's production deployment.
