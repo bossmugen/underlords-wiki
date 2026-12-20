@@ -14100,3 +14100,35 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Reader commit `ef7d90a1bf1e5dcc84215d62a770de8a315b02e3`: Build Underlords Wiki run `50669509304`, job `156350105946`, completed **success**; Astro build step succeeded.
 - Preview run `50669509302` was **cancelled**. No Pages production run or live build-version match was returned for the reader commit. Keep this item `pending_verification`; do not mark deployed.
 - The ledger/state follow-up commit triggered another build (run `50669569938`), which was still in progress at the last check. It is not a substitute for verification of the reader commit's production deployment.
+
+
+## 2026-12-20 11:56 PST — Photo Submissions + anti-starvation checkpoint
+
+# UL integration run — 2026-12-20 11:56 PST
+
+## Branch census
+- MAIN: 139 repository branches; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`). All 30 names enumerated and all 30 exact heads compared to stored `last_seen_sha`; 0 new, 0 advanced, 0 missing.
+- Census persisted to `archive-intake/INTEGRATOR_BRANCH_STATE.json`. No miner branch merged.
+
+## Assigned Photo Submissions recovery
+- Direct branch: `archive-miner-photo-submissions-2021`, HEAD / consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`.
+- Read checkpoint first. Rechecked `site-candidate-2026-08-25-0545-anayss.md` against MAIN `src/content/people/anayss.md` and WIKI `src/data/dossier-snapshots/anayss.md`: both already contain Anayss's June 1 Example Photos divider/attachment, Gilli's opening 48 seconds later, and Anayss's own June 5 Beach entry.
+- Rechecked `site-candidate-2026-08-25-0645-early-repeat-cohort.md` against MAIN LEXI/Laila/Miihi pages; the LOVE → Lonely → Flowers recurrence is already represented. Latest 00:10 HamitteY and newcomer/status candidates remain covered as recorded in prior reports.
+- No missing text-safe reader item identified in the currently classified candidate set. No public reader files changed; no duplicate paragraph or Episode added.
+- Current inventory remains 28 named candidate files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 2 aggregate handoffs open. Accepted A/B remainder is still unknown, not certified zero.
+- Held dependencies: missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; winner→poster bridge `795646309440815114`; Type-X context `897041554089332737`; Mërcy context `907472763281887304`; unsupported MADE BY / CAPTURED BY / FEATURING credits and unresolved event visibility. These are not safe publication substitutes.
+
+## Anti-starvation
+- Continued `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint re-read; eleven A/B findings remain behind target-room retrieval-locality failure. No raw archive re-mining, publication, or consumed-SHA movement.
+- Additional pending recovery checkpoint: `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; checkpoint confirms 2022–2023 War Room remains inaccessible pending the missing `6 war room.zip` backing bytes. No substitution from sibling-room sources and no consumed-SHA advance.
+
+## Backlog / status
+- `review_overdue`: archive-miner-photo-submissions-2021, archive-miner/aug-2026-living-ensemble-hourly, archive-miner/backroom-deals-2026-08-24, archive-miner/birthdays-pr-vc-deep-2026-08-24-2325, archive-miner/club-only-2021-2026-hourly, archive-miner/daycare-2020-2026-hourly, archive-miner/louvre-ai-art-athenaeum-other-games-hourly, archive-miner/main-hq-hourly, archive-miner/whiskey-longitudinal-hourly.
+- `pending_publication_delegated`: archive-miner-wall-hourly-20260824, archive-miner/chat-2026-08-19-1857-a634, archive-miner/chat-2026-08-19-2252-pr-slice-character-7f31, archive-miner/chat-2026-08-19-2312-b7d4, archive-miner/chat-2026-08-24-2252-pr-slice-character, archive-miner/chat-pr-handoffs-2026-08-24-2300, archive-miner/chat-pr-slice-character-e18c-hourly, archive-miner/meems-2020-2025, archive-miner/mugen-person-first-20260828-tmp, archive-miner/slice-2020-2021-20260824-2325, archive-miner/slice-z90-final-2026-08-24-2325.
+- Counts: 9 review-overdue; 11 publication-delegated; 8 recovery-reviewed-current; 1 reviewed-current; 1 source-blocked-reviewed-current.
+
+## Public surfaces
+- MAIN reader paths changed: none. No MAIN build/deployment triggered; no new live commit to verify.
+- WIKI reader paths changed: none. No WIKI build/Pages deployment triggered; no new live commit to verify.
+- No one-surface-only publication. No accepted text-safe Photo Submissions candidate was left unpublished by this review; remaining candidates are already represented, unresolved, source/provenance-blocked, superseded, or part of the two open aggregate handoffs.
+- Consumed SHA updates: none. The Photo Submissions and Club-Only branches remain at their existing consumed frontiers. Census only refreshed last-seen knowledge.
