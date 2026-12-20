@@ -14003,3 +14003,10 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - MAIN already has the person-first page `src/content/people/ephxs.md`; WIKI already had `src/data/dossier-snapshots/ephxs.md`, but the searchable Cast array in `src/data/wiki.ts` omitted the person. Added Ephxs as a guest / outside-club visitor, with Ghoulie and Gilli relationship notes. No invented UL role, romance/family label, or media credit.
 - WIKI content commit: `5864a739a60c5b88b03622dd3282dd45791ee651`; Cast-index entry pending verification. Exact-commit Actions lookup returned no run at 01:25 PST. Do not mark integrated until Build Underlords Wiki and production Pages/live verification complete.
 - Cross-checks: Pass 61 Panda/Eos and Candy are already covered; Pass 58 Akariel and Pass 59 Kahoot are already covered. No duplicate text added. BACKROOM remains open/unconsumed; War Room 2022–2023 source remains blocked pending re-upload of `6 war room.zip`.
+
+
+## 2026-12-20 01:35 PST — Ephxs Cast-index verification follow-up
+
+- Rechecked the existing BACKROOM Ephxs Cast-index repair commit `5864a739a60c5b88b03622dd3282dd45791ee651`.
+- Exact-commit GitHub Actions lookup returned Build Underlords Wiki run `50607475604` (run 6976), completed successfully. Its `build` job passed checkout, Node setup, dependency install, Astro wiki build, and build-status publication. The associated Pages Preview run `50607475603` was cancelled; this is not production deployment evidence.
+- Ephxs remains a guest / outside-club Cast entry with Ghoulie and Gilli relationship notes; no new reader prose was added in this follow-up. Build status is verified; Pages production/live commit remains unverified. Keep the candidate pending production verification.
