@@ -14176,3 +14176,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Photo candidate inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded, and 2 aggregate handoffs open. Accepted A/B remainder remains `unknown_not_certified_not_zero`; this review does not exhaust the family.
 - Census name search returned 30 matching miner refs (26 slash-style, 4 hyphen-style); pagination exhausted with no further refs. Exact current ref-tip SHAs could not be obtained from the branch-search interface in this pass, so MAIN's persisted last-seen SHA frontier was not changed. No consumed SHA advanced.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build or production deployment triggered. This entry records a no-public-change review, not a publication.
+
+
+## 2026-12-20 14:02 PST — Club-Only anti-starvation checkpoint
+
+- Directly read `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoint.md` first (blob `20fa13993ab326831d3131dc2049263a3b90692c`), then `site-candidates.md` (blob `9a0ecc30ff36ae5761d010399d899a6b90c95513`) on `archive-miner/club-only-2021-2026-hourly`.
+- The 11 locked A/B handoffs remain Fish Revolution/Fishjail; ShiyaX AUUUUU; ShiyaX↔Ren/Rummy family-register bits; ShiyaX versus lobster; Dean's UL dreams; Nitro sniping genealogy; Alabama/Tumbleweed; Absent Father Jas chronology; Old Man Snow Big Bang cosmology; Gilli→Rummy Tummy; and Gabu's Jan. 6, 2021 `real life first` wording. This is a continuation checkpoint, not a complete full-delta recovery review.
+- No new miner delta was established from these current handoff files. The target-room retrieval-locality barrier remains: a target file card or sibling-room match is not a later Club-Only receipt. Do not infer absence or exhaustion from failed retrieval.
+- Publication ownership for these 11 A/B findings remains with the separate Club-Only integrator. No cross-owner reader edit, no raw archive re-mining, and no consumed-SHA advance. Keep recovery open; last recorded branch/consumption frontier is unchanged pending exact current tip retrieval and full delta review.
