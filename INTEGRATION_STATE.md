@@ -14019,3 +14019,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI commit `5864a739a60c5b88b03622dd3282dd45791ee651`: Build Underlords Wiki run `50607475604`, build job `156155988260`, completed successfully. Checkout, Node setup, npm install, Astro wiki build, and build-status publication passed.
 - Associated Pages Preview run `50607475603`: preview build and artifact upload passed, but deploy job `156156182106` was cancelled. This is not production deployment evidence. Production Pages/live commit remains unverified; keep the item build-verified / production-pending, not fully integrated.
 - No image, creator, photographer, or pictured-person credit inferred. No reader prose changed in this verification follow-up.
+
+
+## 2026-12-20 02:35 PST — Assigned August Reunion + Main HQ integration check
+
+- MAIN publishing branch census refreshed all 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); exact branch tips matched recorded `last_seen_sha` values. No new/missing refs and no advanced branch tips.
+- Re-read August Reunion Run 28 handoff directly on `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`. Momo's 2020 Anansa / Fire Legacy prehistory is already in MAIN `src/content/people/momo.md`; no duplicate WIKI content needed. Existing Run27/28 person candidates are either already owned on reader surfaces or held for source/media/identity dependencies. August family remains open; 25/27 vs 26/27 count discrepancy and accepted A/B remainder remain unresolved/not certified zero.
+- Re-read Main HQ checkpoint and final exhaustion report directly on `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`. The miner is formally exhausted at its current source boundary after three consecutive dry passes; exact reopen triggers are recorded in its Run 3 dry report. Existing Anayss coffee/front-door, Rummy BLING/stink-off, and Daya/Mugen characterization are already in MAIN biographies. No new WIKI episode or Cast correction warranted.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain delegated behind the target-room retrieval-locality barrier. BACKROOM checkpoint re-read; Ephxs searchable Cast repair build run 50607475604 passed, but the associated Pages deploy was cancelled and production remains unverified. BACKROOM one-time baseline remains incomplete.
+- No WIKI reader paths changed; no WIKI build or production deployment triggered. No miner branches merged. No consumed SHA advanced.
+- MAIN state/report commit: `24bcf993c1c0314be3c54e8cfac5989662772fc1`. No public-content change and no production claim.
