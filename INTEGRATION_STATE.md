@@ -13967,3 +13967,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - MAIN comparison: `src/content/people/ansun.md` already contains the 2022 first-shame retrospective; no duplicate paragraph was added. Panda's ranking-methodology beat and the Rich declaration are not folded into the MAIN biography in this pass; the structured WIKI Episode is the canonical owner for the discrete scene.
 - Anti-starvation: Club-Only 2021–2026 `checkpoint.md` was re-read directly at its miner branch; its eleven locked A/B findings and RH-001–010 remain behind the documented target-room retrieval-locality barrier. This was checkpoint orientation only, not a full delta review or consumption advance.
 - No miner consumed SHA advanced. BACKROOM remains open; accepted A/B remainder is not certified exhausted. Full exact-head refresh of all 30 miner refs was not independently completed in this pass; the latest persisted census remains the prior 21:38 PST census (30 tracked, no changes reported there).
+
+
+## 2026-12-19 23:25 PST — BACKROOM Shame War build verification
+
+- Rechecked the WIKI publishing branch immediately before ledger update; current `main` still contains the Shame War Episode commit `3bacfa00ba3f5a1b906c50d006fda24bf09f2bb7`.
+- Exact-commit GitHub Actions lookup returned Build Underlords Wiki run `50591431941` (run 6968), completed successfully. Preview deploy run `50591431931` was cancelled; it is not production Pages deployment evidence.
+- The Episode's build verification is now successful; production Pages/live commit is still unverified. No claim of deployment. The reader candidate is build-verified, not deployment-verified.
+- No additional reader copy was added. MAIN already carries the Ansun first-shame retrospective; WIKI remains the canonical structured owner for the distinct ranking-to-Shame-War scene.
+- BACKROOM remains open and unconsumed; Pass 61 Panda/Eos and Candy are already integrated and must not be duplicated. The raw War Room 2022–2023 source remains blocked because the `6 war room.zip` backing bytes are unavailable.
