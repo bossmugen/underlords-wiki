@@ -14132,3 +14132,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI reader paths changed: none. No WIKI build/Pages deployment triggered; no new live commit to verify.
 - No one-surface-only publication. No accepted text-safe Photo Submissions candidate was left unpublished by this review; remaining candidates are already represented, unresolved, source/provenance-blocked, superseded, or part of the two open aggregate handoffs.
 - Consumed SHA updates: none. The Photo Submissions and Club-Only branches remain at their existing consumed frontiers. Census only refreshed last-seen knowledge.
+
+
+## 2026-12-20 12:30 PST — August Reunion + Main HQ assigned-family review
+
+- MAIN branch census: 139 repository branches; all 30 miner refs (26 slash-style, 4 hyphen-style) exact-head checked; 0 new, 0 advanced, 0 missing. Census and reviewed timestamps are persisted in MAIN archive-intake/INTEGRATOR_BRANCH_STATE.json.
+- Directly reviewed August checkpoint.md, Run 28 overlay, site-candidates.md, integration-state.md, and Run 28 candidate handoff on archive-miner/aug-2026-living-ensemble-hourly. Directly reviewed Main HQ checkpoint.md, site-candidates.md, and integration-state.md on archive-miner/main-hq-hourly.
+- Cross-surface comparison found the accessible accepted text-safe candidates already represented on their canonical MAIN and WIKI person/story owners: Snow, Ren, Noether/HamitteY, Kaede, Anayss, Rummy, Yelik, Tae, MariaMoon, Key/Woohyuk, Wall throwback history, breaststroke artifact, and Momo's Anansa/Fire Legacy prehistory. No duplicate prose or Episode added.
+- Two Main HQ candidate groups remain blocked: Gabu Health Mafia / nickname-care requires exact message IDs and speaker chain; Mugen/Sye peer-carried Plutonian requires the exact Jan. 11, 2024 message ID. Media-only items remain held until approved source binaries can be inspected.
+- Anti-starvation checkpoint reviews: Club-Only 2021–2026 remains behind target-room retrieval-locality failure with eleven locked A/B findings and RH-001–010; BACKROOM 2022–2023 War Room remains blocked because 6 war room.zip backing bytes are unavailable.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No build or deployment triggered; no production deployment claimed. No consumed SHA advanced. Four reviewed branch timestamps were updated in MAIN state; no miner branches merged.
+- This is a no-reader-gap conclusion for the accessible accepted text-safe candidates, not family exhaustion. August remains active/thinning because Run 28 produced A/B material; Main HQ's current text quarry is marked exhausted but its people index remains in progress.
