@@ -14066,3 +14066,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No new build or deployment triggered.
 - Ephxs Cast-index repair commit `5864a739a60c5b88b03622dd3282dd45791ee651` remains Build Underlords Wiki verified (run `50607475604`); preview deploy `50607475603` is not production evidence. Production Pages/live verification remains open.
 - No consumed SHA advanced; no miner branch merged. See MAIN report `archive-intake/integration-reports/2026-12-20T0730PST-assigned-family-review.md`.
+
+
+## 2026-12-20 08:33 PST — Ephxs preview verification correction
+
+- Re-queried exact commit `5864a739a60c5b88b03622dd3282dd45791ee651` on push: Build Underlords Wiki run `50607475604` completed successfully.
+- Re-queried preview run `50607475603` jobs: deploy job `156214773598`, build job `156214774802`, and report job `156214868818` all completed successfully. The preview deployment did run successfully; the earlier note that it was cancelled was stale/incorrect.
+- This is a GitHub Pages **preview** deployment, not production Pages deployment. No production/live custom-domain commit was established by these checks. Ephxs remains build- and preview-verified, production-pending.
+- No reader files changed in this verification follow-up; no new public content was warranted. Do not mark production publication complete.
