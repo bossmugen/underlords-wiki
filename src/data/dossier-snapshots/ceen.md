@@ -48,18 +48,21 @@ tags:
 
 # Ceen
 
-Ceen is current **Staff**, and her surviving file is small enough that every wrong adjective gets very expensive very quickly. The useful material is compact: Gabu gets her through the Discord front door, Ceen later drops two captionless Photo Submissions posts that still make the room react, and one tiny Wall verdict gets a frog nod from Han.
+Ceen is current **Staff**. The useful pattern in her 2021 appearances is economy: Gabu handles the welcome and map, Ceen's Photo Submissions entries arrive without captions, and one Wall verdict gets a single frog from Han. She doesn't need a running commentary attached to every appearance for the room to notice.
 
-The front-door line needed one important correction. On September 9, 2021, Gabu asks Ceen for **`ign/club/age`**. Ceen answers **`Сей/shy/20`**. Those slashes are doing paperwork, not psychology: `Сей` fills the IGN slot, **`shy` fills the club slot**, and the final number fills the age slot. The old dossier accidentally read a form field like Ceen had leaned into the microphone and described her temperament. She had not. The form was asking what club she was in.
+## Lobby routing
 
-That distinction changes the doorway without making it dramatic. Gabu later tells her **`Welcome @Cen !! Role assigned, server map here`**. Gabu is doing the visible Discord routing: prompt, role, map, welcome. Ceen's club field at that surviving moment is `shy`, so this scene does not prove she had joined the Underlords in-game. It proves she was being given Discord access and shown where things were. It also does not provide an appointment date for her later Staff status.
+The September 9 intake exchange is straightforward. Gabu asks for `ign/club/age`; Ceen answers `Сей/shy/20`. Here, `shy` is the club field. Gabu then assigns the Discord role and sends the server map. It is a clean example of the practical front-door work that makes a server navigable.
 
-A month later Photo Submissions gives Ceen a much better bit of character texture than misreading the word `shy` ever did. On October 10 she posts **`image0.png`** with no text caption and gets nine `CS_redHearts` reactions. Ten days later she does it again: **`1634758743357.png`**, again attachment-only, this time with nine `HHNHGGG` reactions. She does not need to narrate either drop for the room to answer. That is a behavior we can actually see; a personality label is not required.
+## Photo Submissions
 
-The images themselves were not visually inspected in the source pass, so the wiki does not turn POSTED BY into MADE BY, CAPTURED BY, FEATURING, or subject identity by wishful thinking. The social fact is already enough: Ceen puts something down, says nothing around it in the surviving text, and the room responds anyway.
+Ceen posts attachment-only entries on October 10 and October 20. Each draws nine reactions, though the reaction sets differ: `CS_redHearts` first, `HHNHGGG` next. The repeat matters more than an invented personality label: she returns for another round and lets the posts stand on their own. The images are not described here because their contents have not been inspected.
 
-The Wall then gives us four words and one frog. On October 19, Ceen writes **`Ron the best boy :emoji_29:`**. Han answers with a single **`frognod`** reaction. We still do not know who or what Ron is from the recovered context. Human? Pet? Fictional character? Recurring bit? Nobody gets assigned an ontology because one frog agreed with Ceen.
+## Wall exchange
 
-That frog nod is useful precisely because known project provenance already says Ceen is Han's friend. Provenance is not a scene. This is. Ceen offers a tiny verdict; Han frog-nods the verdict. A later direct-interaction sweep did not recover a second clean Ceen↔Han reply, mention, or callback, so the relationship stays grounded in what is actually here instead of being bulked up with proximity.
+On October 19, Ceen writes `Ron the best boy :emoji_29:`. Han responds with `frognod`. The exchange is small, but it gives the Cast dossier a concrete interaction. Ron remains unidentified.
 
-Ceen's current dossier therefore stays intentionally compact: a Discord doorway handled by Gabu, two low-caption visual drops that still land, and one Wall sentence Han answers with a frog. The recurring thing is **economy**, not `shyness`. Ceen's file gets to be quiet in places without the wiki confusing silence, formatting, and personality ever again.
+## Petty Crimes
+
+- Consecutive October Photo Submissions entries with no text caption.
+- A four-word Wall endorsement that receives one frog.
