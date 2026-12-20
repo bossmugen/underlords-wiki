@@ -14074,3 +14074,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Re-queried preview run `50607475603` jobs: deploy job `156214773598`, build job `156214774802`, and report job `156214868818` all completed successfully. The preview deployment did run successfully; the earlier note that it was cancelled was stale/incorrect.
 - This is a GitHub Pages **preview** deployment, not production Pages deployment. No production/live custom-domain commit was established by these checks. Ephxs remains build- and preview-verified, production-pending.
 - No reader files changed in this verification follow-up; no new public content was warranted. Do not mark production publication complete.
+
+
+## 2026-12-20 11:03 PST — Photo Submissions parity review
+
+- Directly read the assigned miner checkpoint, cumulative site-candidates, integration handoff, and HamitteY 00:10 candidate on `archive-miner-photo-submissions-2021`.
+- MAIN `src/content/people/hamittey.md` and WIKI `src/data/character-biographies-hamittey.ts` already carry the Wichita / Underlords / 23 onboarding and Flowers chronology. LEXI, Laila, and Miihi entry/status boundaries and repeat-round chronology are already represented on their canonical MAIN/WIKI person owners. No duplicate prose or Episode added.
+- No WIKI reader paths changed; no build or Pages deployment triggered. This is an integration-ledger note only, not a public-content deployment.
+- Photo family remains open: 2 aggregate handoffs, 3 source/provenance-blocked items, 1 superseded item, accepted A/B remainder unknown/not certified zero. Reply parents `835940038549569627` / `872535327926009928`, inaccessible originals `835598011547516950` / `850373606083919892`, Type-X `897041554089332737`, Mërcy `907472763281887304`, and winner→poster `795646309440815114` remain held.
+- No miner consumed SHA advanced. The 30-name branch census was complete, but exact tip SHAs were not available from the branch-search endpoint; retain the last complete 30/30 exact-head refresh at 06:57 PST.
