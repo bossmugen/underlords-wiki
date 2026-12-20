@@ -14010,3 +14010,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Rechecked the existing BACKROOM Ephxs Cast-index repair commit `5864a739a60c5b88b03622dd3282dd45791ee651`.
 - Exact-commit GitHub Actions lookup returned Build Underlords Wiki run `50607475604` (run 6976), completed successfully. Its `build` job passed checkout, Node setup, dependency install, Astro wiki build, and build-status publication. The associated Pages Preview run `50607475603` was cancelled; this is not production deployment evidence.
 - Ephxs remains a guest / outside-club Cast entry with Ghoulie and Gilli relationship notes; no new reader prose was added in this follow-up. Build status is verified; Pages production/live commit remains unverified. Keep the candidate pending production verification.
+
+
+## 2026-12-20 01:56 PST — Ephxs Cast-index build verification
+
+- Rechecked WIKI Cast-index entry in `src/data/wiki.ts` and dossier snapshot `src/data/dossier-snapshots/ephxs.md`; the searchable Cast record and person dossier are present. MAIN already carries the person-first biography at `src/content/people/ephxs.md`.
+- Source family: BACKROOM Pass 60, `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md`; receipts `871220461395124304`, `871220484782567425`, `871220485453651979`, `879237597300408341`, `928732197270220860`.
+- WIKI commit `5864a739a60c5b88b03622dd3282dd45791ee651`: Build Underlords Wiki run `50607475604`, build job `156155988260`, completed successfully. Checkout, Node setup, npm install, Astro wiki build, and build-status publication passed.
+- Associated Pages Preview run `50607475603`: preview build and artifact upload passed, but deploy job `156156182106` was cancelled. This is not production deployment evidence. Production Pages/live commit remains unverified; keep the item build-verified / production-pending, not fully integrated.
+- No image, creator, photographer, or pictured-person credit inferred. No reader prose changed in this verification follow-up.
