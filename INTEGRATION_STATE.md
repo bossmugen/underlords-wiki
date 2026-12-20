@@ -14154,3 +14154,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Build/deployment: push-workflow lookup for the exact commit returned no workflow runs. Build and production Pages deployment are therefore unverified; status remains `pending_verification`. Do not mark integrated/deployed.
 - BACKROOM remains unconsumed (`last_consumed_sha: null`); this single repair does not complete its one-time baseline or clear the accepted A/B candidate backlog. War Room 2022–2023 remains source-blocked pending accessible `6 war room.zip` bytes.
 - Branch census: current branch-name enumeration returned 30 miner refs (26 slash-style, 4 hyphen-style); the last complete exact-head comparison remains the 11:56 PST census. A fresh exact-tip SHA comparison was not completed in this pass, so no new last-seen or consumed SHA is asserted.
+
+
+## 2026-12-20 13:34 PST — Prior WIKI reader commits verified
+
+- Rechecked GitHub Actions for the previously pending BACKROOM reader commits.
+- Ephxs Cast-index repair `5864a739a60c5b88b03622dd3282dd45791ee651`: **Build Underlords Wiki** run 50607475604 completed successfully; **Deploy Underlords Wiki Preview** run 50607475603 completed successfully.
+- STALKER opening provenance repair `a2cdf605f20100f43306cb26c127f0a509230ade`: **Build Underlords Wiki** run 50676419928 completed successfully; **Deploy Underlords Wiki Preview** run 50676419880 was cancelled. Follow-up integration-state commit `d4bf53dd043176dedd416232ccb1eb62ea083296` has successful build run 50676454167 and preview deployment run 50676454125.
+- Current WIKI main still contains the Ephxs Cast-index entry. Current episode data fetch confirms the episode file exists, but the expected `anthos-stalker` substring was not found by the quick identifier probe; the earlier recorded reader commit and build are the available verification for the STALKER correction.
+- These Actions results establish successful builds and preview deployments only; they do not establish the production Pages commit. Production deployment remains unverified. No candidate is upgraded to production-integrated on that basis.
+- BACKROOM remains open and unconsumed. Pass 60 Ephxs and Pass 61 Panda/Eos + Candy candidates are already represented; no duplicate prose added. War Room 2022–2023 remains source-blocked pending accessible `6 war room.zip` backing bytes. No consumed SHA advanced.
+- Branch census: current name search returned 30 miner refs (26 slash-style, 4 hyphen-style). The last exact-head census persisted in MAIN state is 13:01 PST; this run did not obtain a new all-30 exact-head refresh, so no SHA frontier is changed.
