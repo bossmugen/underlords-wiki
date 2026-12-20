@@ -14083,3 +14083,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - No WIKI reader paths changed; no build or Pages deployment triggered. This is an integration-ledger note only, not a public-content deployment.
 - Photo family remains open: 2 aggregate handoffs, 3 source/provenance-blocked items, 1 superseded item, accepted A/B remainder unknown/not certified zero. Reply parents `835940038549569627` / `872535327926009928`, inaccessible originals `835598011547516950` / `850373606083919892`, Type-X `897041554089332737`, Mërcy `907472763281887304`, and winner→poster `795646309440815114` remain held.
 - No miner consumed SHA advanced. The 30-name branch census was complete, but exact tip SHAs were not available from the branch-search endpoint; retain the last complete 30/30 exact-head refresh at 06:57 PST.
+
+
+## 2026-12-20 — BACKROOM Moments Side Door: outside-club context
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md`, `findings-pass-60.md`, and `receipts-pass-60.md`.
+- Receipts: Ephxs `871220461395124304`, `871220484782567425`, `871220485453651979`, `879237597300408341`; Reiinnaa `887091618992242740`, `887271925544546344`, `891842910838988800`, `891843127713890355`; BobaReii `895299124923080754`, `898155892124581929`, `898159542578319390`, `898159601067896893`.
+- WIKI reader edit: `src/data/integrator-episodes.ts`, existing Episode `moments-submission-side-door-2021`. Added that the three named submitters self-identified as visitors from Ethereal / Forsaken / Forsaken. Kept the image handoff mechanism unresolved and preserved POSTED BY versus named submission identity.
+- MAIN person pages `src/content/people/ephxs.md`, `src/content/people/reiinnaa.md`, and `src/content/people/bobareii.md` already carry their respective person-level angles; no duplicate prose or MAIN edit.
+- WIKI commit: `ef7d90a1bf1e5dcc84215d62a770de8a315b02e3`. Exact source file re-read confirms the new sentence. Build / Pages workflow runs were not returned for this commit at check time; status is `pending_verification`, not integrated_verified. No production deployment claimed.
+- Pass 61 Panda/Eos and Candy remain already covered; not duplicated. BACKROOM one-time baseline remains open and its consumed SHA remains null. War Room 2022–2023 remains blocked pending accessible `6 war room.zip` bytes.
