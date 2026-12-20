@@ -14054,3 +14054,15 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Inventory: previous file-level inventory remains 28 named candidates / 34 headings, 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded, 2 aggregate handoffs open; accepted A/B remainder remains unknown, not certified zero. Photo family remains open and review-overdue.
 - MAIN reader paths/build/commit/deployment: none changed; no build triggered. WIKI reader paths/build/commit/deployment: none changed; no build triggered. Existing Ephxs Cast-index repair commit `5864a739a60c5b88b03622dd3282dd45791ee651` has successful Build Underlords Wiki run `50607475604`; preview run `50607475603` succeeded, but production Pages/live commit remains unverified.
 - Consumed SHA updates: none. No miner branches merged. No reader-content change was safe because all checked text-safe candidate material already has canonical reader owners; source-blocked candidates remain individually held.
+
+
+## 2026-12-20 07:30 PST — Assigned August Reunion + Main HQ parity review
+
+- Directly re-read August root checkpoint, Run28 overlay, and cumulative site-candidates on `archive-miner/aug-2026-living-ensemble-hourly`; directly re-read Main HQ checkpoint and site-candidates on `archive-miner/main-hq-hourly`.
+- Checked text-safe candidates including Snow's pokeofficer / parent-Facebook meme taste, Ren's RAJA POLICE joke dossiers, Noether's Lobby returns and Hami food dialect, Daya's Mugen operating-cycle caricature, and Momo's Anansa / Fire Legacy prehistory. These already have canonical MAIN and WIKI reader owners; no duplicate prose or new Episode was warranted.
+- Main HQ's checkpoint still declares quarry exhaustion at its current archive boundary. Gabu Health Mafia exact speaker/message chain and original media remain blocked. August's 25/27 vs 26/27 discrepancy and accepted A/B remainder remain unresolved / not certified zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B locks and RH-001–010 remain behind target-room retrieval-locality failure. BACKROOM Pass 12 checkpoint re-read; 2022–2023 War Room raw source remains unavailable pending `6 war room.zip`.
+- MAIN miner branch-name census returned all 30 names (26 slash-style, 4 hyphen-style) with no next page. This connector response did not expose exact branch-tip SHAs; the last complete exact-head census remains 06:57 PST. MAIN state/report record this limitation; no seen/consumed SHA was changed.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No new build or deployment triggered.
+- Ephxs Cast-index repair commit `5864a739a60c5b88b03622dd3282dd45791ee651` remains Build Underlords Wiki verified (run `50607475604`); preview deploy `50607475603` is not production evidence. Production Pages/live verification remains open.
+- No consumed SHA advanced; no miner branch merged. See MAIN report `archive-intake/integration-reports/2026-12-20T0730PST-assigned-family-review.md`.
