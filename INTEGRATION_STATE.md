@@ -13948,3 +13948,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Source holds remain winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel visibility and unsupported maker/captor/featured credits.
 - MAIN/WIKI reader paths changed: none. No reader build or production Pages deployment triggered; no live production claim. Photo remains open/overdue and its consumed SHA was not advanced.
 - Anti-starvation Club-Only 2021–2026 checkpoint was re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind the documented target-room retrieval-locality barrier. Checkpoint-only continuation; no cursor advance.
+
+
+## 2026-12-19 20:33 PST — Assigned-family integration review / full miner census
+
+- MAIN branch census: 139 repository refs, 30 matching miner refs (26 slash-style, 4 hyphen-style); all 30 exact HEADs match tracked `last_seen_sha`; 0 new, 0 advanced, 0 missing.
+- August Reunion Run28 Momo prehistory (2020 `Anansa/Fire Legacy`) is already represented in MAIN Momo's person biography and WIKI Momo dossier/narrative. No duplicate text.
+- Main HQ Daya/Mugen rhythm and Anayss front-door continuity were checked against current MAIN ownership; no WIKI reader delta was justified from the reviewed candidate slice. Remaining 14/47 Main HQ handoff files are not distinct-candidate counts; accepted A/B remainder remains uncertified. Gabu Health Mafia exact speaker/message chain, Mugen/Sye Plutonian exact ID, and raw HQ transcript remain blocked.
+- Club-Only 2021–2026 checkpoint/candidates remain with the separate publication owner; eleven A/B locks and target-room retrieval-locality boundary unchanged. Backroom branch received only a partial checkpoint/Pass36 anti-starvation read; it remains null-baseline and unconsumed.
+- No WIKI reader paths changed; no WIKI build or Pages deployment triggered; no live deployment claim. No miner consumed SHA advanced.
