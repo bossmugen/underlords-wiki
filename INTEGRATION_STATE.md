@@ -13938,3 +13938,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Raw War Room 2022–2023 remains source-blocked because `6 war room.zip` backing bytes are unavailable in this runtime. No substitute announcements relabeled as War Room evidence. BACKROOM one-time baseline remains incomplete; `last_consumed_sha` stays null and the family remains open.
 - Anti-starvation checkpoints re-read: Club-Only 2021–2026 at `e45fb11c9239e236231bb65645dfd0285bc0078b` (eleven A/B locks and RH-001–010 still behind target-room retrieval-locality barrier); Daycare at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c` (quarry exhausted at current boundary; Gilli old-account bridge resolved; Gabu's Chair nickname origin and media/source routes remain blocked). Nine overdue branches remain as recorded in MAIN census state.
 - WIKI reader paths changed: none. No WIKI reader build or production Pages deployment was triggered by this review; no live production claim. No miner consumed SHA advanced.
+
+
+## 2026-12-19 19:00 PST — Photo Submissions parity / miner census
+
+- MAIN full census refreshed: 139 repository refs; 30 miner refs (26 slash-style, 4 hyphen-style); exact tips refreshed 30/30; 0 new, 0 advanced, 0 missing.
+- Photo Submissions branch `archive-miner-photo-submissions-2021` remains at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint-first review plus manifest/open-question/integration-ledger check found no intake delta and no unrepresented text-safe A/B item. The 28 named files / 34 cumulative headings remain 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs remain open; accepted A/B remainder remains unknown/not certified/not zero.
+- HamitteY entry→Flowers and LEXI/Laila/Miihi early-repeat entry context are already represented on MAIN and in WIKI Cast/character narratives. No duplicate prose or new Episode added.
+- Source holds remain winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel visibility and unsupported maker/captor/featured credits.
+- MAIN/WIKI reader paths changed: none. No reader build or production Pages deployment triggered; no live production claim. Photo remains open/overdue and its consumed SHA was not advanced.
+- Anti-starvation Club-Only 2021–2026 checkpoint was re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain behind the documented target-room retrieval-locality barrier. Checkpoint-only continuation; no cursor advance.
