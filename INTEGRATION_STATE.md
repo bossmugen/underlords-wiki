@@ -14295,3 +14295,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI reader commit `fe5b1e0dcf6b332666eb723cedb78e92e378cf88`: GitHub Actions run `50780252549` (Build Underlords Wiki #7005) completed successfully; the Astro wiki build step succeeded.
 - Preview workflow `50780252548` was queued at the latest check; no production Pages/live-commit verification is recorded here. Keep production deployment status pending.
 - MAIN production workflow `50780245893` remained in progress at the latest check; its final build/deploy/live-commit result is pending.
+
+
+### Verification correction — 2026-12-21 03:03 PST
+
+- The Ren Photoshoot reference-work reader change remains at WIKI commit `fe5b1e0dcf6b332666eb723cedb78e92e378cf88`, in `src/data/dossier-snapshots/ren.md`. Its Build Underlords Wiki run `50780252549` succeeded. The initial preview run `50780252548` was cancelled before the build/deploy steps; it is not a failed content build.
+- Follow-up WIKI state commit `93413eaf05cde8e942cb2c79c1982aaec9298490` then passed Build Underlords Wiki run `50780359990` and Deploy Underlords Wiki Preview run `50780360050`. The preview check is green at `https://bossmugen.github.io/underlords-wiki/`. This verifies the preview deployment only, not a production custom-domain/live commit.
+- MAIN Ren Photoshoot reader commit `6bbb4eb30bab6df7c9389efb4f80f8228a999b7d` passed UL Production Build + Deploy run `50780245893`; the job's final step, “Verify, build, deploy, and confirm live commit,” completed successfully. MAIN production is verified at that exact commit.
+- These are verification repairs of the existing Ren Photoshoot publication, not new source findings and not a claim that the Photo Submissions family is exhausted.
