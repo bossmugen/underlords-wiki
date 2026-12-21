@@ -14288,3 +14288,10 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI reader path: `src/data/dossier-snapshots/ren.md`, inserted “Example Photos — the reference wall” under Running Gags, before Petty Crimes. Commit `fe5b1e0dcf6b332666eb723cedb78e92e378cf88`; previous blob `4d286170c4516d9b84002f6f5bd28bd6ad64f784`.
 - No push-triggered Actions run was returned for this commit at verification check. Recheck the repository's Pages/build workflow and live production commit before marking deployed. This is not a successful build/deployment claim.
 - MAIN carries the richer person/behavior narrative; WIKI carries searchable Cast/Running Gag receipts. The prose is not mirrored.
+
+
+### Verification addendum — 2026-12-21
+
+- WIKI reader commit `fe5b1e0dcf6b332666eb723cedb78e92e378cf88`: GitHub Actions run `50780252549` (Build Underlords Wiki #7005) completed successfully; the Astro wiki build step succeeded.
+- Preview workflow `50780252548` was queued at the latest check; no production Pages/live-commit verification is recorded here. Keep production deployment status pending.
+- MAIN production workflow `50780245893` remained in progress at the latest check; its final build/deploy/live-commit result is pending.
