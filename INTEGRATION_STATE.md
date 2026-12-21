@@ -13289,6 +13289,29 @@
       "919512145027301406"
     ],
     "notes": "Pass58's Akariel→Zyrcant statement conflicts with user-confirmed separation and is not published. Kahoot chronology/code incident is already represented in WIKI episode and MAIN history record; Nelph/Nelphie already has a person-first Cast narrative. Pass60/61 person and Moments candidates already have canonical reader coverage. Three media/provenance holds remain; 2022–23 War Room source ZIP backing bytes unavailable; Officers Only material remains withheld. No reader change or build/deploy triggered. BACKROOM last_consumed_sha remains null because the one-time merge-base baseline and accepted A/B inventory are incomplete."
+  },
+  {
+    "id": "integrator-run-2026-12-20-2336-august-reunion-main-hq",
+    "finding": "August Reunion + Main HQ publication-debt spot review; checked text-safe candidates already represented on canonical reader owners",
+    "source": "August Reunion Run28; Main HQ exhausted handoffs; Club-Only and BACKROOM checkpoint continuations",
+    "status": "reviewed_no_reader_change",
+    "reviewedAt": "2026-12-20T23:36:00-08:00",
+    "readerPathsChanged": [],
+    "newFindings": [],
+    "duplicates": [
+      "Momo Anansa/Fire Legacy",
+      "Snow pokeofficer / meme taste / self-Wall",
+      "Noether returns / hamcito",
+      "Ren Officer Country / Raja Police Department",
+      "Oyasumi/Mugen affection translation"
+    ],
+    "held": [
+      "Gabu Health Mafia exact receipt chain",
+      "Mugen/Sye Plutonian exact receipt",
+      "Club-Only target-room retrieval locality",
+      "BACKROOM missing War Room ZIP bytes"
+    ],
+    "note": "No WIKI duplicate copy added. This does not certify the Reunion A/B backlog exhausted."
   }
 ]
 
