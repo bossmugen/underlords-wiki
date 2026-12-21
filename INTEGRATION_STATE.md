@@ -14280,3 +14280,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Photo inventory remains 28 named candidate files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded, 2 aggregate handoffs open; accepted A/B remainder remains unknown/not certified zero. Holds include missing reply parents `835940038549569627` / `872535327926009928`, inaccessible originals `835598011547516950` / `850373606083919892`, winner→poster bridge `795646309440815114`, Type-X context `897041554089332737`, Mërcy context `907472763281887304`, and unsupported maker/captor/featured-person credits.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build or deployment triggered; no production deployment claimed. WIKI remains unchanged by this pass because no new structured Episode/Cast fact was found beyond already represented material.
 - Consumed SHAs: no changes. Photo Submissions remains at `d45d441feca0110e9495f49b13df9666982bb45c`; Club-Only 2021–2026 remains at its prior consumed frontier (full recovery still open). Backlog remains overdue for Photo Submissions and Club-Only; other pending/delegated branches retain their existing ownership.
+
+
+## 2026-12-21 — BACKROOM Pass 12 Ren Photoshoot reference-work integration (verification pending)
+
+- Structured Cast update from the reconciled Pass 12 candidate: Ren/RV's six recurring 2021 `Example Photos` contributions, paired with Anthos's contestant-lane dividers. WIKI records receipt IDs and distinguishes practical recurring contribution from a formal Media appointment.
+- WIKI reader path: `src/data/dossier-snapshots/ren.md`, inserted “Example Photos — the reference wall” under Running Gags, before Petty Crimes. Commit `fe5b1e0dcf6b332666eb723cedb78e92e378cf88`; previous blob `4d286170c4516d9b84002f6f5bd28bd6ad64f784`.
+- No push-triggered Actions run was returned for this commit at verification check. Recheck the repository's Pages/build workflow and live production commit before marking deployed. This is not a successful build/deployment claim.
+- MAIN carries the richer person/behavior narrative; WIKI carries searchable Cast/Running Gag receipts. The prose is not mirrored.
