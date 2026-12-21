@@ -5,7 +5,7 @@ aliases:
   - "cen1129"
 roles:
   - "Staff"
-summary: "Ceen keeps her appearances compact: Gabu gets her through the Lobby front door, she lets two Photo Submissions entries speak for themselves, and one Wall verdict about Ron earns a frog from Han."
+summary: "Ceen keeps her appearances compact: Gabu gets her through the Lobby front door, two captionless Photoshoot entries draw a tidy reaction pile, and a Wall verdict about Ron gets a frog from Han."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -48,21 +48,18 @@ tags:
 
 # Ceen
 
-Ceen does not make a big production out of arriving. Gabu handles the practical welcome; Ceen gets on with being there. Her first stretch is quiet in the sense that she does not narrate every move, not in the sense that nobody notices.
+Ceen's arrival is refreshingly practical. Gabu handles the Lobby welcome, assigns the Discord role and sends the server map; Ceen answers the prompt and gets on with joining the rooms. No ceremony required.
 
-## Gets the map, then gets on with it
+## Two posts, same energy
 
-On September 9, 2021, Gabu asks the Lobby for `ign/club/age`. Ceen answers `Сей/shy/20`, then gets the welcome, Discord role and server map. Gabu is doing the front-desk work: prompt, handoff, directions. Ceen has a way into the rooms without needing the entrance turned into a ceremony.
-
-## Lets the post stand
-
-Ceen returns to Photo Submissions twice in October. The first attachment-only entry pulls nine `CS_redHearts`; ten days later, another captionless post pulls nine `HHNHGGG`. No caption, no explanation, no extra sales pitch. The posts get their reactions and she leaves them there.
+In October 2021, Ceen makes two caption-free appearances in Photo Submissions. The first draws nine `CS_redHearts`; ten days later, the second pulls nine `HHNHGGG`. She does not wrap either entry in an explanation. Post, reactions, done.
 
 ## Ron gets the frog
 
-On the Wall, Ceen writes `Ron the best boy :emoji_29:`. Han answers with `frognod`. Ceen supplies the verdict; Han supplies the frog. It is a tiny exchange, but it gives her a recognizable little place in the room's conversation without needing to inflate one reaction into a whole friendship saga.
+Ceen's Wall review of Ron is short and decisive: `Ron the best boy :emoji_29:`. Han answers with `frognod`. It is a tiny bit of room conversation, not a grand relationship announcement. The name Ron can stay unexplained; the frog already did its job.
 
 ## Petty Crimes
 
-- Two October Photo Submissions entries, both posted without captions, both pulling nine reactions.
-- A four-word Ron endorsement followed by one frog from Han.
+- Two caption-free Photo Submissions entries, ten days apart.
+- Both collected nine reactions, in two different reaction dialects.
+- One Ron endorsement; one Han frog.
