@@ -13257,8 +13257,41 @@
       "900473087999496212"
     ],
     "notes": "The Cast index previously omitted Ceen despite the existing WIKI dossier snapshot and MAIN biography. Added Ceen as recurring/current Staff with aliases Cen and cen1129 only. Kept `Сей` as a scene-local IGN, `shy` as the club field, and Gabu as the SAID BY author of the human intake/role-routing messages. No image content or maker/capturer/featured-person attribution is claimed. Push workflow lookup returned no runs; no build artifact or live Pages commit is yet verified. Do not mark integrated or advance BACKROOM consumed SHA until successful build and production verification. Verification update: Astro build run 50327588706/job 155246460182 succeeded on exact reader commit. Pages preview run 50327588679 built successfully and produced artifact 17240219575 (sha256:71f0d368b8d234c93caaca16fa359125be4f17a906f6f4276759b4161e13a719); extracted artifact.tar and inspected ./characters/index.html plus ./characters/ceen/index.html: both contain Ceen and aliases Cen/cen1129. Preview deploy job 155246894669 was cancelled; no production deployment/live commit is confirmed. Status remains pending_verification."
+  },
+  {
+    "id": "backroom-pass58-61-cross-surface-reconciliation-2026-12-20-1827",
+    "finding": "Checkpoint-first BACKROOM reconciliation of Pass58–61; no safe new text gap in this slice",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-20",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/characters/nelph/",
+      "/characters/akariel/",
+      "/characters/panda/",
+      "/characters/eos/",
+      "/characters/candy/",
+      "/episodes/kahoot-know-your-clowns-2021"
+    ],
+    "files": [
+      "src/data/character-biographies-nelph.ts",
+      "src/data/dossier-snapshots/akariel.md",
+      "src/data/wiki.ts",
+      "src/data/integrator-episodes.ts"
+    ],
+    "receiptIds": [
+      "799125366220390411",
+      "865313236172537866",
+      "850534904475418655",
+      "874033999436189746",
+      "864701966230880266",
+      "834467359061311498",
+      "919512145027301406"
+    ],
+    "notes": "Pass58's Akariel→Zyrcant statement conflicts with user-confirmed separation and is not published. Kahoot chronology/code incident is already represented in WIKI episode and MAIN history record; Nelph/Nelphie already has a person-first Cast narrative. Pass60/61 person and Moments candidates already have canonical reader coverage. Three media/provenance holds remain; 2022–23 War Room source ZIP backing bytes unavailable; Officers Only material remains withheld. No reader change or build/deploy triggered. BACKROOM last_consumed_sha remains null because the one-time merge-base baseline and accepted A/B inventory are incomplete."
   }
 ]
+
 
 ## 2026-12-16 — Photo Submissions: Grimlee Cast index
 
