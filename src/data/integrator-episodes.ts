@@ -1509,4 +1509,14 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Tae", "Gabu"]
   },
 
+  {
+    id: "alkey-bag-cart-nap-2026",
+    title: "Alkey Found a Nap Room. It Was a Baggage Cart.",
+    season: "2026",
+    date: "August 14, 2026",
+    kind: "Whiskey / reunion / ordinary-life incident",
+    logline: "Alkey first announces that he is going to sleep in a baggage cart and has found a duffel bag for a pillow (1537960010808828024, 1537960402707554325). Later he supplies the explanation: he works at an airport, was dealing with late Europe flights, climbed into the cart, shut the curtains, and slept with a random passenger's duffel as his pillow (1538012920611479653, 1538012982485983243, 1538013105781481532, 1538013175063253034). Mugen's review is immediate: 'Free pillow'. It is one self-reported shift, not a recurring work routine; no airport or employer is identified.",
+    cast: ["Alkey", "Mugen", "Moon"]
+  },
+
 ];
