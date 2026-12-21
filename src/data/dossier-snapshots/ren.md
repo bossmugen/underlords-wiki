@@ -498,6 +498,12 @@ In December 2021, Mugs asked for a **`vokunteer`** while recruiting judges and h
 
 **Receipts:** `917568868753481869`, `917582223761371217`, `917582458592055336`, `917583531457273886`, `921871845274308709`.
 
+### Example Photos — the reference wall
+
+Across six recovered 2021 Photoshoot openings, Ren/RV posted the decorated `Example Photos` block: January 6, February 15, April 18, May 10, July 4, and August 1. Anthos often marked the next lane as `Official Submissions for photos`, turning the same channel into a live mood board and an entry desk. This was recurring practical contribution, not a formal Media appointment.
+
+**Receipts:** `796493388856688670`, `810917283755982878`, `833465934517501963`, `841462092493881364`, `861301163228135434`, `871516826079731712`; paired divider receipts `796495347044057098`, `810917505274347530`.
+
 ## PETTY CRIMES
 
 - The favorite-topic rants are not little. Syv has amended the record.
