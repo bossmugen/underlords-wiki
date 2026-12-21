@@ -14326,3 +14326,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - This is a verified preview deployment, not a claim of independently checked production live bytes. Keep the Ceen candidate `pending_production_verification` until a production/live marker can be confirmed.
 - Pass61 Panda/Eos WALTZ (`864701966230880266`) and Candy Lobby→WINTER (`834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) were already reader-covered on both surfaces; no duplicates added.
 - BACKROOM remains open: 57/60 file-level handoffs previously dispositioned; three exact-media holds plus Pass36 `IMG_8410.png`, unavailable `6 war room.zip`, and withheld Officers Only material remain blocked/withheld; distinct accepted A/B remainder remains unknown, not certified zero. `last_consumed_sha` remains null.
+
+
+### AUGUST REUNION / Alkey Bag-Cart Nap — 2026-12-21 (verification pending)
+
+- Source handoff: `archive-miner/aug-2026-living-ensemble-hourly`; `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-08-26-run17-site-candidates.md`, `hourly-2026-08-26-run17-findings.md`, and `hourly-2026-08-26-run17-receipts.md`.
+- Receipts: `1537959904642605066`, `1537960010808828024`, `1537960402707554325`, `1538012920611479653`, `1538012982485983243`, `1538013105781481532`, `1538013175063253034`, `1538013215844208650`.
+- MAIN `src/content/people/alkey.md` already folds the scene into Alkey's person-first biography under “THE AIRPORT HAS A NAP DEPARTMENT”; no duplicate MAIN edit.
+- WIKI `src/data/dossier-snapshots/alkey.md` already carries the scene as lived character texture under “THE BAG-CART NAP”. Added the complementary searchable Episode to `src/data/integrator-episodes.ts`, id `alkey-bag-cart-nap-2026`, commit `c71b2d5e4ad0d798a6a6f6ca0ec6ec62b1b77211`.
+- The Episode preserves the exact boundary: Alkey self-reported one shift; no airport, employer, passenger identity, or recurring routine is named. The Wiki Cast dossier retains the fuller person narrative; the Episode is the structured incident index, not mirrored prose.
+- Build / Pages workflow: immediate push-run lookup returned no runs. Status remains `pending_verification`; no build, preview, production deployment, or live commit is claimed. Recheck Actions before marking integrated.
