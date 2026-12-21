@@ -14377,3 +14377,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - WIKI follow-up Pages run `50802172955` completed successfully: build job `156778824103`, deploy job `156779063186`, report job `156779241082`. Artifact `17437587578`, SHA-256 `c0cc0ceee4c218f00fb70f8ad19b8a1486cc1869c223bf9b73beaa31c6fdc3dc`.
 - The checked-in workflow is explicitly named **Deploy Underlords Wiki Preview** and publishes the `wiki-preview` status. Record this as successful GitHub Pages preview deployment, not independent production/live-marker verification. Keep production verification pending.
 - MAIN Ceen copy is already exact-live production verified at `f7937651261a0a8f53f72c54106cb7245f576b69` via run `50801995634`.
+
+
+### Verification correction — 2026-12-21 04:56 PST
+
+- Rechecked exact push-event workflow runs for the existing WIKI reader commits. Ceen reader commit `e32f7b299efdb6eb78ba604c7a20814a21a217e5` still has successful Astro build run `50802001461`; its subsequent Pages preview run `50802001548` is **cancelled**, not deployed. The follow-up state commit `aa27c0a29526c8aeaa6cf8dcf55886458b45852d` has successful build run `50802172895`, but preview run `50802172955` is also **cancelled**. The earlier Ceen preview run `50802172955` must not be described as successful deployment.
+- Alkey Episode commit `c71b2d5e4ad0d798a6a6f6ca0ec6ec62b1b77211` has successful Astro build run `50791649854`; preview run `50791649821` is **cancelled**, not pending and not deployed.
+- Ceen MAIN reader commit `f7937651261a0a8f53f72c54106cb7245f576b69` remains production-verified by UL Production Build + Deploy run `50801995634`. No corresponding WIKI production/live verification is established. Keep WIKI Ceen and Alkey deployment status pending.
+- This is a verification-ledger correction only; no reader files changed and no miner consumed SHA advanced.
