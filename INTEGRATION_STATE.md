@@ -13238,7 +13238,7 @@
     "id": "backroom-pass52-ceen-cast-index-run-automation11-2026-12-18",
     "finding": "Ceen is now discoverable in the WIKI Cast index; the existing dossier remains the structured source for Gabu's Lobby handoff, two captionless Photoshoot entries, and the Wall frog nod.",
     "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md; receipts-pass-52.md",
-    "status": "pending_verification",
+    "status": "pending_production_verification",
     "clearance": "PUBLIC",
     "files": [
       "src/data/wiki.ts"
@@ -13256,7 +13256,18 @@
       "896927530597097533",
       "900473087999496212"
     ],
-    "notes": "The Cast index previously omitted Ceen despite the existing WIKI dossier snapshot and MAIN biography. Added Ceen as recurring/current Staff with aliases Cen and cen1129 only. Kept `Сей` as a scene-local IGN, `shy` as the club field, and Gabu as the SAID BY author of the human intake/role-routing messages. No image content or maker/capturer/featured-person attribution is claimed. Push workflow lookup returned no runs; no build artifact or live Pages commit is yet verified. Do not mark integrated or advance BACKROOM consumed SHA until successful build and production verification. Verification update: Astro build run 50327588706/job 155246460182 succeeded on exact reader commit. Pages preview run 50327588679 built successfully and produced artifact 17240219575 (sha256:71f0d368b8d234c93caaca16fa359125be4f17a906f6f4276759b4161e13a719); extracted artifact.tar and inspected ./characters/index.html plus ./characters/ceen/index.html: both contain Ceen and aliases Cen/cen1129. Preview deploy job 155246894669 was cancelled; no production deployment/live commit is confirmed. Status remains pending_verification."
+    "notes": "The Cast index previously omitted Ceen despite the existing WIKI dossier snapshot and MAIN biography. Added Ceen as recurring/current Staff with aliases Cen and cen1129 only. Kept `Сей` as a scene-local IGN, `shy` as the club field, and Gabu as the SAID BY author of the human intake/role-routing messages. No image content or maker/capturer/featured-person attribution is claimed. Push workflow lookup returned no runs; no build artifact or live Pages commit is yet verified. Do not mark integrated or advance BACKROOM consumed SHA until successful build and production verification. Verification update: Astro build run 50327588706/job 155246460182 succeeded on exact reader commit. Pages preview run 50327588679 built successfully and produced artifact 17240219575 (sha256:71f0d368b8d234c93caaca16fa359125be4f17a906f6f4276759b4161e13a719); extracted artifact.tar and inspected ./characters/index.html plus ./characters/ceen/index.html: both contain Ceen and aliases Cen/cen1129. Preview deploy job 155246894669 was cancelled; no production deployment/live commit is confirmed. Status remains pending_verification. Run automation turn 11: MAIN Ceen biography was already person-first and complete. WIKI dossier copy was rewritten to foreground Ceen's low-key arrival, repeated captionless Photo Submissions participation, and the small Ron/Han Wall exchange; no image content or relationship identity was invented. Build and GitHub Pages preview deployment succeeded for exact reader commit fe149c4f649e92089c40bc6e0f26fa9da69eccdb. Production live-marker check remains pending because the configured Pages workflow labels this deployment preview.",
+    "latestReaderRepairCommit": "fe149c4f649e92089c40bc6e0f26fa9da69eccdb",
+    "latestReaderRepairPath": "src/data/dossier-snapshots/ceen.md",
+    "latestBuildRun": 50791011585,
+    "latestBuildConclusion": "success",
+    "latestPreviewRun": 50791011738,
+    "latestPreviewConclusion": "success",
+    "latestPreviewBuildVersion": "fe149c4f649e92089c40bc6e0f26fa9da69eccdb",
+    "latestPreviewArtifactId": 17433821310,
+    "latestPreviewArtifactDigest": "sha256:6758c48383876be14ed70edfb04ef5d9423d9b214e1601a839f9dd816185a247",
+    "productionLiveMarker": "not_independently_checked",
+    "verifiedAt": "2026-12-21T11:31:38Z"
   },
   {
     "id": "backroom-pass58-61-cross-surface-reconciliation-2026-12-20-1827",
@@ -13314,6 +13325,7 @@
     "note": "No WIKI duplicate copy added. This does not certify the Reunion A/B backlog exhausted."
   }
 ]
+
 
 
 ## 2026-12-16 — Photo Submissions: Grimlee Cast index
@@ -14303,3 +14315,14 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Follow-up WIKI state commit `93413eaf05cde8e942cb2c79c1982aaec9298490` then passed Build Underlords Wiki run `50780359990` and Deploy Underlords Wiki Preview run `50780360050`. The preview check is green at `https://bossmugen.github.io/underlords-wiki/`. This verifies the preview deployment only, not a production custom-domain/live commit.
 - MAIN Ren Photoshoot reader commit `6bbb4eb30bab6df7c9389efb4f80f8228a999b7d` passed UL Production Build + Deploy run `50780245893`; the job's final step, “Verify, build, deploy, and confirm live commit,” completed successfully. MAIN production is verified at that exact commit.
 - These are verification repairs of the existing Ren Photoshoot publication, not new source findings and not a claim that the Photo Submissions family is exhausted.
+
+
+### BACKROOM / Ceen person-first reader repair — 2026-12-21 03:32 PST
+
+- Source: `archive-miner/backroom-deals-2026-08-24`, `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-52.md`, `findings-pass-52.md`, `receipts-pass-52.md`; receipt family `885628704556982332`, `885628789193838613`, `885629306565443674`, `896927530597097533`, `900473087999496212`.
+- MAIN `src/content/people/ceen.md` already carried the fuller person-first story; no MAIN reader change.
+- WIKI `src/data/dossier-snapshots/ceen.md` was rewritten so the dossier describes Ceen as a person rather than narrating its own evidentiary method. The WIKI Cast index entry already existed in `src/data/wiki.ts`; no duplicate Cast card or Episode was added.
+- Reader commit `fe149c4f649e92089c40bc6e0f26fa9da69eccdb`; Astro build run `50791011585` SUCCESS; GitHub Pages preview run `50791011738` deploy job SUCCESS, artifact `17433821310`, digest `sha256:6758c48383876be14ed70edfb04ef5d9423d9b214e1601a839f9dd816185a247`.
+- This is a verified preview deployment, not a claim of independently checked production live bytes. Keep the Ceen candidate `pending_production_verification` until a production/live marker can be confirmed.
+- Pass61 Panda/Eos WALTZ (`864701966230880266`) and Candy Lobby→WINTER (`834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) were already reader-covered on both surfaces; no duplicates added.
+- BACKROOM remains open: 57/60 file-level handoffs previously dispositioned; three exact-media holds plus Pass36 `IMG_8410.png`, unavailable `6 war room.zip`, and withheld Officers Only material remain blocked/withheld; distinct accepted A/B remainder remains unknown, not certified zero. `last_consumed_sha` remains null.
