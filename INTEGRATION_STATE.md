@@ -14385,3 +14385,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Alkey Episode commit `c71b2d5e4ad0d798a6a6f6ca0ec6ec62b1b77211` has successful Astro build run `50791649854`; preview run `50791649821` is **cancelled**, not pending and not deployed.
 - Ceen MAIN reader commit `f7937651261a0a8f53f72c54106cb7245f576b69` remains production-verified by UL Production Build + Deploy run `50801995634`. No corresponding WIKI production/live verification is established. Keep WIKI Ceen and Alkey deployment status pending.
 - This is a verification-ledger correction only; no reader files changed and no miner consumed SHA advanced.
+
+
+### Fresh verification refresh — 2026-12-21 06:04 PST
+
+- Rechecked the current WIKI publishing tip `065f8ffbba27a36a57409d9ea202156f86e87c7e`. Its push-triggered **Build Underlords Wiki** run `50805601189` completed successfully. Its **Deploy Underlords Wiki Preview** run `50805601119` also completed successfully: build, Pages artifact upload, deploy, and preview-status jobs all passed (jobs `156790447252`, `156790705666`, `156790896711`).
+- This is a fresh successful preview of the current WIKI tree, so it supersedes the earlier cancelled preview attempts for purposes of preview verification. It includes the existing Ceen, Alkey, and Ren reader changes present on `main`; no new reader copy was added in this run.
+- The workflow is explicitly the GitHub Pages **preview** deployment. Do not promote this to custom-domain/production-live verification. Ceen and Alkey remain pending production/live-marker confirmation; MAIN Ceen remains production-verified separately at `f7937651261a0a8f53f72c54106cb7245f576b69` via run `50801995634`.
+- No Photo Submissions candidate was changed and no miner consumed SHA advanced.
