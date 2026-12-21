@@ -14410,3 +14410,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Reader commit `676094a989b975fcff9b954a714dbb20e38f156b` passed **Build Underlords Wiki** run `50847309521` (job `156934813058`) and **Deploy Underlords Wiki Preview** run `50847309358` (build job `156934814140`, deploy job `156935134653`, report job `156935506019`). All completed successfully.
 - GitHub Pages preview artifact `17457207774`, digest `sha256:6eef59e8577ea23fd9a7362ec632492d8dd0fa29d7f827c6ed7e3d1cb2a07cee`; preview target is `https://bossmugen.github.io/underlords-wiki/`. The workflow is explicitly a preview deployment. **No custom-domain/production live commit check is available from this workflow**, so record preview verified, production verification not established.
 - Candidate status: reader/build/preview verified; keep production-live status distinct. No miner consumed SHA advanced.
+
+
+### AUGUST REUNION / Tae search-box episode — 2026-12-21 12:38 PST
+
+- Source: `archive-miner/aug-2026-living-ensemble-hourly`, root checkpoint plus `archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md` (Run 16 Tae candidate; receipt `1536935166122008636`). The candidate is already folded into MAIN `src/content/people/tae.md` under Petty Crimes / “Search Engine Self-Destruct”; no duplicate MAIN prose.
+- WIKI adds the complementary searchable Episode in `src/data/integrator-episodes.ts`, id `tae-search-box-impression-2026`. Commit `dc0f8beae797f532fd2fbf0e76707dc54a8a81e8`; previous blob `aa27ab0eaa2c49f874943a60c24bfefa780b7dfd`.
+- The Episode preserves the actual joke (Mugs' search crashed; Tae's PC also crashed) without inventing a cause. MAIN remains the person-first biography; WIKI gets the episode index, not mirrored prose.
+- Exact push-run lookup immediately after commit returned no workflow runs. Status: `pending_verification`; no Astro build, Pages preview, production deployment, or live commit is claimed. Recheck Actions for this exact commit before marking verified.
+- August reunion candidate family remains open. No miner consumed SHA advanced; the miner branch head was not shown to have advanced in this pass.
