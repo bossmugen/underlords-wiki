@@ -14217,3 +14217,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - The 11 locked A/B handoffs remain Fish Revolution/Fishjail; ShiyaX AUUUUU; ShiyaX↔Ren/Rummy family-register bits; ShiyaX versus lobster; Dean's UL dreams; Nitro sniping genealogy; Alabama/Tumbleweed; Absent Father Jas chronology; Old Man Snow Big Bang cosmology; Gilli→Rummy Tummy; and Gabu's Jan. 6, 2021 `real life first` wording. This is a continuation checkpoint, not a complete full-delta recovery review.
 - No new miner delta was established from these current handoff files. The target-room retrieval-locality barrier remains: a target file card or sibling-room match is not a later Club-Only receipt. Do not infer absence or exhaustion from failed retrieval.
 - Publication ownership for these 11 A/B findings remains with the separate Club-Only integrator. No cross-owner reader edit, no raw archive re-mining, and no consumed-SHA advance. Keep recovery open; last recorded branch/consumption frontier is unchanged pending exact current tip retrieval and full delta review.
+
+
+## 2026-12-20 19:30 PST — BACKROOM Pass 61 reader parity recheck
+
+- Re-read the BACKROOM miner's `checkpoint-pass-61.md`, `site-candidates-pass-61.md`, and `receipts-pass-61.md` directly at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`.
+- Cross-surface check: Panda/Eos WALTZ (`864701966230880266`) is already folded into MAIN Panda/Eos biography material and WIKI Panda's person-first Cast narrative; Candy's Lobby arrival and WINTER submission (`834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) are already represented in MAIN and WIKI Candy biographies. No duplicate reader prose or new Episode is warranted.
+- Current WIKI main `68dcdbe9208abf2f9b2d0d3dec109a064ce3d0bc`: Build Underlords Wiki run `50714524083` succeeded; Preview run `50714524053` succeeded. Preview success is not production Pages deployment evidence. No production live commit is claimed.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build was needed for this no-delta parity check; the current WIKI main build result above is recorded separately.
+- BACKROOM remains open/unconsumed (`last_consumed_sha: null`); accepted A/B backlog is not certified exhausted. War Room 2022–2023 remains source-blocked because `6 war room.zip` backing bytes are unavailable. No miner branch merged.
