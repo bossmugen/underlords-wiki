@@ -14393,3 +14393,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - This is a fresh successful preview of the current WIKI tree, so it supersedes the earlier cancelled preview attempts for purposes of preview verification. It includes the existing Ceen, Alkey, and Ren reader changes present on `main`; no new reader copy was added in this run.
 - The workflow is explicitly the GitHub Pages **preview** deployment. Do not promote this to custom-domain/production-live verification. Ceen and Alkey remain pending production/live-marker confirmation; MAIN Ceen remains production-verified separately at `f7937651261a0a8f53f72c54106cb7245f576b69` via run `50801995634`.
 - No Photo Submissions candidate was changed and no miner consumed SHA advanced.
+
+
+### Main HQ Officer Country — complementary Episode addition — 2026-12-21 08:32 PST
+
+- Reviewed the Main HQ miner's root checkpoint, cumulative `site-candidates.md`, `people-index.md`, `incident-index.md`, and `receipt-index.md` directly on `archive-miner/main-hq-hourly`. The accepted Officer Country scene was already present on MAIN; WIKI had no equivalent structured Episode.
+- Added WIKI-only structured Episode **Dispatches from Officer Country** to `src/data/integrator-episodes.ts` (reader commit `676094a989b975fcff9b954a714dbb20e38f156b`). It preserves the three Mugen Wall captions (2022-03-28, 2022-08-05, 2022-11-13) and Ren's `very professional workplace` callback (1041439492512415764). It does not identify uninspected attachments or infer image authorship.
+- Source: `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md`, section **Main HQ + Wall — Officer Country**; receipts `957947080104611840`, `957947523253800970`, `957969068550397992`, `1005263354853589032`, `1041439204720255017`, `1041439492512415764`.
+- Exact push-triggered Astro build run `50847309521` and Pages preview run `50847309358` were started for reader commit `676094a989b975fcff9b954a714dbb20e38f156b`; both were in progress at ledger update. **Do not mark integrated_verified until build and preview deployment succeed.** No production/custom-domain verification is claimed.
+- No MAIN reader change was needed; MAIN already carries the public-facing narrative. This is intentionally WIKI-only to give the recurring dispatch pattern a searchable episode record rather than duplicate MAIN prose.
+- Miner heads did not advance; consumed SHAs unchanged. The Main HQ quarry remains closed at its current source boundary; Gabu Health Mafia and Mugen/Sye Plutonian remain receipt-pending because the raw HQ ZIP/transcript is not available in this runtime.
