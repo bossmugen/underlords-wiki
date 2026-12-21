@@ -14370,3 +14370,10 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - MAIN reader commit `f7937651261a0a8f53f72c54106cb7245f576b69` passed UL Production Build + Deploy run `50801995634`; job `156778176683` completed the exact-master verify/build/deploy/live-commit step successfully. MAIN Ceen copy is production-verified.
 - WIKI reader commit `e32f7b299efdb6eb78ba604c7a20814a21a217e5` passed Astro build run `50802001461`. The follow-up WIKI state commit `aa27c0a29526c8aeaa6cf8dcf55886458b45852d` also passed its Astro build (run `50802172895`); Pages preview run `50802172955` has successful preview-build/artifact-upload job `156778824103`, while deploy job `156779063186` remains queued. No WIKI preview deployment or production/live commit is claimed yet.
 - Keep the WIKI Ceen copy repair pending deployment verification. BACKROOM remains unconsumed; no miner SHA advanced.
+
+
+#### Ceen preview deployment result — 2026-12-21 04:38 PST
+
+- WIKI follow-up Pages run `50802172955` completed successfully: build job `156778824103`, deploy job `156779063186`, report job `156779241082`. Artifact `17437587578`, SHA-256 `c0cc0ceee4c218f00fb70f8ad19b8a1486cc1869c223bf9b73beaa31c6fdc3dc`.
+- The checked-in workflow is explicitly named **Deploy Underlords Wiki Preview** and publishes the `wiki-preview` status. Record this as successful GitHub Pages preview deployment, not independent production/live-marker verification. Keep production verification pending.
+- MAIN Ceen copy is already exact-live production verified at `f7937651261a0a8f53f72c54106cb7245f576b69` via run `50801995634`.
