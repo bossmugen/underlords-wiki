@@ -1530,4 +1530,13 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Mugen", "Ren", "Snow"]
   },
 
+  {
+    id: "tae-search-box-impression-2026",
+    title: "Tae Asked If Anyone Would Remember Her. The Search Box Filed a Complaint.",
+    season: "2026",
+    date: "August 11, 2026",
+    kind: "August Reunion / Wall / search failure / character beat",
+    logline: "Tae wondered whether she had left an impression. Mugs searched the Discord material for `tae` and reported that the search crashed. Tae tried the same lookup herself and came back with `I DID THE SAME THING AND IT CRASHED MY PC` (Wall, 1536935166122008636). The timing is the episode: a question about whether people would remember her gets answered by two separate machines refusing to cooperate. Nobody established what caused either failure, and this is not a technical diagnosis. The full person-story belongs in Tae's Cast dossier; this entry indexes the reunion scene.",
+    cast: ["Tae", "Mugen"]
+  },
 ];
