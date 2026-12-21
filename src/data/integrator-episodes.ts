@@ -1519,4 +1519,15 @@ export const integratedEpisodes: Episode[] = [
     cast: ["Alkey", "Mugen", "Moon"]
   },
 
+
+  {
+    id: "officer-country-wall-dispatches-2022",
+    title: "Dispatches from Officer Country",
+    season: "2022",
+    date: "March 28 – November 13, 2022",
+    kind: "Wall / officer-room callback / ensemble scene",
+    logline: "Mugen repeatedly captions Wall leaks from the officer room with the same mock geography: “What goes on in officer country” on March 28 (957947080104611840), “What really happens in officer country:” on August 5 (1005263354853589032), and “Meanwhile in officer country” on November 13 (1041439204720255017). Ren extends the last dispatch with the workplace assessment: “As you can see it’s a very professional workplace” (1041439492512415764). The private room gets a public border crossing, and every crossing comes with the same fake news bureau. The August attachment and November screenshot are not described here; their visual contents and authorship beyond POSTED BY remain unverified.",
+    cast: ["Mugen", "Ren", "Snow"]
+  },
+
 ];
