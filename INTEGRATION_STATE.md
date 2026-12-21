@@ -14226,3 +14226,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Current WIKI main `68dcdbe9208abf2f9b2d0d3dec109a064ce3d0bc`: Build Underlords Wiki run `50714524083` succeeded; Preview run `50714524053` succeeded. Preview success is not production Pages deployment evidence. No production live commit is claimed.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build was needed for this no-delta parity check; the current WIKI main build result above is recorded separately.
 - BACKROOM remains open/unconsumed (`last_consumed_sha: null`); accepted A/B backlog is not certified exhausted. War Room 2022–2023 remains source-blocked because `6 war room.zip` backing bytes are unavailable. No miner branch merged.
+
+
+## 2026-12-20 22:28 PST — BACKROOM Pass 61 parity / publication-debt check
+
+- Directly reviewed the BACKROOM branch handoffs at unchanged HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`: root checkpoint, Pass61 checkpoint/findings/receipts/site-candidates, definitive instructions, manifest, Pass61 rabbit holes and people index.
+- Pass61 Panda/Eos WALTZ (`864701966230880266`) and Candy's Lobby→WINTER sequence (`834467359061311498`, `834467816999616563`, `834467865012076604`, `919512145027301406`) are already present in MAIN and WIKI canonical person pages. Pass60 Ephxs and the outside-club Moments Side Door are already represented in MAIN person pages and WIKI Cast/Episode structures. No duplicate prose or Episode added.
+- Directory census confirms no Pass62/63 checkpoint/findings/receipts/site-candidate handoffs at this miner HEAD. This is a partial baseline continuation, not full BACKROOM consumption; `last_consumed_sha` remains null.
+- Remaining holds: three exact-media candidates (Cen NightLife/SCARY, Celeana trigger, Tae roach screenshot), separate Pass36 `IMG_8410.png`, unavailable raw `6 war room.zip` bytes for War Room 2022–2023, and Officers Only Pass53/55/56 material withheld. Accepted A/B remainder remains unknown/not certified zero.
+- WIKI reader paths changed: none. No build or Pages deployment triggered. No production-live claim. This no-reader-change result is not backlog exhaustion; no safe unrepresented text candidate was found in the reviewed Pass60/61 slice.
+- Census: 30 miner refs (26 slash-style, 4 hyphen-style), exact tip refresh 30/30; no new, advanced, or missing refs. MAIN branch-state ledger records this run and the Club-Only anti-starvation checkpoint continuation.
