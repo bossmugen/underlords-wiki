@@ -14403,3 +14403,10 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Exact push-triggered Astro build run `50847309521` and Pages preview run `50847309358` were started for reader commit `676094a989b975fcff9b954a714dbb20e38f156b`; both were in progress at ledger update. **Do not mark integrated_verified until build and preview deployment succeed.** No production/custom-domain verification is claimed.
 - No MAIN reader change was needed; MAIN already carries the public-facing narrative. This is intentionally WIKI-only to give the recurring dispatch pattern a searchable episode record rather than duplicate MAIN prose.
 - Miner heads did not advance; consumed SHAs unchanged. The Main HQ quarry remains closed at its current source boundary; Gabu Health Mafia and Mugen/Sye Plutonian remain receipt-pending because the raw HQ ZIP/transcript is not available in this runtime.
+
+
+#### Officer Country verification addendum — 2026-12-21 08:34 PST
+
+- Reader commit `676094a989b975fcff9b954a714dbb20e38f156b` passed **Build Underlords Wiki** run `50847309521` (job `156934813058`) and **Deploy Underlords Wiki Preview** run `50847309358` (build job `156934814140`, deploy job `156935134653`, report job `156935506019`). All completed successfully.
+- GitHub Pages preview artifact `17457207774`, digest `sha256:6eef59e8577ea23fd9a7362ec632492d8dd0fa29d7f827c6ed7e3d1cb2a07cee`; preview target is `https://bossmugen.github.io/underlords-wiki/`. The workflow is explicitly a preview deployment. **No custom-domain/production live commit check is available from this workflow**, so record preview verified, production verification not established.
+- Candidate status: reader/build/preview verified; keep production-live status distinct. No miner consumed SHA advanced.
