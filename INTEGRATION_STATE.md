@@ -14419,3 +14419,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - The Episode preserves the actual joke (Mugs' search crashed; Tae's PC also crashed) without inventing a cause. MAIN remains the person-first biography; WIKI gets the episode index, not mirrored prose.
 - Exact push-run lookup immediately after commit returned no workflow runs. Status: `pending_verification`; no Astro build, Pages preview, production deployment, or live commit is claimed. Recheck Actions for this exact commit before marking verified.
 - August reunion candidate family remains open. No miner consumed SHA advanced; the miner branch head was not shown to have advanced in this pass.
+
+
+### Publication-debt reconciliation — 2026-12-21 14:38 PST
+
+- Re-enumerated all matching MAIN miner branch names: **30 total** (26 `archive-miner/*`, 4 `archive-miner-*`). All names are represented in `archive-intake/INTEGRATOR_BRANCH_STATE.json`. The branch-search connector returned branch names but not ref-tip SHAs; exact tip refresh was unavailable in this pass, so persisted `last_seen_sha` / `last_consumed_sha` values were not changed and no branch was marked consumed.
+- August Reunion Run28 Momo Anansa/Fire Legacy prehistory is already present in MAIN `src/content/people/momo.md`; no duplicate. Cumulative August site candidates checked against both surfaces: Snow's age-joke middle, MariaMoon<3, Key/Woohyuk, throwback-shames, Ren's breaststroke crop, and Tae's search crash are already represented in their canonical reader owners / wiki dossier or Episode index.
+- Main HQ text-safe candidate comparison likewise found existing coverage for Snow's `pokeofficer` / parent-Facebook / self-Wall behavior, Noether's returns and `hamcito`, Kaede's return, Anayss's coffee routine, Rummy's BLING/stink-off, Ren's police dossiers, and Officer Country. No reader files changed; adding another paragraph or Episode would duplicate existing prose/indexing.
+- Remaining exact dependencies: Gabu Health Mafia and Mugen/Sye Plutonian require their missing exact message IDs/speaker chains; uninspected media candidates remain blocked until approved source binaries are accessible. These are not safe to fill from summaries alone.
+- No build/deploy was triggered because no reader content changed. No production/live status is newly claimed. This is a bounded no-publication reconciliation, **not** a declaration that the August family or Main HQ backlog is exhausted; aggregate accepted A/B remainder remains uncertified.
