@@ -5,7 +5,7 @@ aliases:
   - "cen1129"
 roles:
   - "Staff"
-summary: "Ceen is current Staff with a deliberately compact surviving file: Gabu handles her 2021 Discord front-door routing, then Ceen turns up in Photo Submissions twice with attachment-only posts that still get room-sized reactions and drops `Ron the best boy` on the Wall for one Han frog nod."
+summary: "Ceen keeps her appearances compact: Gabu gets her through the Lobby front door, she lets two Photo Submissions entries speak for themselves, and one Wall verdict about Ron earns a frog from Han."
 summaryEvidence: "archive-confirmed"
 publication: "public"
 claims:
@@ -48,21 +48,21 @@ tags:
 
 # Ceen
 
-Ceen is current **Staff**. The useful pattern in her 2021 appearances is economy: Gabu handles the welcome and map, Ceen's Photo Submissions entries arrive without captions, and one Wall verdict gets a single frog from Han. She doesn't need a running commentary attached to every appearance for the room to notice.
+Ceen does not make a big production out of arriving. Gabu handles the practical welcome; Ceen gets on with being there. Her first stretch is quiet in the sense that she does not narrate every move, not in the sense that nobody notices.
 
-## Lobby routing
+## Gets the map, then gets on with it
 
-The September 9 intake exchange is straightforward. Gabu asks for `ign/club/age`; Ceen answers `Сей/shy/20`. Here, `shy` is the club field. Gabu then assigns the Discord role and sends the server map. It is a clean example of the practical front-door work that makes a server navigable.
+On September 9, 2021, Gabu asks the Lobby for `ign/club/age`. Ceen answers `Сей/shy/20`, then gets the welcome, Discord role and server map. Gabu is doing the front-desk work: prompt, handoff, directions. Ceen has a way into the rooms without needing the entrance turned into a ceremony.
 
-## Photo Submissions
+## Lets the post stand
 
-Ceen posts attachment-only entries on October 10 and October 20. Each draws nine reactions, though the reaction sets differ: `CS_redHearts` first, `HHNHGGG` next. The repeat matters more than an invented personality label: she returns for another round and lets the posts stand on their own. The images are not described here because their contents have not been inspected.
+Ceen returns to Photo Submissions twice in October. The first attachment-only entry pulls nine `CS_redHearts`; ten days later, another captionless post pulls nine `HHNHGGG`. No caption, no explanation, no extra sales pitch. The posts get their reactions and she leaves them there.
 
-## Wall exchange
+## Ron gets the frog
 
-On October 19, Ceen writes `Ron the best boy :emoji_29:`. Han responds with `frognod`. The exchange is small, but it gives the Cast dossier a concrete interaction. Ron remains unidentified.
+On the Wall, Ceen writes `Ron the best boy :emoji_29:`. Han answers with `frognod`. Ceen supplies the verdict; Han supplies the frog. It is a tiny exchange, but it gives her a recognizable little place in the room's conversation without needing to inflate one reaction into a whole friendship saga.
 
 ## Petty Crimes
 
-- Consecutive October Photo Submissions entries with no text caption.
-- A four-word Wall endorsement that receives one frog.
+- Two October Photo Submissions entries, both posted without captions, both pulling nine reactions.
+- A four-word Ron endorsement followed by one frog from Han.
