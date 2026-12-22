@@ -14503,3 +14503,11 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Anti-starvation: Club-Only 2021–2026 checkpoint/site-candidate continuation confirms eleven locked A/B findings and RH-001–010 remain with the separate owner behind target-room retrieval locality. Daycare checkpoint continuation confirms quarry exhausted at current archive boundary; Gilli older-account bridge resolved, nickname/media/direct-body questions source-blocked; null consumed cursor retained pending full baseline review.
 - No WIKI reader paths changed; no Astro build or Pages deployment triggered. This metadata/report update is not reader publication or live-deployment verification.
 - No miner consumed SHA advanced. August and Main HQ remain open; no family closure.
+
+
+## Automation turn 11 — exact WIKI verification follow-up — 2026-12-21 18:35 PST
+
+- Current-main Astro build: run 50955886130, job 157306462989 — SUCCESS on exact pre-follow-up main HEAD `db5cb39077faa4adfe552dcc0c326e502d846ed1`.
+- GitHub Pages workflow: run 50955886125 — SUCCESS. Build job 157306462989, deploy-pages job 157306670450, report job 157306823368 all succeeded. The workflow title/status context says **Preview** / `wiki-preview`, while its deploy job targets the official `https://bossmugen.github.io/underlords-wiki/` Pages URL. Preserve that distinction in reporting.
+- Artifact 17505100153, digest `sha256:de1c10be98f5338c704720f909aac8196bc6b1197dd64a9ab257889b993f341a`, was unpacked. It contains 1,409 files. Verified reader output: `characters/momo/index.html` (Anansa, Fire Legacy); `characters/noether/index.html` (hamcito, Welcome back noeee); `characters/snow/index.html` (Facebook-meme Petty Crimes / FINE / Mesozoic); `characters/kaede/index.html` (kaede linda / bienvenida de regreso); `characters/anayss/index.html` (Need cogfee / maam drink water too); `characters/ren/index.html` (Officer Country / RAJA POLICE DEPARTMENT); `characters/yelik/index.html` (Lobby welcome); Episodes `noether-hamcito-food-court-2021-2022`, `kaede-ren-linda-return-2023`, and `anayss-coffee-boot-sequence-2020`.
+- This verifies the checked existing reader material in the exact built artifact. It does not create a new reader edit or close the August/Main HQ publication family.
