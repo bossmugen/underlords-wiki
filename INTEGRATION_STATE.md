@@ -14462,3 +14462,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Pass61 holds: Panda WALTZ image and Candy WINTER image remain uninspected; raw `6 war room.zip` backing bytes are unavailable, so War Room 2022–2023 remains source-blocked. No media attribution expanded.
 - BACKROOM remains open and unconsumed: `last_consumed_sha=null`; this pass was a focused novelty check, not completion of the one-time null-baseline recovery. Exact source candidate: `site-candidates-pass-61.md`; receipts `864701966230880266`, `919512145027301406`.
 - Cross-surface disposition is intentionally no-change: the relevant text is already reader-covered; WIKI does not need a duplicate episode or copied MAIN biography prose.
+
+
+### Photo Submissions + Backroom Pass61 reconciliation — 2026-12-21 17:00 PST
+
+- Full MAIN branch census: 139 repository refs; 30 miner refs (26 `archive-miner/*`, 4 `archive-miner-*`); exact tip SHAs refreshed for all 30; 0 new, 0 advanced, 0 missing tracked refs.
+- Photo source branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint-first review, then `site-candidate-2026-08-26-2210-newcomers-to-photoshoot.md`, findings and cumulative site candidates. Lena, Tamika and Crystalia onboarding-to-Photoshoot chronology (receipts 811307210042638386 / 811307380625244212 / 819661719185129504; 819094231175266315 / 820766022272811008; 808952044291227658 / 808952593152999434 / 812217820729311255) is already present in MAIN people pages and WIKI dossier snapshots. No reader edit or duplicate prose.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain behind target-room retrieval-locality. Backroom Pass61 checkpoint/findings/receipts/site candidates reviewed at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; Panda/Eos WALTZ and Candy Lobby→WINTER findings (receipts 864701966230880266 and 919512145027301406) already represented. War Room remains source-blocked because raw `6 war room.zip` backing bytes are unavailable; null-baseline recovery remains incomplete.
+- Photo inventory unchanged: 28 named candidate files / 34 cumulative headings; 0 unrepresented text-safe A/B; 2 aggregate handoffs open; 3 source/provenance blockers; 1 superseded; accepted A/B remainder unknown/not certified zero. No consumed cursor advanced; Photo remains open.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build/deployment triggered by this no-reader-change pass.
