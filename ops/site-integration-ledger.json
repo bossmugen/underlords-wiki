@@ -14258,6 +14258,7 @@
       "Mërcy identity/context 907472763281887304",
       "event-channel visibility and unsupported MADE BY/CAPTURED BY/FEATURING credits"
     ],
-    "notes": "No new reader-safe gap found. Candidate family remains open: 28 named candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No reader build/deployment required for this review itself. The main-site deployment blocker was an invalid clearance enum in the shared BACKROOM metadata entry; normalized to PUBLIC on both ledgers without changing source/media holds."
+    "notes": "No new reader-safe gap found. Candidate family remains open: 28 named candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No reader build/deployment required for this review itself. The main-site deployment blocker was an invalid clearance enum in the shared BACKROOM metadata entry; normalized to PUBLIC on both ledgers without changing source/media holds.",
+    "files": []
   }
 ]
