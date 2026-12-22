@@ -14143,5 +14143,66 @@
     "wiki_preview_deploy_job": 154979975398,
     "wiki_preview_report_job": 154980206117,
     "wiki_preview_build_version": "006ec4a83aae94498a7ffacbb5d4340437c9c64c"
+  },
+  {
+    "id": "backroom-pass61-cross-surface-review-2026-12-21-2026-12-21T2026PST",
+    "family": "BACKROOM",
+    "finding": "Pass59–61 cross-surface review: Panda/Eos WALTZ, Candy Lobby→WINTER, Ephxs, Reiinnaa, BobaReii and the Moments Submission Side Door Episode already have WIKI Cast/dossier/Episode owners. No reader gap in the reviewed slice.",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-59.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/receipts-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes-pass-61.md"
+    ],
+    "receipt_ids": [
+      "864701966230880266",
+      "834467359061311498",
+      "834467816999616563",
+      "834467865012076604",
+      "919512145027301406",
+      "871220461395124304",
+      "871220484782567425",
+      "871220485453651979",
+      "879237597300408341",
+      "928732197270220860"
+    ],
+    "status": "reviewed_no_public_change",
+    "publicationState": "waiting_full_null_baseline_and_source_recovery",
+    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "reader_paths_changed": [],
+    "main_reader_paths_checked": [
+      "src/content/people/panda.md",
+      "src/content/people/candy.md",
+      "src/content/people/ephxs.md",
+      "src/content/people/reiinnaa.md",
+      "src/content/people/bobareii.md",
+      "src/content/records-events.json"
+    ],
+    "wiki_reader_paths_checked": [
+      "src/data/character-biographies-panda.ts",
+      "src/data/character-biographies-candy.ts",
+      "src/data/character-biographies-run254-backroom-visitors.ts",
+      "src/data/character-page-data.ts",
+      "src/data/dossier-snapshots/ephxs.md",
+      "src/data/dossier-snapshots/reiinnaa.md",
+      "src/data/dossier-snapshots/bobareii.md",
+      "src/data/integrator-episodes.ts"
+    ],
+    "reviewed_at": "2026-12-21T20:26:00-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "blockers": [
+      "Panda WALTZ and Candy WINTER media remain uninspected",
+      "raw 6 war room.zip backing bytes unavailable for 2022–2023",
+      "full null-baseline reconciliation remains incomplete"
+    ],
+    "note": "No WIKI reader files changed; no build or Pages deployment triggered. Do not mark BACKROOM consumed or exhausted."
   }
 ]
