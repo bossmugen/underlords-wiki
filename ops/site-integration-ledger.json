@@ -14614,5 +14614,67 @@
       "three exact-media/source holds remain among 57/60 file-level handoffs dispositioned"
     ],
     "notes": "Pass59 Kahoot event and Nelphie person chronology are already on MAIN/WIKI. Pass60 Ephxs arrival/Moments Side Door is already in MAIN Ephxs/Ghoulie and WIKI Ghoulie readers. Pass61 Panda/Eos WALTZ and Candy Lobby-to-WINTER are already on both surfaces. No duplicate prose or Episode. This bounded parity review does not consume or close BACKROOM; last_consumed_sha remains null."
+  },
+  {
+    "id": "photo-submissions-archive-overview-story-repair-2026-12-22",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidates-hourly.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2110-photoshoot-event-commands.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-26-2110-schedule-revisions-crosscheck.md"
+    ],
+    "source_receipt_ids": [
+      "835940155058946059",
+      "835981780900642876",
+      "836029722281508904",
+      "836029764804149298",
+      "872536647093338212",
+      "872536796846768199",
+      "858794516618149937",
+      "910920971366588527",
+      "894617321711210547",
+      "894735368291778570",
+      "904887320279396372",
+      "904887320883396658",
+      "915994853228281897",
+      "915994854578864148",
+      "915994951878340658",
+      "915994952721395753",
+      "923268688151445544",
+      "865078249850929162",
+      "865351719114113045",
+      "910066620104310825",
+      "917785205962600458"
+    ],
+    "finding": "MAIN Photo Submissions archive overview was rewritten as scene-led event history. WIKI already has structured Episode entries for the Cookie crop/rules scene and Gabu/Saber runbook; keep those structured entries and do not copy MAIN's prose.",
+    "status": "reviewed_no_public_change",
+    "clearance": "PUBLIC",
+    "files": [],
+    "mainReaderPaths": [
+      "src/lib/photo-submissions-overrides.ts"
+    ],
+    "wikiReaderPaths": [
+      "src/data/integrator-episodes.ts"
+    ],
+    "readerPathsChanged": [],
+    "reviewed_at": "2026-12-22T12:01:54-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "wiki_build_run": 51151112601,
+    "wiki_build_status": "success",
+    "wiki_preview_run": 51151112738,
+    "wiki_preview_status": "success",
+    "wiki_production_status": "no_reader_change; previous exact production reader commit retained",
+    "wiki_last_verified_production_run": 51024533426,
+    "wiki_last_verified_production_commit": "51b8ac0d87c4fa54f9457fba91c2f2436512303d",
+    "blockers": [
+      "No WIKI reader gap identified in the structured episode index for the scenes used by the MAIN archive-overview repair.",
+      "Photo Submissions aggregate reconciliation remains open; accepted A/B remainder is unknown, not certified zero."
+    ],
+    "notes": "WIKI remains complementary: structured Episodes already index the relevant Cookie/Gilli rules collision and Gabu/Saber operational runbook. MAIN now owns the event-history narrative; WIKI does not mirror it. Build and Preview succeeded on current main 34e0a1a34354946a6cca1c5c1c2fe78c4ed2216d; no production Pages deployment was triggered because no WIKI reader file changed. Photo family remains open and source branch consumed SHA was not advanced."
   }
 ]
