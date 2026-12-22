@@ -14337,10 +14337,27 @@
     "wikiReaderPaths": [
       "src/data/wiki.ts"
     ],
-    "wikiReaderCommit": "4726f95ad3da9c370dd2062f4e899098a970d56d",
-    "wikiBuildRun": 51023880830,
-    "wikiPagesRun": 51023880745,
+    "wikiReaderCommit": "ec52dc3a76826eb3b549df29aab93145e1727724",
+    "wikiBuildRun": null,
+    "wikiPagesRun": null,
     "wikiPreviewStatus": "pending",
-    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY."
+    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY.",
+    "failedBuildAttempts": [
+      {
+        "commit": "01b38e75c87cfab28ba704f64cbd0b295c8332e5",
+        "run": 51023553289,
+        "reason": "duplicate closing quote in logline; build failed"
+      },
+      {
+        "commit": "d018692f9999856d117ae32ad1b69af8d093d5ed",
+        "run": 51023686764,
+        "reason": "locations export removed during duplicate-entry cleanup; build failed"
+      },
+      {
+        "commit": "4726f95ad3da9c370dd2062f4e899098a970d56d",
+        "run": 51023880745,
+        "reason": "duplicate closing quote remained after baseline restore; build failed"
+      }
+    ]
   }
 ]
