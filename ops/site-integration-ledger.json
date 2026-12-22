@@ -14116,7 +14116,7 @@
     ],
     "finding": "Yelik's May 18, 2022 Lobby welcome gains its actual social texture: Ansun/Souta's 'Glad you could make it!' and offer of a refresher, folded into the existing WIKI Cast dossier rather than a new Episode.",
     "status": "integrated_verified",
-    "publicationState": "pending_production_verification",
+    "publicationState": "production_verified",
     "clearance": "PUBLIC",
     "main_reader_paths": [
       "src/content/people/yelik.md"
@@ -14150,7 +14150,8 @@
     "wikiPagesPreview": false,
     "wikiProductionUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-22T08:10:00-08:00",
-    "readerPathsChanged": []
+    "readerPathsChanged": [],
+    "productionVerifiedAt": "2026-12-22T08:10:00-08:00"
   },
   {
     "id": "backroom-pass61-cross-surface-review-2026-12-21-2026-12-21T2026PST",
