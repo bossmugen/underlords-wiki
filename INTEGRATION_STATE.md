@@ -14553,3 +14553,9 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 Verification follow-up: WIKI Kahoot source correction is now at ec52dc3a76826eb3b549df29aab93145e1727724. Three earlier builds failed during the correction/revert sequence; the exact syntax and export regressions have been repaired. Final build and Pages verification are pending. Do not mark the WIKI item integrated until the final commit's build and deploy pass.
 
 Follow-up: Built Pages artifact from the core-copy correction exposed a pre-existing duplicate Kahoot route. Removed the duplicate ul-kahoot-2021-three-rounds entry from src/data/integrator-episodes.ts; canonical core episode remains at kahoot-know-your-clowns-2021. Reader commit 0283f298f971c2238bf47fc2c76d36b5014f1c9f; final build and Pages deployment pending. This cleanup is within the same Pass59 reconciliation; no new incident or duplicate replacement page.
+
+Final verification — 2026-12-22 01:40 PST:
+- WIKI reader commit 0283f298f971c2238bf47fc2c76d36b5014f1c9f plus state/ledger commit 51b8ac0d87c4fa54f9457fba91c2f2436512303d passed Astro build run 51024533458/job 157532681015.
+- GitHub Pages build/deploy/report run 51024533426 succeeded: build job 157532781744, deploy job 157533064155, report job 157533286964; artifact 17531834817, digest sha256:0f42a9cb08065cbf74ca96a99e879183aaeb17bc9a4fd55c52fa3a168e5eacfc; target https://bossmugen.github.io/underlords-wiki/; preview=false.
+- Built output contains the corrected Kahoot core episode and no longer contains the duplicate ul-kahoot-2021-three-rounds route. Separate Ren code-retry and staff entrance-exam incidents remain distinct. The earlier temporary duplicate additions were removed.
+- BACKROOM Pass59 was already represented on both surfaces; this was a WIKI copy correction and duplicate-route cleanup, not a new A/B finding or family closure.
