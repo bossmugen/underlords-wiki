@@ -14640,3 +14640,12 @@ Final verification — 2026-12-22 01:40 PST:
 - MAIN current master `923e61bb1a072422da16605b66ebe712b4ac6ff6`; its 11 commits after live reader commit `0d8559d321aaf513cf2dfbe9ccad072535d7055f` are intake-only. Latest successful MAIN production run `51054040591`; no new deployment triggered.
 - WIKI reader paths changed: none. Current WIKI main `1a9b906073a1d22ea0abf43509829f63028cd20b`; build `51072427127` and preview `51072427003` failed at npm install because registry returned 404 for `@shikijs/themes@4.8.2`, before Astro ran. No dependency change attempted; current-main production parity remains unverified.
 - No miner consumed SHA advanced. Photo remains `review_overdue`; 9 branches overdue and 11 delegated publication families remain open.
+
+
+## 2026-12-22 07:26 PST — BACKROOM Pass61 parity + Club-Only anti-starvation
+
+- Refreshed full MAIN miner census: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); all 30 exact heads refreshed, 0 new/advanced/missing. Census persisted on MAIN.
+- BACKROOM branch `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: read checkpoint/findings/receipts/site-candidates/rabbit-holes Pass61 handoffs directly. Panda/Eos WALTZ and Candy Lobby-to-WINTER already appear in MAIN person pages and WIKI Cast/dossier pages. No duplicate prose or Episode. Exact media remains uninspected; raw War Room 2022–2023 ZIP backing unavailable. Full null-baseline review incomplete; consumed SHA remains null.
+- Club-Only branch `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint and site-candidates re-read; no delta; target-JSON retrieval locality remains blocking. No consumed-SHA change.
+- No WIKI reader files changed. Current main head `82d258e5a844ba5a69bdfe5226d9f78ca4f8d4f3` passed Build `51089871737` and Preview `51089871555`. Production Pages parity remains unverified because the last recorded production version is `9d915b816f19faedfa1afe2b68b9ad2b284cce2d` and current main includes later `src/data/wiki.ts` / `src/data/integrator-episodes.ts` changes. MAIN reader paths changed: none; current master remains reader-equivalent to verified live commit `0d8559d321aaf513cf2dfbe9ccad072535d7055f` because its 21 intervening commits are intake/report/state-only.
+- BACKROOM remains review_overdue and unconsumed; accepted A/B remainder not certified. No public change was safe or necessary in this bounded Pass61 review.
