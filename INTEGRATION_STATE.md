@@ -14673,3 +14673,8 @@ Final verification — 2026-12-22 01:40 PST:
 ## Outstanding
 - Photo inventory still open: 28 named candidate files / 34 headings in the prior ledger; 2 aggregate handoffs remain open; accepted A/B remainder is not certified zero. Existing holds: winner-to-poster, missing reply parents, inaccessible original media, Type-X context, Mërcy context, event visibility, and unsupported maker/capturer/featured credits.
 - Anti-starvation: Club-Only 2021–2026 recovery remains open at e45fb11c9239e236231bb65645dfd0285bc0078b; Backroom Deals remains null-baseline / overdue. No consumption cursors changed.
+
+
+## 2026-12-22 08:03 PST — Photo Submissions deduplication correction
+
+The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `src/data/wiki.ts` was removed. YｏＣｈａｎ9's Scary scene was already represented by `src/data/cast-run1618-photo-submissions-yochan9.ts`, `src/data/dossier-snapshots/yochan9.md`, and `src/data/integrator-episodes-run362-photo-yochan9.ts`; no new Episode was warranted. WIKI revert commit `562b623fbdd12035d0ca6b9971ea39c36748dd61` passed Build `51104933387` and GitHub Pages deployment `51104933368` with `preview=false`; exact pages_build_version matched the revert commit. Net WIKI reader paths changed: none. The temporary audit failure was caused by the pre-existing Pass61 ledger entry missing required `files`; repaired with `files: []` in commit `15aabdaada38aa224830b2207fe169395ee3719d`. Photo family remains open; no consumed SHA advanced.
