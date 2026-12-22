@@ -14698,3 +14698,11 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site-candidates, and rabbit-holes re-read directly. Eleven locked A/B findings and RH-001–010 remain delegated to the separate owner; giant target-JSON retrieval locality still prevents dependable later-year receipt access. No raw archive re-mining, cross-owner publication, or cursor movement.
 - Reader paths changed: none on either surface. No build/deploy triggered because no reader source changed. No new finding integrated; duplicates combined: Panda/Eos and Candy. Accepted A/B remainder unknown/not certified/not zero.
 - MAIN report: `archive-intake/integration-reports/2026-12-22T0934PST-backroom-anti-starvation-review.md`. MAIN branch-state commit: `4480504b8bd291d71020b05099a002504e773d13`.
+
+
+## 2026-12-22 10:32 PST — August Reunion + Main HQ cross-surface reconciliation
+
+- Rechecked the assigned August and Main HQ candidate handoffs against current MAIN person pages and WIKI Cast narratives. The Eos May 2021 corpse exchange, Momo Anansa/Fire Legacy prehistory, Snow pokeofficer/old-man/self-shaming material, Ren RAJA POLICE and Officer Country, Noether/HamitteY, Kaede return, Rummy BLING/stink-off, and Yelik material already have canonical reader owners; no duplicate WIKI prose or Episode was warranted.
+- The two Main HQ source holds remain: Gabu Health Mafia needs exact message IDs and the complete speaker chain; Mugen/Sye Plutonian needs its exact carrier message ID. August's 25/27 vs 26/27 discrepancy and remaining media/identity/source holds remain unresolved. No miner consumed SHA advanced.
+- WIKI reader paths changed: none. WIKI main before this state note was `cff810385106d377bb8220e8f44b708c78f11d99`; the current-main Build `51130070096` and Preview `51130070017` succeeded. No production Pages deployment was triggered because no reader content changed.
+- MAIN cross-surface audit/report: `archive-intake/integration-reports/2026-12-22T1032PST-august-main-hq-debt-review.md`. No miner branch was merged.
