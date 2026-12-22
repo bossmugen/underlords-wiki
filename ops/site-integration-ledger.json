@@ -14316,7 +14316,7 @@
       "873686056938123284",
       "874033999436189746"
     ],
-    "status": "pending_verification",
+    "status": "integrated_verified_copy_repair_and_duplicate_cleanup",
     "integratedDate": "2026-12-22",
     "clearance": "PUBLIC",
     "publicRoutes": [
@@ -14339,10 +14339,10 @@
       "src/data/wiki.ts"
     ],
     "wikiReaderCommit": "0283f298f971c2238bf47fc2c76d36b5014f1c9f",
-    "wikiBuildRun": null,
-    "wikiPagesRun": null,
-    "wikiPreviewStatus": "pending",
-    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY. A built-output inspection found a pre-existing duplicate Kahoot route from integrator-episodes.ts alongside the core wiki.ts episode; the duplicate module entry was removed so only the core Kahoot episode remains.",
+    "wikiBuildRun": 51024533458,
+    "wikiPagesRun": 51024533426,
+    "wikiPreviewStatus": "success",
+    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY. A built-output inspection found a pre-existing duplicate Kahoot route from integrator-episodes.ts alongside the core wiki.ts episode; the duplicate module entry was removed so only the core Kahoot episode remains. Final WIKI main commit 51b8ac0d87c4fa54f9457fba91c2f2436512303d built successfully (run 51024533458) and Pages deployment/report succeeded (run 51024533426; deploy job 157533064155; report job 157533286964; artifact 17531834817; preview=false). Built artifact contains the corrected Kahoot core episode, removes the duplicate ul-kahoot-2021-three-rounds route, and preserves separate Ren code-retry / staff entrance-exam incidents. No duplicate new episodes remain.",
     "failedBuildAttempts": [
       {
         "commit": "01b38e75c87cfab28ba704f64cbd0b295c8332e5",
@@ -14359,6 +14359,16 @@
         "run": 51023880745,
         "reason": "duplicate closing quote remained after baseline restore; build failed"
       }
-    ]
+    ],
+    "wikiStateCommit": "51b8ac0d87c4fa54f9457fba91c2f2436512303d",
+    "wikiBuildJob": 157532681015,
+    "wikiPagesBuildJob": 157532781744,
+    "wikiPagesDeployJob": 157533064155,
+    "wikiPagesReportJob": 157533286964,
+    "wikiArtifactId": 17531834817,
+    "wikiArtifactSha256": "sha256:0f42a9cb08065cbf74ca96a99e879183aaeb17bc9a4fd55c52fa3a168e5eacfc",
+    "wikiPagesPreview": false,
+    "wikiProductionUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-22T01:40:35-08:00"
   }
 ]
