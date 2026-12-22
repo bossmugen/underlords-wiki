@@ -14621,3 +14621,11 @@ Final verification — 2026-12-22 01:40 PST:
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain blocked by giant target-JSON retrieval locality and stay with the separate owner. No raw archive re-mining.
 - WIKI Yelik ledger item remains `preview_verified_pending_production`: current-main descendant `aa2adb539d878f1b0692c2c3ef892b2ebc869f5b` contains the dossier copy; current-main Astro build `51070104008` and preview deploy `51070104097` succeeded. Production Pages/live commit remains unverified; no integrated_verified claim.
 - Reader paths changed: none on either surface. No miner consumed SHA advanced. August discrepancy 25/27 vs 26/27 remains unresolved; accepted A/B remainder unknown/not certified/not zero. Main HQ source blockers remain open. No delegated Club-Only material published here.
+
+
+## 2026-12-22 05:36 PST — WIKI metadata verification failure
+
+- The WIKI state/ledger-only commit `eda147c39348c5eeb19966608b9f92d20e8b90cf` triggered Build run `51072139505` and Preview run `51072139917`.
+- Astro build failed before Astro execution: `npm install` returned `ETARGET No matching version found for @shikijs/themes@4.8.2`. A retry of the failed build job (`157695586225`) failed at the same npm-install step. Preview deployment run failed as a consequence.
+- This is a dependency-resolution failure, not a reader-content regression: this run changed only `ops/site-integration-ledger.json` and `INTEGRATION_STATE.md`; no reader files changed. The prior current-main build/preview at `51070104008` / `51070104097` succeeded on the parent metadata-only commit.
+- Yelik remains `preview_verified_pending_production`; do not promote it or claim production publication. Exact production/live verification is still unavailable.
