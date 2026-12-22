@@ -14450,3 +14450,15 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Holds remain: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Miner branch-name census: 30 total (26 slash-style, 4 hyphen-style), no new names. Exact current branch-tip SHAs are not exposed by the available branch-search interface; no miner `last_seen_sha` or `last_consumed_sha` advanced.
 - No WIKI build/deployment was triggered by this ledger-only change; no reader publication is claimed.
+
+
+### BACKROOM Pass 61 cross-surface reconciliation — 2026-12-21 16:29 PST
+
+- Source branch: `archive-miner/backroom-deals-2026-08-24`, HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Read `checkpoint-pass-61.md`, `findings-pass-61.md`, `receipts-pass-61.md`, `site-candidates-pass-61.md`, `people-index-pass-61.md`, and `rabbit-holes-pass-61.md` directly from the miner branch.
+- Panda/Eos WALTZ: caption `with my only @Eos` (receipt `864701966230880266`) is already present in MAIN `src/content/people/panda.md` and WIKI `src/data/character-biographies-panda.ts` / `src/data/dossier-snapshots/panda.md`. No duplicate.
+- Candy: the April Lobby self-ID / “Maybe I'm too younger” / Anthos reassurance and December WINTER submission (receipt `919512145027301406`) are already present in MAIN `src/content/people/candy.md` and WIKI `src/data/character-biographies-candy.ts` / `src/data/dossier-snapshots/candy.md`. No duplicate.
+- Ephxs already has a MAIN person-first page at `src/content/people/ephxs.md`, covering the July Lobby entry, Gilli-posted Moments item, and January 2022 return. The WIKI has no equivalent Cast dossier currently registered; no Episode was created because the material is person texture, not a distinct multi-scene incident.
+- Result: zero new reader edits; zero new Episodes; zero duplicate prose. No build/deploy triggered because no reader content changed. No production claim.
+- Pass61 holds: Panda WALTZ image and Candy WINTER image remain uninspected; raw `6 war room.zip` backing bytes are unavailable, so War Room 2022–2023 remains source-blocked. No media attribution expanded.
+- BACKROOM remains open and unconsumed: `last_consumed_sha=null`; this pass was a focused novelty check, not completion of the one-time null-baseline recovery. Exact source candidate: `site-candidates-pass-61.md`; receipts `864701966230880266`, `919512145027301406`.
+- Cross-surface disposition is intentionally no-change: the relevant text is already reader-covered; WIKI does not need a duplicate episode or copied MAIN biography prose.
