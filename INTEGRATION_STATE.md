@@ -14546,5 +14546,8 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Pass58 Akariel/Zyrcant identity collision remains separated by hard user-confirmed canon; existing MAIN/WIKI person dossiers already cover the safe material. Pass57 Yoza onboarding scene is already represented.
 - Anti-starvation Club-Only 2021–2026 checkpoint re-read; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality. No raw archive re-mining.
 - MAIN duplicate draft Kahoot event removed; exact-master build/deploy succeeded on 0af17bd0495f32b0fd2b21eed120f9363bfe959a (run 51023544695, job 157529326259); live production marker matched exact commit.
-- WIKI core Kahoot episode copy repair is on 4726f95ad3da9c370dd2062f4e899098a970d56d; build/Pages verification pending at time of this note. Temporary duplicate episode entries were removed before this commit.
+- WIKI core Kahoot episode copy repair is on ec52dc3a76826eb3b549df29aab93145e1727724; build/Pages verification pending at time of this note. Temporary duplicate episode entries were removed before this commit.
 - BACKROOM remains open and unconsumed: last_consumed_sha=null; accepted A/B remainder remains unknown/not certified/not zero. War Room 2022–2023 remains source-blocked pending recoverable 6 war room.zip bytes.
+
+
+Verification follow-up: WIKI Kahoot source correction is now at ec52dc3a76826eb3b549df29aab93145e1727724. Three earlier builds failed during the correction/revert sequence; the exact syntax and export regressions have been repaired. Final build and Pages verification are pending. Do not mark the WIKI item integrated until the final commit's build and deploy pass.
