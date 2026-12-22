@@ -14801,3 +14801,11 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - BACKROOM remains open, overdue, and unconsumed (`last_consumed_sha: null`). Null-baseline merge-base `e9d739eeca2bff747c95e3caed707aff40dc25fd` → branch HEAD is 396 commits and not fully reconciled. The 57/60 figure is file-handoff disposition, not a candidate count; accepted A/B remainder remains unknown/not certified/not zero. Three exact-media holds remain; raw `6 war room.zip` backing bytes are unavailable; Officers Only Pass53/55/56 stays withheld.
 - Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site candidates, and rabbit holes re-read at unchanged HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner behind target-JSON retrieval locality; no raw re-mining or cross-owner publication.
 - Consumed SHA updates: none. WIKI reader paths changed: none.
+
+
+### Verification follow-up — 2026-12-22 14:35 PST
+
+- WIKI metadata-state commit `9df50071d02addd50281e47c5881bfc2e18ed471` passed Astro build run **51187221643** (build job **158096787900**) and Pages workflow **51187215337** (deploy job **158097071327**, report job **158097629075**).
+- The Pages deployment job reported `preview: false` and deployed the current `main` commit `9df50071d02addd50281e47c5881bfc2e18ed471` to https://bossmugen.github.io/underlords-wiki/.
+- Pages artifact ID **17602380396**, digest `sha256:ccbd0f730f61e2aa2b1cbda5311ff26a757de78a312da271a2b7379a70a843c8`.
+- This deployment carried only the integration-ledger update. No WIKI reader paths changed; the existing `popstar-deadline-moved-2021` Episode already carries Valantina's entrant-side quote. MAIN remains the only reader surface changed for this candidate.
