@@ -14259,6 +14259,18 @@
       "event-channel visibility and unsupported MADE BY/CAPTURED BY/FEATURING credits"
     ],
     "notes": "No new reader-safe gap found. Candidate family remains open: 28 named candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No reader build/deployment required for this review itself. The main-site deployment blocker was an invalid clearance enum in the shared BACKROOM metadata entry; normalized to PUBLIC on both ledgers without changing source/media holds.",
-    "files": []
+    "files": [],
+    "wiki_build_run": 50996017186,
+    "wiki_build_status": "success",
+    "wiki_pages_deploy_run": 50996017633,
+    "wiki_pages_deploy_job": 157437847904,
+    "wiki_pages_deploy_status": "success",
+    "wiki_pages_build_version": "9d915b816f19faedfa1afe2b68b9ad2b284cce2d",
+    "wiki_pages_preview": false,
+    "wiki_live_url": "https://bossmugen.github.io/underlords-wiki/",
+    "wiki_verified_commit": "9d915b816f19faedfa1afe2b68b9ad2b284cce2d",
+    "wiki_verified_at": "2026-12-21T23:02:58-08:00",
+    "initial_failed_run": 50995873722,
+    "initial_failure": "Missing files array on this new ledger entry; fixed by adding files: [] in descendant commit 9d915b816f19faedfa1afe2b68b9ad2b284cce2d."
   }
 ]
