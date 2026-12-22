@@ -14689,3 +14689,12 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - WIKI reader paths changed: none. Current main `a052fae895b884023af875dc26f1025256a9bfe2` passed Build `51105958218` and Preview `51105958182` (success). The current-main-to-last-production-reader comparison lists only integration metadata files; no production deployment was triggered by this pass. Last verified production reader commit remains `1c23689c36b7bdfbe89093b1a4503e32831f2e0f`.
 - MAIN report: `archive-intake/integration-reports/2026-12-22T0838PST-august-main-hq-review.md`. MAIN branch-state update commit: `98da7127ebf095cea13b82ba6c32e1cfebc24df4`.
 - No new findings integrated; duplicates/corroborations combined; no miner consumed SHA advanced. No WIKI publication was warranted because the selected candidate scenes already have canonical owners and the remaining gaps require missing primary-source material.
+
+
+## 2026-12-22 09:34 PST — BACKROOM Pass61 parity + Club-Only anti-starvation
+
+- MAIN's 30 miner branch names were re-enumerated (26 slash-style, 4 hyphen-style); no new or missing branch names versus the latest complete 08:56 exact-tip census. This pass did not independently refresh all 30 exact tips.
+- BACKROOM `archive-miner/backroom-deals-2026-08-24`: re-read root checkpoint, Pass61 site-candidates/findings/rabbit-holes directly. Panda/Eos WALTZ (`864701966230880266`) and Candy Lobby-to-WINTER are already present on MAIN and WIKI canonical person pages. No duplicate prose or Episode. Raw `6 war room.zip` remains unavailable; Panda/Candy attachments remain uninspected; Officers Only Pass53/55/56 remains withheld. Null-baseline recovery remains incomplete; consumed SHA stays null.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site-candidates, and rabbit-holes re-read directly. Eleven locked A/B findings and RH-001–010 remain delegated to the separate owner; giant target-JSON retrieval locality still prevents dependable later-year receipt access. No raw archive re-mining, cross-owner publication, or cursor movement.
+- Reader paths changed: none on either surface. No build/deploy triggered because no reader source changed. No new finding integrated; duplicates combined: Panda/Eos and Candy. Accepted A/B remainder unknown/not certified/not zero.
+- MAIN report: `archive-intake/integration-reports/2026-12-22T0934PST-backroom-anti-starvation-review.md`. MAIN branch-state commit: `4480504b8bd291d71020b05099a002504e773d13`.
