@@ -14551,3 +14551,5 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 
 
 Verification follow-up: WIKI Kahoot source correction is now at ec52dc3a76826eb3b549df29aab93145e1727724. Three earlier builds failed during the correction/revert sequence; the exact syntax and export regressions have been repaired. Final build and Pages verification are pending. Do not mark the WIKI item integrated until the final commit's build and deploy pass.
+
+Follow-up: Built Pages artifact from the core-copy correction exposed a pre-existing duplicate Kahoot route. Removed the duplicate ul-kahoot-2021-three-rounds entry from src/data/integrator-episodes.ts; canonical core episode remains at kahoot-know-your-clowns-2021. Reader commit 0283f298f971c2238bf47fc2c76d36b5014f1c9f; final build and Pages deployment pending. This cleanup is within the same Pass59 reconciliation; no new incident or duplicate replacement page.
