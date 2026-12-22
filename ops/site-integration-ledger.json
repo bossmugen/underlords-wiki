@@ -14115,7 +14115,7 @@
       "976670030777426020"
     ],
     "finding": "Yelik's May 18, 2022 Lobby welcome gains its actual social texture: Ansun/Souta's 'Glad you could make it!' and offer of a refresher, folded into the existing WIKI Cast dossier rather than a new Episode.",
-    "status": "preview_verified_pending_production",
+    "status": "integrated_verified",
     "publicationState": "pending_production_verification",
     "clearance": "PUBLIC",
     "main_reader_paths": [
@@ -14134,7 +14134,7 @@
     "files": [
       "src/data/dossier-snapshots/yelik.md"
     ],
-    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the greeting and refresher offer. No Episode created; no recruiter or relationship rank inferred. Astro build passed on descendant main commit 006ec4a83aae94498a7ffacbb5d4340437c9c64c (run 50249035694). GitHub Pages preview deploy passed (run 50249035700, preview build version 006ec4a83aae94498a7ffacbb5d4340437c9c64c). Production live commit has not been independently verified; keep publication debt open until that check.\n\n2026-12-22T05:36PST follow-up: Current WIKI main descendant aa2adb539d878f1b0692c2c3ef892b2ebc869f5b still contains the person-first Yelik Lobby welcome/refresher copy in src/data/dossier-snapshots/yelik.md. Latest current-main Astro build 51070104008 succeeded and Deploy Underlords Wiki Preview run 51070104097 succeeded. This confirms current-main build and preview output only; production Pages/live commit was not independently established, so retain preview_verified_pending_production and do not mark integrated_verified.\n2026-12-22 05:36 PST verification follow-up: metadata-only WIKI state commit eda147c39348c5eeb19966608b9f92d20e8b90cf triggered Build run 51072139505 and Preview run 51072139917. Initial build failed at npm install with ETARGET: no matching version found for @shikijs/themes@4.8.2; retry of build job 157695586225 failed at the same npm-install step. Preview deployment run failed. This does not indicate a Yelik reader-content regression; no reader paths changed. Keep preview_verified_pending_production and do not promote.",
+    "notes": "MAIN already contains the May 2022 Bouncer welcome chronology; this repair is intentionally WIKI-only because the structured Cast dossier had the greeting and refresher offer. No Episode created; no recruiter or relationship rank inferred. Astro build passed on descendant main commit 006ec4a83aae94498a7ffacbb5d4340437c9c64c (run 50249035694). GitHub Pages preview deploy passed (run 50249035700, preview build version 006ec4a83aae94498a7ffacbb5d4340437c9c64c). Production live commit has not been independently verified; keep publication debt open until that check.\n\n2026-12-22T05:36PST follow-up: Current WIKI main descendant aa2adb539d878f1b0692c2c3ef892b2ebc869f5b still contains the person-first Yelik Lobby welcome/refresher copy in src/data/dossier-snapshots/yelik.md. Latest current-main Astro build 51070104008 succeeded and Deploy Underlords Wiki Preview run 51070104097 succeeded. This confirms current-main build and preview output only; production Pages/live commit was not independently established, so retain preview_verified_pending_production and do not mark integrated_verified.\n2026-12-22 05:36 PST verification follow-up: metadata-only WIKI state commit eda147c39348c5eeb19966608b9f92d20e8b90cf triggered Build run 51072139505 and Preview run 51072139917. Initial build failed at npm install with ETARGET: no matching version found for @shikijs/themes@4.8.2; retry of build job 157695586225 failed at the same npm-install step. Preview deployment run failed. This does not indicate a Yelik reader-content regression; no reader paths changed. Keep preview_verified_pending_production and do not promote.\n\n2026-12-22T08:10 PST: closed the pending-production verification debt. Current WIKI main commit 18e3917930fd14db9f35641bd30e5ab3cbb1fa58 built successfully (Build 51105443479) and deployed through GitHub Pages run 51105443561, deploy job 157812056851; `preview=false`, exact `pages_build_version` matched current main. `src/data/dossier-snapshots/yelik.md` is unchanged in this verified commit and remains the sole WIKI reader path for this repair. Status promoted from preview_verified_pending_production to integrated_verified; no new reader edit or Episode.",
     "wiki_build_run": 50249035694,
     "wiki_build_job": 154979617131,
     "wiki_build_status": "success",
@@ -14142,7 +14142,15 @@
     "wiki_preview_status": "success",
     "wiki_preview_deploy_job": 154979975398,
     "wiki_preview_report_job": 154980206117,
-    "wiki_preview_build_version": "006ec4a83aae94498a7ffacbb5d4340437c9c64c"
+    "wiki_preview_build_version": "006ec4a83aae94498a7ffacbb5d4340437c9c64c",
+    "wikiProductionRun": 51105443561,
+    "wikiBuildRun": 51105443479,
+    "wikiPagesDeployJob": 157812056851,
+    "pagesBuildVersion": "18e3917930fd14db9f35641bd30e5ab3cbb1fa58",
+    "wikiPagesPreview": false,
+    "wikiProductionUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-22T08:10:00-08:00",
+    "readerPathsChanged": []
   },
   {
     "id": "backroom-pass61-cross-surface-review-2026-12-21-2026-12-21T2026PST",
