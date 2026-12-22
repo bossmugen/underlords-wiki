@@ -14403,6 +14403,7 @@
     "wikiPreviewRun": 51089871555,
     "wikiPreviewStatus": "success",
     "wikiProductionStatus": "not_verified_current_main_is_ahead_of_last_recorded_production_version",
-    "notes": "Panda and Candy narrative/dossier content already covers Pass61. Panda WALTZ attachment 864701965925220382 and Candy WINTER attachment 919512144494608424 remain uninspected; no maker/captor/featured-person attribution. War Room raw 6 war room.zip backing is unavailable. BACKROOM null baseline remains incomplete; last_consumed_sha remains null. Club-Only checkpoint/site-candidates re-read for anti-starvation; no delta."
+    "notes": "Panda and Candy narrative/dossier content already covers Pass61. Panda WALTZ attachment 864701965925220382 and Candy WINTER attachment 919512144494608424 remain uninspected; no maker/captor/featured-person attribution. War Room raw 6 war room.zip backing is unavailable. BACKROOM null baseline remains incomplete; last_consumed_sha remains null. Club-Only checkpoint/site-candidates re-read for anti-starvation; no delta. Build audit repair 2026-12-22: added required empty `files` array because this was a no-reader-change review; no reader paths were changed.",
+    "files": []
   }
 ]
