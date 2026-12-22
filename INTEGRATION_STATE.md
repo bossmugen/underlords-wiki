@@ -14762,3 +14762,10 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - Metadata descendant `3afd1aac13bd39507956dfab5990e44eb8a19529` passed Build **51157169122** (success) and Pages Preview **51157168981** (success; deploy job **157993179201**, report job **157993404907**).
 - The later `INTEGRATION_STATE.md`-only descendant is `a4963aded4defbe2b6ddc522f0be619f3d1577c8`; no WIKI reader source changed after the verified preview. Production Pages remains on the previously verified reader commit `51b8ac0d87c4fa54f9457fba91c2f2436512303d`; no production deploy was needed for this WIKI-only state update.
 - MAIN final reader source commit is `f907ecb21e42598286dea0263aa8095937e5452f` (pronoun-neutral copy refinement descendant of the Photo Submissions archive-overview repair). MAIN Cloudflare live verification remains pending.
+
+
+### Anti-starvation review — direct intake branches, 2026-12-22 12:01 PST
+
+- BACKROOM Pass61 Panda/Eos WALTZ and Candy Lobby→WINTER were re-read directly from `archive-miner/backroom-deals-2026-08-24`; current MAIN/WIKI readers already carry the person/episode material. No WIKI reader edit or duplicate Episode. Panda attachment and Candy WINTER image remain uninspected; no maker/captor/featured-person claim.
+- Club-Only 2021–2026 checkpoint, findings, site-candidates, and rabbit-holes were re-read directly from `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain with their separate publication owner behind target-JSON retrieval locality. No cross-owner publication or WIKI reader edit.
+- No consumed SHA advanced. BACKROOM remains null-baseline incomplete; Club-Only remains at its recorded consumed SHA. These are intake reviews only, not WIKI publication.
