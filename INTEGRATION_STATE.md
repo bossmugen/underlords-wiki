@@ -14559,3 +14559,11 @@ Final verification — 2026-12-22 01:40 PST:
 - GitHub Pages build/deploy/report run 51024533426 succeeded: build job 157532781744, deploy job 157533064155, report job 157533286964; artifact 17531834817, digest sha256:0f42a9cb08065cbf74ca96a99e879183aaeb17bc9a4fd55c52fa3a168e5eacfc; target https://bossmugen.github.io/underlords-wiki/; preview=false.
 - Built output contains the corrected Kahoot core episode and no longer contains the duplicate ul-kahoot-2021-three-rounds route. Separate Ren code-retry and staff entrance-exam incidents remain distinct. The earlier temporary duplicate additions were removed.
 - BACKROOM Pass59 was already represented on both surfaces; this was a WIKI copy correction and duplicate-route cleanup, not a new A/B finding or family closure.
+
+
+## 2026-12-22 02:25 PST — BACKROOM Pass 12 parity check
+
+- Source branch `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; root checkpoint then Pass12 site-candidates/findings/receipts reviewed directly.
+- Distributed `Example Photos` practice, Ren's recurring visual-reference behavior, Anthos's staging/launch behavior, and Anthos POSTED BY attribution for the three STALKER opening examples are already integrated in the WIKI person-first Cast narratives and structured dossier snapshots. Existing Pass12 candidate ledger entry is `integrated_verified`; no reader change or duplicate Episode/Gallery object.
+- MAIN already carries the matching person-level material in `src/content/people/ren.md` and `src/content/people/anthos.md`. No maker/captor/featured credits inferred.
+- BACKROOM remains open and unconsumed; accepted A/B remainder unknown/not certified/not zero. No build/deploy triggered because no reader path changed.
