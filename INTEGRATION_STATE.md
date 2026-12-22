@@ -14438,3 +14438,15 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Photo family remains `review_overdue` / open, not exhausted as an integration queue. The accepted A/B aggregate remainder remains `unknown_not_certified_not_zero`; 2 aggregate handoffs remain open. Exact source holds remain: winner→poster `795646309440815114`; reply parents `835940038549569627` / `872535327926009928`; original media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported creator/captor/featured credits.
 - Branch-name census remains 30 (26 slash-style, 4 hyphen-style). The branch-search connector did not expose exact ref-tip SHAs; no `last_seen_sha` or `last_consumed_sha` was changed. No raw archive was re-mined. No reader build/deployment was triggered because no reader content changed.
 - Anti-starvation continuation: Club-Only 2021–2026 checkpoint was re-read directly on `archive-miner/club-only-2021-2026-hourly`; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality. This was a checkpoint continuation only, not a full null-baseline review; consumed SHA remains unchanged.
+
+
+## Automation turn 11 — Photo Submissions no-gap review (2026-12-21 16:01 PST)
+
+- Re-read the Photo Submissions miner checkpoint first, then the cumulative site-candidates handoff directly from `archive-miner-photo-submissions-2021`.
+- Sye's January 6 hundred-tries entry and January 31 Example Photos contribution are already represented in the WIKI Cast dossier and the existing Episode `sye-photoshoot-entrant-to-example-poster-2021`; MAIN `src/content/people/sye.md` also folds the scene into her biography.
+- Han's Family `probably gonna be the last submission` → Winter `still have something left hehe` return is already present in MAIN `src/content/people/han.md` and WIKI `src/data/dossier-snapshots/han.md`.
+- No reader gap; no reader files changed; no duplicate Episode or biography paragraph added. This is a no-public-change review, not a claim that the Photo family is exhausted.
+- The classified Photo inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 2 aggregate handoffs remain open; accepted A/B remainder remains `unknown_not_certified_not_zero`.
+- Holds remain: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible original media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Miner branch-name census: 30 total (26 slash-style, 4 hyphen-style), no new names. Exact current branch-tip SHAs are not exposed by the available branch-search interface; no miner `last_seen_sha` or `last_consumed_sha` advanced.
+- No WIKI build/deployment was triggered by this ledger-only change; no reader publication is claimed.
