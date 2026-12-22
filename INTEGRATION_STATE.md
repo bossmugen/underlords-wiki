@@ -14538,3 +14538,13 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Club-Only 2021–2026 checkpoint reviewed for anti-starvation; eleven locked A/B findings and RH-001–010 remain behind retrieval-locality barrier.
 - No miner branch merged; no consumed SHA advanced. August 25/27 central vs 26/27 branch note discrepancy preserved; Main HQ remains 14/47 handoffs; both accepted A/B totals remain unknown/not certified/not zero.
 - Reader paths changed: none. MAIN/WIKI builds and deployments not triggered by this metadata-only reconciliation.
+
+## Integrator run — 2026-12-22 01:37 PST — BACKROOM Pass59 reconciliation
+
+- Full MAIN branch census: 139 refs; 30 miner branches (26 slash-style, 4 hyphen-style); exact HEADs refreshed for all 30; 0 new, 0 advanced, 0 missing.
+- BACKROOM Pass59 site-candidates-pass-59.md and receipts-pass-59.md reviewed. The June–August Kahoot program and Ren spelling-code retry were already represented by MAIN /events/kahoot and the WIKI Kahoot episode. WIKI copy was corrected to state that the replacement poster was still incorrect the next day; no poster-maker credit assigned. No new Episode or duplicate page added.
+- Pass58 Akariel/Zyrcant identity collision remains separated by hard user-confirmed canon; existing MAIN/WIKI person dossiers already cover the safe material. Pass57 Yoza onboarding scene is already represented.
+- Anti-starvation Club-Only 2021–2026 checkpoint re-read; eleven locked A/B findings and RH-001–010 remain behind target-room retrieval-locality. No raw archive re-mining.
+- MAIN duplicate draft Kahoot event removed; exact-master build/deploy succeeded on 0af17bd0495f32b0fd2b21eed120f9363bfe959a (run 51023544695, job 157529326259); live production marker matched exact commit.
+- WIKI core Kahoot episode copy repair is on 4726f95ad3da9c370dd2062f4e899098a970d56d; build/Pages verification pending at time of this note. Temporary duplicate episode entries were removed before this commit.
+- BACKROOM remains open and unconsumed: last_consumed_sha=null; accepted A/B remainder remains unknown/not certified/not zero. War Room 2022–2023 remains source-blocked pending recoverable 6 war room.zip bytes.
