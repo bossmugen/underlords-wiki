@@ -14780,3 +14780,11 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - MAIN had an unrelated production verifier failure on the Photo Submissions reader repair: `photo-submissions-archive-overview-story-repair-2026-12-22` lacked the required `sourceIntake` ledger field. MAIN repaired the entry to point at `archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt` in commit `004568df5583fb79925f01ddf3e640f66b3f83ea`; exact-master build/deploy verification is pending in run 51161973561. Do not call it deployed until the run and live marker succeed.
 - WIKI reader paths changed: none. No WIKI production Pages deployment is warranted by this metadata-only review; the existing structured Panda/Eos and Candy coverage remains the canonical searchable reference.
 - Consumed SHA updates: none. BACKROOM remains `last_consumed_sha: null`; Club-Only remains at its previously consumed HEAD. No family is declared exhausted.
+
+
+### Verification follow-up — 2026-12-22 12:30 PST
+
+- The current-main metadata review commit `66668da1d5d6a282cc6cf636a06175150990ae25` passed the GitHub Pages build, deploy, and report jobs in run **51162105433** (jobs **158009820827**, **158010410262**, **158010657056**).
+- Exact source head deployed: `66668da1d5d6a282cc6cf636a06175150990ae25`; public URL: https://bossmugen.github.io/underlords-wiki/.
+- Pages artifact: `github-pages`, ID **17590367586**, digest `sha256:0887df85fbbdca21b85024397702e5d099a97984338bc42695860a7cf8bc5818`.
+- This was metadata-only relative to the current WIKI reader content; no BACKROOM Cast/Episode prose was added or mirrored. The existing structured Panda/Eos and Candy references remain the canonical WIKI treatment.
