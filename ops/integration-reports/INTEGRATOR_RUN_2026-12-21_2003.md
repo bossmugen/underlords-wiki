@@ -12,7 +12,7 @@ No WIKI reader source changed. No build/deployment was triggered. No consumed SH
 - Missing reply parents: `835940038549569627`, `872535327926009928`.
 - Winner-to-poster bridge: `795646309440815114`.
 - Inaccessible/uninspected media: `835598011547516950`, `850373606083919892`.
-- Type-X / Mërcy identity and source-context holds: `897041554089112577` / `907472763281887304` (retain source's exact IDs in intake; no identity inference).
+- Type-X / Mërcy identity and source-context holds: `897041554089332737` / `907472763281887304` (retain source's exact IDs in intake; no identity inference).
 - Unsupported maker/capturer/featured attribution and aggregate handoff reconciliation remain open.
 - Accepted A/B remainder is not certified zero.
 
