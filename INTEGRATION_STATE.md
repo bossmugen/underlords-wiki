@@ -14715,3 +14715,11 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - BACKROOM `archive-miner/backroom-deals-2026-08-24` Pass61 reviewed: Panda/Eos WALTZ and Candy Lobby→WINTER already have reader owners. No duplicate Cast prose or Episode. Raw `6 war room.zip` unavailable, two attachments uninspected, Officers Only Pass53/55/56 withheld; 57/60 handoffs dispositioned, 3 source/media holds, null consumed SHA remains.
 - Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain delegated; target-JSON retrieval locality blocks later-year source retrieval. No cross-owner publication.
 - WIKI reader paths changed: none. Last verified Pages production reader commit remains `51b8ac0d87c4fa54f9457fba91c2f2436512303d` / Pages run `51024533426` (`preview=false`). Current `main` differs only in integration metadata; current-main Build `51138118340` and Preview `51138118321` succeeded. No production deploy triggered because no reader source changed.
+
+
+### 2026-12-22 11:00 PST — verification follow-up
+
+- Metadata commits for this pass: WIKI ledger `066a7a000e9ae8a68fa5c79440955560d0fc81dc`; WIKI state `37aae8b52d65f80a9d37e697df56aac20d306651`; WIKI report `d7c1336054ae641f7ec53989a44222d794a66027`. MAIN ledger `595dcd87c0987b00c1a97cccf3e7dd22a0586240`; MAIN report `df7885727bf612890d13a1ef4b43ca8e6e9ae19b`; MAIN branch-state census follow-up `d3191458c8446110c89f83ae672cba23059bb3ee`.
+- WIKI Build `51144954599` completed SUCCESS on report commit `d7c1336054ae641f7ec53989a44222d794a66027`; Preview `51144954550` completed SUCCESS and published the preview artifact `17581939240` (SHA-256 `4170f83cab0695e0960d1f789cff635d851e1f4ed4f87dce6c6a7bb93ebf4652`). This was the preview workflow, not a new production reader deployment.
+- Last verified production reader remains `51b8ac0d87c4fa54f9457fba91c2f2436512303d` / Pages run `51024533426` (`preview=false`). Current `main` differs from that production reader commit only in integration metadata; no WIKI reader path changed in this pass.
+- MAIN production remains verified at `0d8559d321aaf513cf2dfbe9ccad072535d7055f` / Cloudflare run `51054040591`; later MAIN commits are archive-intake / ledger / report metadata only.
