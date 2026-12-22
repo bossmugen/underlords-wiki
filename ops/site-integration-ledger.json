@@ -14174,7 +14174,7 @@
     ],
     "status": "reviewed_no_public_change",
     "publicationState": "waiting_full_null_baseline_and_source_recovery",
-    "clearance": "PUBLIC_TEXT_REVIEWED_SOURCE_BLOCKS_RETAINED",
+    "clearance": "PUBLIC",
     "reader_paths_changed": [],
     "main_reader_paths_checked": [
       "src/content/people/panda.md",
@@ -14205,5 +14205,59 @@
     ],
     "note": "No WIKI reader files changed; no build or Pages deployment triggered. Do not mark BACKROOM consumed or exhausted.",
     "files": []
+  },
+  {
+    "id": "photo-submissions-parity-automation-turn11-2026-12-21T2256PST",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_files": [
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-0545-anayss.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1245-yochan9-scary-eyes.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1345-syv-scary-darkness.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1445-ghostt-scary-worryshrug.md",
+      "archive-intake/photo-submissions-2021-visual-contest-2026-08-19-1845-pdt/site-candidate-2026-08-25-1545-marsy-new-year-worries.md"
+    ],
+    "source_receipt_ids": [
+      "849378136923832320",
+      "849378339021520957",
+      "850859310183088128",
+      "900196282289774612",
+      "900109479109095494",
+      "900159114997530644",
+      "797940012574179338"
+    ],
+    "finding": "Checkpoint-first Photo Submissions cross-surface parity review: Anayss's Beach reference→entrant sequence, Marsy's New Year caption, Syv's Scary line, Ghostt's two-emote Scary caption, and YｏＣｈａｎ9's 👀 are already present in MAIN biographies and WIKI Cast dossiers. No duplicate WIKI copy.",
+    "status": "reviewed_no_public_change",
+    "publicationState": "already_reader_covered_no_change",
+    "clearance": "PUBLIC",
+    "main_reader_paths_checked": [
+      "src/content/people/anayss.md",
+      "src/content/people/marsy.md",
+      "src/content/people/syv.md",
+      "src/content/people/ghostt.md",
+      "src/content/people/yochan9.md"
+    ],
+    "wiki_reader_paths_checked": [
+      "src/data/dossier-snapshots/anayss.md",
+      "src/data/dossier-snapshots/marsy.md",
+      "src/data/dossier-snapshots/syv.md",
+      "src/data/dossier-snapshots/ghostt.md",
+      "src/data/dossier-snapshots/yochan9.md"
+    ],
+    "reader_paths_changed": [],
+    "reviewed_at": "2026-12-21T22:56:33-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "blockers": [
+      "two aggregate handoffs remain open",
+      "winner→poster bridge 795646309440815114",
+      "missing reply parents 835940038549569627 and 872535327926009928",
+      "uninspected original media 835598011547516950 and 850373606083919892",
+      "Type-X context 897041554089332737",
+      "Mërcy identity/context 907472763281887304",
+      "event-channel visibility and unsupported MADE BY/CAPTURED BY/FEATURING credits"
+    ],
+    "notes": "No new reader-safe gap found. Candidate family remains open: 28 named candidate files / 34 headings; 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. No reader build/deployment required for this review itself. The main-site deployment blocker was an invalid clearance enum in the shared BACKROOM metadata entry; normalized to PUBLIC on both ledgers without changing source/media holds."
   }
 ]
