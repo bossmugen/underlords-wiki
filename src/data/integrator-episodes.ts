@@ -1539,4 +1539,15 @@ export const integratedEpisodes: Episode[] = [
     logline: "Tae wondered whether she had left an impression. Mugs searched the Discord material for `tae` and reported that the search crashed. Tae tried the same lookup herself and came back with `I DID THE SAME THING AND IT CRASHED MY PC` (Wall, 1536935166122008636). The timing is the episode: a question about whether people would remember her gets answered by two separate machines refusing to cooperate. Nobody established what caused either failure, and this is not a technical diagnosis. The full person-story belongs in Tae's Cast dossier; this entry indexes the reunion scene.",
     cast: ["Tae", "Mugen"]
   },
+
+  {
+    id: "snow-jag-yeeting-charges-2020",
+    title: "Snow Wrote 24 Ways to Get Yeeted, Then Told Everyone to Be Decent.",
+    season: "2020",
+    date: "August 7–8, 2020",
+    kind: "JAG / conduct parody / privacy and member boundaries",
+    logline: "Snow opened the JAG draft by insisting Underlords was “in no way a military organization”, then introduced an “objective and impartial” conduct gauge with the practical consequence of being able to “YEET your ass” (741429418500685874, 741429520929914971). The chargebook took its paperwork seriously enough to call disturbing Mugen’s peaceful tea time mutiny, and helping a rival club aiding the enemy (741444022408708219). Charge 8 declared Discord Chat, World Chat, and Club Chat public records (741453146529857618). Charge 14 briefly accused somebody of child endangerment before Snow abandoned the case because Dragon Raja already gave its in-game children guns (741476655830401114). The next morning, Charge 24 dropped the courtroom voice for the actual point: “Be a decent human being”, followed by “thank you and have a nice day” (741653180705669126). The joke is the tribunal; the boundaries about privacy, trust, and how people treat one another are not. This was a working draft, not proof that all 24 charges became final policy or were formally enforced.",
+    cast: ["Snow", "Mugen"]
+  },
+
 ];
