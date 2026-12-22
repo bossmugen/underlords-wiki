@@ -14302,5 +14302,45 @@
     "wikiReaderStatus": "existing_cast_treatment_confirmed_no_reader_change",
     "wikiReaderLedgerEntry": "backroom-pass61-panda-eos-waltz-cast-fold-run343",
     "notes": "No WIKI prose copied. Panda's WALTZ attachment 864701965925220382 remains uninspected; no MADE BY, CAPTURED BY, or FEATURING claim added. The caption is not used to establish literal romance. This run verified the prior MAIN reader repair; it did not close BACKROOM or advance its null consumed SHA."
+  },
+  {
+    "id": "backroom-pass59-kahoot-copy-reconciliation-2026-12-22",
+    "finding": "Pass59 Kahoot club-quiz series and Ren's spelling-code retry already have canonical MAIN/WIKI coverage; WIKI episode wording corrected to clarify that the replacement poster code was still incorrect the next day",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-59.md; receipts-pass-59.md",
+    "source_receipt_ids": [
+      "850534904475418655",
+      "851168710680379422",
+      "864921845160214528",
+      "865313236172537866",
+      "873628678809088010",
+      "873686056938123284",
+      "874033999436189746"
+    ],
+    "status": "pending_verification",
+    "integratedDate": "2026-12-22",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/episodes/kahoot-know-your-clowns-2021",
+      "/events/kahoot"
+    ],
+    "files": [
+      "src/data/wiki.ts"
+    ],
+    "mainReaderPaths": [
+      "src/content/records-events.json"
+    ],
+    "mainReaderStatus": "already_reader_covered; accidental duplicate record removed",
+    "mainReaderCommit": "0af17bd0495f32b0fd2b21eed120f9363bfe959a",
+    "mainBuildRun": 51023544695,
+    "mainBuildJob": 157529326259,
+    "mainProductionStatus": "success_exact_master_build_deploy_live_marker",
+    "wikiReaderPaths": [
+      "src/data/wiki.ts"
+    ],
+    "wikiReaderCommit": "4726f95ad3da9c370dd2062f4e899098a970d56d",
+    "wikiBuildRun": 51023880830,
+    "wikiPagesRun": 51023880745,
+    "wikiPreviewStatus": "pending",
+    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY."
   }
 ]
