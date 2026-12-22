@@ -14370,5 +14370,39 @@
     "wikiPagesPreview": false,
     "wikiProductionUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-22T01:40:35-08:00"
+  },
+  {
+    "id": "backroom-pass61-parity-automation-turn11-2026-12-22T0726PST",
+    "finding": "Pass61 Panda/Eos WALTZ and Candy Lobby-to-WINTER candidates are already covered on both public reader surfaces; no duplicate publication.",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/{checkpoint-pass-61.md,findings-pass-61.md,receipts-pass-61.md,site-candidates-pass-61.md,rabbit-holes-pass-61.md}",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-22",
+    "clearance": "PUBLIC",
+    "receiptIds": [
+      "864701966230880266",
+      "834467359061311498",
+      "834467816999616563",
+      "834467865012076604",
+      "919512145027301406"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/panda.md",
+      "src/content/people/candy.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/character-biographies-panda.ts",
+      "src/data/character-biographies-candy.ts",
+      "src/data/dossier-snapshots/panda.md",
+      "src/data/dossier-snapshots/candy.md"
+    ],
+    "readerPathsChanged": [],
+    "mainReaderStatus": "existing_reader_coverage_confirmed; no edit",
+    "mainProductionStatus": "prior verified live reader commit 0d8559d321aaf513cf2dfbe9ccad072535d7055f remains exact public-source ancestor; current master delta is intake/report/state only",
+    "wikiBuildRun": 51089871737,
+    "wikiBuildStatus": "success",
+    "wikiPreviewRun": 51089871555,
+    "wikiPreviewStatus": "success",
+    "wikiProductionStatus": "not_verified_current_main_is_ahead_of_last_recorded_production_version",
+    "notes": "Panda and Candy narrative/dossier content already covers Pass61. Panda WALTZ attachment 864701965925220382 and Candy WINTER attachment 919512144494608424 remain uninspected; no maker/captor/featured-person attribution. War Room raw 6 war room.zip backing is unavailable. BACKROOM null baseline remains incomplete; last_consumed_sha remains null. Club-Only checkpoint/site-candidates re-read for anti-starvation; no delta."
   }
 ]
