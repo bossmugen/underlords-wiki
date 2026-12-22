@@ -14324,7 +14324,8 @@
       "/events/kahoot"
     ],
     "files": [
-      "src/data/wiki.ts"
+      "src/data/wiki.ts",
+      "src/data/integrator-episodes.ts"
     ],
     "mainReaderPaths": [
       "src/content/records-events.json"
@@ -14337,11 +14338,11 @@
     "wikiReaderPaths": [
       "src/data/wiki.ts"
     ],
-    "wikiReaderCommit": "ec52dc3a76826eb3b549df29aab93145e1727724",
+    "wikiReaderCommit": "0283f298f971c2238bf47fc2c76d36b5014f1c9f",
     "wikiBuildRun": null,
     "wikiPagesRun": null,
     "wikiPreviewStatus": "pending",
-    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY.",
+    "notes": "No new Episode or duplicate page added. Existing MAIN /events/kahoot already contains the June launch, June winners, July second round, July 28 entrance-exam riff, and August spelling-code mishap. Existing WIKI core episode retained and copy clarified; the two temporary duplicate entries created during this run were removed. Pass58 Akariel/Zyrcant source contradiction remains governed by hard user-confirmed identity separation. Media uninspected; Ren is POSTED BY, not MADE BY. A built-output inspection found a pre-existing duplicate Kahoot route from integrator-episodes.ts alongside the core wiki.ts episode; the duplicate module entry was removed so only the core Kahoot episode remains.",
     "failedBuildAttempts": [
       {
         "commit": "01b38e75c87cfab28ba704f64cbd0b295c8332e5",
