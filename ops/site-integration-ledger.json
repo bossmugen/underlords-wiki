@@ -14414,5 +14414,133 @@
     "wikiProductionStatus": "not_verified_current_main_is_ahead_of_last_recorded_production_version",
     "notes": "Panda and Candy narrative/dossier content already covers Pass61. Panda WALTZ attachment 864701965925220382 and Candy WINTER attachment 919512144494608424 remain uninspected; no maker/captor/featured-person attribution. War Room raw 6 war room.zip backing is unavailable. BACKROOM null baseline remains incomplete; last_consumed_sha remains null. Club-Only checkpoint/site-candidates re-read for anti-starvation; no delta. Build audit repair 2026-12-22: added required empty `files` array because this was a no-reader-change review; no reader paths were changed.",
     "files": []
+  },
+  {
+    "id": "photo-submissions-automation-turn11-2026-12-22T1100PST",
+    "family": "PHOTO_SUBMISSIONS",
+    "source_branch": "archive-miner-photo-submissions-2021",
+    "source_head": "d45d441feca0110e9495f49b13df9666982bb45c",
+    "source_candidate_files": [
+      "site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md",
+      "site-candidate-2026-08-27-0010-early-repeat-entry-context.md",
+      "site-candidate-2026-08-26-2210-nhou-self-poop-reaction.md"
+    ],
+    "source_receipt_ids": [
+      "800632681950871552",
+      "819966871330750494",
+      "798420339910377504",
+      "800197418440327239",
+      "769955847752777728",
+      "812921630560092200"
+    ],
+    "finding": "Checkpoint-first assigned-family cross-surface audit: no unrepresented text-safe file-level A/B remains in the classified 28-file / 34-heading inventory; aggregate reconciliation and source recovery remain open.",
+    "status": "reviewed_no_public_change",
+    "clearance": "PUBLIC_TEXT_PARITY_REVIEWED; SOURCE_AND_MEDIA_HOLDS_RETAINED",
+    "files": [],
+    "mainReaderPaths": [
+      "src/content/people/hamittey.md",
+      "src/content/people/lexi.md",
+      "src/content/people/laila.md",
+      "src/content/people/miihi.md",
+      "src/content/people/nhou.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/character-biographies-hamittey.ts",
+      "src/data/character-biographies-lexi.ts",
+      "src/data/character-biographies-laila.ts",
+      "src/data/character-biographies-miihi.ts",
+      "src/data/character-biographies-nhou.ts",
+      "src/data/dossier-snapshots/nhou.md"
+    ],
+    "readerPathsChanged": [],
+    "reviewed_at": "2026-12-22T11:00:29-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "blockers": [
+      "two aggregate handoffs remain open",
+      "winner→poster 795646309440815114",
+      "missing reply parents 835940038549569627 / 872535327926009928",
+      "inaccessible originals 835598011547516950 / 850373606083919892",
+      "Type-X 897041554089332737",
+      "Mërcy identity/context 907472763281887304",
+      "event-channel visibility",
+      "unsupported MADE BY / CAPTURED BY / FEATURING credits"
+    ],
+    "notes": "Nhou's self-💩 is already in MAIN Petty Crimes and WIKI Cast/dossier. HamitteY, LEXI, Laila and Miihi chronology already has canonical owners. No duplicate paragraph or Episode. No reader build/deploy required."
+  },
+  {
+    "id": "backroom-pass61-anti-starvation-review-automation-turn11-2026-12-22T1100PST",
+    "family": "BACKROOM",
+    "source_branch": "archive-miner/backroom-deals-2026-08-24",
+    "source_head": "9c143a7c146af4fc90de4b258bee1c848a2818a0",
+    "source_candidate_files": [
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/findings-pass-61.md",
+      "archive-intake/chat-2026-08-24-backroom-batch-miner/rabbit-holes.md"
+    ],
+    "source_receipt_ids": [
+      "864701966230880266",
+      "834467359061311498",
+      "834467816999616563",
+      "834467865012076604",
+      "919512145027301406"
+    ],
+    "finding": "BACKROOM Pass61 checkpoint-first parity review: Panda/Eos WALTZ and Candy Lobby-to-WINTER already have canonical MAIN/WIKI reader owners; no duplicate publication.",
+    "status": "reviewed_no_public_change",
+    "clearance": "PUBLIC",
+    "files": [],
+    "mainReaderPaths": [
+      "src/content/people/panda.md",
+      "src/content/people/candy.md"
+    ],
+    "wikiReaderPaths": [
+      "src/data/character-biographies-panda.ts",
+      "src/data/character-biographies-candy.ts",
+      "src/data/dossier-snapshots/panda.md",
+      "src/data/dossier-snapshots/candy.md"
+    ],
+    "readerPathsChanged": [],
+    "reviewed_at": "2026-12-22T11:00:29-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "blockers": [
+      "raw 6 war room.zip backing unavailable",
+      "Panda WALTZ attachment 864701965925220382 uninspected",
+      "Candy WINTER attachment 919512144494608424 uninspected",
+      "Officers Only Pass53/55/56 withheld",
+      "null-baseline recovery incomplete"
+    ],
+    "notes": "57/60 file handoffs dispositioned; 3 exact-media/source holds remain. BACKROOM last_consumed_sha remains null; do not advance from this bounded Pass61 review."
+  },
+  {
+    "id": "club-only-2021-2026-antistarvation-checkpoint-automation-turn11-2026-12-22T1100PST",
+    "family": "CLUB_ONLY",
+    "source_branch": "archive-miner/club-only-2021-2026-hourly",
+    "source_head": "e45fb11c9239e236231bb65645dfd0285bc0078b",
+    "source_candidate_files": [
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoint.md",
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/site-candidates.md",
+      "archive-intake/club-only-2021-2026-longitudinal-20260819-1857/rabbit-holes.md"
+    ],
+    "source_receipt_ids": [],
+    "finding": "Club-Only 2021–2026 checkpoint re-read for anti-starvation; eleven locked A/B findings and RH-001–010 remain delegated behind target-JSON retrieval-locality.",
+    "status": "reviewed_no_public_change",
+    "clearance": "PUBLIC",
+    "files": [],
+    "mainReaderPaths": [],
+    "wikiReaderPaths": [],
+    "readerPathsChanged": [],
+    "reviewed_at": "2026-12-22T11:00:29-08:00",
+    "consumed_sha_advanced": false,
+    "family_remains_open": true,
+    "accepted_ab_remainder": "unknown_not_certified_not_zero",
+    "blockers": [
+      "target JSON retrieval locality prevents later-year source retrieval",
+      "separate publication owner retains eleven A/B findings and RH-001–010"
+    ],
+    "notes": "No cross-owner publication and no raw archive re-mining. Consumed SHA already equals recorded HEAD."
   }
 ]
