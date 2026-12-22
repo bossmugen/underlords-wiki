@@ -14649,3 +14649,27 @@ Final verification — 2026-12-22 01:40 PST:
 - Club-Only branch `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint and site-candidates re-read; no delta; target-JSON retrieval locality remains blocking. No consumed-SHA change.
 - No WIKI reader files changed. Current main head `82d258e5a844ba5a69bdfe5226d9f78ca4f8d4f3` passed Build `51089871737` and Preview `51089871555`. Production Pages parity remains unverified because the last recorded production version is `9d915b816f19faedfa1afe2b68b9ad2b284cce2d` and current main includes later `src/data/wiki.ts` / `src/data/integrator-episodes.ts` changes. MAIN reader paths changed: none; current master remains reader-equivalent to verified live commit `0d8559d321aaf513cf2dfbe9ccad072535d7055f` because its 21 intervening commits are intake/report/state-only.
 - BACKROOM remains review_overdue and unconsumed; accepted A/B remainder not certified. No public change was safe or necessary in this bounded Pass61 review.
+
+
+# UL integration run — 2026-12-22 08:03 PST
+
+## Census
+- MAIN repository branch count: 139; miner refs: 30 (26 slash-style, 4 hyphen-style).
+- Exact heads refreshed for all 30; newly discovered: 0; advanced: 0; missing tracked refs: 0.
+- No miner branches merged. State persisted in `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+
+## Assigned Photo Submissions publication
+- Direct source: `archive-miner-photo-submissions-2021` at d45d441feca0110e9495f49b13df9666982bb45c. Root `checkpoint.md` confirms the quarry is exhausted at the current archive boundary, but prior queued candidates remain eligible for integration.
+- Newly integrated scene: `site-candidate-2026-08-25-1245-yochan9-scary-eyes.md`; Scary launch/post/attachment receipts `900068070364684408`, `900196282289774612`, `900196281803231272`.
+- MAIN reader path: `src/content/records-events.json` (UL PHOTOSHOOT CONTEST; added “SCARY: THE CAPTION WAS JUST EYES”).
+- WIKI reader path: `src/data/wiki.ts` (new structured Episode `photoshoot-scary-one-emoji-yochan9-2021`).
+- Cross-surface check confirmed the scene was absent before the edit. No Yochan9 character bio was fabricated from one post. Media remains uninspected; maker/capturer/featured subjects and contest placement remain unresolved.
+
+## Verification
+- MAIN commit: `9135f589270efa03ebc3bbc93fdc51b8a74e1550`; production workflow [51104370778](https://github.com/bossmugen/underlords/actions/runs/51104370778) in progress at report time.
+- WIKI commit: `7d23e29ed0c3fd32d531fa4e956733c36be022ce`; build [51104386884](https://github.com/bossmugen/underlords-wiki/actions/runs/51104386884) in progress; preview workflow also queued/in progress. Production not yet verified.
+- Candidate status remains pending verification until successful builds/deployment. Photo last_consumed_sha not advanced.
+
+## Outstanding
+- Photo inventory still open: 28 named candidate files / 34 headings in the prior ledger; 2 aggregate handoffs remain open; accepted A/B remainder is not certified zero. Existing holds: winner-to-poster, missing reply parents, inaccessible original media, Type-X context, Mërcy context, event visibility, and unsupported maker/capturer/featured credits.
+- Anti-starvation: Club-Only 2021–2026 recovery remains open at e45fb11c9239e236231bb65645dfd0285bc0078b; Backroom Deals remains null-baseline / overdue. No consumption cursors changed.
