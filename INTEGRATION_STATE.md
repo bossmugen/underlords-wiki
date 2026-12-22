@@ -14529,3 +14529,12 @@ Re-read `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/
 - Anti-starvation Club-Only 2021–2026 branch `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint, site candidates, findings, rabbit holes, open questions, and manifest reviewed. Eleven locked A/B findings remain delegated to the separate Club-Only publication owner; target-room retrieval-locality blocks further receipt reconciliation. No public change and no consumed-SHA movement.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build/deployment triggered. No miner branches merged. WIKI main was `b80c6f96c6ba3eeccc1b654e42ade0a796170db9` before this state-only update.
 - Photo family remains open; do not mark it exhausted. This pass's no-publication reason is the exact absence of unrepresented text-safe file-level A/B plus unresolved aggregate/source dependencies, not a claim that all accepted A/B material is zero.
+
+
+## Integrator reconciliation — 2026-12-22 01:31 PST
+
+- MAIN/WIKI source reconciliation: August Run16 Eos corpse/reanimation handoff was compared against actual reader files. The May 2, 2021 Eos → Mugen → Eos exchange is already present in MAIN `src/content/people/eos.md` and `src/pages/lore/corpses-reanimation.astro`, and WIKI `src/data/dossier-snapshots/eos.md`; no duplicate reader edit.
+- Main HQ checkpoint/site-candidates/QUARRY_EXHAUSTED rechecked. Current exact dependencies remain Gabu Health Mafia message IDs/full speaker chain and Mugen/Sye Plutonian carrier receipt; no new safe text candidate.
+- Club-Only 2021–2026 checkpoint reviewed for anti-starvation; eleven locked A/B findings and RH-001–010 remain behind retrieval-locality barrier.
+- No miner branch merged; no consumed SHA advanced. August 25/27 central vs 26/27 branch note discrepancy preserved; Main HQ remains 14/47 handoffs; both accepted A/B totals remain unknown/not certified/not zero.
+- Reader paths changed: none. MAIN/WIKI builds and deployments not triggered by this metadata-only reconciliation.
