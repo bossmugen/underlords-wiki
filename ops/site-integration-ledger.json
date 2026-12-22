@@ -14272,5 +14272,35 @@
     "wiki_verified_at": "2026-12-21T23:02:58-08:00",
     "initial_failed_run": 50995873722,
     "initial_failure": "Missing files array on this new ledger entry; fixed by adding files: [] in descendant commit 9d915b816f19faedfa1afe2b68b9ad2b284cce2d."
+  },
+  {
+    "id": "backroom-panda-waltz-live-verification-2026-12-22",
+    "finding": "Panda's WALTZ pairing is visible in the MAIN biography and already represented in the WIKI Cast; exact MAIN production deployment verified",
+    "source": "archive-miner/backroom-deals-2026-08-24 · archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-61.md#Panda + Eos — chosen WALTZ pair",
+    "status": "reviewed_no_public_change",
+    "integratedDate": "2026-12-22",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/people/panda",
+      "/characters/panda"
+    ],
+    "files": [],
+    "receiptIds": [
+      "864701966230880266"
+    ],
+    "mainReaderPaths": [
+      "src/content/people/panda.md"
+    ],
+    "mainReaderCommit": "3b45165b1bb01a3cd53fcb12d87ff0026f8a9d2e",
+    "mainBuildRun": 51001894249,
+    "mainBuildJob": 157456748226,
+    "mainBuildStatus": "success",
+    "mainProductionStatus": "success_exact_master_deploy_live_commit_confirmed",
+    "wikiReaderPaths": [
+      "src/data/character-biographies-panda.ts"
+    ],
+    "wikiReaderStatus": "existing_cast_treatment_confirmed_no_reader_change",
+    "wikiReaderLedgerEntry": "backroom-pass61-panda-eos-waltz-cast-fold-run343",
+    "notes": "No WIKI prose copied. Panda's WALTZ attachment 864701965925220382 remains uninspected; no MADE BY, CAPTURED BY, or FEATURING claim added. The caption is not used to establish literal romance. This run verified the prior MAIN reader repair; it did not close BACKROOM or advance its null consumed SHA."
   }
 ]
