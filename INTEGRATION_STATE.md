@@ -14755,3 +14755,10 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - WIKI current-main Build `51151112601` and Preview `51151112738` succeeded on `34e0a1a34354946a6cca1c5c1c2fe78c4ed2216d`. Metadata-only ledger descendant `77a06bf51d7f259f6881329f7a0075e098c1a568` is recorded in `ops/site-integration-ledger.json`; no reader code changed, so no new production Pages deployment was requested. Last recorded production Pages run remains `51024533426` on reader commit `51b8ac0d87c4fa54f9457fba91c2f2436512303d`.
 - Photo Submissions remains open: two aggregate handoffs, unresolved source/provenance holds, and accepted A/B remainder unknown/not certified/not zero. No source branch consumed SHA advance.
 - Exact source receipts are recorded in the matching `ops/site-integration-ledger.json` entry `photo-submissions-archive-overview-story-repair-2026-12-22`.
+
+
+### Verification follow-up — 2026-12-22 12:01 PST
+
+- Metadata descendant `3afd1aac13bd39507956dfab5990e44eb8a19529` passed Build **51157169122** (success) and Pages Preview **51157168981** (success; deploy job **157993179201**, report job **157993404907**).
+- The later `INTEGRATION_STATE.md`-only descendant is `a4963aded4defbe2b6ddc522f0be619f3d1577c8`; no WIKI reader source changed after the verified preview. Production Pages remains on the previously verified reader commit `51b8ac0d87c4fa54f9457fba91c2f2436512303d`; no production deploy was needed for this WIKI-only state update.
+- MAIN final reader source commit is `f907ecb21e42598286dea0263aa8095937e5452f` (pronoun-neutral copy refinement descendant of the Photo Submissions archive-overview repair). MAIN Cloudflare live verification remains pending.
