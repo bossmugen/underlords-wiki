@@ -14567,3 +14567,9 @@ Final verification — 2026-12-22 01:40 PST:
 - Distributed `Example Photos` practice, Ren's recurring visual-reference behavior, Anthos's staging/launch behavior, and Anthos POSTED BY attribution for the three STALKER opening examples are already integrated in the WIKI person-first Cast narratives and structured dossier snapshots. Existing Pass12 candidate ledger entry is `integrated_verified`; no reader change or duplicate Episode/Gallery object.
 - MAIN already carries the matching person-level material in `src/content/people/ren.md` and `src/content/people/anthos.md`. No maker/captor/featured credits inferred.
 - BACKROOM remains open and unconsumed; accepted A/B remainder unknown/not certified/not zero. No build/deploy triggered because no reader path changed.
+
+
+## 2026-12-22 02:29 PST — BACKROOM Pass 14 Rummy Cast parity
+
+- Rummy's Jan. 8, 2021 Photoshoot caption `♡︎It better to look upward than to look downward ♡︎` (797231738023706694; 13 heart-eyes) is already in the WIKI structured dossier and person-first Cast narrative under “THE CAMERA ROLL IS MUCH QUIETER THAN THE KEYBOARD”; MAIN Rummy biography also contains it. No new Cast prose or Episode required.
+- Nhou's LONELY ten-poop reaction pile remains uninspected; STALKER beach caption/image remain pooled Deleted User identity holds. No unsafe interpretation or identity bridge added. No reader build/deploy triggered because no reader file changed.
