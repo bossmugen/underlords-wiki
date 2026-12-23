@@ -14911,3 +14911,8 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - WIKI: no reader path changed; no duplicate Episode/Cast copy added. Latest main commit at review start `39db5c5fc43c4bd552d832f9ee371a5c0b2ceb38`; build and preview workflows succeeded for that commit, but this run made no WIKI reader change.
 - Anti-starvation: checkpoint-only triage of `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; `checkpoint.md` read. Full recovery baseline/delta review remains outstanding; `last_consumed_sha` stays null.
 - No miner consumed SHA advanced. Photo remains `review_overdue`; other overdue branches remain visible in MAIN state. No reader publication was safe because the classified text-safe Photo candidates are already represented and remaining items require the exact primary-source/media/provenance dependencies above. This is not a declaration that the aggregate family is exhausted.
+
+
+### Recovery continuation addendum — 2026-12-22 20:59 PST
+
+The same pass also re-read the current checkpoint for `archive-miner/club-only-2021-2026-hourly` at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b` (checkpoint blob `20fa13993ab326831d3131dc2049263a3b90692c`). Eleven locked A/B findings and RH-001–010 remain behind the known target-room retrieval-locality barrier. No raw archive re-mining, new finding, reader change, or consumed-SHA movement.
