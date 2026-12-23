@@ -15017,3 +15017,11 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - **MAIN verification:** production build run `51320735131` succeeded; 314 pages built; distribution checks passed; Cloudflare deployment completed and the live production marker matched commit `1fd1f6780469710a2ddf4141c87f72cb3286a323`.
 - **Attribution/safety:** all three images remain uninspected; POSTED BY is not MADE BY, CAPTURED BY, or FEATURING. Submission transfer mechanism remains unresolved; no DM/proxy/access-workaround claim.
 - **Status:** reader work and MAIN production deployment verified; WIKI build/deploy workflow succeeded, live body not independently inspected. BACKROOM null-baseline review remains incomplete; do not advance its `last_consumed_sha`. Remaining accepted A/B candidate count remains unknown, not zero.
+
+
+## Integrator parity review — 2026-12-23 04:31 PST
+
+- MAIN/WIKI parity checked for the assigned August Reunion + Main HQ publication family. Run28 Momo prehistory, the six August text candidates, and Main HQ text-safe candidates are already represented by their canonical reader owners; no duplicate prose added.
+- Anti-starvation continuation: Club-Only 2021–2026 checkpoint, site-candidates, and rabbit-holes reviewed directly at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven A/B findings remain with their separate publication owner; RH-001–010 retain retrieval-locality dependencies. No raw archives re-mined.
+- No reader paths changed on either surface. Remaining assigned-family blockers: Gabu Health Mafia exact message IDs/full speaker chain; Mugen/Sye Plutonian exact carrier ID; raw Main HQ transcript unavailable; reunion aggregate handoffs remain 25/27 vs 26/27 and accepted A/B remainder is not certified zero.
+- No build or production deployment triggered because there was no reader-content commit. No miner consumed SHA advanced; all three reviewed branches were already consumed through current HEAD.
