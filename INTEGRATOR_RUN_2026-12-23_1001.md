@@ -29,3 +29,8 @@ WIKI `main` at the pre-run tree SHA `3ee671e775bf9455e6fa381869709219d906936b` c
 - WIKI reader paths changed: none. Current source-tree absence blocks a reader edit; this run is recorded as a durable integration report only. No WIKI build/deploy claimed.
 - New findings integrated: 0. Duplicates combined: 4 candidate-to-existing-bio matches. Conflicts/rabbits held: Photo media/parent/provenance dependencies; Club-Only retrieval locality; BACKROOM raw War Room gap; missing WIKI Cast/Episode tree.
 - Latest known MAIN production verification remains the earlier Rummy + Cookie + Tofu publication (commit `ef67ca0d5fa0b724d9bc239ce435f4c75c8a1420`, workflow `51357734038`); this run does not claim a newer deployment.
+
+
+## Production verification follow-up
+- After this run's report commits, the latest MAIN production workflow inspected is `51376224538` (created 2026-12-23 16:02:07Z), exact head `e12f8822eb7a1aa740d734aac365af0af63b15a3`, conclusion **success**. Job `158733811115` completed the Astro build (314 pages), verified 133 public person Markdown biographies and 10,796 internal hrefs across 315 HTML pages, deployed to Cloudflare Pages, and confirmed the live production marker matched `e12f882`. This is the latest verified production commit; the later 10:01 commits are metadata/report-only and are not claimed deployed.
+- WIKI latest successful build remains `51343839945` at `44cf416663d60219e82b53a3cca2de6bbf882ca9`; it predates this run's report-only commit. No build was triggered by the report-only change.
