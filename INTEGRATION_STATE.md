@@ -15111,3 +15111,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader unchanged this pass. Latest verified live MAIN remains `ef67ca0d5fa0b724d9bc239ce435f4c75c8a1420` / workflow `51357734038`, exact production marker matched.
 - WIKI current `main` tree has four files only (state + three run reports); no Cast/Episode/source tree. No WIKI reader edit/build/deployment claimed. Restoring the last intact snapshot requires content/privacy review.
 - No new reader publication and no consumed SHA advance. Photo remains open; source/provenance holds and accepted A/B remainder unknown/not certified zero.
+
+
+## 2026-12-23 09:31 PST — BACKROOM / Club-Only follow-up
+
+- MAIN miner branch-name census re-enumerated 30 matching refs (26 slash-style, 4 hyphen-style), with no newly discovered or missing tracked names. The connected branch-search response did not expose exact tip SHAs, so the 09:04 exact-head values were retained; no SHA was fabricated or consumed cursor advanced. MAIN branch-state/report commit: `fdbf33fdcfac7bfe4bc891b43005a766c5d5b48b`.
+- BACKROOM `archive-miner/backroom-deals-2026-08-24`: checkpoint, Pass61 candidate/findings/receipts and rabbit-holes read directly from the miner branch. Panda/Eos WALTZ and Candy Lobby→WINTER are already represented in MAIN; no duplicate WIKI episode/dossier prose added. Pass61 media remains uninspected. Raw `6 war room.zip` backing is unavailable; 2022–2023 War Room remains source-blocked pending re-upload/equivalent transcript. Null-baseline review remains incomplete and `last_consumed_sha` stays null.
+- Anti-starvation `archive-miner/club-only-2021-2026-hourly`: checkpoint, site candidates and rabbit-holes read directly. Eleven A/B candidates and RH-001–010 remain assigned to the separate Club-Only publication owner. Target-room JSON retrieval locality is the exact blocker; no cross-owner publication or raw archive re-mining.
+- MAIN/WIKI reader paths changed: none. No WIKI Cast/Episode source tree exists in current `main`; no WIKI build/deployment claimed. Latest recorded WIKI build/Pages workflows remain successful for their prior commit, but do not verify a new reader publication.
+- New findings integrated: 0. Duplicates combined: Panda/Eos WALTZ; Candy Lobby→WINTER. Conflicts/rabbits held: unavailable War Room source; uninspected media; private/officers-only content; Club-Only retrieval locality; WIKI source-tree absence.
+- Consumed SHA updates: none. BACKROOM remains open/not exhausted; accepted A/B remainder unknown/not certified zero. Next actionable dependency is raw War Room source access and completion of the 396-commit null-baseline review. No safe unintegrated text candidate found in the reviewed Pass57–61 set.
