@@ -14787,10 +14787,9 @@
       "/characters/han"
     ],
     "files": [
-      "src/content/people/han.md",
       "src/data/dossier-snapshots/han.md"
     ],
-    "main_reader_status": "existing_reader_verified_no_change",
+    "main_reader_status": "verified_in_main_repository_not_a_wiki_file",
     "wiki_reader_status": "existing_reader_verified_no_change",
     "source_blockers": [
       "795646309440815114",
@@ -14803,6 +14802,6 @@
       "event-channel visibility",
       "MADE BY/CAPTURED BY/FEATURING credits"
     ],
-    "note": "No new reader copy or deployment was warranted. The aggregate accepted A/B remainder remains unknown/not certified/not zero; two aggregate handoffs remain open."
+    "note": "No new reader copy or deployment was warranted. The aggregate accepted A/B remainder remains unknown/not certified/not zero; two aggregate handoffs remain open. Corrected invalid cross-repository file reference: MAIN's src/content/people/han.md is not a WIKI path; WIKI owns only src/data/dossier-snapshots/han.md."
   }
 ]
