@@ -15143,3 +15143,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - BACKROOM remains open: null-baseline 396-commit reconciliation incomplete; `last_consumed_sha` remains null; accepted A/B remainder unknown / not certified / not zero. Raw War Room 2022–2023 `6 war room.zip` bytes unavailable; media uninspected; Officers Only Pass53/55/56 withheld.
 - Anti-starvation Club-Only checkpoint re-read at unchanged HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; later target-room raw JSON locality remains the retrieval blocker. No consumed SHA advanced.
 - No WIKI-only content was published. MAIN's existing narrative and event pages already own the sampled scenes; WIKI needs its approved reader source tree restored before it can publish complementary structured versions.
+
+
+## 2026-12-23 12:00 PST — Photo Submissions parity / August Run 28 cross-check
+
+- MAIN miner census: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); all exact heads refreshed at 11:56 PST; 0 new, 0 advanced, 0 missing.
+- Photo Submissions `archive-miner-photo-submissions-2021` reviewed checkpoint-first at HEAD/consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`. HamitteY, LEXI, Laila, Miihi, Dean/Beansprout, Nhou and Momo person-level chronology/provenance candidates were compared against current MAIN biographies and already appear there. No duplicate WIKI prose was added. Source/provenance holds and aggregate A/B remainder remain open; no consumed SHA advanced.
+- Anti-starvation August Living Ensemble branch `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`: read base checkpoint and Run 28 overlay/candidate/report. Momo's Anansa / Fire Legacy prehistory is already integrated on MAIN `src/content/people/momo.md`; no duplicate dossier/episode copy. Transition and pre-edit wording remain unresolved/source-blocked.
+- WIKI `main` still exposes no Cast/Episode reader source tree; this is the exact blocker to reader publication. No WIKI reader path changed or build/deploy claimed.
+- MAIN reader paths changed: none; only integrator state/report updated. No new reader build or production deployment triggered. No consumed SHA advanced.
+- MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-23_1200.md`.
