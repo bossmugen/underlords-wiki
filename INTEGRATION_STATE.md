@@ -14850,3 +14850,13 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 - No reader paths changed and no builds/deployments triggered. Current WIKI main build 51213701013 and preview deploy 51213701317 succeeded; preview is not claimed as production verification. MAIN current master has no push workflow run for exact SHA; the latest successful scheduled workflow is on an older SHA.
 - BACKROOM remains open/unconsumed: 57/60 file handoffs dispositioned, 3 exact-media holds, raw `6 war room.zip` unavailable, Officers Only Pass53/55/56 withheld, and accepted A/B remainder unknown/not certified/not zero. `last_consumed_sha` remains null.
 - MAIN `INTEGRATOR_BRANCH_STATE.json` has an unescaped newline in a quoted notes value and is not valid JSON; no destructive rewrite was attempted. Census persisted in the valid sidecar.
+
+
+## 2026-12-22 19:30 PST — BACKROOM Pass 60/61 parity + census
+
+- MAIN miner census refreshed from the GitHub branch listing: 30 refs (26 `archive-miner/*`, 4 `archive-miner-*`), 139 total repository branches; exact current tips recorded in `archive-intake/INTEGRATOR_CENSUS_2026-12-22T1930PST.json`. No new/advanced/missing refs versus the prior census. Nine overdue branches remain.
+- BACKROOM Pass 60 and Pass 61 handoffs were read directly on `archive-miner/backroom-deals-2026-08-24`. Pass 60 Ephxs, Reiinnaa, and BobaReii scenes are already represented in MAIN `src/content/people/ephxs.md`, `reiinnaa.md`, and `bobareii.md`; no reader edit on either surface. The three Moments images remain uninspected and attribution beyond POSTED BY is unresolved. The submission-transfer mechanism remains unknown.
+- Pass 61 Panda/Eos and Candy text is already covered by prior parity. War Room raw ZIP remains unavailable; Officers Only Pass53/55/56 remain withheld. BACKROOM null-baseline 396-commit reconciliation remains incomplete; last_consumed_sha stays null.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, cumulative site candidates, and rabbit holes read directly at unchanged HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain with the separate owner behind target-JSON retrieval locality.
+- No WIKI reader paths changed. No WIKI deployment required for reader content; current build `51229063075` succeeded for pre-note main `cecfbdebd411f6081b3f5b1ee43c43afaad3fd24`.
+- No source consumed SHA advanced. MAIN `INTEGRATOR_BRANCH_STATE.json` remains malformed and requires a careful non-destructive repair; the valid census sidecar and MAIN run report preserve this pass.
