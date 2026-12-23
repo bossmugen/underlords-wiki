@@ -15165,3 +15165,11 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader paths changed: none. No WIKI build/deployment claimed. Current publishing tree still lacks Cast/Episode source files; only integration state and run reports are present.
 - BACKROOM `last_consumed_sha` remains null because the 396-commit null-baseline review is incomplete. Club-Only cursor unchanged. MAIN reader content awaits Actions build and live production marker verification.
 - Holds: raw `6 war room.zip` unavailable; Pass16 WALTZ media uninspected; Officers Only material withheld; WIKI source tree absent.
+
+
+## 2026-12-23 12:30 PST — MAIN live verification closed
+
+- MAIN reader commit `20bbaccaffe55eabdd6f193360b02d594f44b9da` completed Cloudflare production workflow **51431530573** / job **158925437764** successfully. Exact live production marker matched the reader commit; deployed preview URL: https://c7a9d30e.underlords.pages.dev.
+- MAIN built 314 Astro pages; 133 public person biographies passed story-content checks; 10,796 internal hrefs across 315 generated HTML pages passed.
+- The new Snow VC-loophole extension is now integrated and production-verified on MAIN. Later MAIN commits only add integration report/state metadata.
+- WIKI `main` remains without reader source files: direct probes for `src/data/character-biographies-mugen.ts`, `src/data/wiki.ts`, and `src/data/integrator-episodes.ts` each returned 404. No Cast/Episode reader path changed, and no WIKI reader build/deployment is claimed.
