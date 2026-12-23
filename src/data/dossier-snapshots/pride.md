@@ -63,6 +63,8 @@ Pride was perfectly capable of warning newcomers that the Wall caught everybody,
 
 **Ren** supplied the most extravagant retrospective: after an earlier Club Chat disaster repeatedly lost Pride's body, Ren claimed she had made an Amber Alert for the missing corpse. **Illien** remembered the repeated lost-body announcements, and Pride was still laughing about that day in November.
 
+Ren's corpse department acquired a second case in June 2021: Gabu remembered Ansun and RV losing Mugs's in-game corpse, Ren called it **“the first day of corpse.Inc”**, then announced **“Amber alert LOSE CORPSE”** (messages 858064680127037481, 858064810973724702, 858064887895687178). This is a separate lost-body story, not a later retelling of Pride's 2020 incident. The WIKI keeps the full scene in [Corpse.Inc Lost the Boss](/episodes/corpse-inc-mugs-lost-body-2021).
+
 ## Episodes
 
 | Date | Scene | Reference |
@@ -71,12 +73,13 @@ Pride was perfectly capable of warning newcomers that the Wall caught everybody,
 | 2020-10-01 | Pride explains Screenshot Court to Ryan X | Wall |
 | 2020-11-04 | The lost-corpse Amber Alert retrospective | Wall, messages 773639369633431632 and 773639556544331856–773639584143376394 |
 | 2020-12 | Pride challenges the Wall's definition of shame | Wall |
+| 2021-06-25 | Ren names a separate Mugs-corpse callback `corpse.Inc` | [Corpse.Inc episode](/episodes/corpse-inc-mugs-lost-body-2021) |
 
 ## Running Gags
 
 **The corpse requires municipal services.** Illien remembered seeing `we've lost Pride's body` repeatedly in Club Chat. Ren's answer was apparently missing-person infrastructure for a corpse. Pride's `I still laugh about that day` is what turns the retrospective from somebody else's accusation into a joke the subject still owns. The original incident and Amber Alert image remain unrecovered.
 
-**Sip, then appeal.** Pride could warn people that everybody was being watched and then answer their own Wall charges with `i regret nothing` or insist that a shame moment was a proud moment. The defendant was apparently also the appeals court.
+**The corpse department got a second case.** Pride's 2020 lost-body story was not the only time UL needed municipal services for a missing in-game corpse. In June 2021, Gabu remembered Ansun and RV losing Mugs's corpse; Ren called that separate memory `the first day of corpse.Inc` and followed with `Amber alert LOSE CORPSE`. The full incident belongs to its own episode, not as a rewrite of Pride's story.\n\n**Sip, then appeal.** Pride could warn people that everybody was being watched and then answer their own Wall charges with `i regret nothing` or insist that a shame moment was a proud moment. The defendant was apparently also the appeals court.
 
 ## Quotes
 
