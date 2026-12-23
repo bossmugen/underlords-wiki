@@ -15048,3 +15048,12 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - BACKROOM remains 57/60 file-level handoffs dispositioned; three exact-media holds, Pass36 `IMG_8410.png`, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder unknown/not certified/not zero; null-baseline recovery incomplete; no consumed SHA advanced.
 - Anti-starvation: Club-Only checkpoint, cumulative site candidates, and rabbit holes rechecked at unchanged HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain with the separate owner behind target-room JSON retrieval-locality barrier.
 - Full MAIN census: 139 branches, 30 miner refs (26 slash, 4 hyphen), both pages exhausted, all exact heads refreshed, 0 new/advanced/missing.
+
+
+## Integrator pass — 2026-12-23 06:37 PST — Main HQ stink-off reader repair
+
+- Current WIKI publishing head before this ledger update: `3222216d81033963077d13d1ae90e3963471debb`.
+- Current recursive tree at that head contains only `INTEGRATION_STATE.md`; there are no Cast dossier, Episode, Running Gag, or other reader source paths in this repository snapshot. No safe WIKI reader edit can be made without restoring/locating the missing reader source tree. This is an exact repository-content blocker, not a claim that WIKI has no previously deployed site.
+- Assigned August Reunion + Main HQ parity review: August's six cumulative text candidates are already represented in MAIN's canonical owners. Main HQ's text-safe candidate set was rechecked; Gabu Health Mafia still lacks exact message IDs/full speaker chain, and Mugen/Sye Plutonian still lacks the exact Jan. 11, 2024 carrier ID. Uninspected media remains source-blocked.
+- New MAIN-only reader repair: Main HQ candidate `Rummy + Cookie + Tofu — the stink-off`, source `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md`, receipts `1273451792826372187`, `1273452793931370547`, `1273452859115180113`, `1283840497617735792`. Folded the text-only three-person teasing sequence into MAIN `src/content/people/rummy.md`; image `1283840497562947604` remains uninspected and was not described. MAIN commit `ef67ca0d5fa0b724d9bc239ce435f4c75c8a1420`; exact-master production workflow is running, so publication remains pending verification at this ledger timestamp.
+- WIKI reader paths changed: none. No WIKI build or Pages deployment triggered. No miner consumed SHA advanced.
