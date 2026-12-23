@@ -15100,3 +15100,14 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 
 - Additional branch reviewed this run: archive-miner/club-only-2021-2026-hourly at HEAD e45fb11c9239e236231bb65645dfd0285bc0078b. Read its checkpoint.md first, then site-candidates.md and rabbit-holes.md directly from the miner branch. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner. No cross-owner MAIN/WIKI reader edit was made and no raw archives were re-mined.
 - Target JSON retrieval-locality remains the exact blocker: a ranked file card is not enough; the returned raw target-room chunk must contain the later dated message/author/receipt. Retrieval failure is not evidence of absence. last_consumed_sha is unchanged.
+
+
+## 2026-12-23 09:04 PST — Photo Submissions / Club-Only / BACKROOM review
+
+- MAIN full census: 139 repository refs; 30 miner refs (26 slash-style, 4 hyphen-style); 0 newly discovered, 0 advanced, 0 missing. All 30 exact branch tips refreshed and reconciled. MAIN state commit: `84e223e55ef18d214aa3f5e94f4db544ca47b639`.
+- Assigned Photo branch `archive-miner-photo-submissions-2021` at HEAD / consumed SHA `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint and cumulative site-candidates re-read directly. 28 named candidate files / 34 headings remain dispositioned (16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded); 0 unrepresented text-safe file-level A/B; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified zero. No reader change or consumed-SHA movement.
+- Anti-starvation Club-Only branch `archive-miner/club-only-2021-2026-hourly` at `e45fb11c9239e236231bb65645dfd0285bc0078b`: checkpoint, findings, rabbit-holes and site-candidates reviewed directly. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner; target-room JSON retrieval locality blocks reliable later-year receipt recovery. No raw archive re-mining, cross-owner publication, or cursor movement.
+- BACKROOM Pass61: Panda/Eos WALTZ and Candy Lobby→WINTER already appear in MAIN person pages; no duplicate WIKI prose. Original `6 war room.zip` bytes remain unavailable; null-baseline 396-commit review remains incomplete; media uninspected and Officers Only material withheld. No cursor advance.
+- MAIN reader unchanged this pass. Latest verified live MAIN remains `ef67ca0d5fa0b724d9bc239ce435f4c75c8a1420` / workflow `51357734038`, exact production marker matched.
+- WIKI current `main` tree has four files only (state + three run reports); no Cast/Episode/source tree. No WIKI reader edit/build/deployment claimed. Restoring the last intact snapshot requires content/privacy review.
+- No new reader publication and no consumed SHA advance. Photo remains open; source/provenance holds and accepted A/B remainder unknown/not certified zero.
