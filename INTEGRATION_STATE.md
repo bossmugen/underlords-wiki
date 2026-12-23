@@ -15004,3 +15004,16 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Photo miner HEAD / consumed SHA remains `d45d441feca0110e9495f49b13df9666982bb45c`; no new delta, no consumed-SHA movement. The 00:10 HamitteY and early-repeat candidates are already represented on both surfaces. Aggregate handoffs and provenance blockers remain open.
 - Club-Only 2021–2026 checkpoint/site-candidates re-read for anti-starvation at HEAD / consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; no new target-room receipt and no cross-owner Episode/Cast edit.
 - WIKI remains the structured reference surface; MAIN remains the narrative owner for the broader Moments side-door scene. No identical prose mirrored.
+
+
+## BACKROOM — Moments submission side door (2026-12-23)
+
+- **Finding:** Three surviving named Moments submissions identify visitors from other clubs: Ephxs (Ethereal), Reiinnaa (Forsaken), and BobaReii (Forsaken). Gilli posted Ephxs's entry; Anthos posted Reiinnaa's and BobaReii's.
+- **Source:** `archive-miner/backroom-deals-2026-08-24` → `archive-intake/chat-2026-08-24-backroom-batch-miner/site-candidates-pass-60.md`, `findings-pass-60.md`, `receipts-pass-60.md`.
+- **Receipt IDs:** `871220461395124304`, `871220484782567425`, `871220485453651979`, `879237597300408341`, `887091618992242740`, `887271925544546344`, `891842910838988800`, `891843127713890355`, `895299124923080754`, `898155892124581929`.
+- **WIKI reader:** `src/data/integrator-episodes.ts`; commit `ebdc5672061ae3df3c289364e2313524b6b39ad9`; episode `/episodes/moments-submission-side-door-2021`.
+- **WIKI verification:** Astro build run `51320742004` succeeded. GitHub Pages workflow `51320741932` build, deploy, and report jobs succeeded; artifact `17657660973` (SHA-256 `2a46d4562051741e823fc2c6f8144f8a70d100620136d235f885fc02dd3a9baf`). Independent HTTP body inspection was inaccessible, so live reader content is not independently confirmed.
+- **MAIN reader:** `src/content/records-2021.json`; commit `1fd1f6780469710a2ddf4141c87f72cb3286a323`; added the shared event pattern to the existing Photo Submissions record rather than duplicating character bios.
+- **MAIN verification:** production build run `51320735131` succeeded; 314 pages built; distribution checks passed; Cloudflare deployment completed and the live production marker matched commit `1fd1f6780469710a2ddf4141c87f72cb3286a323`.
+- **Attribution/safety:** all three images remain uninspected; POSTED BY is not MADE BY, CAPTURED BY, or FEATURING. Submission transfer mechanism remains unresolved; no DM/proxy/access-workaround claim.
+- **Status:** reader work and MAIN production deployment verified; WIKI build/deploy workflow succeeded, live body not independently inspected. BACKROOM null-baseline review remains incomplete; do not advance its `last_consumed_sha`. Remaining accepted A/B candidate count remains unknown, not zero.
