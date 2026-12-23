@@ -14967,3 +14967,9 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader paths changed: none. No new Cast or Episode entry; the only public-safe delta belongs in Snow's MAIN biography, while the WIKI dossier remains review-state. No WIKI reader build or production deployment triggered.
 - BACKROOM remains open and unconsumed: `last_consumed_sha=null`; baseline reconciliation incomplete. Exact-media holds and withheld Officers Only items remain as recorded. No miner branch merged; no consumed SHA advanced.
 - MAIN reader commit: `c86c332d587f2c955a1e709382281efcaf0f3f66`; exact-commit Actions lookup had no run at the time of review, so build and Cloudflare production deployment are pending and not claimed. MAIN branch-state ledger commit: `0c34b90062a33c28d79057d2cf2e66c7da95a912`.
+
+
+### Verification addendum — 2026-12-23 00:30 PST
+
+- Prior WIKI reader commit `4a6ea5a987fca323b0ec64b60215435f51593af5`: Build run `51276462087` succeeded. Replacement preview workflow `51276661210` built successfully (job `158394129235`), but its deploy job `158394609594` was cancelled; report job `158394617554` succeeded. This is not production deployment verification. No WIKI reader content changed in the current pass.
+- MAIN Snow reader commit `c86c332d587f2c955a1e709382281efcaf0f3f66`: production workflow `51287498121`, job `158430080091`, remained in progress during dependency installation; build/deploy/live-marker steps had not yet run. No deployment success is claimed.
