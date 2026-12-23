@@ -15038,3 +15038,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader paths changed: none. MAIN latest commit `02583cf83e5bf4de9802ce4e7e35b28c2fa520b6` has no push workflow run at check time; no new reader build/deployment claimed.
 - WIKI reader paths changed: none. Latest main commit `44cf416663d60219e82b53a3cca2de6bbf882ca9` Build run `51343839945` succeeded; Preview run `51343839874` succeeded. No production Pages deployment or live-reader change was triggered.
 - No consumed SHA advanced. No new content was published to either surface. Exact-source dependencies above prevent safe publication of the remaining two Main HQ candidates; all other text-safe candidates checked are already reader-covered. No family is declared exhausted.
+
+
+## 2026-12-23 06:30 PST — BACKROOM Pass61 parity review
+
+- Direct miner source: `archive-miner/backroom-deals-2026-08-24` at `9c143a7c146af4fc90de4b258bee1c848a2818a0`; read root checkpoint first, then Pass61 findings, receipts, and site candidates.
+- Panda/Eos WALTZ and Candy Lobby→WINTER are already represented on MAIN person pages; no duplicate WIKI episode/prose is warranted. No new text-safe reader candidate in Pass61. Pass61 images remain uninspected; no visual credits added.
+- Current WIKI `main` tree exposes only `INTEGRATION_STATE.md`, so no reader source path is available to edit on that branch. No reader build/deploy was triggered or claimed.
+- BACKROOM remains 57/60 file-level handoffs dispositioned; three exact-media holds, Pass36 `IMG_8410.png`, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder unknown/not certified/not zero; null-baseline recovery incomplete; no consumed SHA advanced.
+- Anti-starvation: Club-Only checkpoint, cumulative site candidates, and rabbit holes rechecked at unchanged HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B locks and RH-001–010 remain with the separate owner behind target-room JSON retrieval-locality barrier.
+- Full MAIN census: 139 branches, 30 miner refs (26 slash, 4 hyphen), both pages exhausted, all exact heads refreshed, 0 new/advanced/missing.
