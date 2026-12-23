@@ -14916,3 +14916,12 @@ The provisional duplicate `photoshoot-scary-one-emoji-yochan9-2021` Episode in `
 ### Recovery continuation addendum — 2026-12-22 20:59 PST
 
 The same pass also re-read the current checkpoint for `archive-miner/club-only-2021-2026-hourly` at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b` (checkpoint blob `20fa13993ab326831d3131dc2049263a3b90692c`). Eleven locked A/B findings and RH-001–010 remain behind the known target-room retrieval-locality barrier. No raw archive re-mining, new finding, reader change, or consumed-SHA movement.
+
+
+## Integrator review — 2026-12-22 21:30 PST
+
+- Main miner census refreshed: 139 repository branches; 30 miner branches (26 slash-style, 4 hyphen-style); no new, advanced, or missing refs. Exact tips refreshed from both GitHub branch-list pages.
+- BACKROOM Pass 59–61 handoffs were compared against both reader surfaces. Nelphie/Kahoot, Moments Submission Side Door, Ephxs/Reiinnaa/BobaReii, Panda/Eos WALTZ, and Candy WINTER material are already represented. No duplicate prose or reader edit warranted.
+- Club-Only 2021–2026 checkpoint re-read at unchanged HEAD/consumed SHA; eleven A/B findings and RH-001–010 remain with the separate owner behind target-JSON retrieval locality.
+- Anti-starvation review: Daycare 2020–2026 checkpoint re-read; quarry declares exhausted at current archive boundary. Reopen only on new source bytes or a materially new evidence class.
+- No WIKI reader paths changed; no build/deploy triggered. No consumed SHA advanced. BACKROOM remains open/unconsumed; null-baseline 396-commit reconciliation remains incomplete and accepted A/B remainder is unknown/not certified/not zero.
