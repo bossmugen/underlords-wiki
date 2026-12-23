@@ -9,3 +9,8 @@ Shared MAIN reconciliation report: https://github.com/bossmugen/underlords/blob/
 - August Reunion Run 28 Momo prehistory is already integrated on MAIN as person history. It is not copied verbatim. A structured WIKI Cast/relationship treatment must wait for restoration of the approved reader source tree.
 - No WIKI reader paths changed; no build/deploy is claimed. No consumed SHA advanced.
 - Exact blocker: restore an accessible, approved WIKI reader source snapshot containing its structured Cast/Episode modules. The current tree is ledger/report-only.
+
+
+## Club-Only anti-starvation disposition
+- Re-read checkpoint, cumulative site candidates and rabbit holes directly from `archive-miner/club-only-2021-2026-hourly` at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`.
+- Eleven locked A/B findings and RH-001–010 remain assigned to the separate Club-Only publication owner. Later-year target-room giant JSON retrieval locality remains the exact blocker; no raw archive re-mining or cross-owner publication. No WIKI reader tree exists to publish a structured mirror.
