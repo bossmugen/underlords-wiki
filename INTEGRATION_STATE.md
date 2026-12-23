@@ -15217,3 +15217,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader paths changed: none; no unrepresented text-safe candidate was found in the assigned family. Existing handoff-count discrepancies and unknown accepted A/B remainder are preserved.
 - Consumed SHAs advanced: none. All reviewed branches were already at their recorded consumed SHAs. No miner branch was merged.
 - Run report: `INTEGRATOR_RUN_2026-12-23_1435.md`.
+
+
+## 2026-12-23 15:37 PST — August / Main HQ / WIKI parity recheck
+
+- MAIN miner census at 15:37 PST: 139 repository branches, 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing; all 30 exact heads refreshed.
+- August Run 28 Momo Anansa / Fire Legacy prehistory is already represented in MAIN `src/content/people/momo.md`; no duplicate WIKI prose added. Existing text-safe reunion callbacks remain represented; visual/identity/source holds remain open.
+- Main HQ's fourteen text-safe candidate families remain represented on MAIN. Gabu Health Mafia exact IDs/full speaker chain, Mugen/Sye Plutonian exact carrier ID, and raw HQ transcript remain unavailable. No duplicate structured WIKI entry created.
+- Anti-starvation Club-Only checkpoint/site-candidates rechecked; eleven locked A/B findings remain with the separate owner and target-room JSON retrieval locality still blocks later-year receipt extraction.
+- Anti-starvation Birthdays/PR/VC sample surfaced the Sept. 29, 2021 NIGHTLIFE scheduler retiming scene (Gabu; event `2b0ljz`; receipts `892841001322958898`, `892842875480576001`, `892849599360954409`, `892849706047250492`, `892849723952738314`, corroboration `896928538203136000`). This belongs to the separate Birthdays/PR/VC owner; not imported or consumed here.
+- WIKI reader paths changed: none. Current `main` still lacks the approved Cast/dossier/Episode reader source tree; restoring an approved source snapshot is the exact dependency. No WIKI build/deploy claimed.
+- MAIN reader paths changed: none. No new safe missing reader item in assigned August/Main HQ text set. No consumed SHAs advanced. No miner branch merged.
+- MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-23_1537_AUGUST_MAIN_HQ.md`.
