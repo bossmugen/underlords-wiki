@@ -15173,3 +15173,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN built 314 Astro pages; 133 public person biographies passed story-content checks; 10,796 internal hrefs across 315 generated HTML pages passed.
 - The new Snow VC-loophole extension is now integrated and production-verified on MAIN. Later MAIN commits only add integration report/state metadata.
 - WIKI `main` remains without reader source files: direct probes for `src/data/character-biographies-mugen.ts`, `src/data/wiki.ts`, and `src/data/integrator-episodes.ts` each returned 404. No Cast/Episode reader path changed, and no WIKI reader build/deployment is claimed.
+
+
+## 2026-12-23 12:36 PST — MAIN/WIKI Daya biography disposition
+
+- **Source branch:** `archive-miner/main-hq-hourly`; candidate `site-candidates-2026-08-26-2110.md`; supporting `hourly-findings-2026-08-26-2110.md` and `receipt-delta-2026-08-26-2110.md`.
+- **Receipts:** `1034889065868316742`, `1034897408489947157`, `1034897442522546276`, `1034897502824050749`, `1034897586622058556`. Gilli posted the setup screenshot; it remains uninspected.
+- MAIN folds Daya's peer caricature of Mugen's burst → silence/nap → second burst rhythm into `src/content/people/mugen.md`, commit `5a64c8d6704a1d34c65af4c2d9ee164cf4e3587a`. Exact-master production build/deploy run `51432192212`, job `158927707357`, succeeded with live-commit confirmation.
+- WIKI reader paths changed: none. Current `main` contains the integration ledger and run reports only; `src/` Cast/Episode reader tree is absent. WIKI build/deploy was not possible and is not claimed.
+- Intentional MAIN-only publication: WIKI's approved structured reader source tree must be restored from an accessible approved backup. When restored, represent this as structured Cast/relationship material in WIKI's own voice; do not copy MAIN prose verbatim.
+- No miner consumed SHA advanced.
