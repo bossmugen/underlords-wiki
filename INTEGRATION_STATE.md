@@ -15131,3 +15131,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader paths changed: none possible. Current WIKI `main` source snapshot contains only `INTEGRATION_STATE.md` and run reports; no Cast/Episode reader tree exists. Prior Build `51343839945` and Preview `51343839874` succeeded for earlier commit only; no current reader publication/build/deployment.
 - Branch-name census: 30 matching refs (26 slash-style, 4 hyphen-style), no newly discovered names. Search endpoint returned names without tip SHAs; retained last exact heads from 09:04 and did not fabricate/advance `last_seen_sha` or `last_consumed_sha`. MAIN state records this census limitation explicitly. Reviewed branch cursors remain unchanged.
 - No new findings integrated; duplicates combined: all six August candidates and the listed Main HQ text candidates were confirmed as existing canonical prose. Conflicts/source holds: Gabu receipt chain, Mugen/Sye carrier ID, unavailable raw HQ transcript, WIKI source-tree absence, unresolved 14/47 vs 15/47 count.
+
+
+## 2026-12-23 11:32 PST — BACKROOM Pass13–18 parity / full census
+
+- Shared MAIN reconciliation report: `bossmugen/underlords` `INTEGRATION_FINAL_2026-12-23_RUN14_BACKROOM.md`, commit `7ce076f9a9378381ec2d3a658a35a74e8d7a0965`.
+- MAIN branch census: 139 repository refs; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing. Exact HEADs refreshed; MAIN state commit `7fb43b60cfb667c579fd4d054731c95716207fd1`.
+- Assigned BACKROOM Pass13–18 candidate parity: Moments submission convention, POPSTAR extra day, Persephone's post-submission apology, and FAMILY live Saber deadline edit are already present in their canonical MAIN reader owners. No duplicate WIKI prose added.
+- Current WIKI `main` tree contains only `INTEGRATION_STATE.md` and six integrator run reports. No Cast/dossier/Episode reader source tree is available in this publishing snapshot. This is the exact blocker to structured WIKI publication; no reader path changed and no build/deploy is claimed.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No new reader builds or deployments were triggered.
+- BACKROOM remains open: null-baseline 396-commit reconciliation incomplete; `last_consumed_sha` remains null; accepted A/B remainder unknown / not certified / not zero. Raw War Room 2022–2023 `6 war room.zip` bytes unavailable; media uninspected; Officers Only Pass53/55/56 withheld.
+- Anti-starvation Club-Only checkpoint re-read at unchanged HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; later target-room raw JSON locality remains the retrieval blocker. No consumed SHA advanced.
+- No WIKI-only content was published. MAIN's existing narrative and event pages already own the sampled scenes; WIKI needs its approved reader source tree restored before it can publish complementary structured versions.
