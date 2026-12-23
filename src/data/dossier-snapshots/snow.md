@@ -380,3 +380,5 @@ The best ruling came with Charge 14, **Child endangerment**. Snow abandoned it a
 The joke works because Snow keeps the paperwork straight while the alleged legal system gets progressively less serious. It is the same man who can make a rule sound official and then undermine the entire proceeding with one dry sentence.
 
 **Source:** JAG, August 7–8, 2020 — Snow messages 741429418500685874, 741444022408708219, 741453146529857618, 741476655830401114, and 741653180705669126. The chargebook is parody, not a record of formal military or governance powers.
+
+The Old Man Snow bit kept finding new ways to age him. Ansun was already planning a fake fiftieth birthday in September 2020; by October, Rooks had Grandpa stuck on MySpace because modern apps were apparently beyond him. Rich later upgraded the charge from obsolete technology to misplaced things, then forgotten IGNs. At the 2026 reunion the calendar had given up: Snow was being promoted to ancient, dinosaur, Mesozoic buddy and Babylonian tablet reader. Snow has his own whippersnapper and Methuselah lines, too. He is not merely the target of the joke; he knows the bit well enough to keep feeding it.
