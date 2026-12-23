@@ -15183,3 +15183,16 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader paths changed: none. Current `main` contains the integration ledger and run reports only; `src/` Cast/Episode reader tree is absent. WIKI build/deploy was not possible and is not claimed.
 - Intentional MAIN-only publication: WIKI's approved structured reader source tree must be restored from an accessible approved backup. When restored, represent this as structured Cast/relationship material in WIKI's own voice; do not copy MAIN prose verbatim.
 - No miner consumed SHA advanced.
+
+
+## 2026-12-23 13:33 PST — BACKROOM Pass28 / full miner census
+
+- Shared MAIN reconciliation report: `bossmugen/underlords` `INTEGRATION_RUN_2026-12-23_1333_BACKROOM.md`; MAIN reader commit `21a9717e6ded64f16dc873785e146294009550c7`.
+- MAIN integrated Pass28 `UL greetings` / Snow's April 11, 2020 explanation that the lobby action helper was meant to entertain people stuck waiting. It is folded into Snow's existing biography, not a separate event ledger. Receipt `698730571290902569`; source `site-candidates-pass-28.md`, with findings/receipts/checkpoint handoffs.
+- MAIN Cloudflare production build/deploy run `51443972990`, job `158968287260`, succeeded. Astro built 314 pages; 133 public person biographies passed; 10,796 internal hrefs across 315 generated HTML pages passed; exact live production marker matched commit `21a9717e6ded64f16dc873785e146294009550c7`.
+- WIKI reader paths changed: none. Current `main` still contains no Cast/dossier/Episode reader source tree; only integration state and run reports are available. This remains the exact blocker to structured WIKI publication. No WIKI reader build/deploy is claimed.
+- Intentional MAIN-only publication: WIKI must later express the Snow action-helper beat in structured Cast/episode form, not duplicate MAIN prose; source tree restoration is required first.
+- BACKROOM remains open/unconsumed: 57/60 file handoffs dispositioned; 3 exact-media/source holds; accepted A/B remainder unknown/not certified zero; null-baseline review incomplete. No miner consumed SHA advanced.
+- Full MAIN miner census: 30 refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing; 9 overdue branches remain.
+- Anti-starvation: Photo Submissions checkpoint-first recheck confirms exhausted current boundary/no reopen trigger; Club-Only checkpoint re-read at its already-consumed HEAD, with eleven locked A/B candidates still assigned to its separate owner.
+- Detailed WIKI run report: `INTEGRATOR_RUN_2026-12-23_1333.md`.
