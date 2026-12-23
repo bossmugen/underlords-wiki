@@ -15094,3 +15094,9 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Source holds: 6 war room.zip backing unavailable in this runtime (re-upload/equivalent transcript required for 2022–2023 War Room); Pass 61 media attachments remain uninspected and were not described. Private/officers-only material remains withheld.
 - Current WIKI main has no reader source paths at the probed Cast/Episode locations (src/data/character-biographies-panda.ts, src/data/character-biographies-eos.ts, src/data/dossier-snapshots/panda.md, src/data/integrator-episodes.ts all NOT_FOUND). No WIKI reader change/build/deploy is claimed. This ledger-only update does not create a reader publication.
 - MAIN reader content unchanged; latest verified MAIN production run previously recorded remains 51357734038 for commit ef67ca0d5fa0b724d9bc239ce435f4c75c8a1420. No new production deployment was triggered by the census commit.
+
+
+## 2026-12-23 08:31 PST — anti-starvation Club-Only continuation
+
+- Additional branch reviewed this run: archive-miner/club-only-2021-2026-hourly at HEAD e45fb11c9239e236231bb65645dfd0285bc0078b. Read its checkpoint.md first, then site-candidates.md and rabbit-holes.md directly from the miner branch. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner. No cross-owner MAIN/WIKI reader edit was made and no raw archives were re-mined.
+- Target JSON retrieval-locality remains the exact blocker: a ranked file card is not enough; the returned raw target-room chunk must contain the later dated message/author/receipt. Retrieval failure is not evidence of absence. last_consumed_sha is unchanged.
