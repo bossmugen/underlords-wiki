@@ -3,6 +3,17 @@ import type { Episode } from "./wiki";
 export const integratedEpisodes: Episode[] = [
 
   {
+    id: "kahoot-quiz-program-2021",
+    title: "UL Made Knowing the Club a Competitive Sport",
+    season: "2021",
+    date: "June 4 – August 8, 2021",
+    kind: "Events / Kahoot / club quiz / code mishap",
+    logline: "Gilli's June quiz came with one attempt per person, IGN and crew-list checks, and an anti-alt warning. The results named four winners despite the original top-three prize plan; July brought a second round and a promise of more pop quizzes. In August, Ren opened a spelling variant, posted a bad code, corrected it, then had to correct the correction and ask earlier players to try again. The club quiz had rules. The code had other plans.",
+    cast: ["Gilli", "Anthos", "Ren", "Snow", "Mugen", "Anayss", "Eos", "RyuuUzu", "Killua", "NintendoShitcube", "Shinn", "Nelphie", "Zyrcant"],
+  },
+
+
+  {
     id: "vokunteer-typo-becomes-a-volunteer-ritual-2021",
     title: "Mugs Asked for a Volunteer. UL Invented the Vokunteer.",
     season: "2021",
