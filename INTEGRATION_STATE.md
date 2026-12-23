@@ -15153,3 +15153,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI `main` still exposes no Cast/Episode reader source tree; this is the exact blocker to reader publication. No WIKI reader path changed or build/deploy claimed.
 - MAIN reader paths changed: none; only integrator state/report updated. No new reader build or production deployment triggered. No consumed SHA advanced.
 - MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-23_1200.md`.
+
+
+## 2026-12-23 12:30 PST — BACKROOM Pass 16 / anti-starvation continuation
+
+- Shared run report: MAIN `INTEGRATION_RUN_2026-12-23_1230_BACKROOM.md`; MAIN reader commit `20bbaccaffe55eabdd6f193360b02d594f44b9da`.
+- BACKROOM Pass16's Wall anti-archive arms-race scene was folded into the existing MAIN Snow biography. This surface intentionally receives no mirrored paragraph: its current `main` branch still has no Cast/Episode reader source tree to own a structured dossier/episode.
+- Gilli/Anayss WALTZ, Panda/Eos WALTZ and Candy WINTER candidates are already represented in MAIN person biographies; no duplicate WIKI prose created.
+- Branch census refreshed: 30 miner refs (26 slash, 4 hyphen); 0 new, 0 advanced, 0 missing.
+- Anti-starvation Club-Only checkpoint/findings continuation completed at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings remain with the separate owner and later-year target JSON retrieval locality remains the blocker.
+- WIKI reader paths changed: none. No WIKI build/deployment claimed. Current publishing tree still lacks Cast/Episode source files; only integration state and run reports are present.
+- BACKROOM `last_consumed_sha` remains null because the 396-commit null-baseline review is incomplete. Club-Only cursor unchanged. MAIN reader content awaits Actions build and live production marker verification.
+- Holds: raw `6 war room.zip` unavailable; Pass16 WALTZ media uninspected; Officers Only material withheld; WIKI source tree absent.
