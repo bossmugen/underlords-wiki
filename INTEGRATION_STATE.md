@@ -15205,3 +15205,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Club-Only checkpoint re-read directly from its miner branch; eleven A/B findings remain assigned to the separate owner. No cross-owner WIKI publication.
 - Direct source probes for Cast/dossier files (`src/data/character-biographies-snow.ts`, `character-biographies-tae.ts`, `character-biographies-rich.ts`, `src/data/wiki.ts`) returned 404. The WIKI reader source tree is absent from current `main`; no reader build/deploy is claimed. Restoring an approved source snapshot is the required dependency.
 - Reader pages changed: none. Consumed SHAs advanced: none.
+
+
+## 2026-12-23 14:35 PST — August / Main HQ / anti-starvation review
+
+- MAIN full miner census refreshed at 14:35 PST: 30 refs (26 slash-style, 4 hyphen-style), 0 new, 0 advanced, 0 missing; all exact branch heads refreshed.
+- Re-read August Reunion root checkpoint, Run28 overlay and cumulative site-candidates directly on `archive-miner/aug-2026-living-ensemble-hourly`. All text-safe candidate material remains represented on MAIN; visual/identity holds and the 25/27 central vs 26/27 branch-note discrepancy remain open.
+- Re-read Main HQ checkpoint, findings and cumulative 16-section site-candidates directly on `archive-miner/main-hq-hourly`. Fourteen text-safe candidate families remain represented on MAIN. Gabu Health Mafia still lacks exact message IDs/full speaker chain; Mugen/Sye Plutonian still lacks the exact Jan. 11, 2024 carrier ID; raw Main HQ transcript/ZIP remains unavailable.
+- Anti-starvation Club-Only checkpoint and site-candidates re-read directly on `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings and RH-001–010 remain with the separate publication owner; target-room JSON retrieval locality blocks dependable later-year receipt extraction.
+- WIKI reader paths changed: none. Current `main` has no Cast/dossier/Episode reader source tree; approved source restoration is required. No WIKI reader build/deploy claimed.
+- MAIN reader paths changed: none; no unrepresented text-safe candidate was found in the assigned family. Existing handoff-count discrepancies and unknown accepted A/B remainder are preserved.
+- Consumed SHAs advanced: none. All reviewed branches were already at their recorded consumed SHAs. No miner branch was merged.
+- Run report: `INTEGRATOR_RUN_2026-12-23_1435.md`.
