@@ -15229,3 +15229,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader paths changed: none. Current `main` still lacks the approved Cast/dossier/Episode reader source tree; restoring an approved source snapshot is the exact dependency. No WIKI build/deploy claimed.
 - MAIN reader paths changed: none. No new safe missing reader item in assigned August/Main HQ text set. No consumed SHAs advanced. No miner branch merged.
 - MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-23_1537_AUGUST_MAIN_HQ.md`.
+
+
+## 2026-12-23 15:57 PST — Photo Submissions / anti-starvation
+
+- Shared MAIN census: 139 refs, 30 miner refs (26 slash, 4 hyphen), all 30 exact HEADs refreshed; no new/advanced/missing refs. MAIN state commit: `af5112fe86bfd82079fc00571952caa2781ffb46`.
+- Photo Submissions: HamitteY, LEXI, Laila, and Miihi current text-safe candidate material is already represented in MAIN person pages; Candy and Panda/Eos Pass61 are also represented. No duplicate WIKI prose. Remaining source/provenance holds remain open.
+- Anti-starvation Club-Only rechecked; eleven A/B findings remain delegated and later-year target JSON retrieval locality remains the blocker.
+- BACKROOM Pass61 reviewed; Panda/Eos and Candy duplicate existing MAIN coverage. Raw `6 war room.zip` unavailable; null-baseline review remains incomplete and consumed SHA remains null.
+- WIKI `main` still has no Cast/dossier/Episode reader source tree. No WIKI reader paths/build/deployment claimed. No reader changes on either surface; no miner consumed SHA advanced.
+- Detailed run: `INTEGRATOR_RUN_2026-12-23_1557.md`.
