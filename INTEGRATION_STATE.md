@@ -13323,6 +13323,46 @@
       "BACKROOM missing War Room ZIP bytes"
     ],
     "note": "No WIKI duplicate copy added. This does not certify the Reunion A/B backlog exhausted."
+  },
+  {
+    "id": "august-breaststroke-running-gag-2026-12-22",
+    "finding": "Ren's four-year custody of the LadyMugen `breaststroke` screenshot is indexed as a WIKI Running Gag; MAIN's Mugen biography already carries the richer person-story version.",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly · archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md §5; hourly-2026-08-26-run02-findings.md / receipts.md",
+    "source_receipt_ids": [
+      "973675315169738804",
+      "973676738573918298",
+      "1537087561283928194"
+    ],
+    "status": "integrated_verified",
+    "integratedDate": "2026-12-22",
+    "clearance": "PUBLIC",
+    "publicRoutes": [
+      "/gags#lady-mugen-breaststroke-screenshot",
+      "/characters/mugen/"
+    ],
+    "files": [
+      "src/data/integrator-gags-august-breaststroke.ts"
+    ],
+    "mainReaderStatus": "already_reader_covered_no_change",
+    "mainReaderPaths": [
+      "src/content/people/mugen.md"
+    ],
+    "mainReaderCommit": "b479a4076b5e2d102a2b0fa4153ea1d6e4ca8b96",
+    "wikiReaderStatus": "integrated_verified",
+    "wikiReaderCommit": "03c8dee4129d7346e90a1421c2ae01cc868fc829",
+    "wikiBuildRun": 51239260332,
+    "wikiBuildJob": 158271416319,
+    "wikiPagesRun": 51239260360,
+    "wikiPagesBuildJob": 158271415210,
+    "wikiPagesDeployJob": 158271618645,
+    "wikiPagesReportJob": 158271772329,
+    "wikiPagesArtifactId": 17623995519,
+    "wikiPagesArtifactDigest": "sha256:96f12175d613e913d7fbde6b50cbb3943f810c8ece2cde77b03ebf6d40861424",
+    "wikiPagesBuildVersion": "03c8dee4129d7346e90a1421c2ae01cc868fc829",
+    "wikiPagesPreview": false,
+    "liveUrl": "https://bossmugen.github.io/underlords-wiki/",
+    "verifiedAt": "2026-12-22T19:38:00-08:00",
+    "notes": "The WIKI uses a searchable Running Gag entry rather than copying MAIN's Mugen biography paragraph. Ren is POSTED BY for both surviving Wall appearances; the original Dragon Raja message date and screenshot CAPTURED BY remain unresolved. The WIKI build, Pages deploy, and report jobs all succeeded for the exact reader commit. MAIN already contains the four-year screenshot-custody beat in Mugen's Petty Crimes; no duplicate MAIN edit."
   }
 ]
 
