@@ -15196,3 +15196,12 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Full MAIN miner census: 30 refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing; 9 overdue branches remain.
 - Anti-starvation: Photo Submissions checkpoint-first recheck confirms exhausted current boundary/no reopen trigger; Club-Only checkpoint re-read at its already-consumed HEAD, with eleven locked A/B candidates still assigned to its separate owner.
 - Detailed WIKI run report: `INTEGRATOR_RUN_2026-12-23_1333.md`.
+
+
+## 2026-12-23 14:25 PST — BACKROOM / anti-starvation disposition
+
+- Re-read current WIKI `main` and this integration ledger before writing. New run report: `INTEGRATOR_RUN_2026-12-23_1425.md` (commit `1ec621fb1c10338f2a8768be2ad8dd8bcaceddb1`).
+- BACKROOM Pass61 Panda/Eos WALTZ and Candy→WINTER remain already represented on MAIN; no new structured WIKI reader candidate was found in the reviewed slice.
+- Club-Only checkpoint re-read directly from its miner branch; eleven A/B findings remain assigned to the separate owner. No cross-owner WIKI publication.
+- Direct source probes for Cast/dossier files (`src/data/character-biographies-snow.ts`, `character-biographies-tae.ts`, `character-biographies-rich.ts`, `src/data/wiki.ts`) returned 404. The WIKI reader source tree is absent from current `main`; no reader build/deploy is claimed. Restoring an approved source snapshot is the required dependency.
+- Reader pages changed: none. Consumed SHAs advanced: none.
