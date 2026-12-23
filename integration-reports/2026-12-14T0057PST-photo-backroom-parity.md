@@ -1,8 +1,0 @@
-# 2026-12-14 00:57 PST — Photo Submissions parity / BACKROOM checkpoint
-
-- MAIN's exhaustive branch census found 30 matching miner branches (26 slash-style, 4 hyphen-style); all exact HEADs matched persisted last_seen_sha values. No new/missing refs or advanced branches.
-- Photo Submissions was read directly from `archive-miner-photo-submissions-2021`, checkpoint first, followed by cumulative site candidates and people index. The candidate beats checked against WIKI Cast dossiers are already represented: HamitteY; LEXI/Laila/Miihi; Nhou; Persephone; Valantina; Grimlee; DarkAsrai/Aizzy; and the recurring Photoshoot production contributors. No duplicate dossier or episode prose added.
-- Photo miner HEAD and consumed SHA remain `d45d441feca0110e9495f49b13df9666982bb45c`. Family remains open/overdue, with 2 aggregate handoffs open, 3 source/provenance blockers, 1 superseded item, and accepted A/B remainder not certified.
-- Anti-starvation: BACKROOM branch `archive-miner/backroom-deals-2026-08-24`, checkpoint read directly at `archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint.md`, blob `e49a114817606fb14a15742f2e6c233f5490a9c1`. Checkpoint covers Pass 12; the War Room 2022–2023 source remains unavailable. No raw archive re-mining, no consumed-SHA advance.
-- WIKI reader paths unchanged; no build or production deployment triggered. Latest main remains `a965e9b54bb82095ee523e00ad7d48a679202204`. No new public change is claimed.
-- Remaining Photo holds include missing reply parents `835940038549569627` / `872535327926009928`, winner-to-poster bridge `795646309440815114`, inaccessible media `835598011547516950` / `850373606083919892`, Type-X `897041554089332737`, Mërcy `907472763281887304`, and unresolved creator/captor/featured attribution.
