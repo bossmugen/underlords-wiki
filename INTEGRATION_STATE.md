@@ -15377,3 +15377,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Current WIKI `main` has no README or reader `src/data/integrator-episodes.ts`; no Cast/dossier/Episode reader source tree is available. No WIKI reader paths changed and no current-main build/deployment is claimed. No identical MAIN prose was mirrored.
 - No consumed SHA advanced. The Photo and Club-Only branches were already consumed through their known HEADs; BACKROOM remains null pending full null-baseline reconciliation.
 - Detailed report: MAIN `archive-intake/INTEGRATOR_RUN_2026-12-24_0356.md`.
+
+
+## 2026-12-24 04:32 PST — BACKROOM / anti-starvation
+
+- Full MAIN miner census: 30 refs across 139 repository branches; 0 new, advanced, or missing refs.
+- BACKROOM Pass17/Pass61 reviewed directly. Valantina's Council visitor → POPSTAR uncertainty → FESTIVAL return is already in MAIN `src/content/people/valantina.md` (receipt `879227238904647712`). No duplicate WIKI Cast/Episode prose.
+- Current WIKI `main` has no reader `src/` tree; only integration state and run reports are present. This is the exact dependency preventing a safe WIKI reader repair. No WIKI reader path/build/deploy is claimed.
+- Club-Only 2021–2026 and 2020 checkpoints were re-read at consumed HEADs; no delta or cursor advance. Their respective source/retrieval blockers and separate ownership remain.
+- BACKROOM remains null-baseline/incomplete; 57/60 handoffs dispositioned, 3 exact-media/source holds, accepted A/B remainder unknown/not certified zero. War Room 2022–2023 raw ZIP unavailable; Officers Only material remains withheld.
+- Detailed report: `INTEGRATOR_RUN_2026-12-24_0432.md`.
