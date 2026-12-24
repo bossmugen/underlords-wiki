@@ -15414,3 +15414,14 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Whiskey received a bounded checkpoint-first anti-starvation review; its null-baseline reconciliation remains incomplete and no cursor advanced.
 - WIKI main has no reader `src/` tree or structured Cast/Episode owners. No WIKI reader path changed and no build/deploy is claimed.
 - No reader publication was safe this run because every text-safe candidate checked already has a reader owner; unresolved items require missing reply/result/media/provenance sources. Detailed report: `INTEGRATOR_RUN_2026-12-24_0701.md`.
+
+
+## 2026-12-24 07:30 PST — BACKROOM novelty / Club-Only anti-starvation
+
+- Rechecked MAIN miner branch names: 30 total (26 slash-style, 4 hyphen-style). The latest exact SHA census remains 07:01 PST because branch-name search does not return tip SHAs; no last_seen_sha was fabricated or advanced.
+- BACKROOM checkpoint and Pass1/2 cumulative candidates plus Pass58–61 candidate handoffs, Pass59 findings and receipts were read directly on archive-miner/backroom-deals-2026-08-24. The next apparent text candidates are already represented: Snow/JAG, Anayss/Battle Dress Code, Mugen/Phantom tutoring, Kahoot event, Nelph, Photoshoot Moments side door, Panda/Eos and Candy. Akariel/Zyrcant alias bridge conflicts with hard identity canon and was not published. No reader duplicate added.
+- BACKROOM remains null-baseline/incomplete. Previous disposition remains 57/60 file-level handoffs, three exact-media holds plus the separate Pass36 image hold, inaccessible War Room 2022–2023 ZIP, and withheld Officers Only material. Accepted A/B remainder is not certified zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates and open-questions re-read at known consumed HEAD e45fb11c9239e236231bb65645dfd0285bc0078b; eleven A/B findings and RH-001–010 remain with the separate owner; later-year target-room JSON retrieval locality is the blocker. No cursor change.
+- MAIN reader paths unchanged. Successful production baseline remains MAIN commit 8bcf71ccaacfedf0a2830c6de5525bceeb62fc52, run #51565776125; 20 commits through current master 365811b0048a52c84530c0106f868e811800eeb7 are intake-only, so deployed reader content remains current.
+- WIKI has no reader src/ tree or Cast/Episode owners on main; no WIKI reader edit/build/deploy claimed. No content mirrored.
+- No miner consumption SHA advanced; BACKROOM remains null. Full report: MAIN archive-intake/INTEGRATOR_RUN_2026-12-24_0730.md.
