@@ -15445,3 +15445,12 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Club-Only 2021–2026 checkpoint/site-candidates re-read at known HEAD/consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain delegated. Target-room JSON retrieval locality remains the exact blocker to dependable later-year dated message/author receipts.
 - Current WIKI `main` still returns 404 for Cast index, Episode data, and HamitteY dossier paths; no reader source tree is available to safely add a Cast/Episode owner. No reader files changed; no WIKI build/deploy claimed. No consumed SHA advanced.
 - Full run report: MAIN `archive-intake/INTEGRATOR_RUN_2026-12-24_0804.md`.
+
+
+## 2026-12-24 08:26 PST — BACKROOM Pass56 / Yassr biography repair
+
+- The shared BACKROOM Pass56 Yassr candidate was published to MAIN only: the active-in-game-officer room onboarding and Nov. 13 Club Clash coverage request are now folded into the existing Yassr biography. No exact appointment date was inferred and no duplicate WIKI prose was created.
+- MAIN reader commit: `046fc9ff47ef23dff54704d865079820ec73ceb0`; exact-master workflow `51624701335` was still in progress at report time. Keep the candidate pending verification until the live marker confirms.
+- WIKI `main` HEAD at review: `0c1403b8251b2242c94d31ee3084e75be02b9226`. The current tree has no Cast/Episode reader source paths or `ops/site-integration-ledger.json`; the attempted `src/data/character-bios.ts`, `src/data/character-biographies-illien.ts`, and `src/data/integrator-episodes.ts` lookups return 404. This prevents a safe WIKI reader repair. No WIKI build/deploy is claimed.
+- Full MAIN census: 139 repository branches, 30 miner refs, exact heads refreshed, 0 new/advanced/missing. BACKROOM remains null-baseline/incomplete; Club-Only checkpoint re-read for anti-starvation. No consumed SHA advanced.
+- Exact source: `site-candidates-pass-56.md`, `findings-pass-56.md`, `receipts-pass-56.md`; receipts `1298340156260094082`, `1298349229416386622`, `1298350903354593280`, `1298350976092340304`, `1306293049982455870`. Detailed report: `INTEGRATOR_RUN_2026-12-24_0826.md`.
