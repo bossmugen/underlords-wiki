@@ -15524,3 +15524,12 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN production verification rechecked: commit `69671d4e66bab472451a29954480baf679c89d14`, workflow `51634729080`, SUCCESS. This run made no MAIN reader commit, so no new production deployment is attributed to this pass.
 - No miner consumed SHA advanced. BACKROOM remains null-baseline/incomplete; 57/60 file-level handoffs were previously dispositioned, three exact-media holds remain, separate Pass36 IMG_8410 remains uninspected, raw `6 war room.zip` remains unavailable, and Officers Only Pass53/55/56 remains withheld. Accepted A/B remainder remains unknown / not certified zero.
 - No candidate marked integrated this run. This is a no-public-change review because the next text-safe Pass12 candidates already have current reader owners; it does not close BACKROOM or clear publication debt.
+
+## 2026-12-24 10:31 PST — August Reunion / Main HQ integration pass
+
+- Rechecked the 30 miner branch names; latest exact-head census remains 10:00 PST (30/30 SHAs, 139 repository branches, 0 new/advanced/missing). No newer SHA was inferred from name-only branch search.
+- August Run28 and Main HQ checkpoints/site candidates were checked against current MAIN reader owners. Six base August candidate items are represented or explicitly held; Main HQ is 14/16 represented, with Gabu Health Mafia and Mugen/Sye Plutonian receipt-pending. Yelik's Sniper-specific receipt remains missing. No safe unrepresented text-only reader candidate was found.
+- Club-Only checkpoint re-read at known consumed HEAD; eleven A/B findings remain delegated and later-year target-room JSON retrieval locality remains the blocker. No raw archives re-mined and no consumed SHA advanced.
+- MAIN reader unchanged; last verified reader commit 69671d4e66bab472451a29954480baf679c89d14, workflow 51634729080 SUCCESS. No new build/deploy triggered.
+- WIKI current main still has no Cast/Episode reader tree (src/pages/characters/index.astro and src/data/integrator-episodes.ts return 404). No reader edit/build/deploy claimed; restoration/reconciliation is required before safe structured publication.
+- Exact candidate counts and blockers are recorded in MAIN archive-intake/INTEGRATOR_RUN_2026-12-24_1031.md. This is not an exhaustion declaration; August aggregate A/B remainder remains uncertified zero.
