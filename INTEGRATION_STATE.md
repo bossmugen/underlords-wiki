@@ -15533,3 +15533,10 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader unchanged; last verified reader commit 69671d4e66bab472451a29954480baf679c89d14, workflow 51634729080 SUCCESS. No new build/deploy triggered.
 - WIKI current main still has no Cast/Episode reader tree (src/pages/characters/index.astro and src/data/integrator-episodes.ts return 404). No reader edit/build/deploy claimed; restoration/reconciliation is required before safe structured publication.
 - Exact candidate counts and blockers are recorded in MAIN archive-intake/INTEGRATOR_RUN_2026-12-24_1031.md. This is not an exhaustion declaration; August aggregate A/B remainder remains uncertified zero.
+
+## 2026-12-24 11:38 PST — August Reunion + Main HQ parity hold
+
+- Compared assigned August and Main HQ candidate families against current MAIN person-page owners. August's six base text-safe candidates and Run28 Momo prehistory are already represented on MAIN or held for explicit identity/media boundaries. Main HQ is 14/16 represented; Gabu Health Mafia and Mugen/Sye Plutonian remain exact-receipt blocked, with Yelik's Sniper detail blocked as a subcandidate.
+- Current WIKI `main` still has no Cast/Episode reader tree: `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` return 404. No safe structured Cast/Episode owner exists; no reader file was created, no stale feature branch was merged, and no WIKI build/deployment is claimed.
+- Exact WIKI dependency: reconciled restoration/rebase of the current Cast/Episode reader source tree on `main`. No identical MAIN prose copied into WIKI.
+- MAIN reader commit `69671d4e66bab472451a29954480baf679c89d14` remains verified by exact-master workflow `51634729080` (SUCCESS); no new reader commit occurred in this pass. Assigned publication family remains open; aggregate remainder is not certified zero.
