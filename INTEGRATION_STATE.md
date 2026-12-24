@@ -15404,3 +15404,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Photo inventory remains 28 named candidate files / 34 headings: prior disposition 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder not certified zero. Holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X context `897041554089332737`; Mërcy identity/context `907472763281887304`; event-channel visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits. Photo family remains open and its consumed SHA is unchanged.
 - Club-Only 2021–2026 anti-starvation continuation: checkpoint and site-candidates re-read at consumed HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven locked A/B findings and RH-001–010 remain delegated to the separate owner; later-year target-room JSON retrieval locality is the exact blocker to dependable dated message/author receipts. No raw archive re-mining, cross-owner publication, or cursor movement.
 - No WIKI reader source change/build/deploy claimed. No MAIN reader source change/build/deploy triggered. No miner branch merged.
+
+
+## 2026-12-24 07:01 PST — Photo Submissions / Club-Only / Whiskey anti-starvation
+
+- MAIN branch census refreshed from both pages of the GitHub branches API: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing. Exact heads are persisted in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+- Photo Submissions checkpoint-first review and newest A/B reconciliation completed directly on its miner branch. The quiet-profile, HamitteY, repeat-entry, Gabu runbook, Nhou, newcomer and Dean candidates checked this run are already represented on MAIN. No identical prose mirrored; no reader gap found. The family remains open with two aggregate handoffs and source/provenance holds; accepted A/B remainder is not certified zero.
+- Club-Only checkpoint/site-candidates re-read at consumed HEAD; eleven A/B findings remain with its separate owner and later-year target-room JSON locality remains the blocker.
+- Whiskey received a bounded checkpoint-first anti-starvation review; its null-baseline reconciliation remains incomplete and no cursor advanced.
+- WIKI main has no reader `src/` tree or structured Cast/Episode owners. No WIKI reader path changed and no build/deploy is claimed.
+- No reader publication was safe this run because every text-safe candidate checked already has a reader owner; unresolved items require missing reply/result/media/provenance sources. Detailed report: `INTEGRATOR_RUN_2026-12-24_0701.md`.
