@@ -19,3 +19,11 @@
 - No stale feature branch was merged; no identical MAIN biography prose was copied.
 - Photo Submissions remains open, not exhausted. Its aggregate A/B remainder is unknown / not certified zero.
 - MAIN's durable run report: `archive-intake/INTEGRATOR_RUN_2026-12-24_1500.md`.
+
+
+## WIKI reader restoration discovered — 15:05 PST
+- Tree comparison found the last successful reader build commit `44cf416663d60219e82b53a3cca2de6bbf882ca9` had 2,252 tree entries; current main before this addendum had only 55. The first post-build commit `f2b65074ce8639a128c1589aec3d304c5a9f4f24` (“Record August and Main HQ parity review”, 2026-12-23) removed the runtime/source tree and both Actions workflows. It is a report-only message with a deletion-sized diff.
+- Opened draft restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18): `repair/restore-wiki-reader-tree-2026-12-24`, head `9e66066d271c40df9a488e541ead96fa9c4c002f`.
+- The PR restores 1,055 required reader/runtime files from the last known-good tree, preserving current integration-state files. It adds a pull-request build trigger. It does not restore the historical report backlog.
+- Build workflow run `51683378302` was queued for the PR at the time of this note; no build result or deployment is claimed yet.
+- PR is draft and unmerged. The restored content still requires privacy/canon review before merge.
