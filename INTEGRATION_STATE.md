@@ -15356,3 +15356,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader publication: `src/content/records-events.json` now carries Yoza's first-night STALKER entry and WALTZ return. Exact reader commit `8bcf71ccaacfedf0a2830c6de5525bceeb62fc52`; production run `51565776125` / job `159371945864` succeeded, including live-commit confirmation. This came from BACKROOM Pass57, not a new Photo-miner delta.
 - WIKI reader files: none changed. Current repository tree contains only integration state and run reports; no Cast/Episode source tree is available. Do not claim production verification for the prior Yoza preview.
 - Consumed SHA updates: none. Photo remains at current consumed HEAD; BACKROOM null-baseline remains incomplete; Club-Only cursor unchanged.
+
+
+## 2026-12-24 03:30 PST — August / Main HQ parity review
+
+- MAIN census: 139 repository branches; 30 matching miner refs (26 slash-style, 4 hyphen-style); all exact heads refreshed; 0 new, 0 advanced, 0 missing.
+- Assigned August and Main HQ text-safe candidates were checked against the MAIN biographies/event records. No missing safe candidate remained to publish; no identical prose was copied into WIKI.
+- WIKI reader paths changed: none. Current `main` still has no `src/` reader tree, so Cast/Episode edits cannot be made safely until an approved, reconciled reader-source snapshot is restored.
+- MAIN reader paths changed: none. No reader build/deploy triggered. No WIKI build/deploy claimed. The current integration-only run does not change live reader output.
+- Anti-starvation Club-Only checkpoint/site-candidates/open-questions/rabbit-holes were rechecked directly on its miner branch. Eleven locked A/B findings remain delegated; target-room JSON retrieval locality is the exact blocker to dependable later-year receipts.
+- MAIN assigned Main HQ inventory: 14/16 named candidate families represented; two exact-receipt holds remain (Gabu Health Mafia speaker chain; Mugen/Sye Plutonian carrier ID). August: no unrepresented text-safe group found; source/identity/media holds remain. No miner branches merged; no consumed SHA advanced.
