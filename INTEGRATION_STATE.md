@@ -15266,3 +15266,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Anti-starvation Club-Only checkpoint/site-candidates re-read directly; eleven A/B findings remain with the separate owner, and target-room JSON retrieval locality remains the later-year blocker.
 - No reader paths changed on either surface. WIKI `main` still lacks Cast/dossier/Episode reader source files; an approved reconciled source snapshot is required before structured publication. No WIKI build/deploy claimed.
 - No consumed SHA advanced. No miner branch merged.
+
+
+## 2026-12-23 18:30 PST — August / Main HQ parity + anti-starvation review
+
+- Shared MAIN miner census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing; all exact heads refreshed. MAIN state commit: `864bf57e20b4d21386cccf63cada73d717622b29`.
+- August Reunion checkpoint + cumulative site-candidates re-read directly on `archive-miner/aug-2026-living-ensemble-hourly`. Six text-safe base beats and Run28 Momo/Anansa/Fire Legacy are already represented in MAIN. No duplicate prose; media/identity joins and 25/27 vs 26/27 count discrepancy remain open.
+- Main HQ checkpoint + cumulative site-candidates re-read directly on `archive-miner/main-hq-hourly`. Snow self-file/Wall loophole, Officer Country, Anayss coffee, Kaede return, Yelik and other text-safe beats already have canonical MAIN owners. Gabu Health Mafia exact speaker chain, Mugen/Sye Plutonian carrier ID, and Yelik Sniper-specific receipt remain blocked by missing primary joins.
+- Anti-starvation: Club-Only checkpoint/site-candidates rechecked; eleven A/B findings and RH-001–010 remain with separate owner; later-year target-room JSON retrieval locality blocks exact receipt recovery.
+- Anti-starvation: Daycare null-baseline partial review from merge-base `81cd9b092aae121352a616d9201dadd8b2051e95`; checkpoint first, then site-candidates/findings/open-questions/integration-state/manifest. Quarry exhausted at current archive boundary; Gilli older-account identity resolved; voice-effect tinkering probable. Snack Toll, Queen Elsa, and keptenblad candidates remain with separate Daycare owner. Full 292 changed intake paths not reconciled; cursor remains null.
+- WIKI `main` still has no Cast/dossier/Episode reader source tree. No WIKI reader paths changed and no WIKI build/deploy claimed. Latest successful Build/Preview runs remain `51343839945` / `51343839874` on older `44cf416663d60219e82b53a3cca2de6bbf882ca9`; current `main` has no commit-specific workflow run returned.
+- No WIKI-only prose published; no duplicate MAIN prose mirrored. Reader restoration remains blocked pending an approved, reconciled current source snapshot.
+- Consumed SHAs advanced: none. August, Main HQ, Club-Only already consumed through current HEAD; Daycare remains null pending complete baseline reconciliation. Assigned August/Main HQ family remains open; no remaining candidate count certified zero.
