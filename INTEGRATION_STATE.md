@@ -15476,3 +15476,9 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN Pass56 THE LAST CLUB MEETING and Mugen's invented UL rule #92 were folded into person-first MAIN pages; source receipts and MAIN commits are recorded in MAIN archive-intake/INTEGRATOR_RUN_2026-12-24_0928.md.
 - This scene is not mirrored as identical prose. A WIKI Episode is deferred because current main returns 404 for src/data/integrator-episodes.ts and src/pages/characters/index.astro; no approved Cast/Episode reader source tree is available. No WIKI reader build/deployment is claimed.
 - MAIN exact-master workflow 51634729080 was still running at report time; publication remains pending verification until the live marker confirms.
+
+
+### Verification addendum — 2026-12-24 09:29 PST
+
+- MAIN reader commit 69671d4e66bab472451a29954480baf679c89d14 passed exact-master production workflow 51634729080 (job 159602513623), including live-commit confirmation. The Sye/Mugen BACKROOM scene repair is integrated_verified on MAIN.
+- WIKI reader source remains unavailable on current main (Cast/Episode paths return 404). No WIKI reader edit/build/deployment is claimed; this is intentionally MAIN-only until the approved WIKI reader source tree is restored.
