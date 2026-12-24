@@ -15278,3 +15278,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI `main` still has no Cast/dossier/Episode reader source tree. No WIKI reader paths changed and no WIKI build/deploy claimed. Latest successful Build/Preview runs remain `51343839945` / `51343839874` on older `44cf416663d60219e82b53a3cca2de6bbf882ca9`; current `main` has no commit-specific workflow run returned.
 - No WIKI-only prose published; no duplicate MAIN prose mirrored. Reader restoration remains blocked pending an approved, reconciled current source snapshot.
 - Consumed SHAs advanced: none. August, Main HQ, Club-Only already consumed through current HEAD; Daycare remains null pending complete baseline reconciliation. Assigned August/Main HQ family remains open; no remaining candidate count certified zero.
+
+
+## 2026-12-23 18:57 PST — Photo Submissions / Club-Only parity review
+
+- MAIN census: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing. Exact branch heads refreshed.
+- Photo Submissions checkpoint/candidates/findings were reviewed directly on `archive-miner-photo-submissions-2021`. HamitteY's entry-to-Flowers candidate is already in MAIN `src/content/people/hamittey.md`; the LEXI/Laila/Miihi entry-context candidate is already represented in MAIN `src/content/people/lexi.md`, `laila.md`, and `miihi.md`. No duplicate WIKI prose added.
+- Photo Submissions remains open: 28 named candidate files / 34 headings; 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented text-safe A/B file candidates; 2 aggregate handoffs open; accepted A/B remainder unknown/not certified zero.
+- Anti-starvation Club-Only checkpoint was re-read directly on its miner branch; eleven locked A/B findings remain with the separate owner. No cross-owner publication.
+- WIKI reader source remains absent: current `main` root has only integration state and run reports; `src/` returns 404. This is the exact dependency preventing Cast/dossier/Episode reader changes.
+- WIKI reader paths changed: none; no WIKI build/deploy claimed. MAIN reader paths changed: none; no new build/deploy triggered. Last verified MAIN reader deployment remains successful at workflow `51473228078` for reader commit `9a1bfc2cb33ca1b7713dcd2091cbe84cad8ea727`.
+- No miner consumed SHA advanced. No miner branch merged. The Nhou / HamitteY / LEXI / Laila / Miihi Photo material remains MAIN-only until an approved WIKI Cast/Episode source tree is restored; WIKI must use structured dossiers/episodes rather than mirror MAIN prose.
+- Detailed run report: `INTEGRATOR_RUN_2026-12-23_1857.md`.
