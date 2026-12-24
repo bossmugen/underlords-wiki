@@ -15494,3 +15494,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Holds: Gabu Health Mafia lacks exact message/speaker receipts; Mugen/Sye Plutonian lacks exact carrier ID; Yelik Sniper-specific raw receipt is missing; Main HQ raw ZIP/transcript is not mounted; Club-Only later-year target-room JSON locality still blocks reliable dated author/message receipts. MariaMoon<3's historical onboarding age is not being amplified into a person bio.
 - MAIN production baseline rechecked: commit `69671d4e66bab472451a29954480baf679c89d14`, workflow `51634729080`, SUCCESS. No new MAIN reader commit this run.
 - No miner consumption SHA advanced. Remaining accepted A/B candidate count is unknown/not certified zero; this run found no safe unrepresented text-only candidate in the assigned handoffs.
+
+
+---
+
+## 2026-12-24 10:00 PST — Photo Submissions parity review
+
+- Assigned miner reviewed directly: `archive-miner-photo-submissions-2021` @ `d45d441feca0110e9495f49b13df9666982bb45c`. Checkpoint first; then both aggregate handoffs, integration-state, open-questions, receipt-index, people-index, findings, and latest 00:10 addendum.
+- 28 named candidate files / 34 headings remain dispositioned: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded. Two aggregate handoffs remain open; accepted A/B remainder unknown / not certified zero.
+- Current MAIN person owners already cover the checked text-safe beats; historical WIKI ledger entries provide complementary Cast/Episode coverage. No duplicate WIKI prose or new Episode was added.
+- Exact remaining source dependencies: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Current WIKI `main` contains integration state and run reports only; no current reader `src/data`, Cast, or Episode tree. Build/deployment not run and not claimed. No reader paths changed; no candidate marked integrated; no consumed SHA advanced.
+- Full run report: `INTEGRATOR_RUN_2026-12-24_1000.md`.
