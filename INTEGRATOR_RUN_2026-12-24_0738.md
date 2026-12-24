@@ -17,7 +17,7 @@
 ## Reader publication repair
 - MAIN copy repair: `src/pages/lore/old-man-snow.astro`, commit `84898ca2d3037b90db6f9585a3f557e016a1a8d4`.
 - Replaced the explanatory age disclaimer with a character-led line: “By the reunion, the room had stopped using calendars. Snow still knew how to keep the prosecution supplied.”
-- Exact-master production workflow: [51537735961](https://github.com/bossmugen/underlords/actions/runs/51537735961) — verification was in progress when this report was written; do not treat publication as verified until the workflow and live marker succeed.
+- Exact-master production workflow: [51537735961](https://github.com/bossmugen/underlords/actions/runs/51537735961) — completed successfully: exact-master production workflow 51537735961 finished SUCCESS at 2026-12-24 07:39:32Z; the workflow's Verify + deploy exact master step passed, including the live-commit confirmation. [Workflow](https://github.com/bossmugen/underlords/actions/runs/51537735961).
 - WIKI reader paths changed: none. The current `main` tree contains 27 files, all integration-state/run reports; it has no `src/` reader tree. No stale historical reader snapshot was copied and no WIKI build/deploy is claimed as reader parity.
 
 ## Consumption and outstanding work
