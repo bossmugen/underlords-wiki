@@ -15387,3 +15387,11 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Club-Only 2021–2026 and 2020 checkpoints were re-read at consumed HEADs; no delta or cursor advance. Their respective source/retrieval blockers and separate ownership remain.
 - BACKROOM remains null-baseline/incomplete; 57/60 handoffs dispositioned, 3 exact-media/source holds, accepted A/B remainder unknown/not certified zero. War Room 2022–2023 raw ZIP unavailable; Officers Only material remains withheld.
 - Detailed report: `INTEGRATOR_RUN_2026-12-24_0432.md`.
+
+
+## 2026-12-24 04:57 PST — Photo Submissions / Club-Only anti-starvation
+- MAIN full census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing. Exact tips refreshed for all miner refs; full list is in MAIN `archive-intake/INTEGRATOR_RUN_2026-12-24_0457.md`.
+- Photo Submissions checkpoint/findings/site-candidates/open-questions/people/receipts/rabbit-holes reviewed directly at `d45d441feca0110e9495f49b13df9666982bb45c`. 28 named files / 34 headings remain classified; no unrepresented text-safe A/B; two aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. HamitteY, LEXI, Laila and Miihi details are already in MAIN person-first owners. No duplicate WIKI prose.
+- Club-Only 2021–2026 anti-starvation review: eleven A/B findings and RH-001–010 remain delegated; later-year target-room JSON retrieval locality remains the blocker. No raw archive re-mining or cross-owner publication.
+- WIKI current `main` has no `src/` reader source tree; Cast/dossier/Episode restoration remains blocked pending an approved, reconciled source snapshot. No WIKI reader build/deploy claimed.
+- No consumed SHA advanced; no reader paths changed; no miner branches merged. Exact source holds and all 30 miner heads are recorded in the MAIN run report.
