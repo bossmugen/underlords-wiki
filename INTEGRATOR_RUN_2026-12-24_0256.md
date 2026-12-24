@@ -1,0 +1,9 @@
+# UL Site + Wiki Integrator — 2026-12-24 02:56 PST
+
+- MAIN full census: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing.
+- Assigned Photo Submissions branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`: checkpoint-first, cumulative candidates/findings/manifest and exhausted-quarry handoff reviewed. Inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented text-safe file-level A/B; two aggregate handoffs open; accepted A/B remainder unknown/not certified/not zero. No consumed-SHA advance.
+- Additional branch review: BACKROOM Pass57 checkpoint/site-candidates/receipts. Qin-Mu/Yoza's Lobby→STALKER→WALTZ chronology already has a WIKI Cast repair from commit `abe350518f70b5a931dab154972bfb060d9c8b3b`, Build `50349623096`, preview Pages `50349623093`; production verification remains unconfirmed.
+- Anti-starvation Club-Only checkpoint/site-candidates/rabbit-holes re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`. Eleven A/B findings and RH-001–010 remain delegated; target-JSON raw-chunk retrieval locality is the exact blocker. No raw archive re-mining.
+- MAIN reader publication: `src/content/records-events.json` now carries Yoza's first-night STALKER entry and WALTZ return. Exact reader commit `8bcf71ccaacfedf0a2830c6de5525bceeb62fc52`; production run `51565776125` / job `159371945864` succeeded, including live-commit confirmation. This came from BACKROOM Pass57, not a new Photo-miner delta.
+- WIKI reader files: none changed. Current repository tree contains only integration state and run reports; no Cast/Episode source tree is available. Do not claim production verification for the prior Yoza preview.
+- Consumed SHA updates: none. Photo remains at current consumed HEAD; BACKROOM null-baseline remains incomplete; Club-Only cursor unchanged.
