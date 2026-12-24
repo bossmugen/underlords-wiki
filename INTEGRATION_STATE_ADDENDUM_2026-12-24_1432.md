@@ -1,0 +1,3 @@
+# UL Integrator Addendum — 2026-12-24 14:32 PST
+
+BACKROOM Pass61 cross-surface check: Panda/Eos WALTZ and Candy Lobby-to-WINTER are already represented on MAIN. WIKI currently has no `src/` reader tree (52 tracked paths total, integration state and run reports only), so no Cast/Episode reader edit or production verification is possible. No WIKI reader change made. Latest successful WIKI build observed: 51343839945 on 44cf416663d60219e82b53a3cca2de6bbf882ca9; associated deployment is preview only. MAIN remains the canonical reader owner for the already-published Pass61 person texture until the WIKI reader source tree is restored. This is not a family-exhaustion declaration.
