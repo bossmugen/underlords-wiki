@@ -32,3 +32,9 @@
 
 
 WIKI reader publication remains blocked pending an approved reconciled source snapshot; this run deliberately adds no Cast/Episode prose.
+
+
+## Census disposition detail
+- Review-overdue (9): `archive-miner-photo-submissions-2021`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/club-only-2021-2026-hourly`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`.
+- Pending-publication delegated (11): `archive-miner-wall-hourly-20260824`, `archive-miner/chat-2026-08-19-1857-a634`, `archive-miner/chat-2026-08-19-2252-pr-slice-character-7f31`, `archive-miner/chat-2026-08-19-2312-b7d4`, `archive-miner/chat-2026-08-24-2252-pr-slice-character`, `archive-miner/chat-pr-handoffs-2026-08-24-2300`, `archive-miner/chat-pr-slice-character-e18c-hourly`, `archive-miner/meems-2020-2025`, `archive-miner/mugen-person-first-20260828-tmp`, `archive-miner/slice-2020-2021-20260824-2325`, `archive-miner/slice-z90-final-2026-08-24-2325`.
+- Project guidance read on MAIN before reconciliation: `CANON_LOCKS.md`, `VOICE.md`, `ATTRIBUTION.md`, `SITE_ARCHITECTURE.md`, `SITE_RICHNESS_LOCK.md`, `BIODATA_VOICE_LOCK.md`, and `UL_PUBLIC_SITE_SYSTEM.md`. The user's current binding instructions were applied as the higher-level task-specific direction.
