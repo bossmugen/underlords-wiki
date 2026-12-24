@@ -15470,3 +15470,9 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader tree remains absent on current main (Cast index, Episode data, and dossier paths return 404). This is the concrete dependency preventing a safe WIKI Cast/Episode repair or build/deploy. No reader paths changed and no deployment is claimed.
 - MAIN latest reader commit `046fc9ff47ef23dff54704d865079820ec73ceb0` passed production workflow `51624701335`; live marker verified at https://9ea1b4a4.underlords.pages.dev.
 - No consumed SHA advanced; no family declared exhausted. Exact remaining source holds are documented in MAIN `archive-intake/INTEGRATOR_RUN_2026-12-24_0835.md`.
+
+## 2026-12-24 09:28 PST — BACKROOM decision-scene parity hold
+
+- MAIN Pass56 THE LAST CLUB MEETING and Mugen's invented UL rule #92 were folded into person-first MAIN pages; source receipts and MAIN commits are recorded in MAIN archive-intake/INTEGRATOR_RUN_2026-12-24_0928.md.
+- This scene is not mirrored as identical prose. A WIKI Episode is deferred because current main returns 404 for src/data/integrator-episodes.ts and src/pages/characters/index.astro; no approved Cast/Episode reader source tree is available. No WIKI reader build/deployment is claimed.
+- MAIN exact-master workflow 51634729080 was still running at report time; publication remains pending verification until the live marker confirms.
