@@ -22,3 +22,11 @@
 - WIKI reader paths changed: none. Current `main` tree contains integration state/run reports only; no `src/` Cast/Episode reader source tree is available. This blocks structured WIKI publication; no current WIKI reader build/deployment claimed.
 - MAIN integration state updated with this census and partial-review disposition. No consumed SHA advanced.
 - Publication-debt check: MAIN BACKROOM ledger has no actionable WAITING text candidate; the Pass61 candidates are already INTEGRATED. Remaining actionable items require uninspected exact media, inaccessible raw War Room source, or withheld private material. No safe reader publication could be made without duplicating copy or inventing source detail.
+
+
+## Backlog and verification details
+- Status census: 9 `review_overdue`, 11 `pending_publication_delegated`, 8 `recovery_reviewed_current`, 1 `reviewed_current`, 1 `source_blocked_reviewed_current`; no `pending_review` / `backlog` entries.
+- Overdue refs: `archive-miner-photo-submissions-2021`, `archive-miner/aug-2026-living-ensemble-hourly`, `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/club-only-2021-2026-hourly`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/main-hq-hourly`, `archive-miner/whiskey-longitudinal-hourly`.
+- MAIN latest successful production run: [51537735961](https://github.com/bossmugen/underlords/actions/runs/51537735961), exact reader commit `84898ca2d3037b90db6f9585a3f557e016a1a8d4`. Eight later commits through this report are intake/report-only; compare confirms no reader-source paths changed. No new reader deployment was needed or claimed.
+- WIKI latest successful Build / Preview runs: [51343839945](https://github.com/bossmugen/underlords-wiki/actions/runs/51343839945) / [51343839874](https://github.com/bossmugen/underlords-wiki/actions/runs/51343839874), both on older commit `44cf416663d60219e82b53a3cca2de6bbf882ca9`. Current `main` has 31 files and zero `src/` paths; these runs do not verify a current reader deployment.
+- No consumed SHA updates. BACKROOM remains `review_overdue`; Club-Only remains `review_overdue` and its eleven A/B candidates stay with the separate publication owner.
