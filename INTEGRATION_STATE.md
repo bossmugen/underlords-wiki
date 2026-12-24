@@ -13363,6 +13363,20 @@
     "liveUrl": "https://bossmugen.github.io/underlords-wiki/",
     "verifiedAt": "2026-12-22T19:38:00-08:00",
     "notes": "The WIKI uses a searchable Running Gag entry rather than copying MAIN's Mugen biography paragraph. Ren is POSTED BY for both surviving Wall appearances; the original Dragon Raja message date and screenshot CAPTURED BY remain unresolved. The WIKI build, Pages deploy, and report jobs all succeeded for the exact reader commit. MAIN already contains the four-year screenshot-custody beat in Mugen's Petty Crimes; no duplicate MAIN edit."
+  },
+  {
+    "id": "integrator-run-2026-12-24-0136",
+    "finding": "August Reunion + Main HQ recovery continuation; no unrepresented text-safe A/B candidate; current WIKI main lacks reader source tree",
+    "source": "MAIN archive-intake/integration-reports/2026-12-24T0936Z-run11-august-main-hq.md; direct miner-branch handoffs",
+    "status": "reviewed_no_publication",
+    "integratedDate": "2026-12-24",
+    "clearance": "INTEGRATION_ONLY",
+    "publicRoutes": [],
+    "files": [
+      "INTEGRATION_STATE.md",
+      "INTEGRATOR_RUN_2026-12-24_0136.md"
+    ],
+    "notes": "No WIKI Cast/Episode reader changes. Current main has 31 files, all state/run reports, no src tree. No stale reader snapshot copied. MAIN text-safe August/Main HQ candidates already have canonical reader owners; Gabu/Plutonian/Yelik exact-source dependencies and uninspected media remain held. Birthdays/PR/VC anti-starvation sample remains null-cursor and with its separate owner. No consumed SHA advanced."
   }
 ]
 
@@ -15313,3 +15327,4 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader paths changed: none. Latest reader commit `84898ca2d3037b90db6f9585a3f557e016a1a8d4` passed exact-master production workflow `51537735961` (SUCCESS); subsequent MAIN commits are integration-state only, so no new deployment is claimed.
 - WIKI reader paths changed: none. Current `main` remains state/run-report-only with no `src/` reader tree; the latest successful build/preview `51343839945` / `51343839874` targets older commit `44cf416663d60219e82b53a3cca2de6bbf882ca9`, not current `main`. No current WIKI production deployment is claimed.
 - Consumed SHA updates: none. No miner branches merged. Photo remains `review_overdue`; Club-Only remains `review_overdue`.
+
