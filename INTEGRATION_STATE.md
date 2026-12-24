@@ -15425,3 +15425,14 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader paths unchanged. Successful production baseline remains MAIN commit 8bcf71ccaacfedf0a2830c6de5525bceeb62fc52, run #51565776125; 20 commits through current master 365811b0048a52c84530c0106f868e811800eeb7 are intake-only, so deployed reader content remains current.
 - WIKI has no reader src/ tree or Cast/Episode owners on main; no WIKI reader edit/build/deploy claimed. No content mirrored.
 - No miner consumption SHA advanced; BACKROOM remains null. Full report: MAIN archive-intake/INTEGRATOR_RUN_2026-12-24_0730.md.
+
+
+## 2026-12-24 07:30 PST — August Reunion + Main HQ parity review
+
+- MAIN miner census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); exact HEAD SHAs for all 30 are recorded in MAIN `archive-intake/INTEGRATOR_BRANCH_STATE.json`. No new, advanced, or missing refs; no miner branch merged.
+- August Run 28 Momo Anansa / Fire Legacy prehistory is already in MAIN `src/content/people/momo.md`; Snow reunion/Monch/bushes material is in `src/content/people/snow.md` and `src/pages/lore/old-man-snow.astro`; Ren's breaststroke relic is in `src/content/people/ren.md`.
+- Main HQ Noether return and Hami food dialect are already in MAIN `src/content/people/noether.md`; Snow pokeofficer/meme/Wall material and Ren's archive/Officer behavior are already in their canonical MAIN person pages. No duplicate prose copied.
+- Main HQ remains 14/16 named candidate families represented; Gabu Health Mafia and Mugen/Sye Plutonian lack exact receipts; Yelik Sniper-specific raw receipt remains blocked. August count discrepancy and media/identity/provenance holds remain open.
+- No WIKI reader paths changed. Current `main` again returns 404 for `src/data/integrator-episodes.ts` and `src/pages/characters/index.astro`; this is the concrete blocker to structured Cast/Episode repair. No WIKI build/deploy claimed.
+- MAIN exact production run #51565776125 for commit `8bcf71ccaacfedf0a2830c6de5525bceeb62fc52` rechecked SUCCESS, including the exact-master build/deploy and live-commit confirmation step. No reader source changed after that deployed reader commit.
+- No consumed SHA advanced. Club-Only and Daycare received checkpoint-only anti-starvation reviews; neither cursor was advanced.
