@@ -15482,3 +15482,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 
 - MAIN reader commit 69671d4e66bab472451a29954480baf679c89d14 passed exact-master production workflow 51634729080 (job 159602513623), including live-commit confirmation. The Sye/Mugen BACKROOM scene repair is integrated_verified on MAIN.
 - WIKI reader source remains unavailable on current main (Cast/Episode paths return 404). No WIKI reader edit/build/deployment is claimed; this is intentionally MAIN-only until the approved WIKI reader source tree is restored.
+
+
+---
+
+## 2026-12-24 09:38 PST — August Reunion + Main HQ parity audit
+
+- Reviewed directly on miner branches: `archive-miner/aug-2026-living-ensemble-hourly` (known HEAD `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`), `archive-miner/main-hq-hourly` (known HEAD `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`), and anti-starvation `archive-miner/club-only-2021-2026-hourly` (known HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`). Checkpoints were read first; no raw archives were re-mined.
+- Text-safe candidates checked are already represented on MAIN: Momo Anansa/Fire Legacy; Snow's old-man genealogy, pokeofficer and bushes scene; Key/Woohyuk vehicle-escalation; Noether's return recognition; HamitteY food dialect; Ren's Officer Country/police dossier behavior. No duplicate prose was added.
+- No new WIKI reader content was published. Current `main` returns 404 for `src/data/integrator-episodes.ts`, `src/pages/characters/index.astro`, and the expected dossier snapshot path. The available feature branches are thousands of commits behind current `main`; wholesale merge would be unsafe. A reconciled reader-source restoration/rebase is the exact dependency.
+- Holds: Gabu Health Mafia lacks exact message/speaker receipts; Mugen/Sye Plutonian lacks exact carrier ID; Yelik Sniper-specific raw receipt is missing; Main HQ raw ZIP/transcript is not mounted; Club-Only later-year target-room JSON locality still blocks reliable dated author/message receipts. MariaMoon<3's historical onboarding age is not being amplified into a person bio.
+- MAIN production baseline rechecked: commit `69671d4e66bab472451a29954480baf679c89d14`, workflow `51634729080`, SUCCESS. No new MAIN reader commit this run.
+- No miner consumption SHA advanced. Remaining accepted A/B candidate count is unknown/not certified zero; this run found no safe unrepresented text-only candidate in the assigned handoffs.
