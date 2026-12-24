@@ -15239,3 +15239,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - BACKROOM Pass61 reviewed; Panda/Eos and Candy duplicate existing MAIN coverage. Raw `6 war room.zip` unavailable; null-baseline review remains incomplete and consumed SHA remains null.
 - WIKI `main` still has no Cast/dossier/Episode reader source tree. No WIKI reader paths/build/deployment claimed. No reader changes on either surface; no miner consumed SHA advanced.
 - Detailed run: `INTEGRATOR_RUN_2026-12-23_1557.md`.
+
+
+## 2026-12-23 18:04 PST — Photo Submissions / Club-Only census review
+
+- Shared MAIN miner census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); all 30 exact branch-tip SHAs refreshed; 0 new, 0 advanced, 0 missing. MAIN state commit: `dbfd5736e72b09ec597650e5722a36c963e7d70d`; run report: `archive-intake/INTEGRATOR_RUN_2026-12-23_1804.md`.
+- Photo Submissions checkpoint-first recheck: Nhou's self-💩 reaction (receipt `812921630560092200`) is already integrated in MAIN `src/content/people/nhou.md`. Assigned inventory remains 28 named files / 34 headings: 14 reader-covered, 16 workflow-verified, 3 source/provenance-blocked, 1 superseded; 0 unrepresented text-safe A/B; 2 aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. No new reader edit or consumed-SHA advance. Exact holds: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible originals `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event visibility and unsupported media credits.
+- Anti-starvation Club-Only review read checkpoint first, then findings, receipt index, site candidates, open questions, and rabbit holes directly on `archive-miner/club-only-2021-2026-hourly`. Eleven locked A/B findings remain with the separate publication owner; later-year target-room retrieval locality is still the blocker. No cross-owner WIKI publication and no consumed-SHA advance.
+- WIKI reader paths changed: none. Current `main` still contains only `INTEGRATION_STATE.md` and run reports; the Cast/dossier/Episode source tree is absent. This is the exact dependency preventing WIKI reader publication. Latest known successful WIKI Build/Preview runs remain `51343839945` / `51343839874` on older commit `44cf416663d60219e82b53a3cca2de6bbf882ca9`; no current reader build/deploy is claimed.
+- No WIKI-only prose was published; no identical MAIN prose mirrored. The Nhou beat remains MAIN-only until an approved WIKI reader source tree is restored.
+- Consumed SHAs advanced: none; both reviewed branches were already consumed through their current HEADs. Publication family remains open, not exhausted.
