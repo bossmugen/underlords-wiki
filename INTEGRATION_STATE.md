@@ -15460,3 +15460,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 
 - MAIN production workflow `51624701335` completed SUCCESS. Exact-master build/deploy confirmed live production marker matched commit `046fc9ff47ef23dff54704d865079820ec73ceb0`; deployment URL: https://9ea1b4a4.underlords.pages.dev. BACKROOM Pass56 Yassr candidate is now integrated_verified on MAIN.
 - WIKI remains intentionally unchanged at the reader level: current `main` has no Cast/Episode source tree, so there is no safe WIKI counterpart to edit. No WIKI build/deploy is claimed.
+
+
+## 2026-12-24 08:35 PST — August Reunion / Main HQ parity check
+
+- MAIN miner census reconfirmed 30 matching refs (26 slash-style, 4 hyphen-style); latest exact tip-SHA census remains 08:26 PST because branch search exposes names but not commit SHAs.
+- Reviewed August Run28 checkpoint overlay/site candidates and Main HQ checkpoint/site candidates directly on their miner branches; text-safe candidates checked are already integrated into canonical MAIN biographies. No identical prose copied to WIKI.
+- Club-Only 2021–2026 checkpoint re-read for anti-starvation; Run043 no-A/B result and target-room JSON retrieval-locality blocker remain.
+- WIKI reader tree remains absent on current main (Cast index, Episode data, and dossier paths return 404). This is the concrete dependency preventing a safe WIKI Cast/Episode repair or build/deploy. No reader paths changed and no deployment is claimed.
+- MAIN latest reader commit `046fc9ff47ef23dff54704d865079820ec73ceb0` passed production workflow `51624701335`; live marker verified at https://9ea1b4a4.underlords.pages.dev.
+- No consumed SHA advanced; no family declared exhausted. Exact remaining source holds are documented in MAIN `archive-intake/INTEGRATOR_RUN_2026-12-24_0835.md`.
