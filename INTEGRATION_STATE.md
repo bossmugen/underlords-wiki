@@ -15540,3 +15540,11 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Current WIKI `main` still has no Cast/Episode reader tree: `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` return 404. No safe structured Cast/Episode owner exists; no reader file was created, no stale feature branch was merged, and no WIKI build/deployment is claimed.
 - Exact WIKI dependency: reconciled restoration/rebase of the current Cast/Episode reader source tree on `main`. No identical MAIN prose copied into WIKI.
 - MAIN reader commit `69671d4e66bab472451a29954480baf679c89d14` remains verified by exact-master workflow `51634729080` (SUCCESS); no new reader commit occurred in this pass. Assigned publication family remains open; aggregate remainder is not certified zero.
+
+
+## 2026-12-24 12:30 PST — BACKROOM / WIKI parity hold
+
+- MAIN BACKROOM Pass61 checkpoint/findings/receipts/rabbit-holes/site-candidates were reconciled against current MAIN person pages. Panda's July 13 WALTZ caption and Candy's Lobby/WINTER chronology were already represented; MAIN removed a duplicated Panda WALTZ retelling in `src/content/people/panda.md` (reader commit `c46d757317d46ce8f9c225c88e16f66ff3df00e0`). This narrative cleanup was not copied as identical prose.
+- WIKI `main` still has no current Cast/Episode reader owners: `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` return 404. This is the exact dependency preventing structured WIKI parity; no reader files or stale feature branches were added/merged.
+- No WIKI build or deployment is claimed. MAIN push workflow lookup returned no run for the cleanup commit, so MAIN deployment remains pending verification too.
+- MAIN branch-name census found 30 miner refs (26 slash-style, 4 hyphen-style); exact tip SHAs last refreshed 11:57 PST. Club-Only checkpoint received an anti-starvation reread; no consumed SHA advanced.
