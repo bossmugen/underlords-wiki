@@ -15506,3 +15506,21 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Exact remaining source dependencies: winner→poster `795646309440815114`; missing reply parents `835940038549569627` / `872535327926009928`; inaccessible media `835598011547516950` / `850373606083919892`; Type-X `897041554089332737`; Mërcy `907472763281887304`; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
 - Current WIKI `main` contains integration state and run reports only; no current reader `src/data`, Cast, or Episode tree. Build/deployment not run and not claimed. No reader paths changed; no candidate marked integrated; no consumed SHA advanced.
 - Full run report: `INTEGRATOR_RUN_2026-12-24_1000.md`.
+
+
+---
+
+## 2026-12-24 10:30 PST — BACKROOM Pass 12 novelty / parity check
+
+- Refreshed branch-name census: 30 matching miner refs (26 slash-style, 4 hyphen-style); no additional names beyond the exact 10:00 census. The latest exact tip-SHA census remains 10:00 PST; this branch-name search does not return commit SHAs, so no last_seen_sha was fabricated or advanced.
+- BACKROOM root checkpoint was read first directly from `archive-miner/backroom-deals-2026-08-24`, followed by Pass12 findings and site-candidate handoffs. Pass12's repeat Photoshoot visual-reference workflow was reconciled against the actual current MAIN readers:
+  - Ren's repeated Example Photos behavior is already synthesized in `src/content/people/ren.md` as a recurring visual-reference contribution, explicitly not a formal appointment.
+  - Anthos's shared setup / Official Submissions handoffs and June 14 STALKER example-pack posting are already folded into `src/content/people/anthos.md`; attribution remains POSTED BY, not MADE BY/CAPTURED BY.
+  - Gilli's BEACH and August shared reference work, plus the Ephxs Moments visitor context, are already in `src/content/people/gilli.md`.
+  - Receipts include Ren 796493388856688670, 810917283755982878, 833465934517501963, 841462092493881364, 861301163228135434, 871516826079731712; Anthos 854028905735520266, 854028993870954508, 854029437342056510; BEACH 849376960701792276, 849377891698606110, 849378136923832320; Gilli/Ephxs 879237597300408341.
+- No reader-facing change was safe: all text-safe Pass12 person material checked is already present on MAIN. The Gilli/Ephxs submission has no recovered rules/proxy context beyond the existing bounded mention; no stronger relationship or mechanism claim added. No duplicate WIKI prose written.
+- Club-Only 2021–2026 checkpoint was re-read directly from `archive-miner/club-only-2021-2026-hourly`; its eleven locked A/B findings and RH-001–010 remain delegated to the separate owner. Target-room JSON retrieval locality remains the blocker to reliable later-year dated author/message receipts. No raw archive re-mining.
+- WIKI `main` still returns 404 for `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts`; the current reader source tree required for safe Cast/Episode parity is absent. No WIKI reader edit/build/deployment is claimed.
+- MAIN production verification rechecked: commit `69671d4e66bab472451a29954480baf679c89d14`, workflow `51634729080`, SUCCESS. This run made no MAIN reader commit, so no new production deployment is attributed to this pass.
+- No miner consumed SHA advanced. BACKROOM remains null-baseline/incomplete; 57/60 file-level handoffs were previously dispositioned, three exact-media holds remain, separate Pass36 IMG_8410 remains uninspected, raw `6 war room.zip` remains unavailable, and Officers Only Pass53/55/56 remains withheld. Accepted A/B remainder remains unknown / not certified zero.
+- No candidate marked integrated this run. This is a no-public-change review because the next text-safe Pass12 candidates already have current reader owners; it does not close BACKROOM or clear publication debt.
