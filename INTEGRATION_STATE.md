@@ -15366,3 +15366,14 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN reader paths changed: none. No reader build/deploy triggered. No WIKI build/deploy claimed. The current integration-only run does not change live reader output.
 - Anti-starvation Club-Only checkpoint/site-candidates/open-questions/rabbit-holes were rechecked directly on its miner branch. Eleven locked A/B findings remain delegated; target-room JSON retrieval locality is the exact blocker to dependable later-year receipts.
 - MAIN assigned Main HQ inventory: 14/16 named candidate families represented; two exact-receipt holds remain (Gabu Health Mafia speaker chain; Mugen/Sye Plutonian carrier ID). August: no unrepresented text-safe group found; source/identity/media holds remain. No miner branches merged; no consumed SHA advanced.
+
+
+## 2026-12-24 03:56 PST — Photo Submissions / anti-starvation review
+
+- MAIN assigned Photo Submissions branch was rechecked at known HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. No unrepresented text-safe A/B candidate was found in the classified set. Sye's Jan. 6 / Jan. 31 Photoshoot progression and Ansun's Apr. 2 pre-COLORS example sequence are already folded into their MAIN person-first biographies; no duplicate WIKI copy was added.
+- Photo inventory remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder unknown_not_certified_not_zero. Exact holds remain winner→poster `795646309440815114`, missing reply parents `835940038549569627` / `872535327926009928`, inaccessible originals `835598011547516950` / `850373606083919892`, Type-X `897041554089332737`, Mërcy `907472763281887304`, event-channel visibility, and unsupported media credits.
+- Anti-starvation Club-Only review re-read checkpoint/findings/site-candidates/open-questions/rabbit-holes directly on its branch. Eleven A/B findings and RH-001–010 remain with the separate owner; target-room JSON retrieval locality remains the later-year receipt blocker.
+- BACKROOM Pass61 checkpoint/findings/receipts/site-candidates/rabbit-holes reviewed. Panda/Eos WALTZ and Candy Lobby→WINTER are already represented on MAIN. The raw `6 war room.zip` backing remains unavailable; War Room 2022–2023 is source-blocked. Null-baseline review remains incomplete.
+- Current WIKI `main` has no README or reader `src/data/integrator-episodes.ts`; no Cast/dossier/Episode reader source tree is available. No WIKI reader paths changed and no current-main build/deployment is claimed. No identical MAIN prose was mirrored.
+- No consumed SHA advanced. The Photo and Club-Only branches were already consumed through their known HEADs; BACKROOM remains null pending full null-baseline reconciliation.
+- Detailed report: MAIN `archive-intake/INTEGRATOR_RUN_2026-12-24_0356.md`.
