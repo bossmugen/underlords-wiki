@@ -1,0 +1,8 @@
+# UL WIKI integrator run — 2026-12-24 02:04 PST
+
+- MAIN miner census: 30 matching refs (26 slash-style, 4 hyphen-style), branch-search pages/cursors exhausted, all 30 exact branch comparisons identical; no new or advanced refs.
+- Assigned Photo Submissions branch reviewed at unchanged HEAD `d45d441feca0110e9495f49b13df9666982bb45c`. HamitteY's 2021-01-17 self-identification → March Flowers chronology is already in MAIN `src/content/people/hamittey.md`; LEXI, Laila, and Miihi early-entry material is also already in MAIN person pages. No duplicate WIKI prose added.
+- Photo inventory remains 28 named files / 34 headings; 0 unrepresented text-safe A/B in classified set; 2 aggregate handoffs open; 3 source/provenance-blocked headings; 1 superseded; accepted A/B remainder unknown_not_certified_not_zero. Source holds remain winner/poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible originals 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event visibility and unsupported media credits.
+- Current WIKI `main` has no approved reader source tree: `src/data/dossier-snapshots/hamittey.md` and `src/data/integrator-episodes.ts` return 404. No stale source snapshot copied; no WIKI build/deploy claimed.
+- MAIN and WIKI reader paths changed: none. Consumed SHAs advanced: none. Photo family remains open, not exhausted.
+- Anti-starvation: Club-Only checkpoint/candidates re-read at unchanged HEAD; eleven A/B and RH-001–010 remain delegated behind target-room JSON locality. Backroom Pass12 checkpoint/candidates re-read; its null-baseline full reconciliation remains with its separate owner; no cross-owner publication.
