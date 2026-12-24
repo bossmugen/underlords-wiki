@@ -15249,3 +15249,10 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI reader paths changed: none. Current `main` still contains only `INTEGRATION_STATE.md` and run reports; the Cast/dossier/Episode source tree is absent. This is the exact dependency preventing WIKI reader publication. Latest known successful WIKI Build/Preview runs remain `51343839945` / `51343839874` on older commit `44cf416663d60219e82b53a3cca2de6bbf882ca9`; no current reader build/deploy is claimed.
 - No WIKI-only prose was published; no identical MAIN prose mirrored. The Nhou beat remains MAIN-only until an approved WIKI reader source tree is restored.
 - Consumed SHAs advanced: none; both reviewed branches were already consumed through their current HEADs. Publication family remains open, not exhausted.
+
+
+## 2026-12-23 18:04 PST — WIKI source snapshot discovery
+
+- Current `main` root remains limited to `INTEGRATION_STATE.md` and run reports; no `src/` reader tree.
+- Several historical branches do contain Astro `src/` trees, but none is a safe drop-in restore against current `main`: `integrator/run1192-wiki` is 4,850 commits behind; `integrator/run-1559-stage` is 2 ahead / 4,011 behind; `integrator/backroom-shimoko-cast-2026-12-01` is 5 ahead / 1,705 behind; `character-bios/biography-pass-all` is 8,945 behind; `integrator/photo-wolfphenix-stalker-episode-20261126` is 1 ahead / 2,745 behind.
+- No branch was merged and no source files copied. Restoration requires an approved, reconciled snapshot selection; otherwise this would risk reintroducing stale content or overwriting current WIKI integration history.
