@@ -15548,3 +15548,10 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI `main` still has no current Cast/Episode reader owners: `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` return 404. This is the exact dependency preventing structured WIKI parity; no reader files or stale feature branches were added/merged.
 - No WIKI build or deployment is claimed. MAIN push workflow lookup returned no run for the cleanup commit, so MAIN deployment remains pending verification too.
 - MAIN branch-name census found 30 miner refs (26 slash-style, 4 hyphen-style); exact tip SHAs last refreshed 11:57 PST. Club-Only checkpoint received an anti-starvation reread; no consumed SHA advanced.
+
+
+### Verification addendum — 2026-12-24 12:31 PST
+
+- MAIN production workflow `51662079600` / job `159693519683` completed SUCCESS. Exact-master build produced 314 pages; public-person-file, Club-Only, internal-link (10,799 hrefs), archive-image, and historical-reader-debt checks passed.
+- Cloudflare Pages deployed verified commit `c46d757317d46ce8f9c225c88e16f66ff3df00e0` to production; deployment URL: https://6df518d9.underlords.pages.dev. Live production marker matched the exact commit. Panda duplicate cleanup is now integrated_verified on MAIN.
+- WIKI remains unchanged at reader level; current Cast/Episode source tree is still absent, so no WIKI build/deployment is claimed.
