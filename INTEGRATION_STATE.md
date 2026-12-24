@@ -15256,3 +15256,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Current `main` root remains limited to `INTEGRATION_STATE.md` and run reports; no `src/` reader tree.
 - Several historical branches do contain Astro `src/` trees, but none is a safe drop-in restore against current `main`: `integrator/run1192-wiki` is 4,850 commits behind; `integrator/run-1559-stage` is 2 ahead / 4,011 behind; `integrator/backroom-shimoko-cast-2026-12-01` is 5 ahead / 1,705 behind; `character-bios/biography-pass-all` is 8,945 behind; `integrator/photo-wolfphenix-stalker-episode-20261126` is 1 ahead / 2,745 behind.
 - No branch was merged and no source files copied. Restoration requires an approved, reconciled snapshot selection; otherwise this would risk reintroducing stale content or overwriting current WIKI integration history.
+
+
+## 2026-12-23 18:28 PST — BACKROOM Pass61 parity / census refresh
+
+- MAIN full miner census refreshed: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); 0 new, 0 advanced, 0 missing; all exact HEADs refreshed.
+- BACKROOM Pass61 Panda/Eos WALTZ receipt `864701966230880266` and Candy WINTER receipt `919512145027301406` are already present in MAIN person biographies; no duplicate text added. Roach, Sewer Ten and Vokunteer are already represented in MAIN lore pages.
+- BACKROOM remains unconsumed: null-baseline 396-commit review incomplete; 57/60 handoffs previously dispositioned; three exact-media/source holds; accepted A/B remainder unknown/not certified zero. Raw `6 war room.zip` backing unavailable, blocking War Room 2022–2023.
+- Anti-starvation Club-Only checkpoint/site-candidates re-read directly; eleven A/B findings remain with the separate owner, and target-room JSON retrieval locality remains the later-year blocker.
+- No reader paths changed on either surface. WIKI `main` still lacks Cast/dossier/Episode reader source files; an approved reconciled source snapshot is required before structured publication. No WIKI build/deploy claimed.
+- No consumed SHA advanced. No miner branch merged.
