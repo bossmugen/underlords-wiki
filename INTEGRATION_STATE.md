@@ -15700,3 +15700,13 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 - MAIN latest previously verified production workflow remains run `51756869370` (success) on reader commit `3e1afecc9f063dd730cb815255f1404e59b8f4ac`; this run made no reader changes and did not trigger a new deployment. WIKI production remains unverified; PR build success is not deployment.
 - No genuinely new reader finding integrated; duplicates/parity matches: Snow, Ren, Noether, HamitteY, Momo and other Run 28 items already represented. Conflicts/source holds: Gabu Health Mafia IDs/speaker chain; Yelik Sniper receipt; August original media and Tumbleweed revision continuity; WIKI restored tree privacy/canon audit. No miner consumed SHA advanced.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. MAIN branch census state refreshed; WIKI integration addendum records this run. This is not an August exhaustion declaration and does not close publication debt.
+
+
+## Integrator run — 2026-12-25 08:38 PST
+
+- MAIN miner census: 139 repository refs / 30 miner refs; all branch-name search pages exhausted. Exact tip SHAs could not be refreshed through the branch/compare response, so last exact 05:35 snapshot remains authoritative and no SHA cursor advanced.
+- Assigned August Reunion / Main HQ handoffs re-read directly from their miner branches. MAIN reader parity remains 6/6 August root headings plus Run28 Momo; Main HQ remains 15/16 base headings. Gabu Health Mafia exact IDs/full speaker chain and Yelik Sniper-specific receipt remain held. No new text-safe reader gap; no duplicate prose.
+- Anti-starvation attempt on pending `archive-miner/chat-2026-08-19-1857-a634` could not locate an `archive-intake/` checkpoint or manifest at root or branch-name-derived paths. Branch remains pending; no cursor movement.
+- WIKI `main` reader tree remains absent: `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and representative Cast biography source return 404. PR #18 remains draft/open with zero reviews and zero review threads. Its restored 1,056-file tree still needs full canon/privacy review and a passing build before merge. No WIKI reader change/build/deployment claimed.
+- No new reader paths changed on either surface; no miner consumed SHA advanced. August remains open/not exhausted; Main HQ remains 15/16 with one exact-source hold. No safe publication debt item could be shipped without duplication or unsupported reconstruction.
+- Full run report: `archive-intake/INTEGRATOR_RUN_2026-12-25_0838.md` in MAIN.
