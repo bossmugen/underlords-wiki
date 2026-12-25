@@ -15737,3 +15737,12 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 - WIKI `main` still lacks `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts`; restoration PR #18 remains draft/unmerged with 1,056 changed files and requires full canon/privacy review. No WIKI reader edit/build/deployment claimed.
 - No safe reader-facing publication gap was established in this pass. Remaining exact blockers: unavailable raw `6 war room.zip` for War Room 2022–2023; uninspected media binaries; withheld Officers Only material; and WIKI PR #18's pending full review. No consumed SHA advanced; BACKROOM remains open with `last_consumed_sha: null`.
 - MAIN run report: `archive-intake/integration-runs/2026-12-25-1234-backroom-census-and-antistarvation.md`.
+
+
+## Integrator run — 2026-12-25 13:38 PST
+
+- MAIN census refreshed: 139 repository refs / 30 miner branches (26 slash-style, 4 hyphen-style); both REST pages exhausted and all 30 exact tips read. No new or advanced refs. MAIN state commits: `b3a00937740f341702c1abe87186ca906587e6cd`, corrected full-count commit `20a265f9935124d2f1c561aa015066f988b6c7e3`.
+- Assigned August + Main HQ checkpoints/candidates reviewed directly on their miner branches. August Run28 Momo material is already in MAIN; aggregate A/B remainder and 25/27 vs 26/27 discrepancy remain open. Main HQ remains 15/16 base headings; Gabu Health Mafia lacks exact IDs/full speaker chain. Yelik's separate text-safe person angle was published in the preceding 12:44 pass and verified by MAIN production run `51845313200` on `f25a405de305399b662acfd30bc933e71f0c436d`.
+- Anti-starvation: Daycare checkpoint read at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; quarry is explicitly exhausted. Gilli older account is resolved to Gilli; stale people-index row is superseded. No cross-owner publication made.
+- WIKI `main` still lacks Cast/Episode reader sources. PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open pending full canon/privacy review of 1,056 restored files. Last successful build run `51343839945` predates the missing reader tree; no WIKI production build/deployment is claimed.
+- No reader source changed on WIKI; no consumed SHA advanced. No duplicate prose added. Gabu source chain, August aggregate remainder/media holds, and Daycare nickname-origin rabbit remain unresolved/source-held.
