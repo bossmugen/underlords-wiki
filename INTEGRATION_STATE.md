@@ -15727,3 +15727,13 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 - Club-Only 2021–2026 checkpoint re-read for anti-starvation. Eleven locked A/B findings/RH-001–010 remain delegated; target-room JSON retrieval locality blocks dependable later-year author/message receipts. Bounded checkpoint review only.
 - WIKI `main` remains without Cast/Episode reader sources. PR #18 remains draft; its 1,056-file restoration requires full canon/privacy review. PR build 51683553958 succeeded but is not a production deployment. No merge or reader change.
 - MAIN latest known production run 51756869370 remains successful on commit 3e1afecc9f063dd730cb815255f1404e59b8f4ac; no new reader build/deploy. BACKROOM War Room 2022–2023 remains source-blocked because `6 war room.zip` backing bytes are unavailable. BACKROOM last_consumed_sha remains null; no family exhaustion declared.
+
+
+## Integrator run — 2026-12-25 12:34 PST — BACKROOM / anti-starvation check
+
+- MAIN miner census reconfirmed 139 repository refs and 30 miner refs (26 slash-style, 4 hyphen-style); branch-search continuation exhausted. No new names or missing tracked refs. Search did not expose tip SHAs, so prior exact-tip snapshot retained and no `last_seen_sha` or consumed cursor advanced.
+- BACKROOM checkpoint reviewed directly on `archive-miner/backroom-deals-2026-08-24` at recorded HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`. Pass61 Panda/Eos and Candy findings remain represented on MAIN and on the WIKI restoration branch. No Pass62 handoff exists at the inspected ref; no duplicate prose added.
+- Club-Only 2021–2026 checkpoint re-read: eleven locked A/B findings/RH-001–010 remain with the separate publication owner; target-room retrieval locality remains the dependency. Louvre/AI Art/Athenaeum/Other Games checkpoint confirms access-boundary exhaustion and no reopen trigger; no duplicate mining.
+- WIKI `main` still lacks `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts`; restoration PR #18 remains draft/unmerged with 1,056 changed files and requires full canon/privacy review. No WIKI reader edit/build/deployment claimed.
+- No safe reader-facing publication gap was established in this pass. Remaining exact blockers: unavailable raw `6 war room.zip` for War Room 2022–2023; uninspected media binaries; withheld Officers Only material; and WIKI PR #18's pending full review. No consumed SHA advanced; BACKROOM remains open with `last_consumed_sha: null`.
+- MAIN run report: `archive-intake/integration-runs/2026-12-25-1234-backroom-census-and-antistarvation.md`.
