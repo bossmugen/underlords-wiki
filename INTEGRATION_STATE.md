@@ -15602,3 +15602,16 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - WIKI current `main` still returns 404 for `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and representative Cast dossier sources. The required dependency remains a reconciled restoration/rebase of the Cast/Episode reader tree onto current `main`; stale feature branches are not a safe drop-in.
 - No WIKI reader file changed, no WIKI build/deployment is claimed, and no miner consumed SHA advanced. This review is not an exhaustion declaration for August's aggregate A/B candidate set.
 - MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-24_2035.md`. MAIN metadata state commit: `ff8e3a5703e2afb7e6f8b66af737af59e2a8dde3`.
+
+
+---
+
+## 2026-12-24 21:05 PST — Photo Submissions + anti-starvation check
+
+- MAIN full branch census refreshed: 139 repository refs, 30 miner refs (26 slash-style, 4 hyphen-style), 0 newly discovered, 0 advanced, 0 missing; exact heads refreshed for all 30.
+- Photo Submissions checkpoint/candidates/exhaustion handoff reviewed directly on `archive-miner-photo-submissions-2021`. Latest 00:10 LEXI/Laila/Miihi entry-status and HamitteY onboarding-to-Flowers material is already represented in MAIN person pages; no duplicate prose and no reader edit. The family remains open, not exhausted: 0 confirmed unrepresented text-safe items in the classified 28-file slice, 3 source/provenance-blocked headings, 2 aggregate handoffs open, 1 superseded; accepted A/B remainder unknown/not certified zero.
+- Photo source candidate files: `site-candidate-2026-08-27-0010-early-repeat-entry-context.md`, `site-candidate-2026-08-27-0010-hamittey-entry-to-flowers.md`. MAIN paths compared: `src/content/people/lexi.md`, `laila.md`, `miihi.md`, `hamittey.md`. No reader path changed.
+- BACKROOM checkpoint + Pass61 reviewed for anti-starvation; Panda/Eos and Candy are already represented on MAIN. Null-baseline reconciliation remains incomplete; War Room 2022–2023 raw ZIP backing remains unavailable.
+- Club-Only checkpoint rechecked; eleven locked A/B findings and RH-001–010 remain with the separate owner; target-room JSON retrieval locality remains the blocker.
+- WIKI `main` still lacks its Cast/Episode reader tree. Restoration PR #18 remains open/draft and requires full canon/privacy review before merge. No WIKI reader edit, build, or deployment claimed.
+- No consumed SHA advanced. MAIN report: `archive-intake/INTEGRATOR_RUN_2026-12-24_2105.md`; branch-state review commit: `f7d8e215bc705d0a7fe90edb83936be86474790c`.
