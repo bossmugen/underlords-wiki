@@ -15627,3 +15627,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Current WIKI `main` still lacks `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts`. Restoration PR #18 remains draft and requires canon/privacy review plus a passing build before merge. No WIKI reader edit/build/deployment claimed.
 - No WIKI reader path changed; no miner consumed SHA advanced. August aggregate A/B remainder remains unknown, not certified zero.
 - MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-24_2138.md`; MAIN state/report commits: `e29bda666c0e5a66b3fb7f5cc5a40517f4690503` / `df2d242a2019ec1ea0ae4900d14f1def86d8ed5a`.
+
+
+---
+
+## 2026-12-24 22:02 PST — Photo Submissions parity hold
+
+- Shared evidence pass reviewed Photo Submissions directly on MAIN's miner branch `archive-miner-photo-submissions-2021` at `d45d441feca0110e9495f49b13df9666982bb45c`; the 00:10 early-repeat entry/status candidate and HamitteY entry-to-Flowers candidate were checked against MAIN's canonical person pages. Those text-safe additions are already present on MAIN; no duplicate WIKI Cast/Episode prose was created.
+- The classified Photo Submissions backlog remains 28 named files / 34 headings: 16 reader-covered, 14 workflow-verified, 3 source/provenance-blocked, 1 superseded; two aggregate handoffs open; accepted A/B remainder unknown, not certified zero. Outstanding source holds remain winner→poster 795646309440815114; missing reply parents 835940038549569627 / 872535327926009928; inaccessible media 835598011547516950 / 850373606083919892; Type-X 897041554089332737; Mërcy 907472763281887304; event-channel audience/visibility; unsupported MADE BY / CAPTURED BY / FEATURING credits.
+- Current WIKI main still lacks `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` (both 404). Restoration PR #18 remains draft; its restored reader tree requires canon/privacy review and a passing build before merge. No WIKI reader edit, build, or deployment is claimed.
+- No Photo Submissions candidate is marked newly integrated on WIKI. No miner consumed SHA advanced. The family remains open; source/provenance blockers are candidate-specific and do not justify closing the entire backlog.
