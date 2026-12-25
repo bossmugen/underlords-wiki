@@ -15680,3 +15680,7 @@ The August root candidate MariaMoon<3 remains archive-only: public-name resoluti
 
 ### Run 0535 August privacy correction
 Older historical lines above that describe MariaMoon<3 as represented on a public reader are superseded. The current disposition is archive-only: public-name resolution remains unresolved and a historical-minor privacy boundary applies. No MAIN person page or WIKI Cast identity/dossier is created; no age detail is amplified.
+
+
+### Run 0535 WIKI PR #18 parity check
+The draft restoration head ae2327788dd3e27e62b37a1e79344826efd18a1d contains structured Cast/dossier/Episode coverage for the reviewed Runs17–28 material: Momo Anansa/Fire Legacy; Snow bush/MONCH/#FreeSnow; Eos corpse genealogy; Oyasumi No Molester; Tae Always Vote Out Gabu; Alkey bag-cart; and the Runs17–27 people/episodes checked in the corresponding dossiers. No duplicate WIKI prose was added. This does not make the material public: current main still lacks reader source and PR #18 remains draft/unmerged pending full privacy/canon review.
