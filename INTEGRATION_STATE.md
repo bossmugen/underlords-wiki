@@ -15670,3 +15670,7 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN's latest verified production reader commit `3e1afecc9f063dd730cb815255f1404e59b8f4ac` was verified by run `51756869370` / job `160002602917`; live production marker matched exact commit and Cloudflare returned https://22a0bfee.underlords.pages.dev.: 314 pages built, 133 public person biographies checked, 10,799 internal links checked, Cloudflare production marker matched exact commit. No new reader content changed this run.
 - Exact-source holds remain: Gabu Health Mafia message/speaker chain; Mugen/Sye Plutonian carrier ID; Yelik Sniper-specific receipt; inaccessible original media and Tumbleweed revision lineage. August aggregate A/B remainder is not certified zero.
 - No WIKI reader path changed; no WIKI deployment; no miner consumed SHA advanced. Full run details: MAIN `archive-intake/INTEGRATOR_RUN_2026-12-25_0535.md`.
+
+
+### Run 0535 correction — Main HQ Plutonian disposition
+The older Main HQ status lines above that list Mugen/Sye Plutonian as receipt-pending are superseded for this run. The current MAIN site-integration ledger entry main-hq-mugen-sye-plutonian-peer-language-run85 is INTEGRATED / integrated_verified as text-only, preserves Sye as the speaker, and explicitly notes that no receipt/message ID was retained. Do not count it as a current publication blocker. Current base-heading accounting is 15/16 represented; Gabu Health Mafia is the sole base-heading hold. Yelik's Sniper-specific receipt remains a separate subcandidate hold.
