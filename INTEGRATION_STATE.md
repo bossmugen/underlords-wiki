@@ -15746,3 +15746,8 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 - Anti-starvation: Daycare checkpoint read at `8817bf01eb43a2d0553bae20bf8339b76cc2cd5c`; quarry is explicitly exhausted. Gilli older account is resolved to Gilli; stale people-index row is superseded. No cross-owner publication made.
 - WIKI `main` still lacks Cast/Episode reader sources. PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open pending full canon/privacy review of 1,056 restored files. Last successful build run `51343839945` predates the missing reader tree; no WIKI production build/deployment is claimed.
 - No reader source changed on WIKI; no consumed SHA advanced. No duplicate prose added. Gabu source chain, August aggregate remainder/media holds, and Daycare nickname-origin rabbit remain unresolved/source-held.
+
+
+### Main HQ Yelik receipt detail (same 2026-12-25 pass)
+
+The immediately preceding MAIN publication used `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-10-30-2224.md#Yelik` (candidate blob `0381b268661b84e7369f98e10dc81b908f601d7b`), receipts `976668171761229914`, `976669853903626240`, `976670030777426020`, and HQ Sniper-system proposal `1031454284446978118`. MAIN path `src/content/people/yelik.md`, reader commit `80b5adc5b39002723f43a576bedb463b33c94377`, production run `51844856746` (success; live marker verified 12:40:41 PST). Later exact-master run `51845313200` also succeeded. WIKI remains intentionally unchanged because `main` has no reader tree and PR #18 still requires full review.
