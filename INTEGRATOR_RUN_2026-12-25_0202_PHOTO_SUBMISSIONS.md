@@ -20,7 +20,7 @@
 - The MAIN ledger still records the Photo aggregate handoffs as WAITING; do not close them.
 
 ## WIKI
-- Current `main` tree has only `INTEGRATION_STATE.md`; `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` return 404. No WIKI workflow runs exist after the last successful build on `44cf416663d60219e82b53a3cca2de6bbf882ca9` (run `51343839945`, Dec. 23).
+- Current `main` has integration-state and historical run-report files but no `src/` reader tree, package/configuration, or GitHub Actions workflows; `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts` return 404. No WIKI workflow runs exist after the last successful build on `44cf416663d60219e82b53a3cca2de6bbf882ca9` (run `51343839945`, Dec. 23).
 - Draft PR #18 (`repair/restore-wiki-reader-tree-2026-12-24`) is still open and draft; it restores the prior reader tree but its base is stale and the proposal itself requires canon/privacy review and a fresh build. No merge or deployment claimed.
 - Photo items cannot be re-certified on current WIKI production while the reader tree is absent. No WIKI reader edit.
 
