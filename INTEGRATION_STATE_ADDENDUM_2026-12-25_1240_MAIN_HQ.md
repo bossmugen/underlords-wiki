@@ -32,8 +32,10 @@
 ## Follow-up verification and backlog disposition
 
 - MAIN ledger commit `498bb35dc183a81fd0fad1954fb402a25d2a69a0` received exact-master build/deploy success in workflow run `51845070837` on 2026-12-25.
-- MAIN public-copy cleanup commit `f25a405de305399b662acfd30bc933e71f0c436d` removes the visible archive/provenance caveat paragraph from Yelik's biography and replaces it with the actual people/behavior story. Its exact-master build/deploy workflow `51845313200` was still in progress at the time of this addendum; do not mark that final copy revision live until the run concludes successfully.
+- MAIN public-copy cleanup commit `f25a405de305399b662acfd30bc933e71f0c436d` removes the visible archive/provenance caveat paragraph from Yelik's biography and replaces it with the actual people/behavior story. Its exact-master build/deploy workflow `51845313200` completed successfully on 2026-12-25, including the live-commit verification step.
 - MAIN PR #34 (UL voice rehabilitation) is still a draft, has no checks, and is 738 commits behind current master. It cannot be merged as-is; it needs a current-master rebase/reconciliation and a full build.
 - MAIN PR #33 (person-first cast pass) is 10,800 commits behind current master and its historical browser-gate check failed on 2026-09-03. Do not merge it as-is.
 - A local clone/build attempt could not reach GitHub because DNS resolution failed in this runtime; the GitHub Actions exact-master workflow is the available verification path.
 - Recomputed branch-entry statuses: 30 tracked miners; 11 publication-delegated; 5 review-overdue plus 1 null-baseline review-overdue; 3 reviewed-current; 1 source-blocked-reviewed-current; 8 recovery-reviewed-current; 1 recovery-reviewed-current with publication debt. The previously stored aggregate status counts were stale and should be corrected in the MAIN branch-state file.
+
+- Final MAIN branch-state/report commit: `66675d3616e44ba98a8f66724ba614c911b43d70`; exact census still 30/30, no miner heads advanced, and no consumed SHAs moved.
