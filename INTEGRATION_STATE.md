@@ -15676,3 +15676,7 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 The older Main HQ status lines above that list Mugen/Sye Plutonian as receipt-pending are superseded for this run. The current MAIN site-integration ledger entry main-hq-mugen-sye-plutonian-peer-language-run85 is INTEGRATED / integrated_verified as text-only, preserves Sye as the speaker, and explicitly notes that no receipt/message ID was retained. Do not count it as a current publication blocker. Current base-heading accounting is 15/16 represented; Gabu Health Mafia is the sole base-heading hold. Yelik's Sniper-specific receipt remains a separate subcandidate hold.
 
 The August root candidate MariaMoon<3 remains archive-only: public-name resolution is unresolved and the source includes a historical-minor privacy boundary. No WIKI Cast identity/dossier is created and no age detail is amplified.
+
+
+### Run 0535 August privacy correction
+Older historical lines above that describe MariaMoon<3 as represented on a public reader are superseded. The current disposition is archive-only: public-name resolution remains unresolved and a historical-minor privacy boundary applies. No MAIN person page or WIKI Cast identity/dossier is created; no age detail is amplified.
