@@ -15615,3 +15615,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Club-Only checkpoint rechecked; eleven locked A/B findings and RH-001–010 remain with the separate owner; target-room JSON retrieval locality remains the blocker.
 - WIKI `main` still lacks its Cast/Episode reader tree. Restoration PR #18 remains open/draft and requires full canon/privacy review before merge. No WIKI reader edit, build, or deployment claimed.
 - No consumed SHA advanced. MAIN report: `archive-intake/INTEGRATOR_RUN_2026-12-24_2105.md`; branch-state review commit: `f7d8e215bc705d0a7fe90edb83936be86474790c`.
+
+
+---
+
+## 2026-12-24 21:38 PST — August Reunion + Main HQ parity / reader-tree hold
+
+- MAIN census refreshed: 30 miner branches (26 slash-style, 4 hyphen-style); exact commit resolution completed for all 30, with no SHA changes from the 21:05 snapshot.
+- August Run28/Run16 text-safe candidates were compared against current MAIN readers. Eos's 2021 dead-corpse / pretty-corpses exchange is already present in `src/content/people/eos.md`; Momo's 2020 Anansa / Fire Legacy prehistory is already present in `src/content/people/momo.md`. No duplicate Cast prose was prepared.
+- Main HQ text-safe candidates checked are already represented on MAIN. Gabu Health Mafia, Mugen/Sye Plutonian exact-message, and Yelik Sniper-specific subcandidate remain receipt-blocked.
+- Current WIKI `main` still lacks `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts`. Restoration PR #18 remains draft and requires canon/privacy review plus a passing build before merge. No WIKI reader edit/build/deployment claimed.
+- No WIKI reader path changed; no miner consumed SHA advanced. August aggregate A/B remainder remains unknown, not certified zero.
+- MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-24_2138.md`; MAIN state/report commits: `e29bda666c0e5a66b3fb7f5cc5a40517f4690503` / `df2d242a2019ec1ea0ae4900d14f1def86d8ed5a`.
