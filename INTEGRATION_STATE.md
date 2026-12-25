@@ -15710,3 +15710,11 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 - WIKI `main` reader tree remains absent: `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and representative Cast biography source return 404. PR #18 remains draft/open with zero reviews and zero review threads. Its restored 1,056-file tree still needs full canon/privacy review and a passing build before merge. No WIKI reader change/build/deployment claimed.
 - No new reader paths changed on either surface; no miner consumed SHA advanced. August remains open/not exhausted; Main HQ remains 15/16 with one exact-source hold. No safe publication debt item could be shipped without duplication or unsupported reconstruction.
 - Full run report: `archive-intake/INTEGRATOR_RUN_2026-12-25_0838.md` in MAIN.
+
+
+## 2026-12-25 08:58 PST — Shared integrator pass
+
+- MAIN completed an exact 30-branch miner census (139 total repository branches), with no new or advanced heads. Assigned Photo Submissions checkpoint reviewed at `d45d441feca0110e9495f49b13df9666982bb45c`; all text-safe additions in the current 00:10 handoff, including Nhou's self-`💩` reaction, are already represented in MAIN biographies. Remaining assigned candidates are source-blocked or lack required status/attribution bridges. No duplicate WIKI copy was added.
+- Anti-starvation checkpoint review: `archive-miner/meems-2020-2025` at `1f0d773ef881dd5b3fb31e82e8701a2678c8675d`. Its Rooks→Woohyuk correction and Meems channel corrections remain assigned to the separate integrator; no WIKI changes made here.
+- WIKI `main` remains blocked for public Cast/Episode delivery: reader source tree absent; restoration PR #18 remains draft pending full canon/privacy review. No WIKI build or deployment claimed.
+- No miner consumed SHA advanced. MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-25_0858.md`. MAIN state commit `d1d7895f5b6e17177eda21d8440e549ab1bf3aec`; run report commit `00d5c2ad18015b1b11332b3a86e1c5646e3ad6dd`.
