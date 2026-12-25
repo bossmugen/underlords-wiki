@@ -15718,3 +15718,12 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 - Anti-starvation checkpoint review: `archive-miner/meems-2020-2025` at `1f0d773ef881dd5b3fb31e82e8701a2678c8675d`. Its Rooks→Woohyuk correction and Meems channel corrections remain assigned to the separate integrator; no WIKI changes made here.
 - WIKI `main` remains blocked for public Cast/Episode delivery: reader source tree absent; restoration PR #18 remains draft pending full canon/privacy review. No WIKI build or deployment claimed.
 - No miner consumed SHA advanced. MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-25_0858.md`. MAIN state commit `d1d7895f5b6e17177eda21d8440e549ab1bf3aec`; run report commit `00d5c2ad18015b1b11332b3a86e1c5646e3ad6dd`.
+
+
+## Integrator run — 2026-12-25 11:30 PST — BACKROOM Pass61 parity
+
+- MAIN miner-name census: 139 repository branches previously enumerated; 30 miner names reconfirmed (26 slash-style, 4 hyphen-style); slash continuation exhausted; no new names or missing tracked refs. Exact miner tip SHAs were not re-fetched; retain the 10:56 snapshot and do not advance cursors.
+- BACKROOM root checkpoint, Pass61 findings, and Pass61 site candidates reviewed directly on the miner branch. Panda/Eos WALTZ receipt 864701966230880266 is already in MAIN `src/content/people/panda.md`; Candy Lobby reassurance/WINTER receipts 834467359061311498, 834467816999616563, 834467865012076604, 919512145027301406 are already in MAIN `src/content/people/candy.md`. No unique reader gap in this slice; no duplicate prose.
+- Club-Only 2021–2026 checkpoint re-read for anti-starvation. Eleven locked A/B findings/RH-001–010 remain delegated; target-room JSON retrieval locality blocks dependable later-year author/message receipts. Bounded checkpoint review only.
+- WIKI `main` remains without Cast/Episode reader sources. PR #18 remains draft; its 1,056-file restoration requires full canon/privacy review. PR build 51683553958 succeeded but is not a production deployment. No merge or reader change.
+- MAIN latest known production run 51756869370 remains successful on commit 3e1afecc9f063dd730cb815255f1404e59b8f4ac; no new reader build/deploy. BACKROOM War Room 2022–2023 remains source-blocked because `6 war room.zip` backing bytes are unavailable. BACKROOM last_consumed_sha remains null; no family exhaustion declared.
