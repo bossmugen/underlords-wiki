@@ -15590,3 +15590,15 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain delegated, with later-year target-room JSON locality blocking dependable dated author/message receipts. Photo Submissions checkpoint, exhausted handoff, integration state, and 00:10 LOVE-theme candidate were re-read; queued candidates remain with the separate Photo Submissions integrator.
 - No miner consumed SHA advanced. Full census: 139 repository branches, 30 matching miner refs (26 slash-style, 4 hyphen-style); names current at 18:34, exact tip SHA snapshot remains 17:36 because the current branch search did not expose SHAs.
 - MAIN report: `archive-intake/INTEGRATOR_RUN_2026-12-24_1834.md`. MAIN reader unchanged; last verified production commit `c46d757317d46ce8f9c225c88e16f66ff3df00e0`, workflow `51662079600` SUCCESS.
+
+
+---
+
+## 2026-12-24 20:35 PST — August Reunion + Main HQ parity review
+
+- MAIN branch-name census exhausted all repository branch-search pages: 139 refs total; 30 miner refs (26 slash-style, 4 hyphen-style). Exact tip SHAs were not exposed by the branch-name search; the exact 30-tip snapshot remains the 20:01 PST state snapshot. No newer SHA or consumed cursor was fabricated.
+- Reviewed August Run28 root/overlay checkpoint and cumulative site candidates directly on `archive-miner/aug-2026-living-ensemble-hourly`; reviewed Main HQ checkpoint, cumulative site candidates, and people index directly on `archive-miner/main-hq-hourly`; anti-starvation Club-Only checkpoint re-read directly on `archive-miner/club-only-2021-2026-hourly`.
+- Text-safe August/Main HQ items checked are already represented on MAIN canonical person pages. No identical MAIN biography prose was copied into WIKI. No new structured Cast/Episode delta was identified.
+- WIKI current `main` still returns 404 for `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and representative Cast dossier sources. The required dependency remains a reconciled restoration/rebase of the Cast/Episode reader tree onto current `main`; stale feature branches are not a safe drop-in.
+- No WIKI reader file changed, no WIKI build/deployment is claimed, and no miner consumed SHA advanced. This review is not an exhaustion declaration for August's aggregate A/B candidate set.
+- MAIN run report: `archive-intake/INTEGRATOR_RUN_2026-12-24_2035.md`. MAIN metadata state commit: `ff8e3a5703e2afb7e6f8b66af737af59e2a8dde3`.
