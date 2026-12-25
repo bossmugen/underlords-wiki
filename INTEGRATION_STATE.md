@@ -15679,7 +15679,7 @@ The August root candidate MariaMoon<3 is represented by its self-supplied IGN/ha
 
 
 ### Run 0535 August privacy correction
-Older historical lines above that describe MariaMoon<3 as represented on a public reader are superseded. The current disposition is archive-only: public-name resolution remains unresolved and a historical-minor privacy boundary applies. No MAIN person page or WIKI Cast identity/dossier is created; no age detail is amplified.
+Older historical lines above that imply MariaMoon<3 is a legal name are superseded. The current disposition is a public handle/IGN only: the stable account self-supplied MariaMoon<3, but real-world name remains unresolved. Existing MAIN and draft WIKI pages use the handle only and do not publish the exact historical age.
 
 
 ### Run 0535 WIKI PR #18 parity check
