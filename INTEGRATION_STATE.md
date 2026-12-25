@@ -15565,3 +15565,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Club-Only 2021–2026 checkpoint and cumulative site candidates were re-read directly on its miner branch. Eleven locked A/B findings and RH-001–010 remain delegated to the separate publication owner; target-room JSON retrieval locality is the blocker for dependable later-year dated author/message receipts.
 - BACKROOM remains null-baseline/unconsumed and open. Raw `6 war room.zip` backing bytes remain unavailable for War Room 2022–2023; exact-media holds and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder is unknown, not zero. No miner branch merged and no consumed SHA advanced.
 - MAIN report: `archive-intake/INTEGRATOR_RUN_2026-12-24_1633.md`; MAIN branch-state census/review commit `7295c769380739a53cd784a9ca0457174bf383b5`. No WIKI reader publication this run.
+
+
+## 2026-12-24 17:04 PST — Photo Submissions parity / reader-tree hold
+
+# UL Site + Wiki Integrator — 2026-12-24 17:04 PST
+
+- Compared the Photo Submissions 2026-08-26/27 candidates against the WIKI integration ledger. The 00:10 HamitteY / LEXI / Laila / Miihi entry-context material is already represented in the historical Cast/Episode ledger; no duplicate identical MAIN prose was added.
+- Current WIKI `main` still has no reader-owned Cast/Episode source paths: `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and `ops/site-integration-ledger.json` return 404. Therefore no safe structured reader edit or build/deploy can be made from this branch.
+- Reader restoration remains on `repair/restore-wiki-reader-tree-2026-12-24`; its stale reader tree is not a drop-in merge. Required dependency: reconcile/rebase the restored Cast/Episode source against current `main`, then rerun canon/privacy and build checks.
+- No WIKI reader files changed; no build or production deployment is claimed. No Photo Submissions candidate is marked newly integrated on WIKI this run.
