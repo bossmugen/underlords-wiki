@@ -15575,3 +15575,18 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - Current WIKI `main` still has no reader-owned Cast/Episode source paths: `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and `ops/site-integration-ledger.json` return 404. Therefore no safe structured reader edit or build/deploy can be made from this branch.
 - Reader restoration remains on `repair/restore-wiki-reader-tree-2026-12-24`; its stale reader tree is not a drop-in merge. Required dependency: reconcile/rebase the restored Cast/Episode source against current `main`, then rerun canon/privacy and build checks.
 - No WIKI reader files changed; no build or production deployment is claimed. No Photo Submissions candidate is marked newly integrated on WIKI this run.
+
+
+---
+
+## 2026-12-24 18:34 PST — August Reunion + Main HQ parity review
+
+- MAIN miner handoffs were read directly from `archive-miner/aug-2026-living-ensemble-hourly` and `archive-miner/main-hq-hourly`; checkpoints first, then cumulative site candidates. No miner branch was merged.
+- The August six-candidate set is already represented on MAIN in Snow, MariaMoon<3, Key, Mugen, and Tae person pages / Wall history. No duplicate prose was added.
+- Main HQ candidates checked are likewise represented on MAIN: Snow's `pokeofficer` and Facebook-meme taste; Ren's RAJA POLICE joke database; Noether returns and HamitteY food dialect; Kaede's `kaede linda`; Anayss coffee; Rummy's BLING recertification and stink-off; Yelik's Lobby welcome / later contribution.
+- Main HQ holds remain exact-receipt blocked: Gabu Health Mafia / nickname-vandalism lacks message IDs and speaker chain; Mugen↔Sye peer-carried `AMAZONG SWEET PLUTONIAN` lacks its exact message ID; Yelik's Sniper-specific subcandidate lacks the person-specific raw receipt.
+- Current WIKI `main` still returns 404 for `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and `src/data/character-biographies-snow.ts`. The reconciled Cast/Episode reader tree must be restored/rebased onto current `main` before structured publication. Do not merge stale feature branches wholesale.
+- No WIKI reader file changed; no WIKI build or deployment is claimed. No identical MAIN biography prose was copied.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read; eleven A/B findings and RH-001–010 remain delegated, with later-year target-room JSON locality blocking dependable dated author/message receipts. Photo Submissions checkpoint, exhausted handoff, integration state, and 00:10 LOVE-theme candidate were re-read; queued candidates remain with the separate Photo Submissions integrator.
+- No miner consumed SHA advanced. Full census: 139 repository branches, 30 matching miner refs (26 slash-style, 4 hyphen-style); names current at 18:34, exact tip SHA snapshot remains 17:36 because the current branch search did not expose SHAs.
+- MAIN report: `archive-intake/INTEGRATOR_RUN_2026-12-24_1834.md`. MAIN reader unchanged; last verified production commit `c46d757317d46ce8f9c225c88e16f66ff3df00e0`, workflow `51662079600` SUCCESS.
