@@ -15751,3 +15751,13 @@ The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The 
 ### Main HQ Yelik receipt detail (same 2026-12-25 pass)
 
 The immediately preceding MAIN publication used `archive-intake/main-hq-2022-2026-tail-20260819/site-candidates-2026-10-30-2224.md#Yelik` (candidate blob `0381b268661b84e7369f98e10dc81b908f601d7b`), receipts `976668171761229914`, `976669853903626240`, `976670030777426020`, and HQ Sniper-system proposal `1031454284446978118`. MAIN path `src/content/people/yelik.md`, reader commit `80b5adc5b39002723f43a576bedb463b33c94377`, production run `51844856746` (success; live marker verified 12:40:41 PST). Later exact-master run `51845313200` also succeeded. WIKI remains intentionally unchanged because `main` has no reader tree and PR #18 still requires full review.
+
+
+## Shared integrator pass — 2026-12-25 14:35 PST
+
+- MAIN full census refreshed: 139 repository branches / 30 miner branches (26 slash-style, 4 hyphen-style), all exact tips read; zero new, advanced, or missing refs.
+- Assigned August + Main HQ checkpoint/candidate review found no new text-safe gap. August's six root themes and Run28 Momo prehistory are already represented; aggregate remainder and 25/27 vs 26/27 discrepancy remain unresolved. Main HQ remains 15/16 base headings; Gabu Health Mafia is held for exact message IDs and full speaker chain. Yelik was already published on MAIN in the prior pass.
+- Anti-starvation reviews: Club-Only 2021–2026 checkpoint confirms eleven locked A/B findings/RH-001–010 remain delegated behind target-room JSON retrieval locality. Daycare checkpoint confirms quarry exhausted at accessible boundary; its null-baseline intake reconciliation remains incomplete, so no consumed SHA advanced.
+- MAIN reader source unchanged; latest production workflow 51852058794 succeeded on c5d09582b973683ccf7dbfe2ac3047600d9cbd05. Current master is two metadata-only commits ahead, with no reader-source delta.
+- WIKI main still has no `src` reader tree. PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open with 1,056 changed files and zero reviews/threads; build 51683553958 succeeded on PR head only. No production deployment is claimed.
+- No reader paths changed and no miner consumed SHA advanced. Assigned family remains open; exact source dependencies are August aggregate/media lineage and Main HQ Gabu Health Mafia IDs/speaker chain. See MAIN report `integration-reports/2026-12-25T1435PST-run11-august-main-hq.md`.
