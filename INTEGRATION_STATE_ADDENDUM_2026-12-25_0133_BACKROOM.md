@@ -7,3 +7,7 @@
 - No WIKI reader changes or deployment are claimed. The restored PR tree must be reconciled against current `main`, then receive canon/privacy review and a fresh build before merge.
 - BACKROOM `last_consumed_sha` remains null because its 396-commit null-baseline reconciliation is incomplete. War Room 2022–2023 raw ZIP remains unavailable; exact-media and Officers Only holds remain narrow and separate.
 - Club-Only 2021–2026 was rechecked for anti-starvation; eleven locked A/B findings and RH-001–010 remain with the separate owner behind target-room JSON retrieval locality. No cross-owner publication or cursor change.
+
+## MAIN ledger verifier follow-up
+- MAIN's first metadata verifier run `51764232923` failed because the Moments visitor entry was marked `INTEGRATED` without the required `integratedOn` field. The field was added as `2026-12-25` in MAIN commit `56c5640479ffaa3c4c001c71339672247968717a`.
+- Follow-up MAIN workflow `51764428521` is queued; no success is claimed yet. The prior reader production build `51756869370` remains successful for the content commit.
