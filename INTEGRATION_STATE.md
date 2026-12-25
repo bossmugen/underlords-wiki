@@ -15555,3 +15555,13 @@ The same pass also re-read the current checkpoint for `archive-miner/club-only-2
 - MAIN production workflow `51662079600` / job `159693519683` completed SUCCESS. Exact-master build produced 314 pages; public-person-file, Club-Only, internal-link (10,799 hrefs), archive-image, and historical-reader-debt checks passed.
 - Cloudflare Pages deployed verified commit `c46d757317d46ce8f9c225c88e16f66ff3df00e0` to production; deployment URL: https://6df518d9.underlords.pages.dev. Live production marker matched the exact commit. Panda duplicate cleanup is now integrated_verified on MAIN.
 - WIKI remains unchanged at reader level; current Cast/Episode source tree is still absent, so no WIKI build/deployment is claimed.
+
+
+## 2026-12-24 16:33 PST — BACKROOM Pass57–61 + Club-Only anti-starvation
+
+- MAIN full miner branch-name census: 139 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); both search pages exhausted; no newly discovered names. Exact branch-tip SHAs were not exposed by this run's branch search; MAIN state preserves the last exact snapshot at 15:32 PST without fabricating newer `last_seen_sha` values.
+- BACKROOM checkpoint and cumulative site candidates plus Pass57–61 site-candidate handoffs were read directly from `archive-miner/backroom-deals-2026-08-24`. Yoza/Qin-Mu, Akariel/Zyrcant, Kahoot/Nelphie, Ephxs/Reiinnaa, Panda/Eos and Candy are already represented on MAIN; no new WIKI Cast/Episode delta is warranted from this slice. No duplicate prose mirrored.
+- Current WIKI `main` still returns 404 for `src/pages/characters/index.astro`, `src/data/integrator-episodes.ts`, and `ops/site-integration-ledger.json`. The reader tree restoration remains isolated on `repair/restore-wiki-reader-tree-2026-12-24` / draft restoration work and is not a safe drop-in merge; historical branches are materially behind current main. No reader path changed; no WIKI build or production deployment is claimed.
+- Club-Only 2021–2026 checkpoint and cumulative site candidates were re-read directly on its miner branch. Eleven locked A/B findings and RH-001–010 remain delegated to the separate publication owner; target-room JSON retrieval locality is the blocker for dependable later-year dated author/message receipts.
+- BACKROOM remains null-baseline/unconsumed and open. Raw `6 war room.zip` backing bytes remain unavailable for War Room 2022–2023; exact-media holds and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder is unknown, not zero. No miner branch merged and no consumed SHA advanced.
+- MAIN report: `archive-intake/INTEGRATOR_RUN_2026-12-24_1633.md`; MAIN branch-state census/review commit `7295c769380739a53cd784a9ca0457174bf383b5`. No WIKI reader publication this run.
