@@ -15684,3 +15684,7 @@ Older historical lines above that describe MariaMoon<3 as represented on a publi
 
 ### Run 0535 WIKI PR #18 parity check
 The draft restoration head ae2327788dd3e27e62b37a1e79344826efd18a1d contains structured Cast/dossier/Episode coverage for the reviewed Runs17–28 material: Momo Anansa/Fire Legacy; Snow bush/MONCH/#FreeSnow; Eos corpse genealogy; Oyasumi No Molester; Tae Always Vote Out Gabu; Alkey bag-cart; and the Runs17–27 people/episodes checked in the corresponding dossiers. No duplicate WIKI prose was added. This does not make the material public: current main still lacks reader source and PR #18 remains draft/unmerged pending full privacy/canon review.
+
+
+### Run 0535 MariaMoon correction
+The preceding Run 0535 note calling MariaMoon<3 archive-only is superseded. The stable account self-supplied MariaMoon<3 as an IGN/handle; that handle is used as the public label, not a legal-name claim. The WIKI PR #18 dossier/narrative is already present and uses the handle/account context without the exact historical age. Keep the real-world name unresolved and do not publish the exact age.
