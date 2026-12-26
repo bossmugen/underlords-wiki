@@ -15852,3 +15852,32 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation: Club-Only 2021–2026 checkpoint, site-candidates, and open-questions were reviewed at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b` = consumed SHA. Eleven A/B findings remain blocked by target-room JSON retrieval locality; media/attribution holes remain. No raw archive re-mining or consumed-SHA advance.
 - WIKI `main` remains at `f53829b863f3b447d84c4ea011d3f18290f271b9` before this ledger-only update and still contains zero `src/` paths. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open (1,056 changed files); it needs a complete canon/privacy review before merge. No WIKI reader build or production deployment is claimed.
 - No reader-facing candidate was safely publishable in this pass: the reviewed text candidates are already present, while remaining candidates are blocked by inaccessible media, missing exact receipt IDs/speaker chains, target-room retrieval locality, or privacy boundaries. This is not backlog closure; August/Main HQ and the separate blocked families remain open.
+
+
+# UL integration run — 2026-12-26 02:31 PST
+
+## Census
+- MAIN repository branches: 100; miner branches: 30 (26 `archive-miner/*`, 4 `archive-miner-*`). All branch pages exhausted and all 30 exact heads refreshed.
+- Newly discovered: 0. Advanced miner heads: 0. Missing tracked refs: 0.
+- Overdue/null-baseline backlog remains: `archive-miner/backroom-deals-2026-08-24`, `archive-miner/birthdays-pr-vc-deep-2026-08-24-2325`, `archive-miner/daycare-2020-2026-hourly`, `archive-miner/louvre-ai-art-athenaeum-other-games-hourly`, `archive-miner/whiskey-longitudinal-hourly`; Club-Only 2021–2026 remains overdue for its assigned owner. The 2020 Club-Only branch remains a recovery target with source dependencies.
+
+## Assigned AUGUST REUNION + MAIN HQ review
+- Reviewed checkpoint-first on miner branches: `archive-miner/aug-2026-living-ensemble-hourly` @ `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; `archive-miner/main-hq-hourly` @ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`.
+- Anti-starvation checkpoint review: `archive-miner/club-only-2021-2026-hourly` @ `e45fb11c9239e236231bb65645dfd0285bc0078b`.
+- Concrete candidate comparison: Key/Woohyuk vehicle-escalation scene is already fully folded into `src/content/people/key.md`; Tae search-crash beat is already in `src/content/people/tae.md`; Snow MONCH/freezie scene is already in `src/content/people/snow.md`; Momo Anansa/Fire Legacy and Yelik front-door material are already represented in their canonical MAIN bios. No duplicate reader copy added.
+- Main HQ Gabu Health Mafia remains blocked: exact message IDs and complete speaker chain are absent. August remains open: 25/27 vs 26/27 aggregate discrepancy and media/revision lineage are unresolved. Club-Only 2021–2026 retains eleven locked A/B findings and RH-001–010 behind target-room JSON retrieval locality.
+- New findings integrated: none. Duplicate candidate families consolidated: Key/Woohyuk, Tae search-crash, Snow MONCH/freezie, Momo, Yelik. Conflicts/rabbits held: Gabu speaker chain; August aggregate/media lineage; Club-Only retrieval locality.
+
+## MAIN site
+- Reader paths changed: none. No reader build/deploy triggered by this pass.
+- Latest production workflow: [51916440618](https://github.com/bossmugen/underlords/actions/runs/51916440618), success on `053b7f4e40bac0e8aa593e66015cca545f740026`. Current master at review start: `1076237efa085f6c1b1f9e8cf505a16035897337`; this pass changed only the integration census/state file, not public reader source.
+- Branch-state census/state commit: `1076237efa085f6c1b1f9e8cf505a16035897337`.
+
+## WIKI
+- Reader paths changed: none. `main` still has no `src/` reader tree; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open and requires full canon/privacy review. PR-head build [51683553958](https://github.com/bossmugen/underlords-wiki/actions/runs/51683553958) succeeded on the PR head only; no production deployment is claimed.
+- Current wiki main at review start: `8b18dcff21dc1eaa39ed5072d4b9d12011e3c9f3`.
+
+## Publication debt
+- AUGUST REUNION + MAIN HQ remains `open_not_exhausted`; no candidate family is marked fully integrated or consumed on the strength of this pass.
+- No safe unrepresented text candidate was found in the inspected sample. The exact dependencies above prevent safe completion; inaccessible/uninspected media remains individually source-blocked.
+- Miner consumed SHAs advanced: none. The reviewed branches were already at their recorded consumed heads; no new delta was available.
