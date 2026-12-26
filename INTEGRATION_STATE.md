@@ -15822,3 +15822,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - BACKROOM remains open: 57/60 file handoffs dispositioned, three exact-media/source holds, unavailable raw `6 war room.zip`, Officers Only Pass53/55/56 withheld, accepted A/B remainder unknown/not certified zero, and 396-commit null-baseline reconciliation incomplete.
 - WIKI `main` still lacks the reader source tree (including `src/pages/characters/index.astro`). Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open, 1,056 files, and requires full canon/privacy review. No WIKI reader paths changed; no WIKI build/deployment claimed.
 - Matching MAIN run report: [2026-12-25-2236-backroom-whiskey-review.md](https://github.com/bossmugen/underlords/blob/master/archive-intake/integration-runs/2026-12-25-2236-backroom-whiskey-review.md).
+
+
+## Shared UL integration review — 2026-12-25 23:34 PST
+
+- MAIN completed a fresh exact miner-ref census: 30 branches (26 slash-style, 4 hyphen-style); no new, advanced, or missing refs. Exact tips refreshed and persisted on MAIN.
+- BACKROOM root checkpoint/site-candidates and Pass61 candidate handoffs were checked against MAIN reader ownership and existing integration reports. Pass61 Panda/Eos and Candy are already represented; root candidates including Sewer Ten, Vokunteer, Stalker mechanics, Snow JAG, Phantom tutoring, and Spank Mugs Booty already have integration ownership. MAIN Anthos biography contains the Stalker mechanics. No duplicate text added; no unrepresented safe text item identified.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at current branch HEAD; eleven locked A/B findings and RH-001–010 remain behind target-room JSON retrieval locality.
+- BACKROOM remains open/unconsumed: 57/60 handoffs dispositioned; three exact-media/source holds; unavailable `6 war room.zip` backing; Officers Only Pass53/55/56 withheld; accepted A/B remainder unknown/not certified zero; 396-commit null-baseline reconciliation incomplete.
+- MAIN reader paths changed: none. Candy's prior exact-master copy repair remains verified (reader commit `0a30bcd3`, workflow `51890585573`, job `160430862089`). MAIN editorial rehabilitation PR #34 remains open/unmerged and has no associated PR workflow runs.
+- WIKI `main` currently has zero `src/` paths. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open, 1,056 files, zero reviews and zero review threads; no production deployment is claimed.
+- No WIKI reader paths changed; no miner consumed SHA advanced. Exact blocked dependencies and no-publication rationale are recorded in MAIN report `archive-intake/integration-runs/2026-12-25-2334-backroom-census.md` and MAIN publication ledger.
