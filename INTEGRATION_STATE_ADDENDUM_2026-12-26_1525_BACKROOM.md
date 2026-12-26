@@ -10,3 +10,6 @@
 - MAIN/Club-Only anti-starvation review found the ShiyaX↔Ren mock father/daughter sequence already on ShiyaX's MAIN page but absent from Ren's page; that item remains with the separate Club-Only publication owner, not copied into WIKI under this BACKROOM pass.
 - WIKI reader paths changed: none. No build/deployment on current `main`. Consumed SHA updates: none.
 - MAIN run report: [integration-reports/2026-12-26T1525PST-run11-backroom.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-26T1525PST-run11-backroom.md).
+
+- MAIN's ledger-only metadata commit `e2e640dc009b48ab6decda9b125b2dbd9ffdc103` passed exact-master production build/deploy/live-marker workflow [52025676625](https://github.com/bossmugen/underlords/actions/runs/52025676625), job `160859975553`, on 2026-12-26. The only later MAIN commit is the integration branch-state file; no public reader paths changed.
+- MAIN run report: [integration-reports/2026-12-26T1525PST-run11-backroom.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-26T1525PST-run11-backroom.md).
