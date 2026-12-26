@@ -15948,6 +15948,8 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 
 ## Shared UL integration review — 2026-12-26 14:35 PST
 
+- Club-Only 2020 recovery branch `archive-miner-clubonly-2020-hourly` was also checkpoint-first rechecked at consumed HEAD `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`; Danny/Carlene/B-chan remain with the separate 2020 publication owner, Feli↔Mugs still lacks item-level/pinned-artifact proof, and `.z02–.z07` remain unavailable. No WIKI reader change or cursor movement.
+
 - Current WIKI `main` head before state update: `048b27f6568ad6ff1debc8a287db786269167aea`; tree has 106 files and zero `src/` reader files. No current WIKI Cast/Episode source could be edited or built.
 - Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open at `ae2327788dd3e27e62b37a1e79344826efd18a1d`, 1,056 changed files, zero reviews. PR-head build [51683553958](https://github.com/bossmugen/underlords-wiki/actions/runs/51683553958) succeeded; it is not a production deployment and does not replace current-main verification.
 - August Run14/15 Snow VC/MONCH/one-freezie candidate remains historically represented in the WIKI Cast/dossier work, but current main has no reader tree. MAIN current Snow source blob `b644a4021cc2fe582e0519843e5609e12bb8648c` matches the live MAIN reader commit `0a30bcd3fc4a7fe9368581fb822f9e428d27a4ae`, run 51890585573. No WIKI duplicate or new Episode was added.
