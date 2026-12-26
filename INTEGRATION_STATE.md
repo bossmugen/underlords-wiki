@@ -15812,3 +15812,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI `main` still has no `src/` reader source tree. PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft with zero reviews and zero review threads. Its earlier PR-head build is not a production deployment. No WIKI reader paths changed, no production deployment claimed, and no miner consumed SHA advanced.
 - No safe BACKROOM reader change could ship this run: text-safe Pass61 candidates are already represented on MAIN; remaining content requires uninspected original media, inaccessible raw ZIP bytes, private-material clearance, or review/approval of the WIKI reader-tree restoration PR.
 - Matching MAIN run report: [2026-12-25T2126PST-run11-backroom-checkpoint.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-25T2126PST-run11-backroom-checkpoint.md).
+
+
+## Shared UL integration review — 2026-12-25 22:36 PST
+
+- MAIN full miner census refreshed: 139 repository branches / 30 miner branches (26 slash-style, 4 hyphen-style). All 30 exact refs resolved and matched persisted `last_seen_sha`; no new, advanced, or missing refs.
+- BACKROOM Pass61 reviewed directly on `archive-miner/backroom-deals-2026-08-24`. Panda/Eos WALTZ and Candy Lobby→WINTER are already represented on MAIN canonical people pages; no duplicate WIKI copy. Candy's MAIN ULese copy repair is now exact-master production verified (reader commit `0a30bcd3fc4a7fe9368581fb822f9e428d27a4ae`, workflow `51890585573`, job `160430862089`, exact live marker). This closes copy-repair verification only, not BACKROOM family debt.
+- Anti-starvation reviews: Whiskey checkpoint/site-candidates and Club-Only 2021–2026 checkpoint re-read directly on miner branches. Existing Whiskey person candidates remain delegated; Club-Only eleven locked A/B findings/RH-001–010 remain behind target-room JSON retrieval locality. No consumed SHA advanced.
+- BACKROOM remains open: 57/60 file handoffs dispositioned, three exact-media/source holds, unavailable raw `6 war room.zip`, Officers Only Pass53/55/56 withheld, accepted A/B remainder unknown/not certified zero, and 396-commit null-baseline reconciliation incomplete.
+- WIKI `main` still lacks the reader source tree (including `src/pages/characters/index.astro`). Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open, 1,056 files, and requires full canon/privacy review. No WIKI reader paths changed; no WIKI build/deployment claimed.
+- Matching MAIN run report: [2026-12-25-2236-backroom-whiskey-review.md](https://github.com/bossmugen/underlords/blob/master/archive-intake/integration-runs/2026-12-25-2236-backroom-whiskey-review.md).
