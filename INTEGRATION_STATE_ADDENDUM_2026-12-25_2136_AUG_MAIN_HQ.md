@@ -1,0 +1,10 @@
+# Shared UL integration pass — 2026-12-25 21:36 PST
+
+- MAIN full branch census: 139 repository refs / 30 miner refs (26 slash-style, 4 hyphen-style), both pages exhausted, all exact tips refreshed. Zero new, advanced, or missing refs.
+- Assigned August Reunion + Main HQ checkpoints/candidates were reviewed directly on their miner branches. Momo's Run28 Anansa / Fire Legacy prehistory was already present in MAIN; MAIN made a narrow copy repair to remove duplicate Lobby-intake narration in `src/content/people/momo.md`. No new lore was introduced.
+- Main HQ remains 15/16 base headings represented; Gabu Health Mafia remains receipt-pending because exact message IDs/full speaker chain are absent. Plutonian carrier and Yelik person-specific Sniper receipt remain held.
+- Anti-starvation Daycare checkpoint/candidates were read directly. Its quarry is exhausted at the current archive boundary; no cross-owner publication was made.
+- MAIN reader commit: `57fb91ff0bf0c159349a600cb65a4b0f66a2f957`; exact-master workflow [51904096912](https://github.com/bossmugen/underlords/actions/runs/51904096912) was in progress at report time. No deployment is claimed pending its live-commit verification.
+- WIKI `main` remains without `src/` reader source. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open with 1,056 files and zero reviews/threads; PR-head build `51683553958` succeeded but is not a production deployment. No WIKI reader edit/build/deploy was made.
+- No miner consumed SHA advanced. Six overdue branches remain: BACKROOM, Birthdays/PR/VC, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, and Whiskey.
+- Full MAIN report: [2026-12-25T2136PST-run11-aug-main-hq.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-25T2136PST-run11-aug-main-hq.md).
