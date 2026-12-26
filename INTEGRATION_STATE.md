@@ -15944,3 +15944,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - No new reader-facing item safely publishable in this pass; no miner consumed SHA advanced. This is not backlog closure or exhaustion.
 - WIKI main still contains no src/ reader tree. Restoration PR #18 remains draft/open; its PR-head build passed but is not a production deployment. No WIKI reader build or production deployment is claimed.
 - Run report: INTEGRATION_RUNS/2026-12-26-1339PST.md.
+
+
+## Shared UL integration review — 2026-12-26 14:35 PST
+
+- Current WIKI `main` head before state update: `048b27f6568ad6ff1debc8a287db786269167aea`; tree has 106 files and zero `src/` reader files. No current WIKI Cast/Episode source could be edited or built.
+- Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open at `ae2327788dd3e27e62b37a1e79344826efd18a1d`, 1,056 changed files, zero reviews. PR-head build [51683553958](https://github.com/bossmugen/underlords-wiki/actions/runs/51683553958) succeeded; it is not a production deployment and does not replace current-main verification.
+- August Run14/15 Snow VC/MONCH/one-freezie candidate remains historically represented in the WIKI Cast/dossier work, but current main has no reader tree. MAIN current Snow source blob `b644a4021cc2fe582e0519843e5609e12bb8648c` matches the live MAIN reader commit `0a30bcd3fc4a7fe9368581fb822f9e428d27a4ae`, run 51890585573. No WIKI duplicate or new Episode was added.
+- August remains 25/27 central file handoffs vs 26/27 in its branch checkpoint; accepted A/B remainder unknown/not_certified_not_zero. Main HQ remains 14/47 file handoffs; Gabu Health Mafia exact IDs/speaker chain/raw HQ transcript and remaining media/provenance holds remain.
+- Anti-starvation: Club-Only checkpoint/candidates/open-questions rechecked at consumed HEAD; eleven A/B findings and RH-001–010 remain behind target-room JSON retrieval locality. Backroom Pass61 checkpoint/site-candidates rechecked; current WIKI source tree is absent and Backroom null-baseline review remains incomplete.
+- WIKI reader paths changed: none. No build/deployment on current main. Current-main WIKI publication remains waiting for a complete canon/privacy-reviewed reader-tree restoration, merge, build, and Pages deployment.
+- Run report: [INTEGRATION_RUNS/2026-12-26-1435PST.md](INTEGRATION_RUNS/2026-12-26-1435PST.md).
