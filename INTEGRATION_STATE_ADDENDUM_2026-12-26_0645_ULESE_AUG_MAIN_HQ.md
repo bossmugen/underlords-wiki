@@ -1,0 +1,11 @@
+# Shared UL integration pass — 2026-12-26 06:45 PST
+
+- MAIN completed a fresh exhaustive branch census: 140 repository branches / 30 miner branches (26 archive-miner/*, 4 archive-miner-*); no new, advanced, or missing miner refs. Exact current miner tips were refreshed in MAIN state.
+- Assigned August Reunion + Main HQ handoffs were reviewed directly on their miner branches. Momo Anansa / Fire Legacy, Yelik's Lobby arrival/profile spine, and Eos's May 2021 dead-corpse / pretty-corpses scene already have canonical MAIN owners. No duplicate lore paragraphs were added.
+- Main HQ remains source-blocked on Gabu Health Mafia exact message IDs/full speaker chain, Mugen/Sye Plutonian carrier receipt, and Yelik's person-specific Sniper rotation receipt. August's 25/27 vs 26/27 aggregate handoff discrepancy remains unresolved. Accepted A/B remainder is not certified zero.
+- MAIN completed a reader-facing ULese copy rehabilitation on homepage, Start Here, History overview, Episodes index, Entanglements index, and Ren's short summary. MAIN commit 6c72301351d47cf8027d145cfaa06d956f2cd250; exact-master production build/deploy/live-commit workflow 51962823072 succeeded. This changes MAIN voice only; no identical copy was mirrored to WIKI.
+- WIKI main remains at d389ee619888959541128038a9395fc5f114eafe and has no src/ reader tree. Restoration PR #18 remains open/draft/unmerged. Its PR-head Astro build run 51683553958 succeeded, but no Pages production deployment/live marker is established. No WIKI reader paths changed.
+- Club-Only 2021–2026 was rechecked for anti-starvation; eleven locked A/B findings and RH-001–010 remain behind target-room JSON retrieval-locality failure. No raw archive re-mined and no consumed SHA advanced.
+- Six overdue miner branches remain: BACKROOM, Birthdays/PR/VC, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, and Whiskey.
+- No miner consumed SHA advanced. The selected branches were already at their recorded consumed heads; Club-Only's checkpoint-level continuation did not complete a full receipt-level recovery.
+- MAIN report: https://github.com/bossmugen/underlords/blob/master/archive-intake/INTEGRATION_REPORT_2026-12-26_RUN11_ULESE_AUG_MAIN_HQ.md
