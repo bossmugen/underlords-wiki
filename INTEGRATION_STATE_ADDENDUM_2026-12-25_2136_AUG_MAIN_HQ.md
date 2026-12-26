@@ -8,3 +8,10 @@
 - WIKI `main` remains without `src/` reader source. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open with 1,056 files and zero reviews/threads; PR-head build `51683553958` succeeded but is not a production deployment. No WIKI reader edit/build/deploy was made.
 - No miner consumed SHA advanced. Six overdue branches remain: BACKROOM, Birthdays/PR/VC, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum, and Whiskey.
 - Full MAIN report: [2026-12-25T2136PST-run11-aug-main-hq.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-25T2136PST-run11-aug-main-hq.md).
+
+
+## Publication-debt inventory audit — 2026-12-25 21:40 PST
+
+- MAIN's 172-entry site integration ledger currently counts 158 INTEGRATED, 3 WAITING, 8 WITHHELD, and 3 REVIEWED_NO_PUBLIC_CHANGE. The three WAITING entries are Photo Submissions (separate owner), not the assigned August/Main HQ family. No August/Main HQ entry is currently marked WAITING or pending_verification; the branch handoffs still carry the aggregate accepted-A/B remainder as unknown/not certified zero.
+- Source-blocked assigned-family rows remain narrow: August early website screenshot binary; Main HQ Nobu/Namo GIF/parent, Anayss family-map images, and Moon stable-account identity bridge. Gabu Health Mafia lacks exact IDs/full speaker chain; Plutonian and Yelik Sniper are separate receipt holds. No guessed reconstruction was published.
+- Club-Only 2021–2026 checkpoint/candidate/open-question handoffs were re-read for recovery continuation. Its eleven locked A/B findings and RH-001–010 remain with the separate publication owner; target-room retrieval locality remains the blocker. No cross-owner publication.
