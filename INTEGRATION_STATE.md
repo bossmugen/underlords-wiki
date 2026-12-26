@@ -15901,3 +15901,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation: Club-Only 2021–2026 checkpoint/site-candidates rechecked at recorded consumed SHA `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind target-room JSON retrieval locality. No raw archive re-mining.
 - No new reader finding integrated and no WIKI reader path changed. Current WIKI `main` lacks the reader `src/` tree and workflows; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open and requires full canon/privacy review. No build or production deployment claimed.
 - August + Main HQ remains open/not exhausted. August aggregate still has 25/27 vs 26/27 discrepancy and media/identity/provenance holds. Main HQ's prior 14/47 disposition count is not certified current; exact receipt and visual-source dependencies remain. No miner consumed SHA advanced.
+
+
+## Shared UL integration review — 2026-12-26 08:25 PST
+
+- MAIN completed a fresh branch-name census: 30 miner refs (26 slash-style, 4 hyphen-style); every discovered name already has a tracked state entry. The branch-search action did not expose commit tips, so exact `last_seen_sha` values were not guessed or overwritten.
+- Assigned BACKROOM checkpoint + Pass61 handoffs were read directly from `archive-miner/backroom-deals-2026-08-24`. Panda/Eos WALTZ, Candy Lobby→WINTER, Ren's recurring Example Photos behavior, Anthos's STALKER opening-pack curation, Snow's JAG / Spank Mugs Booty history, and Gilli/Ephxs Moments Submission are already represented on MAIN. No duplicate reader prose and no WIKI reader change.
+- BACKROOM remains open/overdue: 57/60 handoffs dispositioned; three exact-media/source holds; unavailable raw `6 war room.zip` for War Room 2022–2023; Officers Only Pass53/55/56 withheld; accepted A/B remainder unknown/not certified/not zero; 396-commit null-baseline reconciliation incomplete. `last_consumed_sha` remains null.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly; eleven locked A/B findings and RH-001–010 remain blocked by target-room retrieval locality. No raw archive re-mining or cursor movement.
+- WIKI `main` still has no reader `src/` tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open with 1,056 changed files; PR-head validation is not production deployment. No WIKI build/deploy claimed.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No consumed SHA advanced. MAIN run report: [2026-12-26T0825PST-run11-backroom.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-26T0825PST-run11-backroom.md).
