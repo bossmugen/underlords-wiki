@@ -15782,3 +15782,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI main `f4825d99fcb3bfd005ccb66b6d329eafb9b8e688` still lacks `src/pages/characters/index.astro`; PR #18 remains draft/open at `ae2327788dd3e27e62b37a1e79344826efd18a1d`, 1,056 files, zero reviews and zero review threads. Build `51683553958` succeeded on PR head only; no production deployment claimed.
 - Six overdue branches remain: backroom-deals, birthdays-pr-vc-deep, club-only-2021-2026, daycare-2020-2026, louvre-ai-art-athenaeum, whiskey-longitudinal-hourly. No miner consumed SHA advanced. Publication family remains open/not exhausted; no safe reader publication this pass.
 - MAIN report: `integration-reports/2026-12-25T1535PST-run11-assigned-family.md`. MAIN branch-state update commit: `5753badd4b80b456f9149677c785ab0dc3fc4411`.
+
+
+## Shared integrator review — 2026-12-25 17:32 PST — BACKROOM / branch census
+
+- MAIN full census: 139 repository branches / 30 miner branches (26 slash-style, 4 hyphen-style); all pages exhausted and all exact miner tips refreshed at 17:31 PST. No new, missing, or advanced miner heads.
+- BACKROOM `archive-miner/backroom-deals-2026-08-24` was reviewed checkpoint-first, then through the Pass 57–61 handoffs. MAIN already owns the text-safe person/event material for Yoza/Qin-Mu, Akariel (kept distinct from Zyrcant), Kahoot/Nelph, Moments Submission Side Door/Ephxs/Reiinnaa/BobaReii, Panda/Eos, and Candy. No duplicate WIKI prose was added.
+- WIKI `main` still lacks the reader source tree (including `src/pages/characters/index.astro`). PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft with zero reviews and zero review threads. The earlier PR-head build success is not a production deployment; no merge or reader deployment is claimed.
+- Anti-starvation: Club-Only 2021–2026 checkpoint reviewed directly at blob `20fa13993ab326831d3131dc2049263a3b90692c`; its eleven locked A/B findings/RH-001–010 remain, with later-year target-room retrieval locality unresolved.
+- BACKROOM remains open/overdue and unconsumed: 57/60 file handoffs dispositioned; 3 exact-media/source holds; accepted A/B remainder unknown/not certified zero. War Room 2022–2023 remains blocked by unavailable `6 war room.zip` backing bytes; Officers Only Pass 53/55/56 remains withheld.
+- No WIKI reader paths changed. No miner consumed SHA advanced. The matching MAIN run report is `archive-intake/integration-runs/2026-12-25-1732-backroom-census-parity.md`.
