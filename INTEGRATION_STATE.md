@@ -15933,3 +15933,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - No reader-facing change on either surface in this pass. Exact blockers preventing a safe new publication are duplicate coverage for checked text candidates, unavailable/uninspected media, unavailable raw War Room 2022–2023 ZIP, withheld private material, and missing WIKI reader tree pending PR review. This is not backlog closure.
 
 - Production verification context: latest exact-master MAIN deployment run `51962823072` / job `160659751232` succeeded on reader commit `6c72301351d47cf8027d145cfaa06d956f2cd250`; build verified 314 pages, 133 public person bodies and 10,799 internal links, and the live Cloudflare marker matched that commit (`https://c23e924c.underlords.pages.dev`). This pass changed no MAIN reader source. WIKI PR #18 head `ae2327788dd3e27e62b37a1e79344826efd18a1d` has PR-head build `51683553958` SUCCESS, but remains draft/open with zero reviews and zero review comments; this is not production deployment.
+
+
+## Shared UL integration review — 2026-12-26 13:39 PST
+
+- MAIN census: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); exact tips refreshed for all 30; no new, advanced, or missing refs.
+- Assigned August Reunion review: all six base text candidates and the newer Eos corpse/reanimation prehistory are already represented in canonical MAIN biographies/archive reader. No duplicate prose.
+- Main HQ review: all sixteen base candidate headings compared; the persistent inventory records 15/16 reader-covered. Gabu Health Mafia remains blocked by missing exact message IDs, complete speaker chain, and raw HQ transcript access. Mugen/Sye Plutonian carrier receipt remains unresolved.
+- Anti-starvation: Club-Only 2021–2026 checkpoint rechecked at consumed HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality.
+- No new reader-facing item safely publishable in this pass; no miner consumed SHA advanced. This is not backlog closure or exhaustion.
+- WIKI main still contains no src/ reader tree. Restoration PR #18 remains draft/open; its PR-head build passed but is not a production deployment. No WIKI reader build or production deployment is claimed.
+- Run report: INTEGRATION_RUNS/2026-12-26-1339PST.md.
