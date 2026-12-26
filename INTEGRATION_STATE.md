@@ -15833,3 +15833,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN reader paths changed: none. Candy's prior exact-master copy repair remains verified (reader commit `0a30bcd3`, workflow `51890585573`, job `160430862089`). MAIN editorial rehabilitation PR #34 remains open/unmerged and has no associated PR workflow runs.
 - WIKI `main` currently has zero `src/` paths. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open, 1,056 files, zero reviews and zero review threads; no production deployment is claimed.
 - No WIKI reader paths changed; no miner consumed SHA advanced. Exact blocked dependencies and no-publication rationale are recorded in MAIN report `archive-intake/integration-runs/2026-12-25-2334-backroom-census.md` and MAIN publication ledger.
+
+
+## Shared UL integration review — 2026-12-26 00:32 PST
+
+- MAIN complete census: 139 repository branches / 30 miner branches (26 slash-style, 4 hyphen-style); all pages exhausted and exact tips refreshed. Zero new, advanced, or missing refs.
+- Assigned BACKROOM Pass12 candidates checked directly on `archive-miner/backroom-deals-2026-08-24`: Ren's repeat Example Photos contribution and Anthos's example/submission workflow plus STALKER opening pack are already represented in MAIN biographies. No duplicate prose and no new WIKI reader change.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read directly at HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality.
+- MAIN reader unchanged; no build/deployment triggered. BACKROOM remains null-baseline/unconsumed, 57/60 handoffs dispositioned, three source/media holds, unavailable `6 war room.zip`, and Officers Only Pass53/55/56 withheld; A/B remainder unknown/not certified zero.
+- WIKI `main` still contains zero `src/` paths. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open with 1,056 changed files and zero reviews. No production build/deployment claimed.
+- No miner consumed SHA advanced. No safe new reader publication identified in this slice; reader work is blocked by duplicate coverage for inspected text candidates and source/privacy holds for the remaining material.
