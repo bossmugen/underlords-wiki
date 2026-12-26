@@ -15792,3 +15792,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation: Club-Only 2021–2026 checkpoint reviewed directly at blob `20fa13993ab326831d3131dc2049263a3b90692c`; its eleven locked A/B findings/RH-001–010 remain, with later-year target-room retrieval locality unresolved.
 - BACKROOM remains open/overdue and unconsumed: 57/60 file handoffs dispositioned; 3 exact-media/source holds; accepted A/B remainder unknown/not certified zero. War Room 2022–2023 remains blocked by unavailable `6 war room.zip` backing bytes; Officers Only Pass 53/55/56 remains withheld.
 - No WIKI reader paths changed. No miner consumed SHA advanced. The matching MAIN run report is `archive-intake/integration-runs/2026-12-25-1732-backroom-census-parity.md`.
+
+
+## Shared UL integration review — 2026-12-25 20:35 PST
+
+- MAIN performed a fresh complete miner-name census: 30 branches (26 `archive-miner/*`, 4 `archive-miner-*`); all 30 exact heads refreshed and matched current `last_seen_sha`. No new/advanced refs and no consumed SHA movement.
+- Assigned August Reunion + Main HQ checkpoint/candidate review found no unrepresented text-safe reader gap on MAIN. August remains 25/27 centrally versus 26/27 in the branch note; accepted A/B remainder is unknown/not certified/not zero. Main HQ remains 14/47 file handoffs with Gabu Health Mafia exact IDs/speaker chain, Mugen/Sye Plutonian carrier, and Yelik Sniper-specific person receipt held.
+- Anti-starvation: Club-Only 2021–2026 checkpoint rechecked; eleven locked A/B findings/RH-001–010 remain behind target-room retrieval locality. Birthday/PR/VC checkpoint + candidate handoff reviewed boundedly; it declares saturation at current archive boundary and scheduler execution parity remains source-blocked. Its null-baseline reconciliation is incomplete and remains with its separate owner.
+- MAIN's existing Candy person-first/ULese voice repair at `src/content/people/candy.md` was verified by exact-master production workflow `51890585573`, job `160430862089`, success. This is MAIN-only; WIKI is not being recreated or mirrored while its reader source tree is absent.
+- WIKI `main` remains without `src/pages/characters/index.astro` and `src/data/integrator-episodes.ts`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open, 1,056 files, zero reviews and zero review threads. PR-head build `51683553958` succeeded; no production Pages deployment is claimed.
+- No WIKI reader path changed, no build/deploy triggered, and no miner consumed SHA advanced. Main run report: [2026-12-25T2035PST-run11-august-main-hq.md](https://github.com/bossmugen/underlords/blob/master/integration-reports/2026-12-25T2035PST-run11-august-main-hq.md).
