@@ -15957,3 +15957,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation: Club-Only checkpoint/candidates/open-questions rechecked at consumed HEAD; eleven A/B findings and RH-001–010 remain behind target-room JSON retrieval locality. Backroom Pass61 checkpoint/site-candidates rechecked; current WIKI source tree is absent and Backroom null-baseline review remains incomplete.
 - WIKI reader paths changed: none. No build/deployment on current main. Current-main WIKI publication remains waiting for a complete canon/privacy-reviewed reader-tree restoration, merge, build, and Pages deployment.
 - Run report: [INTEGRATION_RUNS/2026-12-26-1435PST.md](INTEGRATION_RUNS/2026-12-26-1435PST.md).
+
+
+## Shared UL integration review — 2026-12-26 15:35 PST
+
+- Full MAIN branch census: 140 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style); exact HEAD refreshed for all 30; 0 new, 0 advanced, 0 missing. No miner branch merged.
+- Assigned August Reunion Run17–28 text-safe candidate material was checked against MAIN person pages and is already represented. Main HQ 15/16 base headings are represented; Gabu Health Mafia remains receipt-pending because exact message IDs/full speaker chain are absent and raw HQ transcript/ZIP is unavailable. No new WIKI Episode or Cast paragraph was added.
+- August handoff count remains 25/27 centrally versus 26/27 in the miner checkpoint; Main HQ remains 14/47 centrally versus 15/47 in its branch note. These are file-handoff counts, not candidate counts; accepted A/B remainder remains unknown/not certified/not zero.
+- WIKI current main before this note: b8d80138efe793e97d3e522aa06bee01a3cd3281; 110 files, zero src/ reader paths. Restoration PR #18 remains draft/open (1,056 files; zero reviews and zero review threads). PR head ae2327788dd3e27e62b37a1e79344826efd18a1d passed build 51683553958, but is not production. No WIKI reader path changed or production deployment claimed.
+- MAIN live reader commit e2e640dc009b48ab6decda9b125b2dbd9ffdc103 passed production workflow 52025676625. No MAIN/WIKI reader paths changed in this run; no consumed SHA advanced.
+- Run report: [INTEGRATION_RUNS/2026-12-26-1535PST-AUGUST-MAIN-HQ.md](INTEGRATION_RUNS/2026-12-26-1535PST-AUGUST-MAIN-HQ.md).
