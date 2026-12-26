@@ -15881,3 +15881,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - AUGUST REUNION + MAIN HQ remains `open_not_exhausted`; no candidate family is marked fully integrated or consumed on the strength of this pass.
 - No safe unrepresented text candidate was found in the inspected sample. The exact dependencies above prevent safe completion; inaccessible/uninspected media remains individually source-blocked.
 - Miner consumed SHAs advanced: none. The reviewed branches were already at their recorded consumed heads; no new delta was available.
+
+
+## Shared UL integration review — 2026-12-26 04:32 PST
+
+- MAIN branch-name census enumerated 30 miner branches (26 slash-style, 4 hyphen-style); no new names. The branch-search connector did not return exact commit tips, so the prior exact-tip snapshot (02:31 PST) remains the latest verified SHA census. MAIN branch-state records this limitation; no SHA was guessed.
+- Assigned BACKROOM Pass60/61 handoffs were rechecked directly on `archive-miner/backroom-deals-2026-08-24`: Pass60 Moments Submission Side Door person angles are already present in MAIN Ephxs/Reiinnaa/BobaReii pages; Pass61 Panda/Eos WALTZ and Candy arrival/WINTER details are already present in MAIN Panda/Eos/Candy pages; Pass59 Nelphie remains present. No duplicate reader copy.
+- BACKROOM branch remains null-baseline/unconsumed: comparison shows 396 commits ahead of master from merge base `e9d739eeca2bff747c95e3caed707aff40dc25fd`; full intake reconciliation is incomplete. Raw `6 war room.zip` backing remains unavailable, Officers Only Passes 53/55/56 remain withheld, and accepted A/B remainder is unknown/not certified zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read at its recorded consumed frontier `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven locked A/B findings and RH-001–010 remain behind target-room JSON retrieval locality. No raw archive re-mining or cursor movement.
+- MAIN reader paths changed: none. Census/state-only commit `dfe9c40e1ca52b436332581240f5f6ab2b4f49f4`; no reader build/deployment claimed.
+- WIKI `main` still lacks `src/` reader files. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open with zero reviews. Last known successful PR-head build [51343839945](https://github.com/bossmugen/underlords-wiki/actions/runs/51343839945) was on `44cf416663d60219e82b53a3cca2de6bbf882ca9`, not a production deployment. No WIKI reader build/deployment claimed.
+- No new public findings integrated; duplicate candidates reconfirmed; no consumed SHA advanced. This bounded review does not close BACKROOM publication debt or certify the remaining candidate count as zero.
