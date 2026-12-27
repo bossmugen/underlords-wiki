@@ -16183,3 +16183,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Current WIKI `main` still lacks the reader `src/` tree and current-main build/deploy path; restoration PR #18 remains open/draft. Last known successful WIKI build remains run 51343839945 on commit 44cf416663d60219e82b53a3cca2de6bbf882ca9. No WIKI reader edit/build/deployment claimed.
 - No miner branch merged; no miner consumed SHA advanced. Publication family remains open.
 - MAIN run report: [2026-12-27-1139PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-1139PST-AUGUST-MAIN-HQ.md). MAIN branch-state commit: 34029db60f18d26a534046e083a6b597d4d26cc5.
+
+
+## Shared integration review — 2026-12-27 12:26 PST — BACKROOM
+
+- MAIN's full branch-name census: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); all pages exhausted, no new names. Exact branch tips were not exposed by the branch-search connector; no consumed SHA advanced.
+- BACKROOM Pass59 Kahoot and Ren code-fiasco candidate already had a canonical MAIN event owner. MAIN reader copy was voice-repaired in `src/content/records-events.json`, commit `08a459fcfa0d4d19bdaab9ca595f94b34ac4d345`; exact-commit workflow lookup returned no runs and production verification is pending.
+- Pass60/61 named people and relationship candidates already have MAIN reader owners; no duplicate WIKI prose was added.
+- Anti-starvation Club-Only 2021–2026 checkpoint/site-candidates reviewed directly; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality.
+- WIKI `main` still lacks the reader `src/` tree and current-main build/deploy workflow. Restoration PR #18 remains open/draft; PR-head build is not current-main production verification. No WIKI reader paths, build, or deployment claimed.
+- BACKROOM remains open/overdue; null-baseline and media/source holds remain. No miner consumed SHA advanced.
+- MAIN run report: [2026-12-27-1226PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-1226PST-BACKROOM.md).
