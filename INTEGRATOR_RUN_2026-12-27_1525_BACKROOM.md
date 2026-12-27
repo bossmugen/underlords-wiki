@@ -28,3 +28,10 @@ BACKROOM root candidate reconciliation found the text-safe root candidates alrea
 - Exact-master workflow `52188214983` / job `161381517965` was still in its verify/build/deploy/live-marker step at report close. Rollback deployment is not yet claimed complete.
 - The temporary content commit's earlier successful workflow is audit history only; it is not a retained publication.
 - No WIKI reader edit/build/deployment is claimed.
+
+
+## Final MAIN rollback confirmation
+
+- MAIN revert workflow `52188214983` / job `161381517965` completed successfully.
+- Cloudflare production was deployed from exact commit `507d178`; the live production marker matched that commit. The temporary Fish Revolution entry is absent from current MAIN and production.
+- No WIKI reader edit/build/deployment is claimed.
