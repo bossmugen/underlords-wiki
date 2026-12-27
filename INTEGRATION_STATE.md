@@ -16047,3 +16047,8 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Current WIKI main still has no reader `src/` tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft with 1,056 files / 112,332 additions. PR-head build `51683553958` passed, but current-main build/deployment is not verified. Full canon/privacy review is required before merge.
 - No reader paths changed on either surface; no build/deployment claimed. Publication debt remains open; remaining BACKROOM candidate count is not certified zero.
 - MAIN report: `INTEGRATION_RUNS/2026-12-27-0125PST-BACKROOM.md`.
+
+
+## Verification follow-up — 2026-12-27 01:25 PST
+- Latest MAIN scheduled production run: [52070174655](https://github.com/bossmugen/underlords/actions/runs/52070174655), exact reader commit `38a2213091676a2f74875c6419441c97db2d467c`, all Verify + deploy steps SUCCESS. Compare from that deployed reader commit to current publishing HEAD shows only integration reports and `archive-intake/INTEGRATOR_BRANCH_STATE.json`; no public reader source changed. Current metadata HEAD is `b714ecb14529def06031f6ebc91f7547723558df`; therefore no new reader deployment was needed or claimed.
+- WIKI current-main latest runs remain the prior successful build/deploy at `44cf416663d60219e82b53a3cca2de6bbf882ca9` on Dec 23; current-main HEAD has no `src/` reader tree. PR #18 build `51683553958` succeeded on PR head only. No main-branch build/deploy is claimed; PR #18 remains draft pending full review.
