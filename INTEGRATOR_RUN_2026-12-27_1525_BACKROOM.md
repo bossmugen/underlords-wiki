@@ -6,3 +6,10 @@
 - No WIKI reader path changed: current `main` still lacks the reader `src/` tree and dossier runtime. The structured WIKI Episode counterpart is intentionally deferred until restoration PR #18 is reviewed/merged and a current-main build/deploy path exists. PR-head verification is not production verification.
 - No miner consumed SHA advanced; BACKROOM remains null-baseline incomplete. The Club-Only 2021–2026 branch received a bounded anti-starvation review, but its existing consumed SHA was not changed.
 - No WIKI build/deployment is claimed.
+
+
+## MAIN publication verification — 2026-12-27 15:25 PST
+
+- MAIN's new `events/fish-revolution-2021` reader entry was verified and deployed from exact commit `74f6bf4a6ac8c8519951a8a124d6afb752ee3bdd`.
+- Workflow `52188004571`, job `161380832204`, succeeded. Built-output checks passed, including 10,827 internal hrefs across 316 generated HTML pages; Cloudflare live production marker matched the exact content commit.
+- WIKI `main` was checked directly for `src/data/wiki.ts`; GitHub returned 404. No current-main reader source/build path was available, so no structured WIKI Episode was published and no WIKI build/deployment is claimed. Restoration PR #18 remains the recorded dependency.
