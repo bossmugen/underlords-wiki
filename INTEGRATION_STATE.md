@@ -13391,10 +13391,35 @@
       "INTEGRATOR_RUN_2026-12-24_0204.md"
     ],
     "notes": "Photo candidates HamitteY, LEXI, Laila, and Miihi are already represented in MAIN person pages; no duplicate WIKI prose. Inventory remains 28 named files / 34 headings, 0 unrepresented text-safe A/B in classified set, 2 aggregate handoffs open, 3 source/provenance-blocked, 1 superseded, accepted A/B remainder unknown_not_certified_not_zero. Exact source holds retained. Current WIKI main returns 404 for src/data/dossier-snapshots/hamittey.md and src/data/integrator-episodes.ts; no stale source restored. Club-Only eleven A/B findings/RH-001–010 remain with separate owner behind target-room JSON retrieval locality. BACKROOM Pass12 handoff reviewed; null-baseline full reconciliation remains incomplete and with separate owner. No reader paths changed; no consumed SHA advanced."
+  },
+  {
+    "id": "ul-august-main-hq-review-2026-12-27-1239",
+    "finding": "August Reunion + Main HQ cross-surface candidate reconciliation; all 23 reviewed candidate units already have MAIN reader owners or explicit source/receipt holds; WIKI reader restoration remains prerequisite",
+    "source": "archive-miner/aug-2026-living-ensemble-hourly and archive-miner/main-hq-hourly; anti-starvation checkpoint archive-miner/club-only-2021-2026-hourly",
+    "status": "reviewed_no_change_blocked",
+    "integratedDate": "2026-12-27",
+    "clearance": "BASEMENT",
+    "publicRoutes": [],
+    "files": [],
+    "mainReaderStatus": "existing_canonical_owners_verified_no_change",
+    "wikiReaderStatus": "blocked_current_main_reader_tree_absent",
+    "wikiRestorationPR": 18,
+    "wikiRestorationPRStatus": "open_draft_unmerged",
+    "mainVerification": {
+      "priorReaderCommit": "08a459fcfa0d4d19bdaab9ca595f94b34ac4d345",
+      "workflowRun": 52167001567,
+      "job": 161312986326,
+      "productionLiveMarker": "success_exact_master_build_deploy_live_marker",
+      "productionCommit": "08a459f"
+    },
+    "sourceCandidateFiles": [
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/site-candidates.md",
+      "archive-intake/aug-2026-living-ensemble-reunion-2026-08-19-2303-pdt/hourly-2026-10-30-run28-site-candidates.md",
+      "archive-intake/main-hq-2022-2026-tail-20260819/site-candidates.md"
+    ],
+    "notes": "Reviewed six August root candidates, one Momo Run28 candidate, and sixteen Main HQ candidate headings. No unrepresented text-safe candidate remained in this reviewed set. Gabu Health Mafia exact IDs/speaker chain, Mugen/Sye Plutonian carrier receipt, Yelik Sniper-specific receipt, 25/27 vs 26/27 aggregate discrepancy, and uninspected media remain held. No identical MAIN prose copied to WIKI. Current main still lacks src reader tree, Astro runtime/configuration and current-main Actions workflows; PR #18 is draft/unmerged, so no WIKI reader build or deployment is claimed. Club-Only 2021–2026 checkpoint was reviewed for anti-starvation; RH-001–010 remain blocked by target-room JSON retrieval locality."
   }
 ]
-
-
 
 
 ## 2026-12-16 — Photo Submissions: Grimlee Cast index
