@@ -16026,3 +16026,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation Club-Only 2021–2026 checkpoint re-read at consumed HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. No raw archive re-mining or consumed-SHA movement.
 - MAIN report: [2026-12-26-2235PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-2235PST-AUGUST-MAIN-HQ.md). MAIN state/report commits: `2fdf692cbc96fdd1d03940d93a2e111202c2fe44` / `38a2213091676a2f74875c6419441c97db2d467c`.
 - WIKI reader paths changed: none. No WIKI build/deployment. Publication debt remains open; no consumed SHA advanced.
+
+
+## Shared UL integration review — 2026-12-27 00:31 PST
+
+- Assigned BACKROOM Pass61 findings/site-candidates and root checkpoint/site-candidates were read directly from `archive-miner/backroom-deals-2026-08-24`. Panda/Eos WALTZ and Candy Lobby→WINTER are already present in MAIN `src/content/people/panda.md` and `src/content/people/candy.md`; no duplicate WIKI prose added.
+- BACKROOM remains null-baseline/incomplete; accepted A/B remainder is unknown, not zero. Exact-media, raw War Room ZIP, and Officers Only holds remain.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read (eleven locked A/B findings and RH-001–010 remain behind target-room JSON retrieval locality); Photo Submissions checkpoint re-read (quarry exhausted at current archive boundary; reopen triggers retained).
+- Current WIKI main still lacks its reader source tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft pending full canon/privacy review. No reader paths, build, or production deployment claimed.
+- Branch-name census returned 30 matching refs (26 slash-style, 4 hyphen-style), all already tracked. The connector response did not expose exact branch-tip SHAs; no last_seen_sha values were guessed or changed. No consumed SHA advanced.
+- MAIN run report: [2026-12-27-0031PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0031PST-BACKROOM.md).
+- Publication debt remains open; no new reader-safe text item was identified in this slice.
