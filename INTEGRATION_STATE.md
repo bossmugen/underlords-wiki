@@ -15986,3 +15986,12 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Three media-only Pass60 artifacts remain individually uninspected/source-blocked: Ephxs `879237597153619978`, Reiinnaa `887271925208973332`, BobaReii `895299124684021810`. War Room 2022–2023 raw ZIP remains unavailable.
 - Current WIKI main still lacks the reader `src/` tree; restoration PR #18 remains draft/open. No WIKI reader path, build, or production deployment claimed.
 - No miner consumed SHA advanced; BACKROOM null-baseline reconciliation remains incomplete. No reader-facing publication debt declared cleared.
+
+
+## Shared UL integration review — 2026-12-26 20:25 PST
+
+- Current WIKI `main` ledger re-read at blob `dd313d57ad7fc98da4f873b11e560cf5358fd56d`. Current-main reader source remains absent according to the latest integration ledger; no reader/Cast/Episode path was changed, no build or production deployment claimed.
+- MAIN BACKROOM review found the inspected text-safe candidates already represented in MAIN person biographies. No duplicate WIKI prose was created; no WIKI candidate was independently publishable without the reader tree and full restoration PR review.
+- Anti-starvation also reviewed the Club-Only 2021–2026 checkpoint, the Photo Submissions exhausted checkpoint, and all intake paths changed at Birthdays/PR/VC known last_seen SHA `e626131d172a6beaa297e68416403ae56abd20d8`. NIGHTLIFE scheduler self-correction remains delegated to that separate owner; no WIKI change.
+- Current-main reader build/deployment: not verified. Restoration PR #18 remains draft/open per this ledger; PR-head build success is not production deployment.
+- MAIN run report: [2026-12-26-2025PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-2025PST-BACKROOM.md).
