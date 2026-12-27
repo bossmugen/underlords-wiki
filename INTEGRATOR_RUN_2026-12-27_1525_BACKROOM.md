@@ -1,0 +1,8 @@
+# UL Wiki Integration Run — 2026-12-27 15:25 PST — BACKROOM
+
+- Shared archive census: 30 miner branches (26 slash-style, 4 hyphen-style); all branch-name search pages exhausted; no new names. Exact tip SHAs were not exposed by the branch-search endpoint.
+- BACKROOM Pass61 and root candidate material were checked against MAIN and WIKI ownership. Panda/Eos WALTZ and Candy WINTER already have canonical MAIN biographies. ShiyaX AUUUUU/lobster is already synthesized in MAIN `src/content/people/shiyax.md`.
+- A new text-safe Club-Only A-level scene, SC-001 Fish Revolution/Fishjail (2021-02-17), was published to MAIN `src/content/records-events.json` as `events/fish-revolution-2021`. Source: `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/site-candidates.md` and `deep-mining-receipts.md`; receipts 811804051863896104, 811804100135223306, 811804486992920616, 811804805130485830, 811805291368677396, 811805929515384843, 811806483435094047. MAIN commit 74f6bf4a6ac8c8519951a8a124d6afb752ee3bdd; production workflow 52188004571 was queued at report time.
+- No WIKI reader path changed: current `main` still lacks the reader `src/` tree and dossier runtime. The structured WIKI Episode counterpart is intentionally deferred until restoration PR #18 is reviewed/merged and a current-main build/deploy path exists. PR-head verification is not production verification.
+- No miner consumed SHA advanced; BACKROOM remains null-baseline incomplete. The Club-Only 2021–2026 branch received a bounded anti-starvation review, but its existing consumed SHA was not changed.
+- No WIKI build/deployment is claimed.
