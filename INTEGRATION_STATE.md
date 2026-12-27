@@ -16057,3 +16057,11 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 ## Recovery continuation — Club-Only 2021–2026
 - Re-read `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoint.md` directly from `archive-miner/club-only-2021-2026-hourly` at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`.
 - Eleven locked A/B findings and RH-001–010 remain. The concrete blocker is still target-room JSON retrieval locality: later-year target-room message/author/receipt rows cannot be reliably reacquired from the available retrieval surface. No raw archive re-mining; no consumed-SHA advance.
+
+
+## Shared integration review — 2026-12-27 03:35 PST
+
+- MAIN assigned August Reunion + Main HQ review found the checked text-safe candidates already represented in MAIN biographies; no duplicate WIKI copy was added.
+- Main HQ remains 15/16 reader-covered; Gabu Health Mafia is blocked pending exact message IDs, complete speaker chain, raw HQ transcript access, and privacy review. August remains media-pending for uninspected binaries.
+- Current WIKI main still lacks its reader `src/` tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft (1,056 files); PR-head build 51683553958 passed but is not current-main production verification.
+- No WIKI reader path changed; no current-main build or deployment claimed. No miner branch merged and no consumed SHA advanced.
