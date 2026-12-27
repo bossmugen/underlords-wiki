@@ -15967,3 +15967,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI current main before this note: b8d80138efe793e97d3e522aa06bee01a3cd3281; 110 files, zero src/ reader paths. Restoration PR #18 remains draft/open (1,056 files; zero reviews and zero review threads). PR head ae2327788dd3e27e62b37a1e79344826efd18a1d passed build 51683553958, but is not production. No WIKI reader path changed or production deployment claimed.
 - MAIN live reader commit e2e640dc009b48ab6decda9b125b2dbd9ffdc103 passed production workflow 52025676625. No MAIN/WIKI reader paths changed in this run; no consumed SHA advanced.
 - Run report: [INTEGRATION_RUNS/2026-12-26-1535PST-AUGUST-MAIN-HQ.md](INTEGRATION_RUNS/2026-12-26-1535PST-AUGUST-MAIN-HQ.md).
+
+
+## Shared UL integration review — 2026-12-26 18:32 PST
+
+- Shared review report: [2026-12-26-1832PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-1832PST-AUGUST-MAIN-HQ.md).
+- MAIN branch-name census: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); no new or missing names. The available branch-search response did not expose exact tips; no SHA was guessed and no consumed cursor advanced.
+- Assigned August + Main HQ comparison: Oyasumi/Mugen affection-translation scene is already in MAIN Oyasumi; inspected Snow, Ren, Noether/HamitteY, Kaede, Anayss, Rummy and Yelik text candidates are already represented on MAIN. Main HQ remains 15/16 dispositioned; Gabu Health Mafia is receipt-pending and Mugen/Sye Plutonian needs exact message ID. August remains 25/27 central handoff files vs 26/27 miner checkpoint; accepted A/B remainder is not certified zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint/site-candidates re-read; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. No raw archive re-mining or cursor advance.
+- WIKI current main has no `src/` reader tree; restoration PR #18 remains draft/open pending full canon/privacy review. No WIKI reader edit, build or production deployment.
+- No reader-facing paths changed and no build/deploy claimed on either surface. No miner consumed SHA advanced. Exact blockers and dispositions are in the linked MAIN run report.
