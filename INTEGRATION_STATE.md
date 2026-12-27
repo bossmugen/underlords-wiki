@@ -16113,3 +16113,10 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN now has a reader edit for the previously missing Club-Only 2020 Mugen/Rorschach candidate. Source: `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/site-candidates.md#Priority A — Mugen person page / Rorschach archive`; receipts `756073112973344768`, `756074037821702205`, `756074528517652571`, `756074546968133672`, `761208920084840469`, `765231208669118545`, `765334462065803264`, `765336014243627019`. MAIN path `src/content/people/mugen.md`, commit `f2a1b337ca480c28dcbca1b39705e2fb81f3a9bd`; workflow `52132864026` is pending.
 - The Club-Only 2020 branch remains at its existing consumed SHA; no cursor advance. Nine of ten cumulative candidate categories remain to reconcile; Feli↔Mugs pinned-artifact evidence and split archive volumes .z02–.z07 remain blocked.
 - WIKI current `main` still has no `src/` reader tree; no WIKI reader edit/build/deployment is claimed.
+
+
+### Run11 branch queue addendum — 2026-12-27
+
+- 30 miner refs were censused. Pending-publication delegated queue: 11 branches. Publication inventory backlog marks 7 branches overdue: Photo Submissions, Backroom, Birthdays, Club-Only 2021–2026, Daycare, Louvre, Whiskey. Five carry explicit review-overdue statuses; Photo and Birthdays remain delegated publication-backlog entries.
+- MAIN has two reader edits this run: Noether copy/duplication repair (verified live by run 52132017871/job 161200871987) and Mugen/Rorschach 2020 scene (commit f2a1b337, workflow 52132864026 still in progress at the time of this note). WIKI has no current reader source tree; PR #18 remains draft/open.
+- August remains 25/27 handoffs; Main HQ 14/47; accepted A/B remainders unknown/not certified/not zero. Club-Only 2020 has 9 of 10 cumulative candidate categories left to reconcile; no consumed SHA advanced.
