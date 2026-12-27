@@ -16076,3 +16076,15 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Current WIKI `main` still lacks `src/`, Astro runtime/configuration, and Actions workflows. Draft restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/unmerged; PR-head build `51683553958` succeeded, but this is not current-main verification or production deployment.
 - No WIKI reader paths changed; no main-branch build/deployment claimed. No miner consumed SHA advanced. BACKROOM remains open and overdue.
 - MAIN run report: [2026-12-27-0528PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0528PST-BACKROOM.md).
+
+
+## Integration state addendum — 2026-12-27 06:36 PST — AUGUST REUNION + MAIN HQ
+
+- MAIN branch-name census refreshed: 30 miner refs (26 slash-style, 4 hyphen-style), no newly discovered names. Exact tip SHAs were last refreshed at 06:26 PST; this run does not claim a new exact-tip snapshot.
+- Reviewed August Reunion directly on `archive-miner/aug-2026-living-ensemble-hourly`: root checkpoint, Run 28 overlay, root site candidates, and Run 28 site candidates. Reviewed Main HQ directly on `archive-miner/main-hq-hourly`: checkpoint and site candidates.
+- Anti-starvation: re-read Club-Only 2021–2026 checkpoint first, then site candidates and rabbit holes. Eleven locked A/B findings remain; RH-001–010 and target-room JSON retrieval locality remain as recorded. No raw archive re-mining.
+- No new WIKI reader path was safely available to change. Snow/Key/Noether/Anayss/Rummy/Kaede/Momo/Eos sampled text-safe findings already have MAIN canonical owners; no identical prose was copied to WIKI.
+- Main HQ holds remain: Gabu Health Mafia exact message IDs/full speaker chain; Mugen/Sye Plutonian carrier receipt; Yelik person-specific Sniper rotation receipt; August aggregate count conflict 25/27 vs 26/27. Accepted A/B remainder remains unknown, not certified zero.
+- Current WIKI `main` lacks the `src/` reader tree, Astro runtime/configuration, and Actions workflows. Restoration [PR #18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/unmerged. A PR-head build does not verify production `main`; no WIKI build or production deployment is claimed.
+- MAIN report: [2026-12-27-0636PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0636PST-AUGUST-MAIN-HQ.md). MAIN branch-state update commit: `f821b22bab488198727c4986b9291f4f39665999`.
+- No miner consumed SHA advanced; no miner branch merged. Publication family remains open, with no safe unrepresented text candidate in the reviewed subset.
