@@ -16065,3 +16065,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Main HQ remains 15/16 reader-covered; Gabu Health Mafia is blocked pending exact message IDs, complete speaker chain, raw HQ transcript access, and privacy review. August remains media-pending for uninspected binaries.
 - Current WIKI main still lacks its reader `src/` tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft (1,056 files); PR-head build 51683553958 passed but is not current-main production verification.
 - No WIKI reader path changed; no current-main build or deployment claimed. No miner branch merged and no consumed SHA advanced.
+
+
+## Shared integration review — 2026-12-27 05:28 PST
+
+- MAIN exact miner census: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); all exact tips fetched and compared, 0 new / 0 advanced / 0 missing. MAIN persisted census commit `81c012bf66f567a1b52bd73f2cc49d4ce7955686`.
+- Assigned BACKROOM Pass58–61 parity: Panda/Eos WALTZ and Candy Lobby→WINTER are already represented in MAIN biographies and the WIKI restoration-PR Cast narrative. Pass60 Moments Submission Side Door / Ephxs / Reiinnaa / BobaReii were already integrated and voice-repaired in Run273. No duplicate WIKI prose or new reader gap.
+- Source holds: Panda/Candy images remain uninspected; raw `6 war room.zip` backing is unavailable for War Room 2022–2023; Officers Only Pass53/55/56 remain withheld. BACKROOM file-level disposition remains 57/60 with known exact-media holds; full 396-commit / 292-intake-path baseline remains incomplete, so `last_consumed_sha=null`.
+- Anti-starvation: Club-Only 2021–2026 checkpoint, findings, site candidates, and open questions reviewed directly. Eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality; publication remains with its separate owner.
+- Current WIKI `main` still lacks `src/`, Astro runtime/configuration, and Actions workflows. Draft restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/unmerged; PR-head build `51683553958` succeeded, but this is not current-main verification or production deployment.
+- No WIKI reader paths changed; no main-branch build/deployment claimed. No miner consumed SHA advanced. BACKROOM remains open and overdue.
+- MAIN run report: [2026-12-27-0528PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0528PST-BACKROOM.md).
