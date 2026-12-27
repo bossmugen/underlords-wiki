@@ -16016,3 +16016,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Current WIKI `main` head `e735dd6ce4cac2d2550cce9bac6c400fe05206f4`; 112 tree entries and zero `src/` reader files. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open. No current-main reader edit, build, or production deployment claimed.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No consumed SHA advanced. This run records a no-publication decision because all checked text-safe assigned candidates are already represented; remaining candidates require inaccessible/uninspected media, unavailable raw source bytes, or restricted Officers Only material.
 - Run report: `INTEGRATION_RUNS/2026-12-26-2232PST-BACKROOM.md`.
+
+
+## Shared UL integration review — 2026-12-26 22:35 PST
+
+- Assigned August Reunion + Main HQ review completed against current MAIN biographies and the miner handoffs directly on their branches. Run28 Momo Anansa / Fire Legacy, Daya's Mugen-cycle caricature, Anayss returnee/front-door behavior, Oyasumi pre-Officer chronology, Nelph's intake/operations spine, and Snow's `pokeofficer` scene are already represented on MAIN. No duplicate WIKI prose was added.
+- Main HQ remains 15/16 base candidates reader-covered; Gabu Health Mafia is receipt-pending (exact message IDs, full speaker chain, and raw HQ transcript unavailable). Mugen/Sye Plutonian carrier still lacks an exact message ID. August remains media-pending; 25/27 central handoff files vs 26/27 checkpoint, with accepted A/B remainder unknown/not certified zero.
+- Current WIKI `main` still has no `src/` reader tree (112 tree entries per the latest recorded current-main census). Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft, last updated 2026-12-24 23:07 UTC. No reader path changed, no current-main build or production deployment claimed.
+- Anti-starvation Club-Only 2021–2026 checkpoint re-read at consumed HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. No raw archive re-mining or consumed-SHA movement.
+- MAIN report: [2026-12-26-2235PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-2235PST-AUGUST-MAIN-HQ.md). MAIN state/report commits: `2fdf692cbc96fdd1d03940d93a2e111202c2fe44` / `38a2213091676a2f74875c6419441c97db2d467c`.
+- WIKI reader paths changed: none. No WIKI build/deployment. Publication debt remains open; no consumed SHA advanced.
