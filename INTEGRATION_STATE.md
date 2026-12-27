@@ -16052,3 +16052,8 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 ## Verification follow-up — 2026-12-27 01:25 PST
 - Latest MAIN scheduled production run: [52070174655](https://github.com/bossmugen/underlords/actions/runs/52070174655), exact reader commit `38a2213091676a2f74875c6419441c97db2d467c`, all Verify + deploy steps SUCCESS. Compare from that deployed reader commit to current publishing HEAD shows only integration reports and `archive-intake/INTEGRATOR_BRANCH_STATE.json`; no public reader source changed. Current metadata HEAD is `b714ecb14529def06031f6ebc91f7547723558df`; therefore no new reader deployment was needed or claimed.
 - WIKI current-main latest runs remain the prior successful build/deploy at `44cf416663d60219e82b53a3cca2de6bbf882ca9` on Dec 23; current-main HEAD has no `src/` reader tree. PR #18 build `51683553958` succeeded on PR head only. No main-branch build/deploy is claimed; PR #18 remains draft pending full review.
+
+
+## Recovery continuation — Club-Only 2021–2026
+- Re-read `archive-intake/club-only-2021-2026-longitudinal-20260819-1857/checkpoint.md` directly from `archive-miner/club-only-2021-2026-hourly` at HEAD `e45fb11c9239e236231bb65645dfd0285bc0078b`.
+- Eleven locked A/B findings and RH-001–010 remain. The concrete blocker is still target-room JSON retrieval locality: later-year target-room message/author/receipt rows cannot be reliably reacquired from the available retrieval surface. No raw archive re-mining; no consumed-SHA advance.
