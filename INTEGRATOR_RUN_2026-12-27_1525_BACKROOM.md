@@ -13,3 +13,10 @@
 - MAIN's new `events/fish-revolution-2021` reader entry was verified and deployed from exact commit `74f6bf4a6ac8c8519951a8a124d6afb752ee3bdd`.
 - Workflow `52188004571`, job `161380832204`, succeeded. Built-output checks passed, including 10,827 internal hrefs across 316 generated HTML pages; Cloudflare live production marker matched the exact content commit.
 - WIKI `main` was checked directly for `src/data/wiki.ts`; GitHub returned 404. No current-main reader source/build path was available, so no structured WIKI Episode was published and no WIKI build/deployment is claimed. Restoration PR #18 remains the recorded dependency.
+
+
+## Ownership correction — 2026-12-27 15:25 PST
+
+The Club-Only 2021–2026 SC-001 Fish Revolution was examined only as an anti-starvation item and remains with its separate publication owner. A temporary MAIN event entry was reverted immediately to preserve that boundary; revert commit `507d1781d154ccd073ecc0069ce4f2950c1326cd` restores the previous MAIN event-data blob. It is not counted as published/integrated by this run. No WIKI reader edit or MAIN-to-WIKI mirrored prose was made.
+
+BACKROOM root candidate reconciliation found the text-safe root candidates already represented in MAIN; UL REJECT SCRIPT remains blocked on the unavailable full document. Pass61 Panda/Eos and Candy remain already represented. No safe unrepresented BACKROOM text candidate was found in this slice. The WIKI reader restoration dependency remains unchanged.
