@@ -1,0 +1,8 @@
+# WIKI integration run — 2026-12-27 08:35 PST — AUGUST REUNION + MAIN HQ
+
+- Reviewed the assigned August Reunion and Main HQ handoffs alongside the MAIN canonical owners. August Run 28 Momo Anansa/Fire Legacy prehistory is already present in the Momo biography; the six root August candidates and sampled text-safe Main HQ beats are already represented on MAIN. No identical prose was copied.
+- Anti-starvation Club-Only 2021–2026 review re-read checkpoint, findings, site candidates, and rabbit holes at the current consumed HEAD. No new A/B finding; target-room JSON retrieval remains locality-blocked.
+- No WIKI reader path changed. Current `main` still has no `src/` reader tree, Astro runtime/configuration, or current-main build/deploy workflow. Restoration [PR #18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft; PR-head validation does not establish production-main verification.
+- MAIN's previously pending Mugen/Rorschach biography repair is now verified live at commit `f2a1b337ca480c28dcbca1b39705e2fb81f3a9bd`, workflow [52132864026](https://github.com/bossmugen/underlords/actions/runs/52132864026), job `161203574002`. This is a MAIN-only reader repair; WIKI's missing reader application prevents a corresponding structured Cast/episode update.
+- No miner consumed SHA advanced. August/Main HQ accepted A/B remainder remains unknown, not zero; Gabu Health Mafia and Mugen/Sye Plutonian exact receipts remain blocked.
+- MAIN report: [2026-12-27-0835PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0835PST-AUGUST-MAIN-HQ.md).
