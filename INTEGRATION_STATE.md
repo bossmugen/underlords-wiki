@@ -15995,3 +15995,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation also reviewed the Club-Only 2021–2026 checkpoint, the Photo Submissions exhausted checkpoint, and all intake paths changed at Birthdays/PR/VC known last_seen SHA `e626131d172a6beaa297e68416403ae56abd20d8`. NIGHTLIFE scheduler self-correction remains delegated to that separate owner; no WIKI change.
 - Current-main reader build/deployment: not verified. Restoration PR #18 remains draft/open per this ledger; PR-head build success is not production deployment.
 - MAIN run report: [2026-12-26-2025PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-2025PST-BACKROOM.md).
+
+
+## Shared UL integration review — 2026-12-26 21:31 PST
+
+- MAIN full census: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); all 30 exact tips refreshed and matched tracked `last_seen_sha`; 0 new, 0 advanced, 0 missing. Census persisted on MAIN in `archive-intake/INTEGRATOR_BRANCH_STATE.json`.
+- Assigned BACKROOM: checkpoint-first review of current miner handoffs and inventory. Pass12 Ren/Anthos and Pass61 Panda/Eos/Candy text are already represented; no duplicate WIKI prose. BACKROOM remains null-baseline incomplete (396 commits, 292 intake paths); no consumed SHA advance.
+- Anti-starvation: Daycare checkpoint/findings/site-candidates reviewed partially; quarry exhausted at its 2026-09-22 boundary. Gilli older-account identity resolved; probable paid voice-effect Petty Crimes candidate remains delegated to Daycare owner. No cross-owner publication or cursor advance.
+- Current WIKI main has 112 files and zero `src/` reader files. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open; PR-head build `51683553958` is successful but not current-main production verification. No WIKI reader edit/build/deploy claimed.
+- MAIN report: [2026-12-26-2131PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-2131PST-BACKROOM.md).
+- No accepted candidate was newly published in this pass; source/media, missing raw ZIP, withheld-room, and incomplete-baseline blockers remain explicit. Publication debt is not closed.
