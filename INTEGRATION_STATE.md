@@ -16005,3 +16005,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Current WIKI main has 112 files and zero `src/` reader files. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open; PR-head build `51683553958` is successful but not current-main production verification. No WIKI reader edit/build/deploy claimed.
 - MAIN report: [2026-12-26-2131PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-26-2131PST-BACKROOM.md).
 - No accepted candidate was newly published in this pass; source/media, missing raw ZIP, withheld-room, and incomplete-baseline blockers remain explicit. Publication debt is not closed.
+
+
+## Shared UL integration review — 2026-12-26 22:32 PST
+
+- Full MAIN branch census refreshed via GitHub REST: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); both pages exhausted, exact current tips read for all 30, no new/missing refs. Census and exact `last_seen_sha` values persisted on MAIN master.
+- Assigned BACKROOM checkpoint-first Pass61 review: Panda/Eos WALTZ receipt 864701966230880266 and Candy Lobby→WINTER receipts 834467359061311498, 834467816999616563, 834467865012076604, 919512145027301406 are already present in MAIN canonical person pages. Pass60 Ephxs/Reiinnaa/BobaReii also already have dedicated MAIN person pages; their three images remain uninspected. No duplicate text or visual claims.
+- BACKROOM remains null-baseline/unconsumed: 396 commits / 292 intake paths not fully reviewed. Exact media, Pass36 visual, unavailable raw `6 war room.zip`, and Officers Only Pass53/55/56 holds remain. Accepted A/B remainder unknown/not certified zero; do not advance consumed SHA.
+- Anti-starvation: Club-Only 2021–2026 checkpoint rechecked at consumed HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. Club-Only 2020 remains at consumed HEAD with item-level/pinned-artifact and missing split-disk dependencies.
+- Current WIKI `main` head `e735dd6ce4cac2d2550cce9bac6c400fe05206f4`; 112 tree entries and zero `src/` reader files. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open. No current-main reader edit, build, or production deployment claimed.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. No consumed SHA advanced. This run records a no-publication decision because all checked text-safe assigned candidates are already represented; remaining candidates require inaccessible/uninspected media, unavailable raw source bytes, or restricted Officers Only material.
+- Run report: `INTEGRATION_RUNS/2026-12-26-2232PST-BACKROOM.md`.
