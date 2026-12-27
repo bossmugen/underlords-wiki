@@ -16037,3 +16037,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Branch-name census returned 30 matching refs (26 slash-style, 4 hyphen-style), all already tracked. The connector response did not expose exact branch-tip SHAs; no last_seen_sha values were guessed or changed. No consumed SHA advanced.
 - MAIN run report: [2026-12-27-0031PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0031PST-BACKROOM.md).
 - Publication debt remains open; no new reader-safe text item was identified in this slice.
+
+
+## Shared UL integration review — 2026-12-27 01:25 PST
+
+- MAIN full branch census refreshed from both GitHub REST branch pages: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); exact current tips read for all 30, 0 new/advanced/missing; census persisted on MAIN.
+- Assigned BACKROOM Pass61 checkpoint-first review: Panda/Eos WALTZ and Candy Lobby→WINTER text are already present in MAIN person pages; no duplicate WIKI prose. BACKROOM remains null-baseline incomplete; no consumed SHA advanced.
+- Anti-starvation: Daycare checkpoint and final 2026-09-22 handoff re-read; quarry remains exhausted at current accessible boundary. No cursor movement.
+- Current WIKI main still has no reader `src/` tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft with 1,056 files / 112,332 additions. PR-head build `51683553958` passed, but current-main build/deployment is not verified. Full canon/privacy review is required before merge.
+- No reader paths changed on either surface; no build/deployment claimed. Publication debt remains open; remaining BACKROOM candidate count is not certified zero.
+- MAIN report: `INTEGRATION_RUNS/2026-12-27-0125PST-BACKROOM.md`.
