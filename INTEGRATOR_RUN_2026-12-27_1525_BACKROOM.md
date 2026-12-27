@@ -20,3 +20,11 @@
 The Club-Only 2021–2026 SC-001 Fish Revolution was examined only as an anti-starvation item and remains with its separate publication owner. A temporary MAIN event entry was reverted immediately to preserve that boundary; revert commit `507d1781d154ccd073ecc0069ce4f2950c1326cd` restores the previous MAIN event-data blob. It is not counted as published/integrated by this run. No WIKI reader edit or MAIN-to-WIKI mirrored prose was made.
 
 BACKROOM root candidate reconciliation found the text-safe root candidates already represented in MAIN; UL REJECT SCRIPT remains blocked on the unavailable full document. Pass61 Panda/Eos and Candy remain already represented. No safe unrepresented BACKROOM text candidate was found in this slice. The WIKI reader restoration dependency remains unchanged.
+
+
+## Revert verification status at report close
+
+- MAIN `master` currently has no Fish Revolution event entry; revert commit `507d1781d154ccd073ecc0069ce4f2950c1326cd` restores the prior event-data blob.
+- Exact-master workflow `52188214983` / job `161381517965` was still in its verify/build/deploy/live-marker step at report close. Rollback deployment is not yet claimed complete.
+- The temporary content commit's earlier successful workflow is audit history only; it is not a retained publication.
+- No WIKI reader edit/build/deployment is claimed.
