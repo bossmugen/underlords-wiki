@@ -16106,3 +16106,10 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN Noether biography voice/duplication repair commit `19a60109bb8f69ea50af7eb22fa3b76a06c5c006` passed exact-master production workflow `52132017871`, job `161200871987`. The `Verify, build, deploy, and confirm live commit` step succeeded; exact live marker matched the reader commit.
 - The MAIN report was updated with the completed result. Current MAIN metadata-only descendants do not change public reader content.
 - WIKI remains unchanged: current `main` still has no `src/` reader tree or current-main build workflow. PR #18 remains open/draft; its PR-head build is not production verification.
+
+
+### Run11 secondary 2020 recovery — 2026-12-27
+
+- MAIN now has a reader edit for the previously missing Club-Only 2020 Mugen/Rorschach candidate. Source: `archive-intake/clubonly-2020-rules-tumbleweed-mafia-2023-20260819-1845/site-candidates.md#Priority A — Mugen person page / Rorschach archive`; receipts `756073112973344768`, `756074037821702205`, `756074528517652571`, `756074546968133672`, `761208920084840469`, `765231208669118545`, `765334462065803264`, `765336014243627019`. MAIN path `src/content/people/mugen.md`, commit `f2a1b337ca480c28dcbca1b39705e2fb81f3a9bd`; workflow `52132864026` is pending.
+- The Club-Only 2020 branch remains at its existing consumed SHA; no cursor advance. Nine of ten cumulative candidate categories remain to reconcile; Feli↔Mugs pinned-artifact evidence and split archive volumes .z02–.z07 remain blocked.
+- WIKI current `main` still has no `src/` reader tree; no WIKI reader edit/build/deployment is claimed.
