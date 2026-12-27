@@ -1,0 +1,9 @@
+# WIKI integration run — 2026-12-27 09:33 PST — AUGUST REUNION + MAIN HQ
+
+- Compared August Reunion + Main HQ accepted candidates against the current MAIN owners. Momo Anansa/Fire Legacy, Snow pokeofficer/meme taste, Ren RAJA POLICE, Noether return/Hami dialect, Rummy BLING/stink-off, Yelik progression, and Mugen Plutonian references are already integrated on MAIN. No identical prose copied to WIKI.
+- Main HQ remaining holds: Gabu Health Mafia exact IDs/full speaker chain; Mugen/Sye Plutonian exact receipt; Yelik person-specific Sniper receipt; uninspected media. August aggregate count discrepancy remains 25/27 vs 26/27. Accepted A/B remainder remains unknown, not zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint/findings/site-candidates/rabbit-holes/receipt-index re-read at consumed HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. Daycare checkpoint-first partial review resolved Gilli's older account ID and surfaced a probable paid voice-effect tinkering Petty Crimes candidate; publication belongs to the separate Daycare owner. Daycare null-baseline reconciliation remains incomplete.
+- WIKI current main before this note: 72c20b25cebbb9cf6c8429eaf22e29594d77919b. No reader source tree or src/data/dossier-snapshots/ren.md exists on current main. Restoration PR #18 remains open/draft; PR-head checks do not verify production main.
+- WIKI reader paths changed: none. No current-main build/deployment claimed.
+- MAIN reader paths changed: none. MAIN's latest reader commit remains f2a1b337ca480c28dcbca1b39705e2fb81f3a9bd, verified by production workflow 52132864026, job 161203574002.
+- No miner consumed SHA advanced. August/Main HQ are consumed through current HEAD; Club-Only 2021–2026 remains at existing consumed SHA; Daycare remains null pending full one-time baseline reconciliation.
