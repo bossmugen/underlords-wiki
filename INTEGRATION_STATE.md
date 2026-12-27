@@ -16219,3 +16219,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI `main` still lacks the reader `src/` tree and current-main build/deploy workflow. Restoration PR #18 remains open/draft; PR-head build is not current-main production verification. No WIKI reader paths, build, or deployment claimed.
 - BACKROOM remains open/overdue; null-baseline and media/source holds remain. No miner consumed SHA advanced.
 - MAIN run report: [2026-12-27-1226PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-1226PST-BACKROOM.md).
+
+
+## Shared integration review — 2026-12-27 14:30 PST — BACKROOM + BRANCH QUEUE
+
+- MAIN branch-name census exhausted: 30 miner refs (26 slash-style, 4 hyphen-style), no new names. Exact branch tips were not exposed by the branch-search connector; MAIN retained its last exact-tip snapshot at 13:36 PST and did not falsify `last_seen_sha` values.
+- BACKROOM root checkpoint/site-candidates and Pass61 checkpoint/findings/receipts/rabbit-holes/site-candidates were reviewed directly on `archive-miner/backroom-deals-2026-08-24`. Panda/Eos and Candy Pass61 items are already MAIN-owned; root Sewer Ten/Alabamour, Vokunteer, Phantom tutoring, Snow JAG, ShiyaX lobster and other settled candidates were already represented. No new A/B reader candidate identified and no duplicate WIKI prose added.
+- Anti-starvation Club-Only 2021–2026 checkpoint/site-candidates were re-read; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality.
+- MAIN's previously pending Kahoot/Ren code-fiasco voice repair at `src/content/records-events.json`, commit `08a459fcfa0d4d19bdaab9ca595f94b34ac4d345`, is now production-verified: workflow 52167001567, job 161312986326, success including the exact-live-commit step.
+- No WIKI reader path changed. Current `main` still lacks the reader `src/` tree / dossier runtime needed for structured Cast and Episode publication. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains the dependency; PR-head validation is not current-main production verification. No WIKI build or deployment is claimed.
+- No miner branch merged; no `last_consumed_sha` advanced. BACKROOM remains null-baseline/overdue and open; the 57/60 file-level disposition figure is not a candidate-completion count. Exact-media holds, unavailable raw `6 war room.zip`, and Officers Only Pass53/55/56 withholding remain. Accepted A/B remainder is unknown, not certified zero.
+- MAIN run report: [2026-12-27-1430PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-1430PST-BACKROOM.md).
