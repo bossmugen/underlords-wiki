@@ -15977,3 +15977,12 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Anti-starvation: Club-Only 2021–2026 checkpoint/site-candidates re-read; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. No raw archive re-mining or cursor advance.
 - WIKI current main has no `src/` reader tree; restoration PR #18 remains draft/open pending full canon/privacy review. No WIKI reader edit, build or production deployment.
 - No reader-facing paths changed and no build/deploy claimed on either surface. No miner consumed SHA advanced. Exact blockers and dispositions are in the linked MAIN run report.
+
+
+## Shared UL integration review — 2026-12-26 18:33 PST
+
+- Assigned BACKROOM Pass60/61 comparison is recorded in MAIN report `INTEGRATION_RUNS/2026-12-26-1833PST-BACKROOM.md`.
+- Panda/Eos WALTZ caption and Candy arrival-to-WINTER chronology are already integrated in MAIN person biographies; no duplicate WIKI copy added.
+- Three media-only Pass60 artifacts remain individually uninspected/source-blocked: Ephxs `879237597153619978`, Reiinnaa `887271925208973332`, BobaReii `895299124684021810`. War Room 2022–2023 raw ZIP remains unavailable.
+- Current WIKI main still lacks the reader `src/` tree; restoration PR #18 remains draft/open. No WIKI reader path, build, or production deployment claimed.
+- No miner consumed SHA advanced; BACKROOM null-baseline reconciliation remains incomplete. No reader-facing publication debt declared cleared.
