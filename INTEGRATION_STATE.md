@@ -16160,3 +16160,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN rechecked the August Reunion root checkpoint/site-candidates/Run28 candidate and Main HQ checkpoint plus 16 candidate headings. Sampled text-safe findings already have MAIN canonical owners; source-blocked items remain documented in the MAIN run report.
 - No WIKI reader paths changed. Current `main` still lacks the reader `src/` tree and a current-main build/deploy workflow. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open; PR-head validation is not current-main production verification.
 - No WIKI build or deployment is claimed. Structured Cast/Episode restoration remains dependent on review and merge of PR #18.
+
+
+## Shared integration review — 2026-12-27 11:27 PST — BACKROOM
+
+- MAIN branch-name census reconfirmed 30 miner refs (26 slash-style, 4 hyphen-style); no new names. This API response did not expose exact tip SHAs, so the exact `last_seen_sha` snapshot was not refreshed and no consumed cursor changed.
+- BACKROOM checkpoint-first Pass61 recheck: `archive-intake/chat-2026-08-24-backroom-batch-miner/checkpoint-pass-61.md`, `findings-pass-61.md`, and `site-candidates-pass-61.md`. Panda/Eos WALTZ receipt `864701966230880266` and Candy's self-ID/reassurance/WINTER submission are already represented in MAIN person-first pages; no duplicate MAIN copy was added.
+- MAIN reader paths changed: none. No new build/deploy claimed. Current MAIN HEAD before ledger write: `b17ae987830aa6370f6b631d175868b517f39f65`.
+- WIKI current `main` has no `src/data/character-biographies-panda.ts`, `src/data/dossier-snapshots/candy.md`, or `src/data/wiki.ts`; restoration PR #18 remains open/draft. No current-main reader build/deployment is claimed. Current WIKI HEAD before ledger write: `a33130adc31e49bf4b9c2ef5ec0c23a882cddf3f`.
+- BACKROOM remains open/overdue, `last_consumed_sha=null`; 57/60 file-level handoffs were previously dispositioned, not a candidate-completion count. Three exact-media holds, Pass36 media hold, unavailable raw `6 war room.zip`, Officers Only Pass53/55/56 withholding, and incomplete 396-commit / 292-intake-path baseline remain. Accepted A/B remainder is unknown, not certified zero.
+- No miner branch merged; no reader changes or consumed-SHA advances.
