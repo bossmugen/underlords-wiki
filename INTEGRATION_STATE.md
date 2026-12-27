@@ -16088,3 +16088,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Current WIKI `main` lacks the `src/` reader tree, Astro runtime/configuration, and Actions workflows. Restoration [PR #18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/unmerged. A PR-head build does not verify production `main`; no WIKI build or production deployment is claimed.
 - MAIN report: [2026-12-27-0636PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0636PST-AUGUST-MAIN-HQ.md). MAIN branch-state update commit: `f821b22bab488198727c4986b9291f4f39665999`.
 - No miner consumed SHA advanced; no miner branch merged. Publication family remains open, with no safe unrepresented text candidate in the reviewed subset.
+
+
+## Shared integration review — 2026-12-27 07:38 PST — AUGUST REUNION + MAIN HQ
+
+- MAIN branch census refreshed: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); all 30 exact tips refreshed, 0 new / 0 advanced / 0 missing. MAIN persisted the exact census and review notes.
+- Assigned August root checkpoint, Run28 overlay and site candidates were compared with MAIN person pages; all six root candidates and Momo's Run28 prehistory are already represented. Main HQ checkpoint/site candidates were compared with canonical pages; text-safe sampled beats are already represented or previously dispositioned. Gabu Health Mafia remains receipt-pending; Mugen/Sye Plutonian and Yelik Sniper rotation still need exact receipts. August handoff count conflict remains unresolved; accepted A/B remainder is not certified zero.
+- Anti-starvation: Club-Only 2021–2026 checkpoint/findings/site-candidates re-read at consumed HEAD; eleven locked A/B findings and RH-001–010 remain blocked by target-room JSON retrieval locality. Backroom Pass61 checkpoint/site-candidates re-read; Panda/Eos and Candy findings already have public owners. War Room 2022–2023 remains blocked because raw `6 war room.zip` bytes are expired/unavailable. Backroom null-baseline remains incomplete; no consumed SHA advanced.
+- MAIN made a reader-facing voice repair in `src/content/people/noether.md`: removed a duplicate hamcito passage, folded the cake callback into the Anayss relationship section, removed visible archive-process caveats, and normalized `Petty Crimes`. MAIN commit `19a60109bb8f69ea50af7eb22fa3b76a06c5c006`; production workflow `52132017871` was queued, not yet verified.
+- WIKI current `main` still has zero `src/` reader paths. Restoration PR #18 remains open/draft; PR-head build `51683553958` is not current-main validation/deployment. No WIKI reader path/build/deploy claimed.
+- No miner consumed SHA advanced. Publication debt remains open.
+- MAIN run report: [2026-12-27-0738PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-0738PST-AUGUST-MAIN-HQ.md).
