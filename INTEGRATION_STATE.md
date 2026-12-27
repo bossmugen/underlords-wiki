@@ -16153,3 +16153,10 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI reader paths changed: none. No current-main build or deployment claimed. The structured Ren dossier remains deferred until restoration is reviewed and merged.
 - MAIN's current production reader remains at f2a1b337ca480c28dcbca1b39705e2fb81f3a9bd; exact-master production workflow 52132864026, job 161203574002, succeeded including live-commit confirmation. No new MAIN reader commit occurred in this pass.
 - No miner consumed SHA advanced. August/Main HQ remain consumed through their current heads; Club-Only 2021–2026 remains at its existing consumed SHA; Daycare remains null pending full one-time baseline reconciliation. Publication family remains open.
+
+
+## Shared integration review — 2026-12-27 10:33 PST — AUGUST REUNION + MAIN HQ
+
+- MAIN rechecked the August Reunion root checkpoint/site-candidates/Run28 candidate and Main HQ checkpoint plus 16 candidate headings. Sampled text-safe findings already have MAIN canonical owners; source-blocked items remain documented in the MAIN run report.
+- No WIKI reader paths changed. Current `main` still lacks the reader `src/` tree and a current-main build/deploy workflow. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open; PR-head validation is not current-main production verification.
+- No WIKI build or deployment is claimed. Structured Cast/Episode restoration remains dependent on review and merge of PR #18.
