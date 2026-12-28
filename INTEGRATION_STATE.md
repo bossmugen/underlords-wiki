@@ -16269,3 +16269,17 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI reader paths changed: none. Current `main` still lacks the Cast/Episode `src/` reader tree, Astro runtime/configuration, and current-main build/deploy workflows. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft, updated 2026-12-24 23:07 UTC; PR-head validation is not production verification. No WIKI build/deployment claimed.
 - No miner branch merged; no consumed SHA advanced. MAIN-only reader ownership remains intentional until WIKI reader restoration is reviewed, merged, and verified.
 - MAIN run report: [2026-12-28-0631PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-28-0631PST-AUGUST-MAIN-HQ.md).
+
+
+---
+
+## Automation turn 11 — 2026-12-28 07:35 PST — August Reunion + Main HQ review
+
+- Full MAIN miner census: 140 repository branches; 30 miner branches (26 slash-style, 4 hyphen-style); all exact tips refreshed; no new, missing, or advanced miner branches. MAIN census state commit: `cc7ad13fba21ac1143105ff70366168a0f481a1b`.
+- Reviewed the August Reunion Run 28 / Run 13 handoffs and selected Main HQ dated candidate handoffs directly from their miner branches. Candidate-level checks found the sampled Rummy, Yumi, Aeshleen, Nhou, Illien, Moon, Gilli, Ansun, Snow, Oyasumi, Sye/History, Slide Into DMs, and Tumbleweed material already represented in MAIN's canonical owners. No duplicate prose or new reader edit.
+- Additional anti-starvation checkpoint review: Louvre/AI Art/Athenaeum/Other Games branch. Its checkpoint confirms access-boundary exhaustion and no reopen trigger. This is checkpoint-only; null `last_consumed_sha` remains unadvanced.
+- MAIN reader: no reader paths changed. Latest verified reader commit `faa710e545c564e0e95d483c6592ace19ec914a1`, production workflow `52296645053` succeeded; later master commits through census state are administrative reports/state only. Direct web access to the live Pages URL was unavailable, so no new independent live fingerprint is claimed.
+- WIKI reader: no reader paths changed. Current `main` still lacks the Cast/Episode reader source tree, Astro runtime/configuration, and current-main build/deploy workflows. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft, updated 2026-12-24 23:07 UTC. No WIKI build/deployment is claimed.
+- MAIN-only reader ownership remains intentional while WIKI reader restoration is unmerged and unverified. No WIKI reader prose was duplicated or added as unrendered dossier data.
+- No miner consumed SHA advanced. August/Main HQ publication debt remains open; the complete 27/47 dated handoff inventories and distinct accepted A/B remainder are not certified. Gabu Health Mafia exact message/speaker chain and the August 25/27 vs 26/27 discrepancy remain unresolved.
+- Louvre branch status is recorded as `review_overdue_source_blocked_checkpoint_only`; do not interpret this checkpoint review as a completed null-baseline consumption review.
