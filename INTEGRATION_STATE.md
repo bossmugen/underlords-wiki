@@ -16326,3 +16326,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 
 - MAIN Pass21 Candidate 4 text-only reader repair is now production-verified: commit `f5168531e0b6f17bece1f31f884c471880b63abd`, workflow `52408990338` / job `162116023417`, 315 pages, 133 public bios, 10,802 internal hrefs, exact live marker matched at https://597f75d0.underlords.pages.dev.
 - WIKI reader paths remain unchanged and parity is still pending restoration PR #18; current-main build/deployment is not claimed. The attachment IMG_2377.jpg remains uninspected.
+
+
+## Shared integration review — 2026-12-28 15:34 PST — August Reunion + Main HQ
+
+- MAIN branch-name census refreshed: 30 matching miner refs (26 slash-style, 4 hyphen-style), no new names. Exact tip snapshot remains 14:37 PST because the current branch-search connector did not return SHAs. No consumed SHA advanced.
+- MAIN canonical coverage rechecked: Momo Anansa/Fire Legacy, Snow pokeofficer / parent-Facebook meme taste, Mugen/Sye Plutonian wording, and Yelik Lobby-to-Sniper-pool narrative are already in their person-first MAIN owners. No duplicate WIKI text was added.
+- Gabu Health Mafia remains source-blocked pending exact message IDs/full speaker chain and accessible raw HQ transcript/ZIP. August 25/27 vs 26/27 remains unresolved.
+- MAIN Pass21 Zoshaa/Snow repair is production-verified: f5168531e0b6f17bece1f31f884c471880b63abd, workflow 52408990338/job 162116023417 success; 315 pages, 133 bios, 10,802 internal hrefs, exact Cloudflare live marker matched.
+- WIKI main still lacks the Cast/Episode reader source tree. Restoration branch repair/restore-wiki-reader-tree-2026-12-24 contains the Cast index, but PR #18 remains unmerged with zero reviews/threads in the connector response. No WIKI reader path, current-main build, or deployment is claimed. MAIN-only publication remains intentional pending WIKI restoration review.
+- No miner branch merged; no consumed SHA advanced. Five overdue branches remain BACKROOM, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum/Other Games, and Whiskey.
