@@ -16312,3 +16312,11 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open; its PR-head build `51683553958` is not validation of current production `main`.
 - BACKROOM Pass13–21 and Pass61 selected text-safe candidates have current MAIN owners; no duplicate WIKI prose was added to an absent reader runtime. MAIN-only reader ownership is intentional until PR #18 restores the reader tree and is reviewed, merged, and verified on current `main`.
 - No WIKI reader paths changed, no WIKI build/deployment ran, and no WIKI consumed SHA advanced.
+
+
+## Shared integration review — 2026-12-28 15:29 PST — BACKROOM Pass 21
+
+- MAIN published the text-safe Zoshaa/NintendoShitcube → Snow visual-prosecutor exchange in `src/content/people/snow.md` and `src/content/people/zoshaa.md` (receipts `953797557476294776`, `953797706525057074`). The `IMG_2377.jpg` attachment remains uninspected and is not described.
+- MAIN workflow `52408990338` was pending at the last lookup; no build/deploy/live success is claimed yet.
+- WIKI `main` head at review: `afbf8dd1c28a463a098d92715d7a3f68cb61952d`. Cast/Episode reader source remains absent; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) is still open. No WIKI reader files changed and no current-main build/deployment is claimed.
+- WIKI parity remains pending restoration; no duplicate unrendered prose added. No miner branch merged and no consumed SHA advanced.
