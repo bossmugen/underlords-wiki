@@ -16251,3 +16251,9 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - August remains 25/27 central vs 26/27 branch checkpoint; Main HQ remains 14/47 file handoffs and 14/16 named candidate families represented. Accepted A/B remainder is unknown/not certified/not zero. Gabu Health Mafia exact speaker/IDs, Mugen/Sye Plutonian exact carrier receipt, Yelik Sniper-specific raw receipt, and uninspected media remain held.
 - No WIKI reader paths changed. Current `main` still has no `src/` reader tree or current-main build/deploy workflow; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft. No WIKI build or deployment is claimed; structured Oyasumi counterpart remains pending restoration.
 - No miner branch was merged. MAIN-only publication is intentional because the WIKI reader application is absent from current `main`.
+
+
+### 2026-12-28 04:36 PST — verification follow-up
+
+- MAIN exact-master workflow `52296645053` / job `161733023126` succeeded on reader commit `faa710e545c564e0e95d483c6592ace19ec914a1`; 314 pages built, 133 public biographies verified, 10,800 internal links checked, archive-image and historical-reader-debt checks passed. Cloudflare live marker matched exact commit; deployment `https://f07e6fc2.underlords.pages.dev`. This includes the Snow duplicate removal (ancestor commit `3b35acfc1841a182179c71752bcbf15df3a97d81`) and Oyasumi Worldwalker welcome (receipt `1109752477378678894`).
+- WIKI remains unchanged on reader paths: current `main` lacks the reader `src/` tree; PR #18 remains open/draft. No WIKI build or deployment is claimed.
