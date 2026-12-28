@@ -9,3 +9,6 @@
 - MAIN reader paths changed: none. WIKI reader paths changed: none. No reader build/deploy claimed.
 - Consumed SHA updates: none.
 - This addendum is an integration-state record only; it does not certify BACKROOM exhaustion or publication completion.
+
+
+- Follow-up reconciliation: root BACKROOM `checkpoint.md` remains stale at Pass12, while `checkpoint-pass-61.md` and `manifest.md` say ACTIVE / NOT SATURATED. Current MAIN Panda and Candy biography bodies visibly contain the Pass61 WALTZ and Lobby→WINTER material. No WIKI duplicate was added; do not close the family.
