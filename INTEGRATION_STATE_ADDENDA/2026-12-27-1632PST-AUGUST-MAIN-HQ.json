@@ -1,0 +1,29 @@
+{
+  "run": "automation_turn11_2026-12-27T1632PST_AUGUST_MAIN_HQ",
+  "at": "2026-12-27T16:32:01-08:00",
+  "surface": "WIKI",
+  "base_branch": "main",
+  "base_head": "c2fd72dd3db726fba7229129fffb4bc2a1072de8",
+  "finding": "Cross-surface August Reunion/Main HQ and BACKROOM Pass17–29 review; no duplicate WIKI reader prose added.",
+  "status": "blocked_current_main_reader_tree_absent",
+  "source_branches": {
+    "archive-miner/aug-2026-living-ensemble-hourly": "fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b",
+    "archive-miner/main-hq-hourly": "e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c",
+    "archive-miner/backroom-deals-2026-08-24": "9c143a7c146af4fc90de4b258bee1c848a2818a0"
+  },
+  "reader_paths_changed": [],
+  "main_reader_change": "none; existing MAIN person/event owners already cover text-safe candidates sampled this run",
+  "wiki_reader_change": "none",
+  "wiki_src_tree": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+  "restoration_pr": {
+    "number": 18,
+    "url": "https://github.com/bossmugen/underlords-wiki/pull/18",
+    "state": "open",
+    "draft": true,
+    "head_sha": "ae2327788dd3e27e62b37a1e79344826efd18a1d",
+    "build_run": 51683553958,
+    "build_result": "success on PR head only"
+  },
+  "deployment": "not run; current-main reader tree absent",
+  "notes": "Structured Cast/Relationships/Episodes remain pending until the reader restoration is reviewed and merged. No miner branch merged."
+}
