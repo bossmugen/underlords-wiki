@@ -16304,3 +16304,11 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft, unmerged. Its PR-head build run `51683553958` completed successfully; this validates the PR head only, not production `main`.
 - BACKROOM Pass 61 Panda/Eos WALTZ and Candy WINTER material is already represented in the MAIN reader. WIKI structured counterpart remains deferred until PR #18 is reviewed, merged, and current-main build/deployment is available. No duplicate prose was added to an absent reader tree.
 - No miner branch was merged and no WIKI consumed SHA advanced.
+
+
+## Shared integration review — 2026-12-28 12:28 PST — BACKROOM + anti-starvation
+
+- WIKI current `main` reader source remains absent: `src/data/wiki.ts` returned 404. No Cast/Episode reader paths were edited and no current-main build/deployment is claimed.
+- Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open; its PR-head build `51683553958` is not validation of current production `main`.
+- BACKROOM Pass13–21 and Pass61 selected text-safe candidates have current MAIN owners; no duplicate WIKI prose was added to an absent reader runtime. MAIN-only reader ownership is intentional until PR #18 restores the reader tree and is reviewed, merged, and verified on current `main`.
+- No WIKI reader paths changed, no WIKI build/deployment ran, and no WIKI consumed SHA advanced.
