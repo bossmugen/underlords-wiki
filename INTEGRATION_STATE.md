@@ -16320,3 +16320,9 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN workflow `52408990338` was pending at the last lookup; no build/deploy/live success is claimed yet.
 - WIKI `main` head at review: `afbf8dd1c28a463a098d92715d7a3f68cb61952d`. Cast/Episode reader source remains absent; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) is still open. No WIKI reader files changed and no current-main build/deployment is claimed.
 - WIKI parity remains pending restoration; no duplicate unrendered prose added. No miner branch merged and no consumed SHA advanced.
+
+
+## Verification follow-up — 2026-12-28 15:33 PST
+
+- MAIN Pass21 Candidate 4 text-only reader repair is now production-verified: commit `f5168531e0b6f17bece1f31f884c471880b63abd`, workflow `52408990338` / job `162116023417`, 315 pages, 133 public bios, 10,802 internal hrefs, exact live marker matched at https://597f75d0.underlords.pages.dev.
+- WIKI reader paths remain unchanged and parity is still pending restoration PR #18; current-main build/deployment is not claimed. The attachment IMG_2377.jpg remains uninspected.
