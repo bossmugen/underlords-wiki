@@ -7,3 +7,9 @@
 - Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open. The prior PR-head build is not a current-main production build/deployment. WIKI parity remains waiting on PR review/merge and current-main verification.
 - No WIKI build/deployment claimed. No miner branch merged and no consumed SHA advanced.
 - MAIN-only publication is intentional while the WIKI reader runtime is absent; WIKI Cast/Episode parity remains pending, not discarded.
+
+
+## MAIN verification follow-up — 2026-12-28 15:33 PST
+
+- MAIN reader commit `f5168531e0b6f17bece1f31f884c471880b63abd` passed exact-master workflow `52408990338` / job `162116023417`: 315 generated pages, 133 public biographies, 10,802 internal hrefs, Cloudflare production deployment complete, and exact live-commit marker matched. Deployment: https://597f75d0.underlords.pages.dev.
+- WIKI remains unchanged on reader paths. Current-main Cast/Episode parity is still waiting on PR #18 restoration and current-main verification; no WIKI build/deploy is claimed.
