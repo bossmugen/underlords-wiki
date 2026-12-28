@@ -1,0 +1,10 @@
+# Integration state addendum — 2026-12-27 19:37 PST — August Reunion + Main HQ
+
+- Full MAIN census: 140 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style). Exact HEAD SHA refreshed for all 30. No new, missing, stale, or advanced refs.
+- Assigned branches inspected directly: archive-miner/aug-2026-living-ensemble-hourly at fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b; archive-miner/main-hq-hourly at e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c; anti-starvation archive-miner/club-only-2021-2026-hourly at e45fb11c9239e236231bb65645dfd0285bc0078b.
+- August checkpoint + Run28 overlay/site-candidates: Momo Anansa / Fire Legacy prehistory is already folded into MAIN src/content/people/momo.md. No duplicate WIKI prose.
+- Main HQ base candidate headings: all 16 compared; 15 represented or otherwise accounted for. Gabu Health Mafia exact IDs/full speaker chain and raw HQ transcript unavailable; Mugen/Sye Plutonian exact receipt missing; Yelik Sniper person-specific raw receipt missing; media binaries uninspected. August 25/27 vs 26/27 discrepancy remains unresolved.
+- Club-Only 2021–2026 eleven locked A/B findings and RH-001–010 remain with the separate Club-Only publication owner; target-room JSON retrieval locality remains the blocker. No cross-owner publication.
+- WIKI current main has zero src/ paths. Restoration PR #18 is open/draft (1,056 files, 112,332 additions); no current-main reader build or production deployment is claimed. Last observed build success: 51343839945 on 2026-12-23.
+- Reader paths changed: none. New findings published: none. Consumed SHA updates: none. Candidate remainder unknown / not certified / not zero. Family remains open.
+- MAIN state and report: archive-intake/INTEGRATOR_BRANCH_STATE.json; INTEGRATION_RUNS/2026-12-27-1937PST-AUGUST-MAIN-HQ.md.
