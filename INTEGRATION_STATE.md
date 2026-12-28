@@ -16294,3 +16294,13 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - Backroom remains null-baseline incomplete (396 commits / 292 intake paths); Officers-only Passes 53/55/56 remain withheld and War Room 2022–2023 source access remains blocked. No consumed SHA advanced.
 - WIKI main still lacks the reader tree/runtime/workflows; restoration PR #18 remains open/unmerged. No WIKI reader edit or deployment claimed.
 - No miner branch merged; no consumed SHA advanced. No duplicate public prose was added.
+
+
+---
+
+## Shared integration review — 2026-12-28 11:34 PST — BACKROOM
+
+- WIKI main current HEAD: `5a1e9c396e9424d52d9d8c5f374e9409426e01b3`. Reader source tree/runtime remains absent from current `main`; no WIKI reader paths changed and no current-main build/deployment is claimed.
+- Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft, unmerged. Its PR-head build run `51683553958` completed successfully; this validates the PR head only, not production `main`.
+- BACKROOM Pass 61 Panda/Eos WALTZ and Candy WINTER material is already represented in the MAIN reader. WIKI structured counterpart remains deferred until PR #18 is reviewed, merged, and current-main build/deployment is available. No duplicate prose was added to an absent reader tree.
+- No miner branch was merged and no WIKI consumed SHA advanced.
