@@ -16283,3 +16283,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN-only reader ownership remains intentional while WIKI reader restoration is unmerged and unverified. No WIKI reader prose was duplicated or added as unrendered dossier data.
 - No miner consumed SHA advanced. August/Main HQ publication debt remains open; the complete 27/47 dated handoff inventories and distinct accepted A/B remainder are not certified. Gabu Health Mafia exact message/speaker chain and the August 25/27 vs 26/27 discrepancy remain unresolved.
 - Louvre branch status is recorded as `review_overdue_source_blocked_checkpoint_only`; do not interpret this checkpoint review as a completed null-baseline consumption review.
+
+
+---
+
+## Automation turn 11 — 2026-12-28 08:31 PST — August Reunion + Main HQ
+- MAIN census refreshed: 140 repository refs, 30 miner branches (26 slash-style, 4 hyphen-style); all 30 exact tips match persisted `last_seen_sha`. No new/advanced/missing miner refs.
+- Re-read August and Main HQ checkpoints plus cumulative site-candidate handoffs directly from their miner branches. The inspected text-safe candidates were already represented in MAIN person-first owners, including Noether's Lobby return recognition and Daya's caricature of Mugen's outburst/nap rhythm.
+- No MAIN reader path changed and no new reader build ran. Main HQ remains 14/47 handoff files outstanding; August's 25/27 vs 26/27 count discrepancy remains unresolved. Accepted A/B remainder is not certified or zero.
+- Backroom remains null-baseline incomplete (396 commits / 292 intake paths); Officers-only Passes 53/55/56 remain withheld and War Room 2022–2023 source access remains blocked. No consumed SHA advanced.
+- WIKI main still lacks the reader tree/runtime/workflows; restoration PR #18 remains open/unmerged. No WIKI reader edit or deployment claimed.
+- No miner branch merged; no consumed SHA advanced. No duplicate public prose was added.
