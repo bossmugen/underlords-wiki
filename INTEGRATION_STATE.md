@@ -16242,3 +16242,12 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - WIKI current `main` still has no `src/` reader tree; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft. No WIKI reader build/deployment claimed; structured Cast/Episode work waits for restoration.
 - No miner branch merged. MAIN-only Snow biography publication is intentional; WIKI's structured counterpart is blocked by missing reader tree.
 - MAIN run report: [2026-12-27-1625PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-27-1625PST-BACKROOM.md).
+
+
+## Shared integration review — 2026-12-28 04:36 PST — AUGUST REUNION + MAIN HQ
+
+- MAIN completed the branch-name census: 30 miner refs (26 slash-style, 4 hyphen-style); pagination exhausted with no additional names. Exact branch tips were not exposed by the branch-search action; the persisted exact-tip snapshot remains 03:38 PST. No miner consumed SHA advanced.
+- MAIN repaired two reader issues: removed a duplicate Snow bushes paragraph while retaining the fuller version in Petty Crimes; folded Oyasumi's May 21, 2023 Lobby welcome of Shinigami as a `Worldwalker` into the existing biography (receipt `1109752477378678894`). MAIN commits `3b35acfc1841a182179c71752bcbf15df3a97d81` and `faa710e545c564e0e95d483c6592ace19ec914a1`; exact-master build/deploy/live verification is pending for the latter commit (the former run was cancelled by the subsequent push).
+- August remains 25/27 central vs 26/27 branch checkpoint; Main HQ remains 14/47 file handoffs and 14/16 named candidate families represented. Accepted A/B remainder is unknown/not certified/not zero. Gabu Health Mafia exact speaker/IDs, Mugen/Sye Plutonian exact carrier receipt, Yelik Sniper-specific raw receipt, and uninspected media remain held.
+- No WIKI reader paths changed. Current `main` still has no `src/` reader tree or current-main build/deploy workflow; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft. No WIKI build or deployment is claimed; structured Oyasumi counterpart remains pending restoration.
+- No miner branch was merged. MAIN-only publication is intentional because the WIKI reader application is absent from current `main`.
