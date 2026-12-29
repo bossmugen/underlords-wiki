@@ -16379,3 +16379,11 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md](./INTEGRATION
 - WIKI current `main` remains `7b9539732123c8c4513f5b865d5762b96d359759`; reader tree is still absent. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged with 1,056 changed files. No current-main WIKI build or deployment claimed; MAIN-only reader ownership remains intentional pending review/merge/verification of #18.
 - No WIKI reader paths changed; no WIKI build/deployment; no miner consumed SHA advanced. BACKROOM remains null-baseline incomplete. Raw War Room 2022–2023 ZIP bytes and uninspected Photoshoot attachments remain source holds.
 - MAIN run report: [2026-12-28-2231PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-28-2231PST-BACKROOM.md).
+
+
+## Shared integration review — 2026-12-29 06:31 PST — August Reunion + Main HQ
+
+- Cross-surface comparison completed against the current MAIN owners. The reviewed text-safe August/Main HQ candidate families already have MAIN person-first coverage; no new WIKI reader prose was added because current `main` still lacks `src/data/wiki.ts` / the Cast-Episode reader entrypoint (404).
+- Current WIKI `main` head at review: `6eede7abbd95ca47bb1fbbc22a9c85717528c1a4`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft at `ae2327788dd3e27e62b37a1e79344826efd18a1d`; PR-head workflow `51683553958` succeeded but is not current-main production verification.
+- No WIKI reader paths changed; no current-main build/deployment is claimed. MAIN-only publication remains intentional until PR #18 is reviewed, merged, and verified on current `main`.
+- MAIN run report: https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-29-0631PST-AUGUST-MAIN-HQ.md
