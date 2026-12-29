@@ -7,3 +7,10 @@
 - WIKI `main` still lacks `src/data/wiki.ts` and `src/data/character-bios.ts`; both exact current-main path reads return 404. PR #18 remains open and draft at `ae2327788dd3e27e62b37a1e79344826efd18a1d`, with zero submitted reviews. PR-head build `51683553958` succeeded on Dec. 24, but no current-main build or production deployment is claimed.
 - No WIKI reader paths changed; no WIKI build/deploy is claimed. This addendum records parity and blockers only.
 - No miner branch was merged. No consumed SHA advanced. Assigned August/Main HQ remains open and is not declared exhausted.
+
+
+## Anti-starvation continuation — BACKROOM Pass61
+- Continued `archive-miner/backroom-deals-2026-08-24` at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`: read root checkpoint, Pass61 checkpoint, findings, receipts, and site-candidates directly on the miner branch.
+- Current MAIN Panda and Candy biographies already fold the Panda/Eos WALTZ caption `with my only @Eos` and Candy's Lobby reassurance → WINTER participation into their person stories. No duplicate WIKI prose was added; WIKI current reader tree remains absent.
+- WALTZ image remains uninspected; POSTED BY Panda, creator/capturer/subjects unresolved. Candy's historical `— Luna` nickname remains an identity trap, not an alias chronology.
+- Raw `6 war room.zip` bytes remain unavailable. Null-baseline reconciliation (396 commits / 292 intake paths) remains incomplete; `last_consumed_sha` stays null and BACKROOM remains overdue.
