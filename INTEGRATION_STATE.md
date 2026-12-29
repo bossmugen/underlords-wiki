@@ -16358,3 +16358,8 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md](./INTEGRATION_STATE
 
 - MAIN's final exact reader commit `c49e98bc92f3423bc4bd86a4e9e774f432ff560d` passed workflow `52418569621` / run 4637, job `162148401548`: 314 pages built, 133 public biographies verified, 10,802 internal hrefs checked, Cloudflare live production marker matched exact commit. Deployment: https://9f71aff4.underlords.pages.dev. Both Rummy's stink-off escalation and Yelik's Lobby return-recognition enrichment are now production-verified.
 - The WIKI reader restoration PR #18 remains unreviewed/unmerged; current `main` still lacks `src/data/wiki.ts` / Cast-Episode reader entrypoint. No WIKI build or deployment is claimed.
+
+
+## 2026-12-28 17:25 PST — BACKROOM parity review
+
+See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1725_BACKROOM.md](./INTEGRATION_STATE_ADDENDUM_2026-12-28_1725_BACKROOM.md). Pass 61 Panda/Eos and Candy candidates already have MAIN person-first owners; no duplicate prose or WIKI reader edit was made. Current WIKI `main` still lacks its Cast/Episode reader tree; PR #18 remains open/draft and unreviewed. No consumed SHA advanced.
