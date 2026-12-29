@@ -16368,3 +16368,14 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1725_BACKROOM.md](./INTEGRATION_STATE
 ## 2026-12-28 17:35 PST — AUGUST REUNION + MAIN HQ
 
 See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md](./INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md). Exact 30-branch census refreshed on MAIN; current text-safe August/Main HQ candidates already have MAIN owners; no duplicate WIKI reader prose added. Main HQ remains 14/47 file handoffs with Gabu Health Mafia and Mugen/Sye Plutonian source-blocked. Five overdue branches and eleven publication-delegated branches remain open. PR #18 is still draft/unreviewed; its PR-head build passed but current WIKI main has no reader tree and no current-main build/deployment is claimed. No consumed SHA advanced.
+
+
+## Shared integration review — 2026-12-28 22:31 PST — BACKROOM
+
+- MAIN refreshed its full branch census: 140 repository branches, 30 miner refs (26 slash-style, 4 hyphen-style), all exact tips refreshed with no new/missing/advanced branches. No miner consumed SHA advanced.
+- BACKROOM checkpoint and Pass 57–61 handoffs were read directly from the miner branch. Text-safe candidates checked against MAIN (Corpse.Inc/Zoshaa, Rummy Photoshoot trail, Cen/Gabu onboarding, Yoza, Akariel, Kahoot/Nelphie, Ephxs/Reiinnaa/BobaReii, Panda/Eos, Candy) already have canonical reader owners; no duplicate WIKI prose was added.
+- Club-Only 2021–2026 checkpoint/site-candidate inventory was re-read directly for anti-starvation. Eleven locked A/B findings and RH-001–010 remain delegated to the separate owner; later-year target-file retrieval locality blocks receipt-level review. No consumption cursor advanced.
+- MAIN's prior Hishiro duplicate-paragraph cleanup is now verified at exact commit `f1fe5b2da77729533b657b4d5533063a608bb64c`, workflow `52457142233` / job `162276987830`: 314 pages built, 133 public biographies verified, 10,802 internal hrefs checked, Cloudflare live marker matched exact commit.
+- WIKI current `main` remains `7b9539732123c8c4513f5b865d5762b96d359759`; reader tree is still absent. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged with 1,056 changed files. No current-main WIKI build or deployment claimed; MAIN-only reader ownership remains intentional pending review/merge/verification of #18.
+- No WIKI reader paths changed; no WIKI build/deployment; no miner consumed SHA advanced. BACKROOM remains null-baseline incomplete. Raw War Room 2022–2023 ZIP bytes and uninspected Photoshoot attachments remain source holds.
+- MAIN run report: [2026-12-28-2231PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-28-2231PST-BACKROOM.md).
