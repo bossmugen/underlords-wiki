@@ -16336,3 +16336,8 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 - MAIN Pass21 Zoshaa/Snow repair is production-verified: f5168531e0b6f17bece1f31f884c471880b63abd, workflow 52408990338/job 162116023417 success; 315 pages, 133 bios, 10,802 internal hrefs, exact Cloudflare live marker matched.
 - WIKI main still lacks the Cast/Episode reader source tree. Restoration branch repair/restore-wiki-reader-tree-2026-12-24 contains the Cast index, but PR #18 remains unmerged with zero reviews/threads in the connector response. No WIKI reader path, current-main build, or deployment is claimed. MAIN-only publication remains intentional pending WIKI restoration review.
 - No miner branch merged; no consumed SHA advanced. Five overdue branches remain BACKROOM, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum/Other Games, and Whiskey.
+
+
+## 2026-12-28 16:29 PST — BACKROOM cross-surface review
+
+See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md](./INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md) for the full branch census, MAIN publication and exact build/live verification, WIKI reader-tree blocker, PR #18 status, held items, and unchanged consumption cursors. No WIKI reader paths changed; current main still has no src/data/wiki.ts entrypoint.
