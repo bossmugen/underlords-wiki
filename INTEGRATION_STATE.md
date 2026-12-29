@@ -16341,3 +16341,14 @@ The immediately preceding MAIN publication used `archive-intake/main-hq-2022-202
 ## 2026-12-28 16:29 PST — BACKROOM cross-surface review
 
 See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md](./INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md) for the full branch census, MAIN publication and exact build/live verification, WIKI reader-tree blocker, PR #18 status, held items, and unchanged consumption cursors. No WIKI reader paths changed; current main still has no src/data/wiki.ts entrypoint.
+
+
+## Shared integration review — 2026-12-28 16:36 PST — August Reunion + Main HQ
+
+- MAIN full miner branch-name census: 140 repository branches / 30 miner refs (26 slash-style, 4 hyphen-style); both search cursors exhausted, no new or missing names. This run's branch-search connector returned names only; exact-tip snapshot remains 16:30 PST. No SHA fields guessed or overwritten.
+- MAIN reviewed August Run 28 and Main HQ checkpoint/site-candidates directly from their miner branches. Main HQ's 16 candidate headings reconcile to 14 represented/integrated and two source-blocked: Gabu Health Mafia exact speaker/IDs/raw HQ source; Mugen+Sye peer-carried Plutonian exact message ID. August 25/27 vs 26/27 discrepancy remains unresolved.
+- MAIN reader edits: `src/content/people/rummy.md` folds the Rummy/Cookie/Tofu “stink off” escalation (receipts 1273451792826372187, 1273452793931370547, 1273452859115180113, 1283840497617735792; attachment 1283840497562947604 uninspected); `src/content/people/yelik.md` enriches the existing May 18 2022 Lobby return with Ansun's welcome/refresher (976668171761229914, 976669853903626240, 976670030777426020). Reader commits: d84e41ea0401141d581d36439b7cc3808a6d2481 and c49e98bc92f3423bc4bd86a4e9e774f432ff560d. Keep both pending publication until final exact-master build/deploy/live marker succeeds; first workflow was cancelled by subsequent push.
+- Anti-starvation Club-Only 2021–2026 checkpoint/site-candidates re-read directly; eleven locked A/B findings and RH-001–010 remain with the separate owner and target-room retrieval locality blocks later raw receipt review. This was not a full null-baseline consumption review.
+- WIKI main remains without `src/data/wiki.ts` / Cast-Episode reader entrypoint. Restoration PR #18 has a broad reader-tree diff, but review connector returned zero reviews and zero threads; no merge or current-main build/deployment claimed. MAIN-only reader publication remains intentional until WIKI restoration is reviewed and verified.
+- Five overdue recovery branches remain BACKROOM, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum/Other Games, and Whiskey. No miner branch merged; no consumed SHA advanced.
+- MAIN run report: https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-28-1636PST-AUGUST-MAIN-HQ.md
