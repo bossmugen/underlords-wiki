@@ -16352,3 +16352,9 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md](./INTEGRATION_STATE
 - WIKI main remains without `src/data/wiki.ts` / Cast-Episode reader entrypoint. Restoration PR #18 has a broad reader-tree diff, but review connector returned zero reviews and zero threads; no merge or current-main build/deployment claimed. MAIN-only reader publication remains intentional until WIKI restoration is reviewed and verified.
 - Five overdue recovery branches remain BACKROOM, Club-Only 2021–2026, Daycare, Louvre/AI Art/Athenaeum/Other Games, and Whiskey. No miner branch merged; no consumed SHA advanced.
 - MAIN run report: https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-28-1636PST-AUGUST-MAIN-HQ.md
+
+
+## Verification follow-up — 2026-12-28 16:38 PST
+
+- MAIN's final exact reader commit `c49e98bc92f3423bc4bd86a4e9e774f432ff560d` passed workflow `52418569621` / run 4637, job `162148401548`: 314 pages built, 133 public biographies verified, 10,802 internal hrefs checked, Cloudflare live production marker matched exact commit. Deployment: https://9f71aff4.underlords.pages.dev. Both Rummy's stink-off escalation and Yelik's Lobby return-recognition enrichment are now production-verified.
+- The WIKI reader restoration PR #18 remains unreviewed/unmerged; current `main` still lacks `src/data/wiki.ts` / Cast-Episode reader entrypoint. No WIKI build or deployment is claimed.
