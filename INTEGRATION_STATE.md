@@ -16387,3 +16387,10 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md](./INTEGRATION
 - Current WIKI `main` head at review: `6eede7abbd95ca47bb1fbbc22a9c85717528c1a4`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft at `ae2327788dd3e27e62b37a1e79344826efd18a1d`; PR-head workflow `51683553958` succeeded but is not current-main production verification.
 - No WIKI reader paths changed; no current-main build/deployment is claimed. MAIN-only publication remains intentional until PR #18 is reviewed, merged, and verified on current `main`.
 - MAIN run report: https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-29-0631PST-AUGUST-MAIN-HQ.md
+
+
+## Shared integration review — 2026-12-29 07:33 PST — BACKROOM Kahoot
+
+- MAIN published the missing 2021 UL Kahoot program as `/lore/ul-kahoot` and linked the separate spelling-Kahoot incident from `/lore/spelling-crimes`. Source candidates: `site-candidates-pass-59.md`, `receipts-pass-59.md`; receipts `850534904475418655`, `851168710680379422`, `864921845160214528`, `865313236172537866`, `873628678809088010`, `873686056938123284`, `874033999436189746`. MAIN commits: `a6bbf49ee777b3416dcc4802bdec3096f6c00057` and `cb53bcbb77fc1e2e79d907fe1ff02161c1655369`. Exact-master workflow `52553851969` / job `162602949834` was still in progress at report time; no MAIN build/deployment/live success is claimed.
+- WIKI reader paths were intentionally unchanged. Current `main` still lacks the Cast/Episode reader source tree and `src/data/wiki.ts`; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged. No current-main WIKI build/deployment is claimed. The existing WIKI Kahoot episode is a structured counterpart; MAIN uses its own narrative page.
+- BACKROOM remains null-baseline incomplete; no miner consumed SHA advanced. Remaining accepted A/B candidate count is unknown until full intake reconciliation. Uninspected Pass 61 media remains source-held.
