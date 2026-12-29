@@ -16363,3 +16363,8 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1629_BACKROOM.md](./INTEGRATION_STATE
 ## 2026-12-28 17:25 PST — BACKROOM parity review
 
 See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1725_BACKROOM.md](./INTEGRATION_STATE_ADDENDUM_2026-12-28_1725_BACKROOM.md). Pass 61 Panda/Eos and Candy candidates already have MAIN person-first owners; no duplicate prose or WIKI reader edit was made. Current WIKI `main` still lacks its Cast/Episode reader tree; PR #18 remains open/draft and unreviewed. No consumed SHA advanced.
+
+
+## 2026-12-28 17:35 PST — AUGUST REUNION + MAIN HQ
+
+See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md](./INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md). Exact 30-branch census refreshed on MAIN; current text-safe August/Main HQ candidates already have MAIN owners; no duplicate WIKI reader prose added. Main HQ remains 14/47 file handoffs with Gabu Health Mafia and Mugen/Sye Plutonian source-blocked. Five overdue branches and eleven publication-delegated branches remain open. PR #18 is still draft/unreviewed; its PR-head build passed but current WIKI main has no reader tree and no current-main build/deployment is claimed. No consumed SHA advanced.
