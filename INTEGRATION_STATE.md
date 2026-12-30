@@ -16421,3 +16421,13 @@ See [2026-12-29-1633PST-BACKROOM.md](./INTEGRATION_RUNS/2026-12-29-1633PST-BACKR
 - Anti-starvation Pass 61 BACKROOM checkpoint reviewed: Panda/Eos and Candy/WINTER already have MAIN owners; six War Room ZIP backing bytes remain unavailable. BACKROOM null-baseline review remains incomplete; no cursor advanced.
 - MAIN reader paths changed: none; no duplicate prose. WIKI reader paths changed: none. Current WIKI main has no src tree / src/data/wiki.ts. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged; its successful build was on PR head only, not current main.
 - No miner branches merged; no consumed SHA advanced. Exact blocked dependencies and branch census are recorded in MAIN report `INTEGRATION_FINAL_2026-12-29_2032_RUN12_AUGUST_MAIN_HQ.md`.
+
+
+## Shared integration review — 2026-12-29 21:31 PST — BACKROOM
+
+- MAIN performed a fresh full miner-branch census: 30/30 matching refs (26 slash-style, 4 hyphen-style); exact compare refresh found zero advanced, new, or missing branches.
+- BACKROOM Pass 11 handoffs were compared against current MAIN reader owners. Sye's “a hundred tries” → Example Photos progression is already in `src/content/people/sye.md`; Juicy/Gilli's automatic-crop exchange is already in `src/content/people/gilli.md`; ShiyaX's self-captioned Photoshoot entries are already in `src/content/people/shiyax.md`; Sewer Ten and the WINTER anniversary are already in `src/content/records-events.json`. No duplicate reader prose was added.
+- Anti-starvation checkpoint reviews were completed for Daycare and Club-Only. Their remaining candidates belong to their separate publication owners; no cross-family publication was made.
+- BACKROOM remains null-baseline incomplete at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; accepted A/B remainder remains unknown/not certified zero. Exact-media holds, unavailable War Room 2022–2023 ZIP bytes, and Officers Only material remain blocked/withheld. No consumed SHA advanced.
+- MAIN reader paths changed: none; no new build/deploy. WIKI reader paths changed: none; current `main` still lacks `src/data/wiki.ts` / Cast-Episode reader sources. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/unmerged; no current-main WIKI deployment is claimed.
+- Full run report: [2026-12-29-2131PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-29-2131PST-BACKROOM.md).
