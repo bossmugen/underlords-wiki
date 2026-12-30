@@ -16396,3 +16396,8 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md](./INTEGRATION
 - BACKROOM remains null-baseline incomplete; no miner consumed SHA advanced. Remaining accepted A/B candidate count is unknown until full intake reconciliation. Uninspected Pass 61 media remains source-held.
 
 - Verification follow-up: MAIN workflow `52553851969` / job `162602949834` succeeded on exact reader commit `cb53bcbb77fc1e2e79d907fe1ff02161c1655369`: 315 pages built, 133 public bios verified, 10,826 internal hrefs across 316 HTML pages, all build-output audits passed, and Cloudflare live production marker matched the exact commit. Deployment: https://0a46a82e.underlords.pages.dev. The Kahoot candidate is now integrated on MAIN. WIKI current-main reader restoration remains unmerged/unverified.
+
+
+## Shared integration review — 2026-12-29 16:33 PST — BACKROOM parity
+
+See [2026-12-29-1633PST-BACKROOM.md](./INTEGRATION_RUNS/2026-12-29-1633PST-BACKROOM.md). No WIKI reader files changed: current `main` still lacks `src/data/wiki.ts`/Cast-Episode entrypoint; PR #18 remains open/draft/unmerged with zero reviews returned. MAIN's privacy correction to Sye/Mugen public bios is production-verified on exact commit `6f06f5046994f35d915212d312ad8e8f22cabe8b` (run 52647470233/job 162924241618). No WIKI build/deployment or consumed-SHA advance is claimed.
