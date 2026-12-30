@@ -16431,3 +16431,8 @@ See [2026-12-29-1633PST-BACKROOM.md](./INTEGRATION_RUNS/2026-12-29-1633PST-BACKR
 - BACKROOM remains null-baseline incomplete at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`; accepted A/B remainder remains unknown/not certified zero. Exact-media holds, unavailable War Room 2022–2023 ZIP bytes, and Officers Only material remain blocked/withheld. No consumed SHA advanced.
 - MAIN reader paths changed: none; no new build/deploy. WIKI reader paths changed: none; current `main` still lacks `src/data/wiki.ts` / Cast-Episode reader sources. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/unmerged; no current-main WIKI deployment is claimed.
 - Full run report: [2026-12-29-2131PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-29-2131PST-BACKROOM.md).
+
+
+## Shared integration review — 2026-12-29 22:32 PST — August Reunion + Main HQ
+
+See [2026-12-29-2232PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-29-2232PST-AUGUST-MAIN-HQ.md). No WIKI reader path was changed because current `main` still lacks the Cast/Episode reader tree. PR #18 remains open/draft with zero reviews/threads; its PR-head build succeeded but is not current-main production verification. MAIN already integrates Sye's peer-carried Plutonian line; Gabu Health Mafia remains the only base Main HQ source hold. August count discrepancy and uninspected media remain. No consumed miner SHA advanced.
