@@ -16461,3 +16461,14 @@ See [2026-12-29-2232PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-29-2232
 ## Shared integration review — 2026-12-30 01:35 PST — August Reunion + Main HQ
 
 See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135PST-AUGUST-MAIN-HQ.md). MAIN refreshed all 30 miner tips; all matched last_seen_sha. August/Main HQ text-safe candidates were already represented on MAIN or remain source-blocked. Club-Only 2021–2026 checkpoint was reviewed for anti-starvation and remains with its separate publication owner. No reader paths changed. WIKI current main still lacks the Cast/Episode reader source tree; PR #18 remains unreviewed/unmerged (zero reviews, zero threads). No current-main WIKI build/deployment or consumed-SHA update is claimed.
+
+
+## Shared integration review — 2026-12-30 09:31 PST — BACKROOM
+
+- MAIN refreshed the full miner census: 140 repository refs / 30 miner refs (26 slash-style, 4 hyphen-style); both branch-list pages exhausted; 30/30 exact tips refreshed; no new, missing, or advanced refs.
+- BACKROOM `archive-miner/backroom-deals-2026-08-24` was reviewed directly at HEAD `9c143a7c146af4fc90de4b258bee1c848a2818a0`: root checkpoint, Pass61 checkpoint/findings/site-candidates/people/incident handoffs. Panda/Eos WALTZ and Candy Lobby→WINTER are already represented in MAIN; no duplicate copy or Episode added. The null-baseline review remains incomplete and `last_consumed_sha` stays null.
+- Anti-starvation: Club-Only 2021–2026 checkpoint re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; later-year target-room retrieval remains blocked and ownership remains delegated. Louvre/AI Art/Athenaeum checkpoint re-read at `4028088205d34ac1bfcc24e1c474e340fa5a5836`; exhausted access boundary, no reopen trigger.
+- No safe unrepresented reader text item was identified in the current Pass61 slice. Remaining BACKROOM debt: 57/60 file handoffs previously dispositioned (not a candidate count), three exact-media holds, separate Pass36 media hold, inaccessible raw War Room 2022–2023 ZIP backing, and withheld Officers Only Pass53/55/56. Accepted A/B remainder remains unknown/not certified/not zero.
+- MAIN reader paths changed: none; no new build/deploy. Latest previously verified content commit `50b4ef1406e88ca4dc09573612fb79e8cbbcf78e`, production workflow `52712229422` / job `163137064736` SUCCESS at 2026-12-30 08:31:37Z.
+- WIKI reader paths changed: none. Current `main` lacks Cast/Episode reader sources; PR #18 remains draft/unmerged. No current-main WIKI build/deployment claimed. No miner branch merged and no consumed SHA advanced.
+- Full run report: [2026-12-30-0931PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATOR_RUNS/2026-12-30-0931PST-BACKROOM.md).
