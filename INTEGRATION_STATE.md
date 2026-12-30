@@ -16412,3 +16412,12 @@ See [2026-12-29-1633PST-BACKROOM.md](./INTEGRATION_RUNS/2026-12-29-1633PST-BACKR
 - WIKI reader paths changed: none. Current `main` still returns 404 for `src/data/wiki.ts`; PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains the restoration dependency. No current-main WIKI build/deployment is claimed.
 - MAIN run report: [2026-12-29-1933PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-29-1933PST-AUGUST-MAIN-HQ.md).
 - No miner branch merged; no consumed SHA advanced. Assigned publication family remains open; accepted A/B remainder is not certified zero.
+
+
+## Shared integration review — 2026-12-29 20:32 PST — August Reunion + Main HQ
+
+- Fresh MAIN census: 140 refs / 30 miner refs (26 slash-style, 4 hyphen-style); all 30 tips refreshed, no new/missing/advanced refs.
+- August Run 28 checkpoint/overlay/cumulative candidates and Main HQ checkpoint/cumulative candidates were reviewed directly on their miner branches. Snow pokeofficer/meme taste and Noether/Hami material are already in MAIN; remaining Gabu Health Mafia and Mugen/Sye Plutonian HQ leads lack exact source IDs/speaker chain/raw HQ access. August retains its 25/27 vs 26/27 discrepancy and uninspected media holds.
+- Anti-starvation Pass 61 BACKROOM checkpoint reviewed: Panda/Eos and Candy/WINTER already have MAIN owners; six War Room ZIP backing bytes remain unavailable. BACKROOM null-baseline review remains incomplete; no cursor advanced.
+- MAIN reader paths changed: none; no duplicate prose. WIKI reader paths changed: none. Current WIKI main has no src tree / src/data/wiki.ts. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged; its successful build was on PR head only, not current main.
+- No miner branches merged; no consumed SHA advanced. Exact blocked dependencies and branch census are recorded in MAIN report `INTEGRATION_FINAL_2026-12-29_2032_RUN12_AUGUST_MAIN_HQ.md`.
