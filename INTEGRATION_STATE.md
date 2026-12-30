@@ -16456,3 +16456,8 @@ See [2026-12-29-2232PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-29-2232
 - WIKI current main remains reader-blocked: the current tree has no `src/` Cast/Episode reader sources. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged at head `ae2327788dd3e27e62b37a1e79344826efd18a1d`. PR-head build success is not current-main production verification.
 - BACKROOM remains open: 57/60 file handoffs dispositioned; 3 exact-media holds; accepted A/B remainder `unknown_not_certified_not_zero`. The raw 2022–2023 War Room ZIP backing is expired/unavailable; Officers Only material remains withheld. No consumed SHA advanced.
 - MAIN/WIKI reader paths changed this run: none. No WIKI build/deployment claimed. No miner branch merged.
+
+
+## Shared integration review — 2026-12-30 01:35 PST — August Reunion + Main HQ
+
+See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135PST-AUGUST-MAIN-HQ.md). MAIN refreshed all 30 miner tips; all matched last_seen_sha. August/Main HQ text-safe candidates were already represented on MAIN or remain source-blocked. Club-Only 2021–2026 checkpoint was reviewed for anti-starvation and remains with its separate publication owner. No reader paths changed. WIKI current main still lacks the Cast/Episode reader source tree; PR #18 remains unreviewed/unmerged (zero reviews, zero threads). No current-main WIKI build/deployment or consumed-SHA update is claimed.
