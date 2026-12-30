@@ -16401,3 +16401,14 @@ See [INTEGRATION_STATE_ADDENDUM_2026-12-28_1735_AUGUST_MAIN_HQ.md](./INTEGRATION
 ## Shared integration review — 2026-12-29 16:33 PST — BACKROOM parity
 
 See [2026-12-29-1633PST-BACKROOM.md](./INTEGRATION_RUNS/2026-12-29-1633PST-BACKROOM.md). No WIKI reader files changed: current `main` still lacks `src/data/wiki.ts`/Cast-Episode entrypoint; PR #18 remains open/draft/unmerged with zero reviews returned. MAIN's privacy correction to Sye/Mugen public bios is production-verified on exact commit `6f06f5046994f35d915212d312ad8e8f22cabe8b` (run 52647470233/job 162924241618). No WIKI build/deployment or consumed-SHA advance is claimed.
+
+
+## Shared integration review — 2026-12-29 19:33 PST — August Reunion + Main HQ
+
+- MAIN persisted census: 140 repository refs / 30 miner refs (26 slash-style, 4 hyphen-style); exact-tip refresh at 19:29 covered all 30, with zero new, missing, or advanced branches. No consumption cursor changed.
+- Read August Run 28 checkpoint overlay and cumulative site-candidates directly from `archive-miner/aug-2026-living-ensemble-hourly`; read Main HQ checkpoint and cumulative site-candidates directly from `archive-miner/main-hq-hourly`. Current MAIN owners already contain the accessible text-safe candidate material; no duplicate reader copy was warranted.
+- Additional anti-starvation checkpoint-only review: BACKROOM root checkpoint on `archive-miner/backroom-deals-2026-08-24`. This does not complete its null-baseline review; no consumed SHA advanced.
+- MAIN reader paths changed: none. No reader build/deployment triggered; the run report and state update are administrative only. Exact source holds remain: Gabu Health Mafia message IDs/speaker chain/primary HQ source; Mugen–Sye Plutonian exact peer-message; August 25/27 vs 26/27 discrepancy; uninspected media.
+- WIKI reader paths changed: none. Current `main` still returns 404 for `src/data/wiki.ts`; PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains the restoration dependency. No current-main WIKI build/deployment is claimed.
+- MAIN run report: [2026-12-29-1933PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATION_RUNS/2026-12-29-1933PST-AUGUST-MAIN-HQ.md).
+- No miner branch merged; no consumed SHA advanced. Assigned publication family remains open; accepted A/B remainder is not certified zero.
