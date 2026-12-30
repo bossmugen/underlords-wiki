@@ -1,0 +1,8 @@
+# Shared integration review — 2026-12-30 02:37 PST — August Reunion + Main HQ
+
+- MAIN completed a fresh two-page census: 140 repository refs / 30 miner refs (26 slash-style, 4 hyphen-style); no new, missing, or advanced refs. Census persisted in MAIN commit `49db1a926a3687b3ff43d5da855f252db5a549f3`.
+- Directly re-read August Run 28 checkpoint/findings/site-candidates and Main HQ checkpoint/cumulative site-candidates on their miner branches. Momo Anansa/Fire Legacy, Snow pokeofficer/Facebook-meme taste, and Noether return recognition are already present in MAIN canonical person pages. Gabu Health Mafia remains source-blocked by missing exact message IDs, complete speaker chain, and accessible raw HQ transcript. August's 25/27 vs 26/27 count conflict remains unresolved.
+- Anti-starvation checkpoint review: Club-Only 2021–2026, Daycare, and Whiskey. Whiskey remains ACTIVE—FERTILE; its undercovered-person queue remains overdue and requires a substantive next pass. No raw archive was re-mined; no consumed SHA advanced.
+- MAIN reader paths changed: none; no reader build/deploy. No safe non-duplicate text candidate could be published this pass.
+- WIKI current `main` remains without the Cast/Episode reader source tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft and requires human review/merge plus current-main verification. No WIKI reader files changed; no current-main build/deployment is claimed.
+- No miner branch merged; no consumed SHA advanced. Assigned publication family remains open; accepted A/B remainder is not certified zero.
