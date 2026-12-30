@@ -16472,3 +16472,14 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - MAIN reader paths changed: none; no new build/deploy. Latest previously verified content commit `50b4ef1406e88ca4dc09573612fb79e8cbbcf78e`, production workflow `52712229422` / job `163137064736` SUCCESS at 2026-12-30 08:31:37Z.
 - WIKI reader paths changed: none. Current `main` lacks Cast/Episode reader sources; PR #18 remains draft/unmerged. No current-main WIKI build/deployment claimed. No miner branch merged and no consumed SHA advanced.
 - Full run report: [2026-12-30-0931PST-BACKROOM.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATOR_RUNS/2026-12-30-0931PST-BACKROOM.md).
+
+
+## Shared integration review — 2026-12-30 14:27 PST — BACKROOM
+
+- MAIN completed a fresh full miner-ref census: 30 matching refs (26 `archive-miner/*`, 4 `archive-miner-*`), all exact tips refreshed; zero new, missing, or advanced refs.
+- BACKROOM Pass13–16 handoffs were reviewed directly on `archive-miner/backroom-deals-2026-08-24`. The Pass16 Snow Wall screenshot-evasion story was folded into MAIN `src/content/people/snow.md`; Pass13–15 candidates were already represented in MAIN's Photoshoot event record and person pages. Gilli/Anayss pet-name/WALTZ material was already in both biographies.
+- MAIN exact reader commit `67b674b11d45b59b76bc280ad20efe2f8dfa72f6` passed production workflow [52853799365](https://github.com/bossmugen/underlords/actions/runs/52853799365), job `163617833158`; verify/build/deploy/live-commit step succeeded.
+- WIKI current `main` is `d8da16c43a8205039048ae0fc3c3de379cf413e9`. It still lacks the Cast/Episode reader source tree (`src/data/wiki.ts` and the corresponding Cast/Episode reader sources are absent). Restoration PR #18 remains open, draft, and unmerged; zero reviews and zero review threads. No WIKI reader paths changed, no current-main build/deployment is claimed, and no WIKI copy was invented to compensate for the missing source tree.
+- No WIKI reader parity update is needed for Pass13–16: the corresponding structured Photoshoot/Episode and Cast material is already in PR #18's draft head where applicable; that head remains unreviewed and is not production.
+- BACKROOM `last_consumed_sha` remains null because the one-time null-baseline 396-commit / 292-intake-path reconciliation is incomplete. Three exact-media holds, separate Pass36 media, inaccessible six-part War Room 2022–2023 ZIP backing, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder is unknown, not zero.
+- No miner branch was merged. WIKI main remains unchanged by this run.
