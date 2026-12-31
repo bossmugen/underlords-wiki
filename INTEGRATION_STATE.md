@@ -16483,3 +16483,13 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - No WIKI reader parity update is needed for Pass13–16: the corresponding structured Photoshoot/Episode and Cast material is already in PR #18's draft head where applicable; that head remains unreviewed and is not production.
 - BACKROOM `last_consumed_sha` remains null because the one-time null-baseline 396-commit / 292-intake-path reconciliation is incomplete. Three exact-media holds, separate Pass36 media, inaccessible six-part War Room 2022–2023 ZIP backing, and Officers Only Pass53/55/56 remain blocked/withheld. Accepted A/B remainder is unknown, not zero.
 - No miner branch was merged. WIKI main remains unchanged by this run.
+
+
+## Shared integration review — 2026-12-30 17:33 PST — August Reunion + Main HQ
+
+- MAIN refreshed all 30 miner refs (26 slash-style, 4 hyphen-style); exact comparisons matched all recorded `last_seen_sha` values. No new, missing, or advanced branches. MAIN census/state commit: `f27036223db114aa0bbd0f7a4963caae0a4c0a05`; run report: [2026-12-30-1733PST-AUGUST-MAIN-HQ.md](https://github.com/bossmugen/underlords/blob/master/INTEGRATOR_RUNS/2026-12-30-1733PST-AUGUST-MAIN-HQ.md).
+- Assigned August and Main HQ checkpoints/cumulative site candidates were read directly on their miner branches. Run28 Momo/Anansa/Fire Legacy and the reviewed Snow, Anayss, Kaede, Rummy, Ren, and Tae material are already represented in MAIN owners or held at the exact source/identity/media boundaries. No duplicate WIKI copy was added.
+- Anti-starvation: Club-Only 2021–2026 checkpoint and site-candidate handoff were re-read; eleven locked A/B findings remain with their separate publication owner, and target-room retrieval locality remains the blocker.
+- MAIN reader paths changed: none; no reader build/deploy triggered. Four null-baseline branches remain overdue: BACKROOM, Daycare, Louvre/AI Art/Athenaeum, and Whiskey. No miner consumed SHA advanced.
+- WIKI current `main` still lacks the Cast/Episode reader source tree, including `src/data/wiki.ts`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged with zero submitted reviews and zero inline review threads. No current-main build/deployment is claimed.
+- Gabu Health Mafia remains receipt-pending; Plutonian and Yelik exact receipt gaps remain; August 25/27 vs 26/27 discrepancy remains unresolved. No accepted A/B remainder is certified zero. No WIKI reader paths changed and no WIKI content was invented to compensate for the missing reader tree.
