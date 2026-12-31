@@ -16550,3 +16550,8 @@ See [INTEGRATION_ADDENDA/2026-12-31-0436PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADD
 - MAIN reader paths changed: none. MAIN ledger/report commits: `a3d494c3bb0fb1f7b4150cb6d33da3f426363b6d` and `b1751e744843b1f62890f77d8a094d0723edae07`. No reader build/deploy was triggered; the state-only push lookup returned no associated workflow run.
 - WIKI current `main` was re-read; `src/data/wiki.ts` remains absent. Restoration PR #18 remains draft/unmerged. No WIKI reader path changed and no current-main build/deployment is claimed.
 - No miner branch merged; no consumed SHA advanced. No surface-only reader publication. Accepted A/B remainder remains unknown/not certified/not zero.
+
+
+## Shared integration review — 2026-12-31 15:32 PST — August Reunion + Main HQ
+
+Shared report: [MAIN integration run 2026-12-31-1532PST-AUGUST-MAIN-HQ](https://github.com/bossmugen/underlords/blob/master/INTEGRATOR_RUNS/2026-12-31-1532PST-AUGUST-MAIN-HQ.md). MAIN integrated the previously missing Aug. 27, 2020 Snow meme-taste roast into the existing Snow character arc. WIKI current `main` still lacks the Cast/Episode reader tree; no WIKI reader content was duplicated or published. No current-main WIKI build/deployment is claimed. Gabu Health Mafia, Sye→Mugen Plutonian, August count conflict, MariaMoon<3 public identity boundary, and media dependencies remain held. No miner branch was merged and no consumed SHA advanced.
