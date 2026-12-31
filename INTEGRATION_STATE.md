@@ -16515,3 +16515,14 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - WIKI reader paths changed: none. Current `main` still lacks Cast/Episode reader source tree; PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. No current-main WIKI build or production deployment is claimed.
 - Consumed SHA updates: none; all three reviewed branch cursors already equal current HEADs. No miner branches merged.
 - No surface-only publication: MAIN remains the canonical owner for the reviewed person-story candidates; WIKI parity remains blocked pending restoration/review/merge of PR #18.
+
+
+## Shared integration review — 2026-12-30 19:32 PST — BACKROOM
+
+- Full miner census refreshed on MAIN: 140 repository refs, 30 miner refs (26 slash-style, 4 hyphen-style); all tips match persisted `last_seen_sha`; no new, missing, or advanced refs.
+- BACKROOM branch reviewed directly at `9c143a7c146af4fc90de4b258bee1c848a2818a0`: root checkpoint, Pass61 checkpoint/findings/receipts/site-candidates. Panda/Eos WALTZ and Candy Lobby-to-WINTER are already present in canonical MAIN biographies; no duplicate prose.
+- Club-Only 2021–2026 anti-starvation checkpoint/site-candidates re-read at `e45fb11c9239e236231bb65645dfd0285bc0078b`; eleven A/B findings and RH-001–010 remain with the separate owner; later target-room retrieval locality blocks new raw evidence.
+- New findings integrated: none. Duplicates combined: Panda/Eos WALTZ receipt `864701966230880266`; Candy Lobby receipts `834467359061311498`, `834467816999616563`, `834467865012076604`, WINTER receipt `919512145027301406` already folded into MAIN.
+- Held: War Room 2022–2023 raw `6 war room.zip` backing unavailable; five Pass60/61 attachments uninspected; Officers Only Pass53/55/56 withheld. BACKROOM null-baseline 396-commit/292-intake-path reconciliation incomplete; accepted A/B remainder remains unknown/not certified/not zero.
+- MAIN reader paths changed: none. WIKI reader paths changed: none. WIKI `main` still lacks the Cast/Episode reader source tree; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. PR-head build `51683553958` succeeded, but this is not a production deployment and does not validate current `main`.
+- No miner branches merged. No consumed SHA advanced. No WIKI production deployment claimed. No duplicate reader copy published.
