@@ -16535,3 +16535,8 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - MAIN reader paths changed: none; no reader build/deploy triggered. BACKROOM remains null-baseline incomplete (396 commits / 292 intake paths); `last_consumed_sha` stays null. Exact-media, unavailable raw War Room ZIP, and Officers Only holds remain.
 - WIKI current `main` still lacks the Cast/Episode reader source tree, including `src/data/wiki.ts`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. PR-head build evidence is not current-main production verification.
 - WIKI reader paths changed: none; no current-main build/deployment claimed. No miner branches merged; no consumed SHA advanced. Publication is withheld rather than duplicating existing MAIN biographies or pretending the WIKI restoration is production-ready.
+
+
+## Shared integration review — 2026-12-31 04:36 PST — August Reunion + Main HQ
+
+See [INTEGRATION_ADDENDA/2026-12-31-0436PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-31-0436PST-AUGUST-MAIN-HQ.md). No WIKI reader paths changed: current `main` has no `src/` tree, and restoration PR #18 remains open/draft with zero reviews. The six August root candidates are already represented in MAIN's canonical owners; Main HQ's remaining text gaps require exact-source recovery. No WIKI build/deployment or consumed-SHA update is claimed.
