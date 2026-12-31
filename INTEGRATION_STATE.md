@@ -16493,3 +16493,13 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - MAIN reader paths changed: none; no reader build/deploy triggered. Four null-baseline branches remain overdue: BACKROOM, Daycare, Louvre/AI Art/Athenaeum, and Whiskey. No miner consumed SHA advanced.
 - WIKI current `main` still lacks the Cast/Episode reader source tree, including `src/data/wiki.ts`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open/draft/unmerged with zero submitted reviews and zero inline review threads. No current-main build/deployment is claimed.
 - Gabu Health Mafia remains receipt-pending; Plutonian and Yelik exact receipt gaps remain; August 25/27 vs 26/27 discrepancy remains unresolved. No accepted A/B remainder is certified zero. No WIKI reader paths changed and no WIKI content was invented to compensate for the missing reader tree.
+
+
+## Shared integration review — 2026-12-30 18:26 PST — BACKROOM
+
+- MAIN completed both branch-list pages: 140 repository refs, 30 miner refs (26 slash-style, 4 hyphen-style). Every tracked miner tip matched its exact current `last_seen_sha`; no new/missing/advanced refs. MAIN branch-state/report commit records this census and the BACKROOM/Club-Only review. BACKROOM `last_consumed_sha` remains null; its 396-commit / 292-intake-path null-baseline review is incomplete.
+- BACKROOM Pass17–24, 27–39, 40–50, 51–56 and Pass61 sampled candidate/receipt/person handoffs were compared against actual MAIN owners. The sampled text-safe candidates were already represented; no duplicate WIKI reader copy was added. Exact-media holds remain uninspected; War Room 2022–2023 raw ZIP backing remains unavailable; Officers Only Pass53/55/56 remains withheld.
+- Anti-starvation Club-Only checkpoint/site-candidates were re-read at unchanged consumed HEAD. Eleven locked A/B findings and RH-001–010 remain with the separate owner; later target-room retrieval locality is the blocker. No cross-owner publication.
+- MAIN reader paths changed: none. Latest verified production reader commit remains `67b674b11d45b59b76bc280ad20efe2f8dfa72f6`, workflow [52853799365](https://github.com/bossmugen/underlords/actions/runs/52853799365) SUCCESS with exact-live verification. Current master is an integration-ledger descendant.
+- WIKI current `main` remains without `src/data/wiki.ts` / Cast-Episode reader tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. No current-main WIKI reader build/deploy is claimed; no reader paths changed.
+- No miner branches merged. No consumed SHA advanced. No new finding or duplicate reader content was published.
