@@ -16540,3 +16540,13 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 ## Shared integration review — 2026-12-31 04:36 PST — August Reunion + Main HQ
 
 See [INTEGRATION_ADDENDA/2026-12-31-0436PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-31-0436PST-AUGUST-MAIN-HQ.md). No WIKI reader paths changed: current `main` has no `src/` tree, and restoration PR #18 remains open/draft with zero reviews. The six August root candidates are already represented in MAIN's canonical owners; Main HQ's remaining text gaps require exact-source recovery. No WIKI build/deployment or consumed-SHA update is claimed.
+
+
+## Shared integration review — 2026-12-31 14:31 PST — August Reunion + Main HQ
+
+- MAIN enumerated 30 miner refs (26 slash-style, 4 hyphen-style); every discovered branch name already exists in MAIN's branch-state ledger. This pass's branch-search connector returned names only; the last exact 30/30 tip refresh remains the 13:35 PST census.
+- MAIN reviewed August root checkpoint + cumulative site candidates and Main HQ root checkpoint + cumulative site candidates directly on their miner branches. Snow's `pokeofficer` and Old Man Snow material are already present in the canonical Snow biography. Gabu Health Mafia remains receipt-pending; peer-carried Plutonian lacks its exact source ID; August count conflict remains unresolved. No new reader text was added.
+- Daycare root checkpoint was reviewed for anti-starvation. Quarry is exhausted at its current source boundary; Gilli voice-effect Petty Crimes candidate remains delegated to the Daycare publication owner.
+- MAIN reader paths changed: none. MAIN ledger/report commits: `a3d494c3bb0fb1f7b4150cb6d33da3f426363b6d` and `b1751e744843b1f62890f77d8a094d0723edae07`. No reader build/deploy was triggered; the state-only push lookup returned no associated workflow run.
+- WIKI current `main` was re-read; `src/data/wiki.ts` remains absent. Restoration PR #18 remains draft/unmerged. No WIKI reader path changed and no current-main build/deployment is claimed.
+- No miner branch merged; no consumed SHA advanced. No surface-only reader publication. Accepted A/B remainder remains unknown/not certified/not zero.
