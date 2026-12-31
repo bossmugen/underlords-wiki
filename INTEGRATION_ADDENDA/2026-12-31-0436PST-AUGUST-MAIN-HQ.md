@@ -1,0 +1,9 @@
+# Shared Integration Review — 2026-12-31 04:36 PST — August Reunion + Main HQ
+
+- WIKI publishing branch `main` at review start: `9fec050e0e8399ac88403c908218f11f38bcedb5`.
+- Shared source branches reviewed: August Reunion `archive-miner/aug-2026-living-ensemble-hourly` at `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b`; Main HQ `archive-miner/main-hq-hourly` at `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c`; anti-starvation Club-Only 2021–2026 `e45fb11c9239e236231bb65645dfd0285bc0078b`; Club-Only 2020 `ed66714f8d2c18f23bbb2b951bf305f0fa913f21`. All source heads already equal their consumed cursors; no cursor advance.
+- The six August root candidates are already represented in MAIN's canonical person/story owners. No identical prose was copied into WIKI.
+- Main HQ's text-safe candidates are already represented in MAIN; 14/16 named candidate families are represented, with Gabu Health Mafia and Mugen/Sye Plutonian still blocked on exact source context. Yelik's Sniper-specific receipt remains missing.
+- WIKI current `main` contains **zero `src/` reader files**. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains open and draft; review endpoint returned zero submitted reviews. The PR's purpose is to restore the missing reader tree and workflows. Its head build is not production-main verification.
+- WIKI reader paths changed: **none**. No current-main build, Pages deployment, or production verification is claimed. No Cast/Episode prose was invented in place of the missing reader sources.
+- WIKI remains intentionally waiting on PR #18 review/merge and current-main build/deploy verification. The August/Main HQ findings remain eligible for structured WIKI treatment after that source tree is restored; this is not a family-level completion or consumption claim.
