@@ -16526,3 +16526,12 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - Held: War Room 2022–2023 raw `6 war room.zip` backing unavailable; five Pass60/61 attachments uninspected; Officers Only Pass53/55/56 withheld. BACKROOM null-baseline 396-commit/292-intake-path reconciliation incomplete; accepted A/B remainder remains unknown/not certified/not zero.
 - MAIN reader paths changed: none. WIKI reader paths changed: none. WIKI `main` still lacks the Cast/Episode reader source tree; restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. PR-head build `51683553958` succeeded, but this is not a production deployment and does not validate current `main`.
 - No miner branches merged. No consumed SHA advanced. No WIKI production deployment claimed. No duplicate reader copy published.
+
+
+## Shared integration review — 2026-12-30 23:27 PST — BACKROOM
+
+- MAIN refreshed the complete miner census: 30 matching refs (26 slash-style, 4 hyphen-style), all tracked, both search pages exhausted, and 30/30 exact tips identical to persisted `last_seen_sha`.
+- BACKROOM Pass60/61 checkpoint/findings/receipts/site-candidates were read directly on the miner branch. Pass61 Panda/Eos WALTZ and Candy chronology are already represented in MAIN person pages; Pass60 Ephxs and Anthos/Reiinnaa/BobaReii Moments material is already represented in MAIN Ephxs/Anthos pages. No duplicate WIKI prose was added.
+- MAIN reader paths changed: none; no reader build/deploy triggered. BACKROOM remains null-baseline incomplete (396 commits / 292 intake paths); `last_consumed_sha` stays null. Exact-media, unavailable raw War Room ZIP, and Officers Only holds remain.
+- WIKI current `main` still lacks the Cast/Episode reader source tree, including `src/data/wiki.ts`. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. PR-head build evidence is not current-main production verification.
+- WIKI reader paths changed: none; no current-main build/deployment claimed. No miner branches merged; no consumed SHA advanced. Publication is withheld rather than duplicating existing MAIN biographies or pretending the WIKI restoration is production-ready.
