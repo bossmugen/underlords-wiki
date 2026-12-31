@@ -16503,3 +16503,15 @@ See [2026-12-30-0135PST-AUGUST-MAIN-HQ.md](./INTEGRATION_ADDENDA/2026-12-30-0135
 - MAIN reader paths changed: none. Latest verified production reader commit remains `67b674b11d45b59b76bc280ad20efe2f8dfa72f6`, workflow [52853799365](https://github.com/bossmugen/underlords/actions/runs/52853799365) SUCCESS with exact-live verification. Current master is an integration-ledger descendant.
 - WIKI current `main` remains without `src/data/wiki.ts` / Cast-Episode reader tree. Restoration PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. No current-main WIKI reader build/deploy is claimed; no reader paths changed.
 - No miner branches merged. No consumed SHA advanced. No new finding or duplicate reader content was published.
+
+
+## Shared integration review — 2026-12-30 18:38 PST — August Reunion + Main HQ
+
+- Full census: 140 repository branches; 30 miner refs (26 slash-style, 4 hyphen-style). Both branch-list pages exhausted; exact tips match recorded `last_seen_sha`; no new, missing, or advanced refs.
+- Direct branch review: August `fcc27ac7a4457fc5c93c575bd2813b8e19abfa3b` (checkpoint, Run28 overlay, aggregate site-candidates); Main HQ `e172df0641d6fa9c9d47a2bec6ff40c1aee0fb3c` (checkpoint, findings, people, site-candidates); Club-Only anti-starvation `e45fb11c9239e236231bb65645dfd0285bc0078b` (checkpoint then site-candidates).
+- New findings integrated: none. Duplicate families combined: none. All checked text-safe August/Main HQ candidate families are already represented in canonical MAIN owners, including Momo/Anansa/Fire Legacy, Snow old-man genealogy/pokeofficer, Anayss coffee, Noether return/hamcito, Kaede return, Rummy BLING/stink-off, and Ren/Snow Fountain of Youth.
+- Held: August 25/27 vs 26/27 discrepancy; Gabu Health Mafia exact IDs/full speaker chain and primary HQ transcript; Sye→Mugen Plutonian exact carrier receipt; Yelik Sniper-specific receipt; uninspected original media and unresolved MariaMoon<3 public identity. Club-Only A/B items remain with its separate owner; target-room retrieval locality is the blocker.
+- MAIN reader paths changed: none; no reader build/deploy triggered. Last verified reader deployment remains `67b674b11d45b59b76bc280ad20efe2f8dfa72f6`, workflow `52853799365` SUCCESS; current master is a later metadata/integration-ledger descendant.
+- WIKI reader paths changed: none. Current `main` still lacks Cast/Episode reader source tree; PR [#18](https://github.com/bossmugen/underlords-wiki/pull/18) remains draft/open/unmerged. No current-main WIKI build or production deployment is claimed.
+- Consumed SHA updates: none; all three reviewed branch cursors already equal current HEADs. No miner branches merged.
+- No surface-only publication: MAIN remains the canonical owner for the reviewed person-story candidates; WIKI parity remains blocked pending restoration/review/merge of PR #18.
