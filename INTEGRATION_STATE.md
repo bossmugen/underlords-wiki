@@ -16576,3 +16576,13 @@ Shared report: [MAIN integration run 2026-12-31-1532PST-AUGUST-MAIN-HQ](https://
 - Held: August 25/27 vs 26/27 discrepancy; Gabu Health Mafia exact IDs/full speaker chain and primary HQ transcript; Sye→Mugen Plutonian exact carrier receipt; Yelik Sniper-specific receipt; inaccessible raw HQ transcript/media. Accepted A/B remainder remains unknown/not certified/not zero.
 - MAIN reader paths changed: none; no reader build/deploy triggered. WIKI reader paths changed: none. Current WIKI main still lacks Cast/Episode reader source tree; restoration PR #18 remains draft/open/unmerged. No current-main WIKI build/deployment claimed.
 - Consumed SHA updates: none; reviewed branches already at consumed HEAD. No miner branch merged. No surface-only publication.
+
+
+## 2027-01-01 — August Reunion + Main HQ integration pass
+
+- MAIN miner census: 30 matching refs (26 `archive-miner/*`, 4 `archive-miner-*`); exact tip comparisons completed for all 30 against the recorded `last_seen_sha`. All identical; no new, missing, or advanced refs.
+- Assigned reunion and Main HQ handoffs were rechecked directly on `archive-miner/aug-2026-living-ensemble-hourly` and `archive-miner/main-hq-hourly`. Their checkpoints remain Run 28 (2026-10-30) and 2026-10-31 respectively; both branch tips match their recorded `last_seen_sha` and `last_consumed_sha`.
+- Text-safe candidates rechecked against MAIN: Snow `pokeofficer` / Facebook-humour / self-Wall; Ren RAJA POLICE dossiers; Noether return recognition and `hamcito`; Momo Anansa / Fire Legacy. Existing MAIN person pages already contain these beats. No duplicate public prose was added.
+- Additional anti-starvation review: `archive-miner/whiskey-longitudinal-hourly`, checkpoint-first. Its null-baseline remains incomplete; no consumed SHA advanced. This branch remains `review_overdue` and is delegated to the separate Whiskey publication owner. Missing 2021 H2 early split files and 2023 H1 transcript/central-directory joins prevent a complete one-time baseline review.
+- WIKI publication remains blocked by the previously recorded absence of the current reader source tree on `main`; restoration PR #18 was recorded as draft/unmerged in the prior integration ledger. No WIKI reader build or deployment is claimed. No WIKI reader file was changed.
+- No MAIN or WIKI reader content was changed in this pass; no build/deployment was initiated. August/Main HQ candidate family is **not certified exhausted**; source/receipt holds and the WIKI reader-restoration dependency remain open.
