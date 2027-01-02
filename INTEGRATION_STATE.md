@@ -16627,3 +16627,12 @@ Shared report: [MAIN integration run 2026-12-31-1532PST-AUGUST-MAIN-HQ](https://
 - No MAIN reader paths changed. Latest MAIN production workflow `53231178864` succeeded on reader commit `57caf5a21e147cdb62510ff12cea8b3c7d441260`; current MAIN master census-ledger commit is `d29645a2f7758a18ba6ae7dcdb7c4624b849b8a8`.
 - No WIKI reader paths changed. WIKI main remains `e9026d295191a6796779502ac7e375bbcc0c266e`; PR #18 remains draft/open with zero reviews and the reader tree absent on main. Last successful WIKI build is `51343839945` on `44cf416663d60219e82b53a3cca2de6bbf882ca9`; no current-main WIKI build/deploy is claimed.
 - No miner branch merged; no consumed SHA advanced; no new reader candidate safe to publish in this assigned slice. Family remains open and is not marked exhausted.
+
+
+## Shared integration review — 2027-01-01 21:38 PST — August Reunion + Main HQ
+
+- Fresh branch-name census: 140 repository refs; 30 miner refs (26 slash-style, 4 hyphen-style); no new/missing names. Exact current branch-tip SHAs were not exposed by the branch-search connector in this pass, so MAIN `last_seen_sha` values were not changed or represented as refreshed.
+- Direct checkpoint-first handoffs re-read on the miner branches: August root checkpoint + cumulative site-candidates; Main HQ root checkpoint + cumulative site-candidates; BACKROOM anti-starvation checkpoint + site-candidates + rabbit-holes. No raw archive re-mining, no miner merges, no consumed-SHA advances.
+- MAIN audit confirms Snow `pokeofficer` / self-shaming loophole, Anayss coffee, Noether returns / `hamcito`, Ren Officer Country, Rummy BLING/stink-off, and Momo Anansa/Fire Legacy are already in canonical person pages. No duplicate prose or new MAIN reader edits. Gabu Health Mafia remains held for exact message IDs, full speaker chain, and primary HQ transcript; August count conflict and MariaMoon<3 public-name boundary remain unresolved.
+- WIKI current `main` still lacks `src/data/wiki.ts` / Cast-Episode reader tree. PR #18 remains the restoration dependency; no current-main build/deployment is claimed. No WIKI reader paths changed.
+- Publication debt remains open and is not certified exhausted. No safe non-duplicative text candidate was available in the reviewed August/Main HQ slice; exact source dependencies are listed in the MAIN run report. No surface-only publication.
