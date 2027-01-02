@@ -16636,3 +16636,7 @@ Shared report: [MAIN integration run 2026-12-31-1532PST-AUGUST-MAIN-HQ](https://
 - MAIN audit confirms Snow `pokeofficer` / self-shaming loophole, Anayss coffee, Noether returns / `hamcito`, Ren Officer Country, Rummy BLING/stink-off, and Momo Anansa/Fire Legacy are already in canonical person pages. No duplicate prose or new MAIN reader edits. Gabu Health Mafia remains held for exact message IDs, full speaker chain, and primary HQ transcript; August count conflict and MariaMoon<3 public-name boundary remain unresolved.
 - WIKI current `main` still lacks `src/data/wiki.ts` / Cast-Episode reader tree. PR #18 remains the restoration dependency; no current-main build/deployment is claimed. No WIKI reader paths changed.
 - Publication debt remains open and is not certified exhausted. No safe non-duplicative text candidate was available in the reviewed August/Main HQ slice; exact source dependencies are listed in the MAIN run report. No surface-only publication.
+
+
+### Pass61 anti-starvation reconciliation note — 2027-01-01 21:38 PST
+BACKROOM Pass61 Panda/Eos WALTZ and Candy Lobby→WINTER candidates were checked directly against MAIN person pages and are already represented there; no duplicate WIKI prose was created. The raw 2022–2023 War Room ZIP backing remains unavailable. The branch's null-baseline recovery remains incomplete and its consumed SHA was not advanced.
